@@ -1,0 +1,5 @@
+# Fonte — Taxas de alfabetização históricas (1900–1950)
+
+- Our World in Data, «Historic literacy rates» (compilação `historic_literacy_omm`, versão 2026-05-12), catálogo: `https://catalog.ourworldindata.org/garden/literacy/2026-05-12/historic_literacy_omm/historic_literacy_omm.feather` (metadados copiados aqui). Para 1900–1948, os valores vêm de UNESCO (1953), «Progress of literacy in various countries: a preliminary statistical study of available census data since 1900» (Monographs on Fundamental Education, VI), com dados de recenseamentos de 26 países; para 1950, de UNESCO (1957), «World illiteracy at mid-century» (estimativas por intervalo; a OWID usa o ponto médio). Licença indicada: CC BY 3.0 IGO (UNESCO); compilação OWID CC BY 4.0.
+- `historic_literacy_omm.csv`: o ficheiro feather convertido em CSV, sem alterações de valores. Descarregado em 2026-11-30.
+- A idade mínima considerada e o critério de «saber ler» variam entre países e recenseamentos (de 5 a 15 anos; ler, ou ler e escrever).

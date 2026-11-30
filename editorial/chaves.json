@@ -3,11 +3,6 @@
   "nota": "Ideias para «A Chave do Dia». Algumas vêm de um projeto anterior do Pedro («Projecto Vassouradas») e trazem ressalvas de rigor obrigatórias. Uma ideia não é uma Chave: tem de ser investigada e verificada como qualquer peça. Depois de publicada, sai desta lista (o registo do que já saiu está em site/data/index.json, campo chave).",
   "ideias": [
     {
-      "axis": "portugal",
-      "tema": "O inverno demográfico e a Segurança Social",
-      "ressalva": "Usar projeções do INE e relatórios de sustentabilidade da Segurança Social; não apresentar projeções como certezas."
-    },
-    {
       "axis": "pensamento",
       "tema": "O efeito Dunning-Kruger",
       "ressalva": "O «monte da estupidez» é um meme, não aparece no artigo de 1999; parte do efeito é discutida como artefacto estatístico. Só publicar com estas ressalvas."

@@ -1,8 +1,81 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-11-27T07:37:12.416Z",
- "latest": "2026-11-27",
+ "updated": "2026-11-30T07:32:53.506Z",
+ "latest": "2026-11-30",
  "editions": [
+  {
+   "date": "2026-11-30",
+   "number": 20,
+   "lead": "eletricidade-solar-portugal-2026",
+   "opening": "Três histórias para começar a semana: o verão em que o sol passou à frente na eletricidade portuguesa, os táxis sem condutor que já fazem 51 mil viagens por dia na Califórnia e o país onde, em 1940, metade dos recenseados ainda não sabia ler.",
+   "pieces": [
+    {
+     "id": "eletricidade-solar-portugal-2026",
+     "title": "Em junho, julho e agosto, o sol foi a maior fonte de eletricidade de Portugal. Em julho de 2019, dava 3,3%",
+     "kind": "atualidade",
+     "theme": "ambiente",
+     "themeLabel": "Ambiente e energia",
+     "vizType": "colunas",
+     "vizLabel": "Colunas empilhadas · mensal · duas vistas",
+     "interactive": true,
+     "question": "A energia solar já pesa o suficiente para mudar a eletricidade produzida em Portugal?",
+     "finding": "Segundo o Eurostat, a energia solar foi a maior fonte da produção líquida de eletricidade em Portugal em junho, julho e agosto de 2026, com 29,2% do total desses três meses (3,6% no mesmo período de 2019). Antes, só tinha liderado em agosto de 2024 e em julho e agosto de 2025. De janeiro a setembro de 2026, deu 19,3% da eletricidade produzida, contra 2,9% em 2019; em janeiro, 5,8%.",
+     "period": "janeiro de 2023 a setembro de 2026 (comparações desde 2017)",
+     "dataset": "eletricidade-solar-portugal-2023-2026",
+     "sourceNames": [
+      "Eurostat — Net electricity generation by type of fuel, monthly data (nrg_cb_pem), atualizado a 26-11-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "robotaxis-california-2022-2026",
+     "title": "Os robotáxis da Califórnia fizeram 1,5 milhões de viagens em setembro. Em março de 2022, foram 3 753",
+     "kind": "descoberta",
+     "theme": "tecnologia",
+     "themeLabel": "Tecnologia",
+     "vizType": "colunas",
+     "vizLabel": "Colunas · mensal · valores por mês",
+     "interactive": true,
+     "question": "Os táxis sem condutor já são um meio de transporte ou continuam a ser uma experiência?",
+     "finding": "Segundo os relatórios entregues ao regulador da Califórnia, os robotáxis do programa comercial fizeram 1 528 823 viagens com passageiros em setembro de 2026, 407 vezes as 3 753 de março de 2022, ou cerca de 51 mil por dia. De janeiro a setembro de 2026 foram 12,2 milhões, mais 81% do que no mesmo período de 2025 e mais do que em todo o ano de 2025 (10,5 milhões).",
+     "period": "março de 2022 a setembro de 2026",
+     "dataset": "robotaxis-california-2022-2026",
+     "sourceNames": [
+      "California Public Utilities Commission (CPUC) — AV Passenger Service Deployment programs, Quarterly Reports",
+      "Our World in Data — cópia com os totais mensais no catálogo de dados (garden/artificial_intelligence/2026-11-20/robotaxis), recolhida a 20-11-2026",
+      "Axios — «Robotaxis can now charge for 24/7 rides in San Francisco», 11-08-2023 (secundária, decisão da CPUC de 10-08-2023)",
+      "Reuters, via The Star — «US robotaxi group Waymo aims to launch in London by fourth quarter of 2026», 29-01-2026 (secundária)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "alfabetizacao-portugal-1900-1950",
+     "title": "Em 1900, só um em cada quatro portugueses recenseados sabia ler. Em 1940, ainda não era metade",
+     "kind": "descoberta",
+     "theme": "historia",
+     "themeLabel": "História",
+     "vizType": "linha",
+     "vizLabel": "Linhas · oito países · recenseamentos",
+     "interactive": true,
+     "question": "Quanto tempo demorou Portugal a ensinar a ler a maioria da população, comparado com outros países da periferia europeia?",
+     "finding": "Segundo os recenseamentos compilados pela UNESCO em 1953, 26,6% dos portugueses sabiam ler em 1900 e 49,6% em 1940: mais 23 pontos em 40 anos. Espanha passou de 41,3% para 76,8% no mesmo período, a Bulgária de 29,6% (1900) para 68,6% (1934) e a Finlândia de 38,8% para 84,1% entre 1900 e 1930. Dos países comparados, só o Brasil subiu mais devagar, sem contar a França, que já passava dos 80%. Para 1950, a UNESCO estimou 57,5% em Portugal.",
+     "period": "1900–1950",
+     "dataset": "alfabetizacao-portugal-europa-1900-1950",
+     "sourceNames": [
+      "UNESCO (1953) — «Progress of literacy in various countries: a preliminary statistical study of available census data since 1900», Monographs on Fundamental Education, VI",
+      "UNESCO (1957) — «World illiteracy at mid-century: a statistical study», Monographs on Fundamental Education, XI (estimativas para 1950)",
+      "Our World in Data — cópia na compilação «Historic literacy rates» (garden/literacy/2026-05-12/historic_literacy_omm)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "sistema-de-reparticao",
+    "title": "O sistema de repartição",
+    "axis": "portugal",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-11-27",
    "number": 19,

@@ -1,0 +1,397 @@
+{
+ "rows": [
+  {
+   "cat": "mar. 22",
+   "trips": 3753,
+   "pax": 4184,
+   "perDay": 121
+  },
+  {
+   "cat": "abr. 22",
+   "trips": 3706,
+   "pax": 4246,
+   "perDay": 124
+  },
+  {
+   "cat": "maio 22",
+   "trips": 4118,
+   "pax": 4901,
+   "perDay": 133
+  },
+  {
+   "cat": "jun. 22",
+   "trips": 2958,
+   "pax": 3654,
+   "perDay": 99
+  },
+  {
+   "cat": "jul. 22",
+   "trips": 3194,
+   "pax": 4045,
+   "perDay": 103
+  },
+  {
+   "cat": "ago. 22",
+   "trips": 2889,
+   "pax": 3764,
+   "perDay": 93
+  },
+  {
+   "cat": "set. 22",
+   "trips": 2754,
+   "pax": 3809,
+   "perDay": 92
+  },
+  {
+   "cat": "out. 22",
+   "trips": 3156,
+   "pax": 4643,
+   "perDay": 102
+  },
+  {
+   "cat": "nov. 22",
+   "trips": 3186,
+   "pax": 4787,
+   "perDay": 106
+  },
+  {
+   "cat": "dez. 22",
+   "trips": 3880,
+   "pax": 5903,
+   "perDay": 125
+  },
+  {
+   "cat": "jan. 23",
+   "trips": 4557,
+   "pax": 7318,
+   "perDay": 147
+  },
+  {
+   "cat": "fev. 23",
+   "trips": 3036,
+   "pax": 4945,
+   "perDay": 108
+  },
+  {
+   "cat": "mar. 23",
+   "trips": 3483,
+   "pax": 6043,
+   "perDay": 112
+  },
+  {
+   "cat": "abr. 23",
+   "trips": 4204,
+   "pax": 6815,
+   "perDay": 140
+  },
+  {
+   "cat": "maio 23",
+   "trips": 4227,
+   "pax": 7089,
+   "perDay": 136
+  },
+  {
+   "cat": "jun. 23",
+   "trips": 2294,
+   "pax": 4304,
+   "perDay": 76
+  },
+  {
+   "cat": "jul. 23",
+   "trips": 1865,
+   "pax": 3536,
+   "perDay": 60
+  },
+  {
+   "cat": "ago. 23",
+   "trips": 22470,
+   "pax": 36698,
+   "perDay": 725
+  },
+  {
+   "cat": "set. 23",
+   "trips": 49153,
+   "pax": 71675,
+   "perDay": 1638
+  },
+  {
+   "cat": "out. 23",
+   "trips": 66877,
+   "pax": 91911,
+   "perDay": 2157
+  },
+  {
+   "cat": "nov. 23",
+   "trips": 56905,
+   "pax": 74789,
+   "perDay": 1897
+  },
+  {
+   "cat": "dez. 23",
+   "trips": 72595,
+   "pax": 99400,
+   "perDay": 2342
+  },
+  {
+   "cat": "jan. 24",
+   "trips": 77242,
+   "pax": 98240,
+   "perDay": 2492
+  },
+  {
+   "cat": "fev. 24",
+   "trips": 74233,
+   "pax": 94672,
+   "perDay": 2560
+  },
+  {
+   "cat": "mar. 24",
+   "trips": 83851,
+   "pax": 110023,
+   "perDay": 2705
+  },
+  {
+   "cat": "abr. 24",
+   "trips": 92002,
+   "pax": 119093,
+   "perDay": 3067
+  },
+  {
+   "cat": "maio 24",
+   "trips": 143621,
+   "pax": 204391,
+   "perDay": 4633
+  },
+  {
+   "cat": "jun. 24",
+   "trips": 188847,
+   "pax": 291644,
+   "perDay": 6295
+  },
+  {
+   "cat": "jul. 24",
+   "trips": 250752,
+   "pax": 406590,
+   "perDay": 8089
+  },
+  {
+   "cat": "ago. 24",
+   "trips": 312245,
+   "pax": 499170,
+   "perDay": 10072
+  },
+  {
+   "cat": "set. 24",
+   "trips": 354124,
+   "pax": 536341,
+   "perDay": 11804
+  },
+  {
+   "cat": "out. 24",
+   "trips": 453478,
+   "pax": 670919,
+   "perDay": 14628
+  },
+  {
+   "cat": "nov. 24",
+   "trips": 503634,
+   "pax": 746677,
+   "perDay": 16788
+  },
+  {
+   "cat": "dez. 24",
+   "trips": 541378,
+   "pax": 814602,
+   "perDay": 17464
+  },
+  {
+   "cat": "jan. 25",
+   "trips": 550457,
+   "pax": 783182,
+   "perDay": 17757
+  },
+  {
+   "cat": "fev. 25",
+   "trips": 559569,
+   "pax": 779358,
+   "perDay": 19985
+  },
+  {
+   "cat": "mar. 25",
+   "trips": 708180,
+   "pax": 1023028,
+   "perDay": 22845
+  },
+  {
+   "cat": "abr. 25",
+   "trips": 776058,
+   "pax": 1118391,
+   "perDay": 25869
+  },
+  {
+   "cat": "maio 25",
+   "trips": 875592,
+   "pax": 1260448,
+   "perDay": 28245
+  },
+  {
+   "cat": "jun. 25",
+   "trips": 583262,
+   "pax": 828029,
+   "perDay": 19442
+  },
+  {
+   "cat": "jul. 25",
+   "trips": 778812,
+   "pax": 1122471,
+   "perDay": 25123
+  },
+  {
+   "cat": "ago. 25",
+   "trips": 880643,
+   "pax": 1265004,
+   "perDay": 28408
+  },
+  {
+   "cat": "set. 25",
+   "trips": 1016546,
+   "pax": 1369203,
+   "perDay": 33885
+  },
+  {
+   "cat": "out. 25",
+   "trips": 1217872,
+   "pax": 1600676,
+   "perDay": 39286
+  },
+  {
+   "cat": "nov. 25",
+   "trips": 1273473,
+   "pax": 1650645,
+   "perDay": 42449
+  },
+  {
+   "cat": "dez. 25",
+   "trips": 1257187,
+   "pax": 1601574,
+   "perDay": 40554
+  },
+  {
+   "cat": "jan. 26",
+   "trips": 1322645,
+   "pax": 1657530,
+   "perDay": 42666
+  },
+  {
+   "cat": "fev. 26",
+   "trips": 1220222,
+   "pax": 1530644,
+   "perDay": 43579
+  },
+  {
+   "cat": "mar. 26",
+   "trips": 1363067,
+   "pax": 1717304,
+   "perDay": 43970
+  },
+  {
+   "cat": "abr. 26",
+   "trips": 1416158,
+   "pax": 2207679,
+   "perDay": 47205
+  },
+  {
+   "cat": "maio 26",
+   "trips": 1454991,
+   "pax": 2309049,
+   "perDay": 46935
+  },
+  {
+   "cat": "jun. 26",
+   "trips": 1348926,
+   "pax": 2144678,
+   "perDay": 44964
+  },
+  {
+   "cat": "jul. 26",
+   "trips": 1267193,
+   "pax": 2041503,
+   "perDay": 40877
+  },
+  {
+   "cat": "ago. 26",
+   "trips": 1287267,
+   "pax": 2114107,
+   "perDay": 41525
+  },
+  {
+   "cat": "set. 26",
+   "trips": 1528823,
+   "pax": 2487227,
+   "perDay": 50961
+  }
+ ],
+ "views": [
+  {
+   "id": "trips",
+   "label": "Viagens por mês",
+   "yLabel": "Viagens concluídas com passageiros em robotáxis na Califórnia, por mês",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    52,
+    66
+   ],
+   "labelEvery": 6,
+   "labelEveryNarrow": 12,
+   "series": [
+    {
+     "key": "trips",
+     "label": "Viagens",
+     "color": "--accent-2"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "perDay",
+     "label": "Média por dia",
+     "suffix": ""
+    },
+    {
+     "key": "pax",
+     "label": "Passageiros",
+     "suffix": ""
+    }
+   ],
+   "notes": [
+    {
+     "cat": "ago. 23",
+     "text": "Agosto de 2023: autorizado o serviço pago sem condutor, a qualquer hora",
+     "short": "Sem condutor"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "first": 3753,
+  "jul23": 1865,
+  "aug23": 22470,
+  "sep23": 49153,
+  "sep24": 354124,
+  "sep25": 1016546,
+  "sep26": 1528823,
+  "max": 1528823,
+  "maxT": "2026-09",
+  "perDaySep26": 50961,
+  "multipleFirst": 407,
+  "growthYoY": 50,
+  "growth2425": 187,
+  "paxSep26": 2487227,
+  "total2025": 10477651,
+  "janSep2026": 12209292,
+  "janSep2025": 6729119,
+  "jun25": 583262,
+  "may25": 875592,
+  "growthJanSep": 81
+ }
+}

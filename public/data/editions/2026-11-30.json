@@ -1,0 +1,225 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-11-30",
+ "number": 20,
+ "status": "publicada",
+ "opening": "Três histórias para começar a semana: o verão em que o sol passou à frente na eletricidade portuguesa, os táxis sem condutor que já fazem 51 mil viagens por dia na Califórnia e o país onde, em 1940, metade dos recenseados ainda não sabia ler.",
+ "lead": "eletricidade-solar-portugal-2026",
+ "generatedAt": "2026-11-30T08:00:00+00:00",
+ "limitations": [
+  "Edição com três peças, abaixo do objetivo de cinco: a peça sobre novas infeções por VIH em Portugal e na Europa (estimativas da ONUSIDA, a propósito do Dia Mundial de Luta contra a Sida) foi retirada antes da publicação porque a verificação independente mostrou que a licença dos dados é não comercial (CC BY-NC-SA 3.0 IGO e termos de uso da ONUSIDA), embora o catálogo da Our World in Data a indicasse como CC BY 3.0. Não houve tempo para a substituir por outra história com dados verificáveis.",
+  "Mistura da edição: 1 peça de atualidade (eletricidade solar) e 2 de descoberta. Peças do tipo «Portugal comparado com a Europa»: nenhuma (a da eletricidade é só sobre Portugal; a da alfabetização compara recenseamentos, não uma tabela oficial atual). Fontes não oficiais: relatórios da CPUC compilados pela Our World in Data e a compilação histórica da UNESCO. Sem Portugal como ângulo principal: robotáxis na Califórnia (peça dos EUA desta semana; fenómeno que a Waymo quer levar para Londres). Tipos de gráfico: colunas (2) e linhas (1).",
+  "Verificação independente: as três peças e a Chave do Dia ficaram verificadas depois de correções (período da comparação com 2022 e geotérmica nas «outras» na eletricidade; descrição da suspensão da Cruise; afirmação sobre o ritmo da França e definição da estimativa de 1950 na alfabetização; condição de Aaron completa na Chave). Duas peças usam cópias do catálogo da Our World in Data: os originais da CPUC e da UNESCO não foram abertos nesta execução.",
+  "Candidatas rejeitadas ou adiadas: VIH (licença não comercial), aquisições de nacionalidade na UE em 2024 (o Eurostat conta só residentes e deixa de fora a maioria das naturalizações portuguesas), salário mínimo na OCDE (o valor de 2027 ainda não estava aprovado), desemprego jovem (sem descoberta), reservas de emergência de petróleo (por explorar), séries da OMS, índice global da fome e EM-DAT (licenças não comerciais).",
+  "Nesta execução, a API do INE recusou a ligação, o grapher da Our World in Data continuou inacessível (usou-se o catálogo de dados) e o verificador não conseguiu abrir aidsinfo.unaids.org, jstor.org nem os originais da UNESCO. A pesquisa de notícias devolveu sobretudo resultados de 2025, o que limitou a procura de histórias de atualidade."
+ ],
+ "pieces": [
+  {
+   "id": "eletricidade-solar-portugal-2026",
+   "slug": "eletricidade-solar-primeira-fonte-portugal-verao-2026",
+   "kind": "atualidade",
+   "theme": "ambiente",
+   "themeLabel": "Ambiente e energia",
+   "vizType": "colunas",
+   "vizLabel": "Colunas empilhadas · mensal · duas vistas",
+   "interactive": true,
+   "title": "Em junho, julho e agosto, o sol foi a maior fonte de eletricidade de Portugal. Em julho de 2019, dava 3,3%",
+   "question": "A energia solar já pesa o suficiente para mudar a eletricidade produzida em Portugal?",
+   "finding": "Segundo o Eurostat, a energia solar foi a maior fonte da produção líquida de eletricidade em Portugal em junho, julho e agosto de 2026, com 29,2% do total desses três meses (3,6% no mesmo período de 2019). Antes, só tinha liderado em agosto de 2024 e em julho e agosto de 2025. De janeiro a setembro de 2026, deu 19,3% da eletricidade produzida, contra 2,9% em 2019; em janeiro, 5,8%.",
+   "context": "O Eurostat atualizou na semana passada os dados mensais da produção de eletricidade, que já chegam a setembro de 2026. A produção solar varia muito com a estação: em julho, as centrais e os painéis portugueses produziram 3,7 vezes mais do que em janeiro. A comparação com a hídrica e a eólica, que dependem da chuva e do vento, muda por isso de mês para mês.",
+   "interpretation": "O sol ainda não lidera o ano: no inverno, a água e o vento continuam à frente, e o gás natural deu 15,0% da produção de janeiro a setembro de 2026. De janeiro a setembro de 2022, com a produção hídrica abaixo de metade da do mesmo período de 2021, o gás chegou a 36,8%. A produção líquida não inclui as importações nem mede o consumo.",
+   "chart": {
+    "type": "columns",
+    "dataset": "eletricidade-solar-portugal-2023-2026"
+   },
+   "period": "janeiro de 2023 a setembro de 2026 (comparações desde 2017)",
+   "unit": "% da produção líquida do mês; GWh",
+   "sources": [
+    {
+     "name": "Eurostat — Net electricity generation by type of fuel, monthly data (nrg_cb_pem), atualizado a 26-11-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table",
+     "accessed": "2026-11-30"
+    }
+   ],
+   "method": [
+    "Produção líquida de eletricidade (descontado o consumo próprio das centrais), em GWh, por tipo de fonte. «Solar» inclui fotovoltaica e solar térmica (esta com zero em Portugal); «hídrica» inclui as centrais com bombagem, que reutilizam água bombeada antes; «outras» junta biomassa e outros combustíveis renováveis, petróleo, resíduos não renováveis, geotérmica (Açores) e carvão (zero desde 2022), calculada como o total menos as quatro fontes principais. A cobertura da pequena produção descentralizada, como painéis em telhados, depende do que é reportado.",
+    "A primeira fonte do mês compara a solar com cada uma das outras categorias de primeiro nível do Eurostat. Os dados mensais anteriores a 2017 não têm o detalhe por fonte e não são usados. Os meses mais recentes são provisórios e podem ser revistos. A produção não é o consumo: as trocas com Espanha não entram nestes números. Brutos em raw/eletricidade-solar-pt/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-11-30",
+    "note": "Todos os valores recalculados a partir da API do Eurostat (45 meses do gráfico e números do texto), sem diferenças; confirmados os seis meses com o sol à frente, também sem a bombagem. Corrigido: período da comparação de 2022 e geotérmica incluída nas «outras»."
+   }
+  },
+  {
+   "id": "robotaxis-california-2022-2026",
+   "slug": "robotaxis-viagens-california-waymo-2022-2026",
+   "kind": "descoberta",
+   "theme": "tecnologia",
+   "themeLabel": "Tecnologia",
+   "vizType": "colunas",
+   "vizLabel": "Colunas · mensal · valores por mês",
+   "interactive": true,
+   "title": "Os robotáxis da Califórnia fizeram 1,5 milhões de viagens em setembro. Em março de 2022, foram 3 753",
+   "question": "Os táxis sem condutor já são um meio de transporte ou continuam a ser uma experiência?",
+   "finding": "Segundo os relatórios entregues ao regulador da Califórnia, os robotáxis do programa comercial fizeram 1 528 823 viagens com passageiros em setembro de 2026, 407 vezes as 3 753 de março de 2022, ou cerca de 51 mil por dia. De janeiro a setembro de 2026 foram 12,2 milhões, mais 81% do que no mesmo período de 2025 e mais do que em todo o ano de 2025 (10,5 milhões).",
+   "context": "Na Califórnia, as empresas de táxis sem condutor precisam de autorização da Comissão de Serviços Públicos do estado para transportar passageiros e entregam-lhe relatórios trimestrais. Em agosto de 2023, a comissão autorizou a Waymo e a Cruise a cobrar viagens sem condutor a qualquer hora em São Francisco. Em outubro, o regulador dos veículos suspendeu as licenças da Cruise; desde então, os números são quase só da Waymo.",
+   "interpretation": "O crescimento abrandou, mas não parou: setembro de 2026 teve mais 50% de viagens do que setembro de 2025, depois de quase triplicar no ano anterior. Em janeiro de 2026, a Waymo disse que queria começar até ao fim do ano em Londres, a sua primeira cidade europeia. Estes números medem a procura, não a segurança: os incidentes são reportados ao regulador em separado.",
+   "chart": {
+    "type": "columns",
+    "dataset": "robotaxis-california-2022-2026"
+   },
+   "period": "março de 2022 a setembro de 2026",
+   "unit": "viagens concluídas com passageiros por mês",
+   "sources": [
+    {
+     "name": "California Public Utilities Commission (CPUC) — AV Passenger Service Deployment programs, Quarterly Reports",
+     "url": "https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/quarterly-reporting",
+     "accessed": "2026-11-30"
+    },
+    {
+     "name": "Our World in Data — cópia com os totais mensais no catálogo de dados (garden/artificial_intelligence/2026-11-20/robotaxis), recolhida a 20-11-2026",
+     "url": "https://catalog.ourworldindata.org/garden/artificial_intelligence/2026-11-20/robotaxis/robotaxis.meta.json",
+     "accessed": "2026-11-30"
+    },
+    {
+     "name": "Axios — «Robotaxis can now charge for 24/7 rides in San Francisco», 11-08-2023 (secundária, decisão da CPUC de 10-08-2023)",
+     "url": "https://www.axios.com/2023/08/11/waymo-cruise-robotaxi-san-francisco-approved",
+     "accessed": "2026-11-30"
+    },
+    {
+     "name": "Reuters, via The Star — «US robotaxi group Waymo aims to launch in London by fourth quarter of 2026», 29-01-2026 (secundária)",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/01/29/us-robotaxi-group-waymo-aims-to-launch-in-london-by-fourth-quarter-of-2026",
+     "accessed": "2026-11-30"
+    }
+   ],
+   "method": [
+    "Soma, por mês, das viagens concluídas com passageiros a bordo, pagas ou gratuitas, reportadas pelas empresas no programa de implantação (Deployment) da CPUC; a soma foi feita pela Our World in Data. Excluem-se o programa piloto (Zoox, Nuro, WeRide, Tensor), as viagens de teste e as deslocações sem passageiros. Até agosto de 2023, os números misturam viagens da Waymo com condutor de segurança e o serviço noturno sem condutor da Cruise.",
+    "A média por dia divide as viagens do mês pelo número de dias. As quedas de junho de 2023 e de junho de 2025 aparecem nos relatórios e não são explicadas nos dados. Os números cobrem só a Califórnia: a Waymo opera também noutros estados, que não entram aqui. Brutos em raw/robotaxis-california/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-11-30",
+    "note": "Valores conferidos no catálogo da Our World in Data (cópia dos relatórios da CPUC); decisão da CPUC de 10-08-2023 e anúncio da Waymo para Londres confirmados em notícias. Corrigido: retirado um campo de quilómetros com conversão dupla (não era citado no texto) e descrição da suspensão da Cruise. O original da CPUC não foi aberto."
+   }
+  },
+  {
+   "id": "alfabetizacao-portugal-1900-1950",
+   "slug": "alfabetizacao-analfabetismo-portugal-europa-1900-1950",
+   "kind": "descoberta",
+   "theme": "historia",
+   "themeLabel": "História",
+   "vizType": "linha",
+   "vizLabel": "Linhas · oito países · recenseamentos",
+   "interactive": true,
+   "title": "Em 1900, só um em cada quatro portugueses recenseados sabia ler. Em 1940, ainda não era metade",
+   "question": "Quanto tempo demorou Portugal a ensinar a ler a maioria da população, comparado com outros países da periferia europeia?",
+   "finding": "Segundo os recenseamentos compilados pela UNESCO em 1953, 26,6% dos portugueses sabiam ler em 1900 e 49,6% em 1940: mais 23 pontos em 40 anos. Espanha passou de 41,3% para 76,8% no mesmo período, a Bulgária de 29,6% (1900) para 68,6% (1934) e a Finlândia de 38,8% para 84,1% entre 1900 e 1930. Dos países comparados, só o Brasil subiu mais devagar, sem contar a França, que já passava dos 80%. Para 1950, a UNESCO estimou 57,5% em Portugal.",
+   "context": "Em 1953, a UNESCO reuniu os dados de alfabetização dos recenseamentos de 26 países desde 1900. A Our World in Data juntou esses números a uma estimativa da UNESCO para 1950. Os recenseamentos perguntavam se cada pessoa sabia ler, ou ler e escrever, e a idade a partir da qual se contava variava entre os 5 e os 15 anos.",
+   "interpretation": "Portugal partiu de um nível próximo do da Bulgária e do Brasil, mas subiu mais devagar do que a Espanha, a Itália, a Grécia, a Bulgária e a Finlândia. Como cada país usava a sua idade mínima e o seu critério, as distâncias entre linhas são aproximadas. O que os dados mostram com mais segurança é o ritmo lento da subida portuguesa ao longo de cinco recenseamentos.",
+   "chart": {
+    "type": "lines",
+    "dataset": "alfabetizacao-portugal-europa-1900-1950"
+   },
+   "period": "1900–1950",
+   "unit": "% da população recenseada que sabe ler",
+   "sources": [
+    {
+     "name": "UNESCO (1953) — «Progress of literacy in various countries: a preliminary statistical study of available census data since 1900», Monographs on Fundamental Education, VI",
+     "url": "https://unesdoc.unesco.org/ark:/48223/pf0000002898",
+     "accessed": "2026-11-30"
+    },
+    {
+     "name": "UNESCO (1957) — «World illiteracy at mid-century: a statistical study», Monographs on Fundamental Education, XI (estimativas para 1950)",
+     "url": "https://unesdoc.unesco.org/ark:/48223/pf0000002930",
+     "accessed": "2026-11-30"
+    },
+    {
+     "name": "Our World in Data — cópia na compilação «Historic literacy rates» (garden/literacy/2026-05-12/historic_literacy_omm)",
+     "url": "https://catalog.ourworldindata.org/garden/literacy/2026-05-12/historic_literacy_omm/historic_literacy_omm.meta.json",
+     "accessed": "2026-11-30"
+    }
+   ],
+   "method": [
+    "Taxa de alfabetização: percentagem da população recenseada, a partir de uma idade mínima, que sabia ler (ou ler e escrever, conforme o país). Os pontos de 1900 a 1948 são recenseamentos compilados pela UNESCO em 1953; o de 1950 é uma estimativa da UNESCO de 1957 dada por intervalos (p. ex. 40% a 45% de analfabetos), da qual a Our World in Data usa o ponto médio, e refere-se à população com 15 ou mais anos, uma definição diferente da dos recenseamentos. A idade mínima e o critério variam entre países e, por vezes, entre recenseamentos do mesmo país.",
+    "Os anos dos recenseamentos não coincidem: as comparações de ritmo usam o primeiro e o último recenseamento de cada país antes de 1950 (Portugal 1900–1940, Espanha 1900–1940, Itália 1901–1931, Grécia 1907–1928, Bulgária 1900–1934, Finlândia 1900–1930, Brasil 1900–1940). Não se consultou o original da UNESCO; os valores vêm da compilação da Our World in Data. Brutos em raw/literacia-1900-1950/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-11-30",
+    "note": "Todos os valores e ganhos conferidos na compilação da Our World in Data. Corrigido: afirmação sobre o ritmo (a França subiu menos, mas partia acima dos 80%), retirada uma expressão sem fonte, ligação ao estudo de 1957 e definição da estimativa de 1950 (15 ou mais anos). Os originais da UNESCO não foram abertos."
+   }
+  }
+ ],
+ "chave": {
+  "id": "sistema-de-reparticao",
+  "axis": "portugal",
+  "axisLabel": "Portugal em foco",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "O sistema de repartição",
+  "concept": "Num sistema de pensões por repartição, as contribuições de quem trabalha hoje pagam as pensões de quem está reformado hoje. Não há um mealheiro individual: há uma promessa entre gerações, que depende de quantos trabalham, de quanto ganham e de quantos recebem.",
+  "lesson": [
+   "Quando um trabalhador português desconta para a Segurança Social, esse dinheiro não fica guardado em seu nome à espera da reforma. Serve, nesse mesmo período, para pagar as pensões em curso. É assim que funciona o sistema previdencial português: um sistema de repartição, em que cada geração paga as pensões da anterior e conta com a seguinte para pagar as suas.",
+   "Em 1958, Paul Samuelson mostrou que um contrato deste tipo entre gerações pode funcionar sem poupança acumulada; em 1966, Henry Aaron mostrou que o «rendimento» desse sistema acompanha o crescimento da população ativa e dos salários reais, e que compensa quando esse crescimento supera a taxa de juro. É como uma corrida de estafetas: o testemunho vai mais longe se cada nova equipa for maior ou mais rápida.",
+   "Por isso o envelhecimento pesa. Em Portugal, havia 12,4 pessoas com 65 ou mais anos por cada 100 dos 15 aos 64 em 1960, e 35,8 em 2025. A projeção de base do Eurostat, de 2023, aponta para 62,9 em 2050, mas depende da imigração, da natalidade e da longevidade: para 2025 previa 39,3, acima dos 35,8 registados."
+  ],
+  "diagram": {
+   "title": "Quem paga a pensão deste mês",
+   "svg": "<svg viewBox=\"0 0 340 292\" role=\"img\" aria-label=\"Esquema do sistema de repartição. Em cima, um fluxo no mesmo mês: quem trabalha hoje paga contribuições à Segurança Social, que as usa para pagar as pensões de quem está reformado hoje. Em baixo, barras com o número de pessoas com 65 ou mais anos por cada 100 pessoas dos 15 aos 64 anos em Portugal: 12,4 em 1960, 35,8 em 2025 e 62,9 em 2050, segundo a projeção de base do Eurostat de 2023. Nota final: o rendimento do sistema acompanha o crescimento do número de trabalhadores e dos salários.\"><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"var(--key-ink-2)\"/></marker></defs><text x=\"10\" y=\"16\" font-size=\"11\" fill=\"var(--key-ink-2)\">No mesmo mês, sem mealheiro individual</text><rect x=\"10\" y=\"28\" width=\"92\" height=\"46\" rx=\"5\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"56\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Quem trabalha</text><text x=\"56\" y=\"62\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">hoje</text><rect x=\"124\" y=\"28\" width=\"92\" height=\"46\" rx=\"5\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\"/><text x=\"170\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Segurança</text><text x=\"170\" y=\"62\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Social</text><rect x=\"238\" y=\"28\" width=\"92\" height=\"46\" rx=\"5\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"284\" y=\"47\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Quem está</text><text x=\"284\" y=\"62\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">reformado hoje</text><line x1=\"103\" y1=\"51\" x2=\"122\" y2=\"51\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.5\" marker-end=\"url(#chave-seta)\"/><line x1=\"217\" y1=\"51\" x2=\"236\" y2=\"51\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.5\" marker-end=\"url(#chave-seta)\"/><text x=\"113\" y=\"92\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">contribuições</text><text x=\"227\" y=\"92\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">pensões</text><line x1=\"10\" y1=\"108\" x2=\"330\" y2=\"108\" stroke=\"var(--key-rule)\"/><text x=\"10\" y=\"128\" font-size=\"11\" fill=\"var(--key-ink-2)\">Pessoas com 65 ou mais anos por cada 100</text><text x=\"10\" y=\"143\" font-size=\"11\" fill=\"var(--key-ink-2)\">dos 15 aos 64 anos, Portugal</text><text x=\"10\" y=\"170\" font-size=\"10.5\" fill=\"var(--key-ink)\">1960</text><rect x=\"92\" y=\"159\" width=\"37\" height=\"16\" fill=\"var(--key-ink-2)\"/><text x=\"135\" y=\"171\" font-size=\"10.5\" fill=\"var(--key-ink)\">12,4</text><text x=\"10\" y=\"198\" font-size=\"10.5\" fill=\"var(--key-ink)\">2025</text><rect x=\"92\" y=\"187\" width=\"107\" height=\"16\" fill=\"var(--key-ink-2)\"/><text x=\"205\" y=\"199\" font-size=\"10.5\" fill=\"var(--key-ink)\">35,8</text><text x=\"10\" y=\"226\" font-size=\"10.5\" fill=\"var(--key-ink)\">2050</text><text x=\"10\" y=\"239\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">(projeção)</text><rect x=\"92\" y=\"215\" width=\"189\" height=\"16\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-dasharray=\"4 3\"/><text x=\"287\" y=\"227\" font-size=\"10.5\" fill=\"var(--key-ink)\">62,9</text><text x=\"10\" y=\"266\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">O «rendimento» do sistema acompanha o</text><text x=\"10\" y=\"281\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">crescimento do número de trabalhadores e dos salários.</text></svg>",
+   "caption": "Esquema conceptual. Os rácios são do Eurostat: 1960 e 2025 observados (demo_pjanind); 2050 da projeção de base EUROPOP2023 (proj_23ndbi), que é um cenário, não uma previsão garantida."
+  },
+  "aside": "A Alemanha criou em 1889, com Otto von Bismarck como chanceler, o primeiro seguro social de velhice do mundo, com reforma aos 70 anos. A idade só baixou para 65 em 1916, quando Bismarck já tinha morrido havia 18 anos. A ideia de que os 65 anos vieram da idade do chanceler é um mito: em 1889, ele tinha 74.",
+  "application": "O conceito está nas discussões sobre a idade da reforma e o fator de sustentabilidade, das propostas de capitalização individual e dos relatórios sobre a sustentabilidade da Segurança Social. Explica por que razão a imigração e os salários entram nas contas das pensões e por que razão existe, desde 1989, o Fundo de Estabilização Financeira da Segurança Social, uma reserva para os anos em que as contribuições não chegam.",
+  "motto": "Numa pensão por repartição, o mealheiro é a geração seguinte.",
+  "sources": [
+   {
+    "name": "Samuelson, P. A. (1958), «An Exact Consumption-Loan Model of Interest with or without the Social Contrivance of Money», Journal of Political Economy, 66(6), 467–482",
+    "url": "https://doi.org/10.1086/258100",
+    "accessed": "2026-11-30"
+   },
+   {
+    "name": "Aaron, H. (1966), «The Social Insurance Paradox», Canadian Journal of Economics and Political Science, 32(3), 371–374 (condição citada em Drees, 2025, arXiv:2504.00909, secundária)",
+    "url": "https://arxiv.org/html/2504.00909v1",
+    "accessed": "2026-11-30"
+   },
+   {
+    "name": "Viard, A. D. (2002), «Pay-as-you-go social security and the aging of America», Federal Reserve Bank of Dallas, Economic and Financial Policy Review, 1(4) (secundária)",
+    "url": "https://www.dallasfed.org/~/media/Documents/research/efpr/v01n04a01.pdf",
+    "accessed": "2026-11-30"
+   },
+   {
+    "name": "Eurostat — Population structure indicators at national level (demo_pjanind), OLDDEP1, atualizado a 26-11-2026",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table",
+    "accessed": "2026-11-30"
+   },
+   {
+    "name": "Eurostat — Projected demographic balances and indicators, EUROPOP2023 (proj_23ndbi), OLDDEP1, cenário de base",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/proj_23ndbi/default/table",
+    "accessed": "2026-11-30"
+   },
+   {
+    "name": "U.S. Social Security Administration — «Otto von Bismarck» e «Age 65 Retirement» (história da segurança social)",
+    "url": "https://www.ssa.gov/history/ottob.html",
+    "accessed": "2026-11-30"
+   },
+   {
+    "name": "ECO — «Fundo de Estabilização da Segurança Social reforçado em 4 mil milhões», 03-02-2025 (secundária; criação do fundo em 1989)",
+    "url": "https://eco.sapo.pt/2025/02/03/fundo-de-estabilizacao-da-seguranca-social-reforcado-em-4-mil-milhoes/",
+    "accessed": "2026-11-30"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: o mecanismo da repartição e a condição de Aaron (crescimento da população ativa mais crescimento dos salários reais, comparado com a taxa de juro) são consenso na teoria económica; a ressalva está nas projeções demográficas, que são cenários. Segundo a literatura que o cita (Drees, 2025), o próprio Aaron admitiu que a conclusão pode não valer se o sistema reduzir a poupança e o investimento.",
+   "O rácio usado é o de dependência de idosos do Eurostat (pessoas com 65 ou mais anos por cada 100 pessoas dos 15 aos 64). Não é o rácio entre contribuintes e pensionistas da Segurança Social, que depende também do emprego e das regras de acesso às pensões. O sistema português combina a repartição com uma reserva (o Fundo de Estabilização Financeira da Segurança Social), sem capitalização individual obrigatória."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-11-30",
+   "note": "Rácios do Eurostat recalculados pela API; factos sobre Bismarck confirmados na Social Security Administration; criação do FEFSS em 1989 e referência de Aaron (1966) confirmadas. Corrigido: condição de Aaron completa (comparação com a taxa de juro), DOI de Samuelson (1958) e ressalva de Aaron citada como secundária."
+  }
+ }
+}

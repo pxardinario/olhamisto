@@ -1,0 +1,355 @@
+{
+ "rows": [
+  {
+   "x": 1900,
+   "pt": 26.6,
+   "es": 41.3,
+   "it": null,
+   "gr": null,
+   "bg": 29.6,
+   "fi": 38.8,
+   "fr": null,
+   "br": 34.7
+  },
+  {
+   "x": 1901,
+   "pt": null,
+   "es": null,
+   "it": 51.8,
+   "gr": null,
+   "bg": null,
+   "fi": null,
+   "fr": 83.5,
+   "br": null
+  },
+  {
+   "x": 1905,
+   "pt": null,
+   "es": null,
+   "it": null,
+   "gr": null,
+   "bg": 34.5,
+   "fi": null,
+   "fr": null,
+   "br": null
+  },
+  {
+   "x": 1906,
+   "pt": null,
+   "es": null,
+   "it": null,
+   "gr": null,
+   "bg": null,
+   "fi": null,
+   "fr": 85.9,
+   "br": null
+  },
+  {
+   "x": 1907,
+   "pt": null,
+   "es": null,
+   "it": null,
+   "gr": 39.5,
+   "bg": null,
+   "fi": null,
+   "fr": null,
+   "br": null
+  },
+  {
+   "x": 1910,
+   "pt": null,
+   "es": 47.8,
+   "it": null,
+   "gr": null,
+   "bg": 42.2,
+   "fi": 55.3,
+   "fr": null,
+   "br": null
+  },
+  {
+   "x": 1911,
+   "pt": 31.1,
+   "es": null,
+   "it": 62.8,
+   "gr": null,
+   "bg": null,
+   "fi": null,
+   "fr": 88.1,
+   "br": null
+  },
+  {
+   "x": 1920,
+   "pt": 34.8,
+   "es": 56,
+   "it": null,
+   "gr": 48,
+   "bg": 53.3,
+   "fi": 69.9,
+   "fr": null,
+   "br": 35.1
+  },
+  {
+   "x": 1921,
+   "pt": null,
+   "es": null,
+   "it": 73.2,
+   "gr": null,
+   "bg": null,
+   "fi": null,
+   "fr": 91.8,
+   "br": null
+  },
+  {
+   "x": 1926,
+   "pt": null,
+   "es": null,
+   "it": null,
+   "gr": null,
+   "bg": 60.3,
+   "fi": null,
+   "fr": 93.9,
+   "br": null
+  },
+  {
+   "x": 1928,
+   "pt": null,
+   "es": null,
+   "it": null,
+   "gr": 58.1,
+   "bg": null,
+   "fi": null,
+   "fr": null,
+   "br": null
+  },
+  {
+   "x": 1930,
+   "pt": 39.8,
+   "es": null,
+   "it": null,
+   "gr": null,
+   "bg": null,
+   "fi": 84.1,
+   "fr": null,
+   "br": null
+  },
+  {
+   "x": 1931,
+   "pt": null,
+   "es": null,
+   "it": 78.4,
+   "gr": null,
+   "bg": null,
+   "fi": null,
+   "fr": 94.7,
+   "br": null
+  },
+  {
+   "x": 1934,
+   "pt": null,
+   "es": null,
+   "it": null,
+   "gr": null,
+   "bg": 68.6,
+   "fi": null,
+   "fr": null,
+   "br": null
+  },
+  {
+   "x": 1936,
+   "pt": null,
+   "es": null,
+   "it": null,
+   "gr": null,
+   "bg": null,
+   "fi": null,
+   "fr": 96,
+   "br": null
+  },
+  {
+   "x": 1940,
+   "pt": 49.6,
+   "es": 76.8,
+   "it": null,
+   "gr": null,
+   "bg": null,
+   "fi": null,
+   "fr": null,
+   "br": 43.9
+  },
+  {
+   "x": 1946,
+   "pt": null,
+   "es": null,
+   "it": null,
+   "gr": null,
+   "bg": null,
+   "fi": null,
+   "fr": 96.6,
+   "br": null
+  },
+  {
+   "x": 1950,
+   "pt": 57.5,
+   "es": 82.5,
+   "it": 87.5,
+   "gr": 72.5,
+   "bg": 77.5,
+   "fi": 98.5,
+   "fr": 96.5,
+   "br": 47.5
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 1900,
+   "max": 1950,
+   "ticks": [
+    1900,
+    1910,
+    1920,
+    1930,
+    1940,
+    1950
+   ],
+   "tableLabel": "Ano"
+  },
+  "y": {
+   "label": "População que sabe ler (% dos recenseados com idade mínima, que varia por país)",
+   "suffix": "%",
+   "decimals": 1,
+   "linMin": 0,
+   "linMax": 100,
+   "logDefault": false,
+   "linTicks": [
+    0,
+    25,
+    50,
+    75,
+    100
+   ]
+  },
+  "scaleToggle": false,
+  "dots": true,
+  "gaps": false,
+  "series": [
+   {
+    "key": "fr",
+    "label": "França",
+    "short": "Fra.",
+    "color": "--muted",
+    "width": 1.6
+   },
+   {
+    "key": "it",
+    "label": "Itália",
+    "short": "Itá.",
+    "color": "--muted",
+    "width": 1.6
+   },
+   {
+    "key": "fi",
+    "label": "Finlândia",
+    "short": "Fin.",
+    "color": "--muted",
+    "width": 1.6
+   },
+   {
+    "key": "gr",
+    "label": "Grécia",
+    "short": "Gré.",
+    "color": "--muted",
+    "width": 1.6
+   },
+   {
+    "key": "bg",
+    "label": "Bulgária",
+    "short": "Bul.",
+    "color": "--muted",
+    "width": 1.6
+   },
+   {
+    "key": "br",
+    "label": "Brasil",
+    "short": "Bra.",
+    "color": "--muted",
+    "width": 1.6
+   },
+   {
+    "key": "es",
+    "label": "Espanha",
+    "short": "Esp.",
+    "color": "--accent-2",
+    "width": 2.2
+   },
+   {
+    "key": "pt",
+    "label": "Portugal",
+    "short": "Port.",
+    "color": "--accent",
+    "width": 2.6
+   }
+  ],
+  "labelMargin": [
+   56,
+   96
+  ],
+  "annotations": [
+   {
+    "x": 1900,
+    "key": "pt",
+    "text": "1900: 26,6%",
+    "short": "26,6%",
+    "dx": 6,
+    "dy": 18,
+    "anchor": "start",
+    "strong": true
+   },
+   {
+    "x": 1940,
+    "key": "pt",
+    "text": "1940: 49,6%",
+    "short": "49,6%",
+    "dx": -8,
+    "dy": -10,
+    "anchor": "end",
+    "strong": true
+   }
+  ],
+  "howToRead": "Cada ponto é um recenseamento (de 1900 a 1948) e cada linha liga os recenseamentos de um país. O ponto de 1950 é uma estimativa por intervalo da UNESCO de 1957 (usa-se o meio do intervalo). Como a idade mínima e o critério de «saber ler» mudam de país para país, a comparação entre linhas é aproximada; a evolução dentro de cada país é mais fiável."
+ },
+ "summary": {
+  "pt1900": 26.6,
+  "pt1911": 31.1,
+  "pt1920": 34.8,
+  "pt1930": 39.8,
+  "pt1940": 49.6,
+  "pt1950": 57.5,
+  "es1900": 41.3,
+  "es1940": 76.8,
+  "es1950": 82.5,
+  "it1901": 51.8,
+  "it1931": 78.4,
+  "it1950": 87.5,
+  "gr1907": 39.5,
+  "gr1950": 72.5,
+  "bg1900": 29.6,
+  "bg1934": 68.6,
+  "bg1950": 77.5,
+  "fi1900": 38.8,
+  "fi1930": 84.1,
+  "fr1901": 83.5,
+  "br1900": 34.7,
+  "br1940": 43.9,
+  "br1950": 47.5,
+  "ptGain1900_40": 23,
+  "fiGain1900_30": 45.3,
+  "bgGain1900_34": 39,
+  "esGain1900_40": 35.5,
+  "grGain1907_28": 18.6,
+  "itGain1901_31": 26.6,
+  "brGain1900_40": 9.2,
+  "ptIll1900": 73.4,
+  "ptIll1940": 50.4,
+  "ptIll1950": 42.5
+ }
+}
