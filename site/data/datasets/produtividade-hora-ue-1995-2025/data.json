@@ -1,0 +1,232 @@
+{
+ "rows": [
+  {
+   "label": "Bélgica",
+   "short": "Bélgica",
+   "a": 151.5,
+   "b": 130.4
+  },
+  {
+   "label": "Bulgária",
+   "short": "Bulgária",
+   "a": 44,
+   "b": 59.2
+  },
+  {
+   "label": "Chéquia",
+   "short": "Chéquia",
+   "a": 62.7,
+   "b": 79.5
+  },
+  {
+   "label": "Dinamarca",
+   "short": "Dinamarca",
+   "a": 130.2,
+   "b": 137.6
+  },
+  {
+   "label": "Alemanha",
+   "short": "Alemanha",
+   "a": 134.9,
+   "b": 124.1
+  },
+  {
+   "label": "Estónia (desde 2000)",
+   "short": "Estónia*",
+   "a": 38.3,
+   "b": 73.5
+  },
+  {
+   "label": "Irlanda",
+   "short": "Irlanda",
+   "a": 94.6,
+   "b": 207.4
+  },
+  {
+   "label": "Grécia",
+   "short": "Grécia",
+   "a": 72.8,
+   "b": 54.1
+  },
+  {
+   "label": "Espanha",
+   "short": "Espanha",
+   "a": 109.3,
+   "b": 95.3
+  },
+  {
+   "label": "França",
+   "short": "França",
+   "a": 133.6,
+   "b": 114.6
+  },
+  {
+   "label": "Croácia",
+   "short": "Croácia",
+   "a": 50.5,
+   "b": 70.4
+  },
+  {
+   "label": "Itália",
+   "short": "Itália",
+   "a": 130.7,
+   "b": 96.2
+  },
+  {
+   "label": "Chipre",
+   "short": "Chipre",
+   "a": 80.5,
+   "b": 82.8
+  },
+  {
+   "label": "Letónia",
+   "short": "Letónia",
+   "a": 27.2,
+   "b": 61
+  },
+  {
+   "label": "Lituânia",
+   "short": "Lituânia",
+   "a": 33.8,
+   "b": 70.2
+  },
+  {
+   "label": "Luxemburgo",
+   "short": "Luxemburgo",
+   "a": 181.8,
+   "b": 171.9
+  },
+  {
+   "label": "Hungria",
+   "short": "Hungria",
+   "a": 50.8,
+   "b": 70.6
+  },
+  {
+   "label": "Malta",
+   "short": "Malta",
+   "a": 72.6,
+   "b": 80.1
+  },
+  {
+   "label": "Países Baixos",
+   "short": "Países Baixos",
+   "a": 136,
+   "b": 125.9
+  },
+  {
+   "label": "Áustria",
+   "short": "Áustria",
+   "a": 119.9,
+   "b": 117.3
+  },
+  {
+   "label": "Polónia",
+   "short": "Polónia",
+   "a": 39.3,
+   "b": 68.4
+  },
+  {
+   "label": "Portugal",
+   "short": "Portugal",
+   "a": 68.3,
+   "b": 66.7,
+   "highlight": true
+  },
+  {
+   "label": "Roménia",
+   "short": "Roménia",
+   "a": 23.7,
+   "b": 76.1
+  },
+  {
+   "label": "Eslovénia",
+   "short": "Eslovénia",
+   "a": 68.2,
+   "b": 86.1
+  },
+  {
+   "label": "Eslováquia",
+   "short": "Eslováquia",
+   "a": 49.2,
+   "b": 82.6
+  },
+  {
+   "label": "Finlândia",
+   "short": "Finlândia",
+   "a": 114,
+   "b": 105.5
+  },
+  {
+   "label": "Suécia",
+   "short": "Suécia",
+   "a": 121.4,
+   "b": 108.8
+  }
+ ],
+ "config": {
+  "aLabel": "1995",
+  "bLabel": "2025",
+  "unit": "",
+  "decimals": 1,
+  "domain": [
+   0,
+   220
+  ],
+  "ref": 100,
+  "refLabel": "UE = 100",
+  "itemLabel": "país",
+  "labelWidth": 150,
+  "labelWidthNarrow": 96,
+  "sorts": [
+   [
+    "b",
+    "Valor em 2025"
+   ],
+   [
+    "delta",
+    "Variação desde 1995"
+   ]
+  ],
+  "howToRead": "Cada linha é um país da UE: produtividade do trabalho por hora trabalhada, em percentagem da média da UE (= 100), medida em padrões de poder de compra. O ponto cinzento é 1995 (na Estónia, 2000), o ponto azul 2025 (provisório em vários países, incluindo Portugal e a Polónia). Portugal está a terracota. A Irlanda e o Luxemburgo estão inflacionados pela contabilidade de multinacionais e de trabalhadores transfronteiriços."
+ },
+ "summary": {
+  "pt1995": 68.3,
+  "pt2000": 67.6,
+  "pt2024": 68,
+  "pt2025": 66.7,
+  "pl1995": 39.3,
+  "pl2024": 66.1,
+  "pl2025": 68.4,
+  "ro1995": 23.7,
+  "ro2025": 76.1,
+  "cz1995": 62.7,
+  "cz2025": 79.5,
+  "el1995": 72.8,
+  "el2025": 54.1,
+  "es1995": 109.3,
+  "es2025": 95.3,
+  "lt1995": 33.8,
+  "lt2025": 70.2,
+  "hu2025": 70.6,
+  "si2025": 86.1,
+  "sk2025": 82.6,
+  "ee2000": 38.3,
+  "ee2025": 73.5,
+  "below1995": 11,
+  "below2025": 3,
+  "passed": 9,
+  "passedList": "Chéquia, Estónia, Croácia, Lituânia, Hungria, Polónia, Roménia, Eslovénia, Eslováquia",
+  "below2025List": "Bulgária, Grécia, Letónia",
+  "rankFromTop2025": 24,
+  "ptPer2025": 79.5,
+  "plPer2025": 84.8,
+  "ptPer1995": 75.1,
+  "plPassYear": 2025,
+  "czPassYear": 2003,
+  "passYears": "Chéquia 2003, Estónia 2017, Croácia 2021, Lituânia 2018, Hungria 2018, Polónia 2025, Roménia 2020, Eslovénia 1996, Eslováquia 2007",
+  "ptFlag2025": "p",
+  "plFlag2025": "p",
+  "updated": "2026-11-30T23:00:00+0100"
+ }
+}

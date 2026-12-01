@@ -1,0 +1,428 @@
+country,year,welfare_type,extrapolated,share_top_1,share_top_10,share_bottom_50
+France,1910,before tax,no,22.73,51.839999999999996,14.549999999999999
+France,1915,before tax,no,19.89,48.67,13.58
+France,1916,before tax,no,22.93,50.67,13.4
+France,1917,before tax,no,22.66,50.45,13.43
+France,1918,before tax,no,20.14,47.54,14.19
+France,1919,before tax,no,21.04,48.51,13.99
+France,1920,before tax,no,20.13,47.47,14.299999999999999
+France,1921,before tax,no,19.189999999999998,46.33,14.6
+France,1922,before tax,no,21.0,47.839999999999996,14.219999999999999
+France,1923,before tax,no,23.34,49.669999999999995,13.750000000000002
+France,1924,before tax,no,21.64,47.93,14.21
+France,1925,before tax,no,21.02,47.23,14.41
+France,1926,before tax,no,20.65,45.68,14.87
+France,1927,before tax,no,21.349999999999998,46.989999999999995,14.59
+France,1928,before tax,no,21.490000000000002,46.92,14.75
+France,1929,before tax,no,20.119999999999997,45.49,15.290000000000001
+France,1930,before tax,no,17.330000000000002,43.21,15.909999999999998
+France,1931,before tax,no,16.55,42.870000000000005,16.04
+France,1932,before tax,no,16.96,45.03,15.36
+France,1933,before tax,no,17.75,46.89,14.799999999999999
+France,1934,before tax,no,17.72,47.510000000000005,14.62
+France,1935,before tax,no,18.47,48.53,14.34
+France,1936,before tax,no,17.39,45.93,15.079999999999998
+France,1937,before tax,no,17.549999999999997,45.23,15.52
+France,1938,before tax,no,16.61,43.980000000000004,15.920000000000002
+France,1939,before tax,no,16.509999999999998,41.43,16.97
+France,1940,before tax,no,16.88,42.46,16.59
+France,1941,before tax,no,16.12,41.27,16.919999999999998
+France,1942,before tax,no,14.75,38.550000000000004,18.060000000000002
+France,1943,before tax,no,11.92,34.77,19.57
+France,1944,before tax,no,10.059999999999999,32.53,20.11
+France,1945,before tax,no,8.540000000000001,31.369999999999997,20.5
+France,1946,before tax,no,10.51,34.72,18.96
+France,1947,before tax,no,10.79,35.980000000000004,18.509999999999998
+France,1948,before tax,no,9.99,34.01,19.15
+France,1949,before tax,no,10.35,34.22,19.31
+France,1950,before tax,no,10.43,34.06,19.46
+France,1951,before tax,no,10.79,34.88,19.040000000000003
+France,1952,before tax,no,11.05,35.620000000000005,18.8
+France,1953,before tax,no,10.94,35.38,19.0
+France,1954,before tax,no,11.14,36.05,18.68
+France,1955,before tax,no,11.360000000000001,36.720000000000006,18.42
+France,1956,before tax,no,11.06,36.25,18.58
+France,1957,before tax,no,11.33,36.730000000000004,18.4
+France,1958,before tax,no,10.459999999999999,35.85,18.57
+France,1959,before tax,no,11.32,37.91,17.98
+France,1960,before tax,no,11.53,37.940000000000005,18.09
+France,1961,before tax,no,11.65,38.41,17.94
+France,1962,before tax,no,11.05,37.269999999999996,18.060000000000002
+France,1963,before tax,no,10.82,37.25,17.8
+France,1964,before tax,no,10.94,37.89,17.919999999999998
+France,1965,before tax,no,11.03,38.24,17.560000000000002
+France,1966,before tax,no,10.82,37.21,17.849999999999998
+France,1967,before tax,no,10.81,37.03,17.84
+France,1968,before tax,no,10.26,35.65,18.48
+France,1969,before tax,no,10.0,34.78,18.92
+France,1970,before tax,no,9.76,34.46,19.25
+France,1971,before tax,no,9.78,34.11,19.41
+France,1972,before tax,no,9.6,33.87,19.77
+France,1973,before tax,no,10.2,34.55,19.41
+France,1974,before tax,no,9.84,34.11,19.689999999999998
+France,1975,before tax,no,9.2,33.62,20.01
+France,1976,before tax,no,9.22,33.17,20.169999999999998
+France,1977,before tax,no,8.649999999999999,31.669999999999998,21.09
+France,1978,before tax,no,8.4,31.04,21.58
+France,1979,before tax,no,8.75,32.1,21.57
+France,1980,before tax,no,7.539999999999999,28.76,22.66
+France,1981,before tax,no,7.340000000000001,28.54,22.759999999999998
+France,1982,before tax,no,7.03,28.26,22.85
+France,1983,before tax,no,6.98,28.33,22.770000000000003
+France,1984,before tax,no,7.01,28.499999999999996,22.59
+France,1985,before tax,no,7.2700000000000005,28.910000000000004,22.61
+France,1986,before tax,no,7.84,29.78,22.39
+France,1987,before tax,no,8.219999999999999,30.320000000000004,22.3
+France,1988,before tax,no,8.44,30.78,22.25
+France,1989,before tax,no,8.91,31.5,21.759999999999998
+France,1990,before tax,no,8.97,31.56,21.529999999999998
+France,1991,before tax,no,9.030000000000001,31.069999999999997,21.94
+France,1992,before tax,no,8.72,30.769999999999996,21.68
+France,1993,before tax,no,8.66,30.65,21.5
+France,1994,before tax,no,9.13,31.2,21.279999999999998
+France,1995,before tax,no,9.29,31.319999999999997,21.310000000000002
+France,1996,before tax,no,10.22,32.22,21.05
+France,1997,before tax,no,10.67,32.62,20.73
+France,1998,before tax,no,11.18,33.29,20.54
+France,1999,before tax,no,11.05,33.25,20.61
+France,2000,before tax,no,11.33,33.589999999999996,20.54
+France,2001,before tax,no,11.5,33.78,20.669999999999998
+France,2002,before tax,no,11.08,33.61,20.369999999999997
+France,2003,before tax,no,11.200000000000001,33.75,20.19
+France,2004,before tax,no,11.709999999999999,34.31,19.939999999999998
+France,2005,before tax,no,11.52,34.260000000000005,20.0
+France,2006,before tax,no,11.17,34.03,20.21
+France,2007,before tax,no,11.85,34.92,19.85
+France,2008,before tax,no,12.09,35.199999999999996,19.79
+France,2009,before tax,no,10.36,33.300000000000004,20.32
+France,2010,before tax,no,11.020000000000001,33.81,20.23
+France,2011,before tax,no,11.24,33.92,20.43
+France,2012,before tax,no,10.24,32.92,20.82
+France,2013,before tax,no,9.55,32.33,20.919999999999998
+France,2014,before tax,no,9.790000000000001,32.49,21.12
+France,2015,before tax,no,10.34,33.339999999999996,20.549999999999997
+France,2016,before tax,no,10.39,33.379999999999995,20.65
+France,2017,before tax,no,10.79,33.64,20.59
+France,2018,before tax,no,11.75,34.33,20.34
+France,2019,before tax,no,11.39,34.06,20.48
+France,2020,before tax,no,11.15,33.839999999999996,20.549999999999997
+France,2021,before tax,no,12.72,34.9,20.26
+France,2022,before tax,no,12.1,34.4,20.34
+Germany,1981,before tax,no,9.42,28.139999999999997,23.380000000000003
+Germany,1982,before tax,no,9.22,28.04,23.599999999999998
+Germany,1983,before tax,no,9.4,28.470000000000002,23.419999999999998
+Germany,1984,before tax,no,9.41,28.49,23.7
+Germany,1985,before tax,no,9.55,28.71,23.59
+Germany,1986,before tax,no,9.969999999999999,29.37,23.34
+Germany,1987,before tax,no,10.4,30.15,23.04
+Germany,1988,before tax,no,11.29,31.59,22.39
+Germany,1989,before tax,no,11.799999999999999,32.46,21.77
+Germany,1990,before tax,no,11.450000000000001,32.550000000000004,21.62
+Germany,1991,before tax,no,10.299999999999999,31.490000000000002,22.1
+Germany,1992,before tax,no,9.6,30.959999999999997,22.400000000000002
+Germany,1993,before tax,no,9.21,30.43,22.73
+Germany,1994,before tax,no,8.92,29.970000000000002,22.900000000000002
+Germany,1995,before tax,no,8.780000000000001,29.79,23.09
+Germany,1996,before tax,no,9.54,30.64,22.48
+Germany,1997,before tax,no,10.27,31.540000000000003,22.009999999999998
+Germany,1998,before tax,no,10.97,32.17,21.51
+Germany,1999,before tax,no,10.639999999999999,32.129999999999995,21.55
+Germany,2000,before tax,no,10.489999999999998,32.29,21.62
+Germany,2001,before tax,no,10.280000000000001,32.39,21.529999999999998
+Germany,2002,before tax,no,10.100000000000001,32.41,20.96
+Germany,2003,before tax,no,9.45,31.65,21.490000000000002
+Germany,2004,before tax,no,10.58,32.89,21.05
+Germany,2005,before tax,no,12.09,34.81,19.8
+Germany,2006,before tax,no,12.690000000000001,35.31,19.72
+Germany,2007,before tax,no,13.61,36.91,19.1
+Germany,2008,before tax,no,13.450000000000001,36.76,19.09
+Germany,2009,before tax,no,12.98,37.25,19.11
+Germany,2010,before tax,no,12.870000000000001,36.69,19.31
+Germany,2011,before tax,no,12.8,36.79,19.08
+Germany,2012,before tax,no,12.58,36.32,18.970000000000002
+Germany,2013,before tax,no,13.100000000000001,37.76,18.27
+Germany,2014,before tax,no,13.26,38.26,18.14
+Germany,2015,before tax,no,13.26,38.17,18.240000000000002
+Germany,2016,before tax,no,13.25,38.11,18.43
+Germany,2017,before tax,no,13.19,37.81,18.58
+Germany,2018,before tax,no,13.0,37.37,18.85
+Germany,2019,before tax,no,13.05,37.45,18.8
+Germany,2020,before tax,no,13.05,37.45,18.8
+Germany,2021,before tax,no,13.089999999999998,37.419999999999995,18.82
+Germany,2022,before tax,no,13.28,37.64,18.78
+Portugal,1936,before tax,no,16.16,39.75,20.43
+Portugal,1937,before tax,no,14.57,38.85,20.74
+Portugal,1938,before tax,no,14.59,39.09,20.66
+Portugal,1939,before tax,no,13.819999999999999,38.78,20.76
+Portugal,1940,before tax,no,14.790000000000001,39.7,20.45
+Portugal,1941,before tax,no,14.899999999999999,39.36,20.560000000000002
+Portugal,1942,before tax,no,13.8,38.15,20.97
+Portugal,1943,before tax,no,12.139999999999999,36.52,21.51
+Portugal,1944,before tax,no,12.15,36.1,21.65
+Portugal,1945,before tax,no,11.940000000000001,35.52,21.83
+Portugal,1946,before tax,no,10.209999999999999,33.82,22.400000000000002
+Portugal,1947,before tax,no,10.549999999999999,33.64,22.45
+Portugal,1948,before tax,no,10.84,33.44,22.52
+Portugal,1949,before tax,no,10.54,32.800000000000004,22.73
+Portugal,1950,before tax,no,10.71,32.519999999999996,22.81
+Portugal,1951,before tax,no,10.59,32.5,22.82
+Portugal,1952,before tax,no,10.74,32.7,22.759999999999998
+Portugal,1953,before tax,no,10.95,32.93,22.689999999999998
+Portugal,1954,before tax,no,11.05,33.09,22.64
+Portugal,1955,before tax,no,10.780000000000001,32.97,22.689999999999998
+Portugal,1956,before tax,no,10.36,32.73,22.770000000000003
+Portugal,1957,before tax,no,10.47,32.89,22.720000000000002
+Portugal,1958,before tax,no,10.77,33.2,22.62
+Portugal,1959,before tax,no,11.129999999999999,33.54,22.509999999999998
+Portugal,1960,before tax,no,10.12,32.87,22.74
+Portugal,1961,before tax,no,11.93,34.089999999999996,22.31
+Portugal,1962,before tax,no,9.99,32.51,22.82
+Portugal,1963,before tax,no,13.969999999999999,35.370000000000005,21.83
+Portugal,1964,before tax,no,12.75,34.32,22.15
+Portugal,1965,before tax,no,10.459999999999999,32.47,22.759999999999998
+Portugal,1966,before tax,no,14.91,35.699999999999996,21.64
+Portugal,1967,before tax,no,13.18,34.28,22.1
+Portugal,1968,before tax,no,10.85,32.39,22.71
+Portugal,1969,before tax,no,15.03,35.44,21.67
+Portugal,1970,before tax,no,13.239999999999998,33.96,22.14
+Portugal,1971,before tax,no,11.05,32.16,22.720000000000002
+Portugal,1972,before tax,no,8.32,29.95,23.44
+Portugal,1973,before tax,no,12.83,33.269999999999996,22.3
+Portugal,1974,before tax,no,10.72,31.540000000000003,22.86
+Portugal,1975,before tax,no,8.6,29.79,23.419999999999998
+Portugal,1976,before tax,no,9.32,30.209999999999997,23.26
+Portugal,1977,before tax,no,8.290000000000001,29.299999999999997,23.54
+Portugal,1978,before tax,no,7.8100000000000005,28.799999999999997,23.68
+Portugal,1979,before tax,no,6.77,27.87,23.97
+Portugal,1980,before tax,no,6.890000000000001,28.26,22.54
+Portugal,1981,before tax,no,6.43,27.93,22.91
+Portugal,1982,before tax,no,6.47,30.84,21.44
+Portugal,1983,before tax,no,7.380000000000001,30.73,21.7
+Portugal,1984,before tax,no,7.290000000000001,31.759999999999998,20.849999999999998
+Portugal,1985,before tax,no,7.68,32.46,20.61
+Portugal,1986,before tax,no,8.07,32.49,20.72
+Portugal,1987,before tax,no,8.17,32.39,20.75
+Portugal,1988,before tax,no,8.36,32.81,20.49
+Portugal,1989,before tax,no,8.7,32.910000000000004,20.48
+Portugal,1990,before tax,no,8.94,33.17,20.94
+Portugal,1991,before tax,no,9.1,34.18,20.36
+Portugal,1992,before tax,no,9.2,34.77,19.79
+Portugal,1993,before tax,no,9.59,36.059999999999995,18.61
+Portugal,1994,before tax,no,9.67,36.33,17.7
+Portugal,1995,before tax,no,9.85,36.67,17.94
+Portugal,1996,before tax,no,9.67,36.199999999999996,18.509999999999998
+Portugal,1997,before tax,no,10.13,37.019999999999996,18.360000000000003
+Portugal,1998,before tax,no,10.280000000000001,36.88,18.75
+Portugal,1999,before tax,no,10.77,37.63,18.65
+Portugal,2000,before tax,no,10.45,37.45,18.6
+Portugal,2001,before tax,no,11.18,39.379999999999995,17.39
+Portugal,2002,before tax,no,10.31,38.07,17.810000000000002
+Portugal,2003,before tax,no,10.31,37.519999999999996,18.0
+Portugal,2004,before tax,no,10.85,39.37,17.28
+Portugal,2005,before tax,no,10.41,38.79,17.79
+Portugal,2006,before tax,no,10.52,39.62,17.25
+Portugal,2007,before tax,no,11.1,39.54,17.51
+Portugal,2008,before tax,no,9.73,38.06,18.45
+Portugal,2009,before tax,no,9.67,37.47,18.81
+Portugal,2010,before tax,no,10.040000000000001,37.940000000000005,18.64
+Portugal,2011,before tax,no,11.16,38.269999999999996,18.459999999999997
+Portugal,2012,before tax,no,10.14,36.67,19.09
+Portugal,2013,before tax,no,10.54,37.25,18.33
+Portugal,2014,before tax,no,10.72,37.32,18.490000000000002
+Portugal,2015,before tax,no,10.86,37.169999999999995,18.62
+Portugal,2016,before tax,no,10.93,37.3,18.78
+Portugal,2017,before tax,no,11.65,37.64,18.94
+Portugal,2018,before tax,no,11.14,36.74,19.46
+Portugal,2019,before tax,no,10.459999999999999,35.839999999999996,19.64
+Portugal,2020,before tax,no,10.459999999999999,35.839999999999996,19.64
+Portugal,2021,before tax,no,10.36,35.44,20.4
+Portugal,2022,before tax,no,10.37,35.44,20.4
+Spain,1982,before tax,no,11.24,34.89,20.41
+Spain,1983,before tax,no,10.92,34.83,20.549999999999997
+Spain,1984,before tax,no,10.79,34.93,20.5
+Spain,1985,before tax,no,10.97,35.17,19.99
+Spain,1986,before tax,no,11.74,36.36,19.57
+Spain,1987,before tax,no,11.78,36.43,19.42
+Spain,1988,before tax,no,11.85,36.720000000000006,19.28
+Spain,1989,before tax,no,12.120000000000001,37.34,18.96
+Spain,1990,before tax,no,11.68,36.7,18.94
+Spain,1991,before tax,no,11.43,36.01,19.24
+Spain,1992,before tax,no,11.26,35.260000000000005,19.64
+Spain,1993,before tax,no,10.99,34.68,19.900000000000002
+Spain,1994,before tax,no,11.379999999999999,35.24,19.59
+Spain,1995,before tax,no,11.67,35.52,19.31
+Spain,1996,before tax,no,11.52,35.370000000000005,19.52
+Spain,1997,before tax,no,10.97,34.300000000000004,20.119999999999997
+Spain,1998,before tax,no,10.99,34.39,19.900000000000002
+Spain,1999,before tax,no,11.18,34.65,19.71
+Spain,2000,before tax,no,11.01,34.239999999999995,20.24
+Spain,2001,before tax,no,10.58,33.69,20.36
+Spain,2002,before tax,no,10.89,33.96,20.46
+Spain,2003,before tax,no,11.1,34.2,20.34
+Spain,2004,before tax,no,10.979999999999999,34.03,20.45
+Spain,2005,before tax,no,10.82,33.71,20.61
+Spain,2006,before tax,no,11.3,34.68,20.59
+Spain,2007,before tax,no,11.33,34.57,20.46
+Spain,2008,before tax,no,11.63,34.8,20.36
+Spain,2009,before tax,no,12.620000000000001,35.88,19.950000000000003
+Spain,2010,before tax,no,11.540000000000001,34.33,20.62
+Spain,2011,before tax,no,11.35,34.06,20.65
+Spain,2012,before tax,no,12.13,34.64,20.87
+Spain,2015,before tax,no,12.64,35.32,20.369999999999997
+Spain,2016,before tax,no,12.7,35.11,20.23
+Spain,2017,before tax,no,12.709999999999999,35.07,20.630000000000003
+Spain,2018,before tax,no,12.540000000000001,34.65,21.07
+Spain,2019,before tax,no,12.04,34.12,21.22
+Spain,2020,before tax,no,12.04,34.12,21.22
+Spain,2021,before tax,no,12.27,34.27,21.22
+Spain,2022,before tax,no,12.47,34.25,21.33
+United Kingdom,1982,before tax,no,6.92,28.660000000000004,22.53
+United Kingdom,1983,before tax,no,6.88,29.049999999999997,22.189999999999998
+United Kingdom,1984,before tax,no,7.1499999999999995,29.64,21.8
+United Kingdom,1985,before tax,no,7.31,29.74,21.560000000000002
+United Kingdom,1986,before tax,no,7.430000000000001,29.89,21.48
+United Kingdom,1987,before tax,no,7.6499999999999995,30.23,21.25
+United Kingdom,1988,before tax,no,8.3,30.95,20.849999999999998
+United Kingdom,1989,before tax,no,8.32,30.95,20.94
+United Kingdom,1990,before tax,no,9.1,32.910000000000004,19.52
+United Kingdom,1991,before tax,no,9.54,33.56,19.23
+United Kingdom,1992,before tax,no,9.24,33.629999999999995,19.189999999999998
+United Kingdom,1993,before tax,no,9.719999999999999,34.23,18.93
+United Kingdom,1994,before tax,no,9.959999999999999,34.35,19.23
+United Kingdom,1995,before tax,no,10.12,34.489999999999995,18.709999999999997
+United Kingdom,1996,before tax,no,11.59,35.64,18.7
+United Kingdom,1997,before tax,no,12.08,35.620000000000005,18.709999999999997
+United Kingdom,1998,before tax,no,12.98,36.620000000000005,18.59
+United Kingdom,1999,before tax,no,12.15,36.76,18.240000000000002
+United Kingdom,2000,before tax,no,11.73,35.97,18.75
+United Kingdom,2001,before tax,no,11.64,36.3,18.509999999999998
+United Kingdom,2002,before tax,no,12.0,36.59,18.459999999999997
+United Kingdom,2003,before tax,no,13.139999999999999,37.81,18.04
+United Kingdom,2004,before tax,no,12.97,37.21,18.490000000000002
+United Kingdom,2005,before tax,no,14.280000000000001,38.4,18.15
+United Kingdom,2006,before tax,no,14.67,38.73,17.990000000000002
+United Kingdom,2007,before tax,no,14.69,38.76,18.35
+United Kingdom,2008,before tax,no,14.069999999999999,37.07,18.61
+United Kingdom,2009,before tax,no,14.27,38.65,17.630000000000003
+United Kingdom,2010,before tax,no,12.29,34.839999999999996,19.759999999999998
+United Kingdom,2011,before tax,no,13.170000000000002,35.8,19.439999999999998
+United Kingdom,2012,before tax,no,12.76,36.69,18.78
+United Kingdom,2015,before tax,no,12.3,35.69,19.86
+United Kingdom,2016,before tax,no,12.479999999999999,35.72,20.02
+United Kingdom,2017,before tax,no,13.44,36.120000000000005,20.34
+United Kingdom,2018,before tax,no,13.07,36.120000000000005,20.19
+United Kingdom,2019,before tax,no,12.7,35.79,20.29
+United Kingdom,2020,before tax,no,12.7,35.79,20.29
+United Kingdom,2021,before tax,no,12.91,36.0,20.169999999999998
+United States,1913,before tax,no,20.43,43.11,15.1
+United States,1914,before tax,no,20.91,43.730000000000004,14.91
+United States,1915,before tax,no,20.29,43.03,15.129999999999999
+United States,1916,before tax,no,21.36,44.42,14.729999999999999
+United States,1917,before tax,no,21.310000000000002,45.0,14.610000000000001
+United States,1918,before tax,no,19.68,43.95,14.760000000000002
+United States,1919,before tax,no,21.64,45.9,14.37
+United States,1920,before tax,no,18.77,43.3,16.42
+United States,1921,before tax,no,19.15,47.349999999999994,13.83
+United States,1922,before tax,no,18.58,46.11,14.2
+United States,1923,before tax,no,17.7,43.69,14.879999999999999
+United States,1924,before tax,no,18.47,45.69,14.14
+United States,1925,before tax,no,20.68,47.19,13.73
+United States,1926,before tax,no,21.94,47.63,13.56
+United States,1927,before tax,no,21.26,47.089999999999996,13.780000000000001
+United States,1928,before tax,no,22.29,48.230000000000004,13.5
+United States,1929,before tax,no,22.18,46.949999999999996,13.819999999999999
+United States,1930,before tax,no,19.06,45.519999999999996,15.39
+United States,1931,before tax,no,16.76,46.33,13.819999999999999
+United States,1932,before tax,no,16.509999999999998,48.29,13.22
+United States,1933,before tax,no,17.51,48.03,13.29
+United States,1934,before tax,no,19.06,49.05,13.170000000000002
+United States,1935,before tax,no,19.33,48.089999999999996,13.819999999999999
+United States,1936,before tax,no,20.94,48.38,13.88
+United States,1937,before tax,no,20.669999999999998,47.48,14.09
+United States,1938,before tax,no,18.64,47.089999999999996,14.2
+United States,1939,before tax,no,19.57,48.58,13.8
+United States,1940,before tax,no,20.48,48.04,15.5
+United States,1941,before tax,no,21.58,47.0,14.510000000000002
+United States,1942,before tax,no,20.59,42.35,17.68
+United States,1943,before tax,no,18.59,38.84,18.790000000000003
+United States,1944,before tax,no,15.35,36.059999999999995,19.67
+United States,1945,before tax,no,14.249999999999998,35.29,15.82
+United States,1946,before tax,no,14.280000000000001,36.95,17.119999999999997
+United States,1947,before tax,no,14.97,36.870000000000005,17.29
+United States,1948,before tax,no,16.31,38.879999999999995,17.39
+United States,1949,before tax,no,15.72,38.35,17.1
+United States,1950,before tax,no,16.39,38.33,19.03
+United States,1951,before tax,no,16.0,37.940000000000005,18.38
+United States,1952,before tax,no,14.97,36.64,18.96
+United States,1953,before tax,no,14.01,35.63,19.31
+United States,1954,before tax,no,13.950000000000001,36.01,18.61
+United States,1955,before tax,no,14.610000000000001,36.7,18.77
+United States,1956,before tax,no,13.84,35.74,19.28
+United States,1957,before tax,no,13.530000000000001,35.69,19.21
+United States,1958,before tax,no,12.68,35.510000000000005,18.42
+United States,1959,before tax,no,13.209999999999999,35.949999999999996,18.18
+United States,1960,before tax,no,12.43,34.82,19.77
+United States,1961,before tax,no,12.53,35.57,17.72
+United States,1962,before tax,no,12.839999999999998,36.15,19.32
+United States,1963,before tax,no,12.98,36.58,18.94
+United States,1964,before tax,no,13.11,36.95,18.58
+United States,1965,before tax,no,13.03,36.65,19.03
+United States,1966,before tax,no,12.97,36.370000000000005,19.48
+United States,1967,before tax,no,12.370000000000001,35.260000000000005,20.73
+United States,1968,before tax,no,12.61,35.49,20.61
+United States,1969,before tax,no,11.600000000000001,34.11,21.240000000000002
+United States,1970,before tax,no,10.7,33.550000000000004,21.12
+United States,1971,before tax,no,11.05,34.08,20.44
+United States,1972,before tax,no,11.08,34.42,20.24
+United States,1973,before tax,no,10.879999999999999,34.62,20.43
+United States,1974,before tax,no,10.37,33.56,21.0
+United States,1975,before tax,no,10.43,33.95,20.41
+United States,1976,before tax,no,10.36,33.900000000000006,20.53
+United States,1977,before tax,no,10.58,34.27,20.27
+United States,1978,before tax,no,10.35,34.02,20.24
+United States,1979,before tax,no,10.86,34.31,20.34
+United States,1980,before tax,no,10.42,33.839999999999996,20.080000000000002
+United States,1981,before tax,no,10.67,34.33,19.689999999999998
+United States,1982,before tax,no,10.99,34.599999999999994,19.16
+United States,1983,before tax,no,11.5,35.36,18.32
+United States,1984,before tax,no,12.15,36.49,17.96
+United States,1985,before tax,no,12.27,36.55,17.82
+United States,1986,before tax,no,11.98,36.34,17.61
+United States,1987,before tax,no,13.239999999999998,37.47,17.36
+United States,1988,before tax,no,15.21,39.24,16.869999999999997
+United States,1989,before tax,no,14.69,38.78,16.98
+United States,1990,before tax,no,14.71,38.76,16.85
+United States,1991,before tax,no,13.65,38.32,16.71
+United States,1992,before tax,no,14.680000000000001,39.410000000000004,16.0
+United States,1993,before tax,no,14.149999999999999,39.1,16.11
+United States,1994,before tax,no,14.02,39.129999999999995,16.17
+United States,1995,before tax,no,14.52,39.900000000000006,15.740000000000002
+United States,1996,before tax,no,15.25,40.8,15.47
+United States,1997,before tax,no,16.0,41.55,15.24
+United States,1998,before tax,no,16.32,41.92,15.28
+United States,1999,before tax,no,16.76,42.28,15.14
+United States,2000,before tax,no,17.34,42.730000000000004,15.06
+United States,2001,before tax,no,16.59,41.94,15.310000000000002
+United States,2002,before tax,no,16.1,41.49,15.4
+United States,2003,before tax,no,16.32,41.64,15.09
+United States,2004,before tax,no,17.06,42.42,14.78
+United States,2005,before tax,no,18.060000000000002,43.59,14.32
+United States,2006,before tax,no,18.52,44.29,14.08
+United States,2007,before tax,no,18.38,44.04,14.31
+United States,2008,before tax,no,17.93,43.56,14.29
+United States,2009,before tax,no,16.7,42.449999999999996,14.249999999999998
+United States,2010,before tax,no,17.89,43.81,13.87
+United States,2011,before tax,no,18.08,44.26,13.56
+United States,2012,before tax,no,19.49,45.59,13.15
+United States,2013,before tax,no,18.459999999999997,44.9,13.450000000000001
+United States,2014,before tax,no,18.970000000000002,45.58,13.139999999999999
+United States,2015,before tax,no,18.89,45.5,13.209999999999999
+United States,2016,before tax,no,18.66,45.36,12.950000000000001
+United States,2017,before tax,no,19.05,45.46,13.48
+United States,2018,before tax,no,19.24,45.81,13.34
+United States,2019,before tax,no,19.040000000000003,45.67,13.58
+United States,2020,before tax,no,18.17,44.61,13.700000000000001
+United States,2021,before tax,no,19.88,46.07,13.459999999999999
+United States,2022,before tax,no,20.73,46.86,13.34
+United States,2023,before tax,no,20.73,46.760000000000005,13.44
+United States,2024,before tax,no,20.73,46.760000000000005,13.44

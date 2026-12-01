@@ -161,8 +161,8 @@
    "ideia": "Trabalhadores das administrações públicas contra o emprego total, a propósito da greve da função pública de 20/11 e do OE2027",
    "fonte": "DGAEP, «Evolução do número de trabalhadores na Administração Pública» (dados.gov.pt, CC BY 4.0, trimestral desde 2019); Boletim Estatístico do Emprego Público para séries mais longas",
    "licenca": "CC BY 4.0",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-13: o ficheiro do dados.gov.pt só começa em 2019 (690 mil → 768 mil, peso no emprego total estável em 14%); sem história clara. Precisa da série longa desde 2011 (Boletim Estatístico, xlsx no dados.gov.pt) para mostrar a troika e a recuperação. 2026-11-19: a peça de hoje usou a remuneração base média da DGAEP (dados.gov.pt, trimestral desde dez. 2011). O BOEP n.º 28 (xlsx no dados.gov.pt) tem o emprego por subsetor e ministério desde dez. 2011 (quadros Q.1.1.x a Q.1.4.x), o que resolve a série longa; falta uma história própria.",
+   "estado": "descartada",
+   "bloqueio": "2026-11-13: o ficheiro do dados.gov.pt só começa em 2019 (690 mil → 768 mil, peso no emprego total estável em 14%); sem história clara. Precisa da série longa desde 2011 (Boletim Estatístico, xlsx no dados.gov.pt) para mostrar a troika e a recuperação. 2026-11-19: a peça de hoje usou a remuneração base média da DGAEP (dados.gov.pt, trimestral desde dez. 2011). O BOEP n.º 28 (xlsx no dados.gov.pt) tem o emprego por subsetor e ministério desde dez. 2011 (quadros Q.1.1.x a Q.1.4.x), o que resolve a série longa; falta uma história própria. 2026-12-01: descartada para manter a lista com 30 entradas ativas; sem dados completos acessíveis.",
    "registada": "2026-11-13",
    "tentativas": 1
   },
@@ -227,8 +227,8 @@
    "ideia": "Valor das reservas de ouro do Banco de Portugal (45,4 mil milhões de euros em setembro de 2026, contra 23,1 em janeiro de 2024)",
    "fonte": "Banco de Portugal, BPstat, domínio 6 (série 12469159, ouro monetário em M€)",
    "licenca": "reutilização com citação (regras do BdP)",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-17: falta a quantidade em toneladas ou onças (a série 12469165 só cobre contas de ouro não afetado) e o total das reservas (12469147 veio vazia) para separar preço e quantidade e calcular o peso do ouro.",
+   "estado": "descartada",
+   "bloqueio": "2026-11-17: falta a quantidade em toneladas ou onças (a série 12469165 só cobre contas de ouro não afetado) e o total das reservas (12469147 veio vazia) para separar preço e quantidade e calcular o peso do ouro. 2026-12-01: descartada para manter a lista com 30 entradas ativas; sem dados completos acessíveis.",
    "registada": "2026-11-17",
    "tentativas": 1
   },
@@ -450,6 +450,39 @@
    "estado": "descartada",
    "bloqueio": "2026-11-30: peça produzida e retirada antes da publicação por causa da licença. Só voltar com uma fonte de licença aberta (p. ex. ECDC/OMS Europa, se os termos permitirem uso comercial, ou dados nacionais do INSA/DGS).",
    "registada": "2026-11-30",
+   "tentativas": 1
+  },
+  {
+   "id": "idade-reforma-2028",
+   "tema": "portugal",
+   "ideia": "Idade normal de acesso à pensão em 2028, a partir da esperança de vida aos 65 anos de 2024–2026 (20,29 anos, provisória, INE 27-11-2026; mais 0,10 do que em 2023–2025)",
+   "fonte": "INE 0001723 (tábuas completas de mortalidade) e portaria do Governo",
+   "licenca": "INE: CC BY 4.0",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-01: o valor da idade para 2028 só é oficial com a portaria (esperada em dezembro); não calcular a idade legal por conta própria. A peça idade-reforma-pt de 2026-11-04 já tratou a série; voltar só com o valor oficial e o fator de sustentabilidade de 2027.",
+   "registada": "2026-12-01",
+   "tentativas": 0
+  },
+  {
+   "id": "imigracao-ue-2024",
+   "tema": "sociedade",
+   "ideia": "Imigrantes por 1 000 habitantes na UE em 2024: Portugal com 394 904 entradas, entre os mais altos por habitante, depois de Malta, Chipre e Luxemburgo",
+   "fonte": "Eurostat migr_imm1ctz (atualizado a 28-11-2026, até 2024)",
+   "licenca": "Eurostat: reutilização com atribuição",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-01: adiada para não repetir o tema das migrações (17 e 24 de novembro); a série portuguesa tem um salto em 2021 (222 775, contra 83 654 em 2020) que coincide com a revisão das estimativas de população do INE; confirmar nos metadados antes de usar.",
+   "registada": "2026-12-01",
+   "tentativas": 1
+  },
+  {
+   "id": "objetos-lancados-espaco",
+   "tema": "tecnologia",
+   "ideia": "Objetos lançados para o espaço por ano: 4 510 em 2025, contra cerca de 100 por ano até 2012",
+   "fonte": "UNOOSA, Online Index of Objects Launched into Outer Space (via catálogo da OWID, garden/space/2026-02-25/object_launches)",
+   "licenca": "Copyright das Nações Unidas (termos de uso da UNOOSA); não confirmada para reutilização comercial",
+   "estado": "descartada",
+   "bloqueio": "2026-12-01: licença «Copyright © United Nations», sem reutilização aberta clara; procurar uma fonte alternativa aberta (p. ex. catálogo de Jonathan McDowell, CC BY) ou confirmar os termos da UNOOSA. Descartada já: licença sem reutilização aberta.",
+   "registada": "2026-12-01",
    "tentativas": 1
   }
  ]

@@ -1,0 +1,247 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-01",
+ "number": 21,
+ "status": "publicada",
+ "opening": "Quatro histórias para terça-feira, dia da Restauração: o nono país do Leste a passar Portugal na produtividade por hora, o século do 1% mais rico, os stocks de peixe pescados acima do que aguentam e o susto dos consumidores com os preços em março.",
+ "lead": "produtividade-hora-polonia-portugal-2025",
+ "generatedAt": "2026-12-01T08:00:00+00:00",
+ "limitations": [
+  "Edição com quatro peças, abaixo do objetivo de cinco: a quinta candidata com dados verificáveis (imigração de 2024 na UE, Eurostat de 28 de novembro) repetiria o tema das migrações, tratado a 17 e a 24 de novembro, e a pesquisa não encontrou outra com dados abertos e descoberta forte a tempo.",
+  "Mistura da edição: 2 peças de atualidade (produtividade, contas anuais de 30 de novembro; expectativas de preços, inquérito de 27 de novembro) e 2 de descoberta. Peças do tipo «Portugal comparado com a Europa»: duas (produtividade e expectativas de preços). Fonte não oficial: World Inequality Database (peça do 1% mais rico). Sem Portugal como ângulo principal: stocks de peixe (FAO). Tipos de gráfico: halteres (1), linhas (2), colunas (1).",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas, depois de correções (Grécia na peça da produtividade; ritmo da descida depois de 1974 na peça do rendimento; definição do indicador e ano da quebra de série na peça da sobrepesca; generalização e esquema na Chave). Duas peças usam cópias do catálogo da Our World in Data (WID e FAO): wid.world e fao.org não abriram neste ambiente; os números do relatório SOFIA 2026 foram confirmados em fontes secundárias.",
+  "Candidatas rejeitadas ou adiadas: idade da reforma em 2028 (à espera da portaria; não se calcula a idade legal por conta própria), imigração na UE em 2024 (tema repetido e salto de série em 2021), objetos lançados para o espaço (licença da UNOOSA sem reutilização aberta), capturas de peixe da Sea Around Us (licença não comercial), tráfego aéreo da A4A (direitos reservados), despesa militar de longo prazo (estimativas de modelo difíceis de verificar), sociedades constituídas (série só desde 2023), uso de IA pelos programadores (só quatro anos de dados)."
+ ],
+ "pieces": [
+  {
+   "id": "produtividade-hora-polonia-portugal-2025",
+   "slug": "produtividade-trabalho-hora-ue-portugal-polonia-1995-2025",
+   "kind": "atualidade",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "halteres",
+   "vizLabel": "Halteres 1995 → 2025 · 27 países · ordenação alternável",
+   "interactive": true,
+   "title": "A Polónia passou Portugal na produtividade por hora. É o nono país da UE a fazê-lo desde 1995",
+   "question": "Como evoluiu a produtividade por hora trabalhada em Portugal face aos países que estavam abaixo dele em 1995?",
+   "finding": "Em 2025, cada hora trabalhada em Portugal produziu o equivalente a 66,7% da média da UE, em padrões de poder de compra, contra 68,3% em 1995. A Polónia, que partiu de 39,3%, chegou aos 68,4% e passou Portugal pela primeira vez. Dos onze países que estavam abaixo de Portugal no início da série, nove ultrapassaram-no; em 2025, só a Bulgária e a Letónia continuavam atrás, a que se juntou a Grécia, que em 1995 estava à frente (72,8%).",
+   "context": "O Eurostat atualizou a 30 de novembro os dados anuais de produtividade do trabalho, já com 2025. A medida divide o PIB pelas horas trabalhadas e converte-o em padrões de poder de compra, para descontar as diferenças de preços entre países. Os valores de 2025 ainda são provisórios em Portugal, na Polónia e em vários outros Estados-membros.",
+   "interpretation": "Portugal ficou perto de dois terços da média europeia durante trinta anos; o que mudou foi o ritmo dos outros. A Eslovénia passou em 1996, a Chéquia em 2003, a Eslováquia em 2007, a Estónia, a Hungria e a Lituânia entre 2017 e 2018, a Roménia em 2020 e a Croácia em 2021. Com valores provisórios e uma diferença de 1,7 pontos, a ordem com a Polónia ainda pode mudar.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "produtividade-hora-ue-1995-2025"
+   },
+   "period": "1995 e 2025 (Estónia: 2000)",
+   "unit": "% da média da UE (UE27 = 100), em padrões de poder de compra",
+   "sources": [
+    {
+     "name": "Eurostat — Labour productivity and unit labour costs, annual data (nama_10_lp_ulc), atualizado a 30-11-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_lp_ulc/default/table",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": [
+    "Produtividade nominal do trabalho por hora trabalhada (NLPR_HW), em percentagem da UE27, calculada pelo Eurostat a partir do PIB em padrões de poder de compra (PPC) a preços correntes. Os PPC servem para comparar níveis entre países num mesmo ano; a evolução de um país ao longo do tempo nesta medida mistura crescimento real e mudanças nos preços relativos. A Estónia só tem valores desde 2000; usa-se esse ano como ponto de partida.",
+    "Os valores de 2025 são provisórios (marca «p») em Portugal, na Polónia e noutros países. «Passar Portugal» quer dizer ficar acima de Portugal e lá continuar até 2025; o ano indicado é o primeiro dessa sequência. Por pessoa empregada, a Polónia já estava à frente: em 2025, 84,8% da média da UE, contra 79,5% em Portugal. A Irlanda e o Luxemburgo estão inflacionados pela contabilidade de multinacionais e de trabalhadores transfronteiriços. Brutos em raw/produtividade-hora-ue/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-01",
+    "note": "Conferidos todos os valores citados (Portugal, Polónia, os 11 países abaixo em 1995/2000, anos de ultrapassagem, países abaixo em 2025, valores por pessoa, marcas provisórias) contra a API do Eurostat nama_10_lp_ulc, descarregada de novo a 01-12-2026. Corrigida a formulação sobre a Grécia."
+   }
+  },
+  {
+   "id": "rendimento-1-porcento-portugal-1936-2022",
+   "slug": "desigualdade-rendimento-1-porcento-mais-rico-portugal-1936-2022",
+   "kind": "descoberta",
+   "theme": "historia",
+   "themeLabel": "História e geopolítica",
+   "vizType": "linha",
+   "vizLabel": "Linhas · 87 anos · três países · cursor",
+   "interactive": true,
+   "title": "O 1% mais rico de Portugal recebia 16% do rendimento em 1936 e 6,4% em 1981. Em 2022, 10,4%",
+   "question": "Que parte do rendimento do país fica com o 1% mais rico, e como mudou desde os anos 1930?",
+   "finding": "Segundo o World Inequality Database, o 1% de adultos com mais rendimento recebia 16,2% de todo o rendimento antes de impostos em 1936. A fatia estava em 10,7% em 1974, caiu para 6,8% em 1979 e chegou ao mínimo de 6,4% em 1981. Desde então subiu para 10,4% em 2022, abaixo da França (12,1%) e cerca de metade da dos EUA (20,7%).",
+   "context": "O World Inequality Database, mantido por uma rede de investigadores coordenada a partir da Escola de Economia de Paris, reconstrói a distribuição do rendimento cruzando declarações fiscais, inquéritos e contas nacionais. Para Portugal, tem uma série contínua desde 1936. Aqui conta-se o rendimento antes de impostos e da maior parte das prestações sociais, mas já com as pensões e o subsídio de desemprego.",
+   "interpretation": "A descida que levou a fatia ao mínimo da série acompanha os anos da revolução de 1974, com nacionalizações, a criação do salário mínimo e a subida dos salários; a série mostra a coincidência, não isola cada causa. Depois de 1981, a fatia voltou a subir, como em França e nos EUA, mas menos. Em 2022, a fatia portuguesa era cerca de metade da norte-americana.",
+   "chart": {
+    "type": "lines",
+    "dataset": "top1-rendimento-portugal-1936-2022"
+   },
+   "period": "1936–2022",
+   "unit": "% do rendimento antes de impostos recebido pelo 1% de adultos com mais rendimento",
+   "sources": [
+    {
+     "name": "World Inequality Database (WID.world) — fatias do rendimento antes de impostos (pretax national income), versão de 2026",
+     "url": "https://wid.world/country/portugal/",
+     "accessed": "2026-12-01"
+    },
+    {
+     "name": "Our World in Data — cópia no catálogo de dados (garden/wid/2026-06-18/world_inequality_database/inequality)",
+     "url": "https://catalog.ourworldindata.org/garden/wid/2026-06-18/world_inequality_database/inequality.meta.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": [
+    "Fatia do rendimento nacional antes de impostos recebida pelo 1% de adultos com mais rendimento, com o rendimento do casal dividido em partes iguais; inclui pensões e subsídio de desemprego e desconta as contribuições respetivas. Valores do WID, lidos na cópia do catálogo da Our World in Data, só com anos não extrapolados. O WID combina fontes diferentes ao longo do tempo, por isso as variações de um ano para o outro (em especial nos anos 1960) devem ser lidas com cautela.",
+    "Em Portugal, 2019 e 2020 têm o mesmo valor (10,46%) e a série termina em 2022. A fatia dos 10% mais ricos passou de 39,8% em 1936 para 27,9% em 1981 e 35,4% em 2022. França e EUA aparecem para comparação, com séries do mesmo método. Brutos em raw/top1-rendimento-wid/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-01",
+    "note": "Valores de Portugal, França e EUA conferidos no catálogo da OWID (WID, rendimento antes de impostos, sem extrapolação); data do salário mínimo confirmada (DL 217/74). Corrigido: a descida depois de 1974 não é a mais rápida da série. wid.world não acessível a partir do ambiente."
+   }
+  },
+  {
+   "id": "stocks-peixe-sobrepesca-1974-2023",
+   "slug": "stocks-peixe-sobre-explorados-mundo-fao-1974-2023",
+   "kind": "descoberta",
+   "theme": "ambiente",
+   "themeLabel": "Ambiente e clima",
+   "vizType": "colunas",
+   "vizLabel": "Colunas · 50 anos",
+   "interactive": true,
+   "title": "Em 1974, um em cada dez stocks de peixe era pescado acima do sustentável. Em 2023, quase quatro",
+   "question": "Que parte dos stocks de peixe marinho foi pescada até ficar abaixo do nível sustentável?",
+   "finding": "Segundo a FAO, a percentagem de stocks de peixe marinho sobre-explorados, abaixo do nível biologicamente sustentável, passou de 10,0% em 1974 para 37,6% em 2023. No Mediterrâneo e mar Negro, a região mais afetada, eram 54,3%; no Atlântico Nordeste, que inclui as águas do continente português e dos Açores, 32,7%. Por volume, 72,6% dos desembarques avaliados em 2023 vieram de stocks sustentáveis.",
+   "context": "A FAO avalia os stocks de peixe marinho, isto é, as populações de uma espécie numa zona, e classifica como sobre-explorados aqueles cuja abundância caiu abaixo do nível que permite o rendimento máximo sustentável, a maior captura que se pode retirar todos os anos sem esgotar o stock. O relatório de 2026 avaliou 2 665 stocks. Até 2020, a série assentava num conjunto de stocks de referência muito menor.",
+   "interpretation": "A percentagem subiu sobretudo até ao fim dos anos 1980 e continuou a subir devagar desde então, sem inverter de forma duradoura. A contagem por stocks não pesa o tamanho de cada um: a FAO atribui o peso maior do peixe sustentável nos desembarques a uma gestão mais eficaz dos stocks grandes e produtivos, como os de atum, do que dos de menor valor comercial.",
+   "chart": {
+    "type": "columns",
+    "dataset": "sobrepesca-stocks-mundo-1974-2023"
+   },
+   "period": "1974–2023 (sem 2022)",
+   "unit": "% dos stocks de peixe marinho avaliados",
+   "sources": [
+    {
+     "name": "FAO — Indicadores ODS (FAOSTAT, domínio SDGB), indicador 14.4.1, publicação de 29-09-2026",
+     "url": "https://www.fao.org/faostat/en/#data/SDGB",
+     "accessed": "2026-12-01"
+    },
+    {
+     "name": "FAO — The State of World Fisheries and Aquaculture 2026 (resumo da MSC, secundária)",
+     "url": "https://www.msc.org/media-centre/news-opinion/news/2026/06/19/five-takeaways-from-the-fao-sofia-report-2026",
+     "accessed": "2026-12-01"
+    },
+    {
+     "name": "Our World in Data — cópia no catálogo de dados (garden/faostat/2026-11-23/additional_variables/share_of_sustainable_and_overexploited_fish)",
+     "url": "https://catalog.ourworldindata.org/garden/faostat/2026-11-23/additional_variables/share_of_sustainable_and_overexploited_fish.meta.json",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": [
+    "Percentagem de stocks sobre-explorados = 100 − percentagem de stocks dentro de níveis biologicamente sustentáveis (indicador ODS 14.4.1), tal como publicada pela FAO para o mundo. Os stocks contam todos por igual, qualquer que seja o tamanho. Não há valor para 2022. Os valores de 2021 e 2023 vêm das avaliações alargadas (cerca de 2 600 stocks, revisão de 2025 e relatório de 2026); até 2020, a série usa um conjunto de stocks de referência muito menor, pelo que a ligação entre os dois períodos é aproximada; segundo a FAO, parte da subida entre 2021 e 2023 reflete revisões de método e stocks novos.",
+    "Antes de 2000 há anos com variações regulares, que parecem interpolações entre avaliações, e uma descida brusca de 1989 (26,6%) para 1990 (18,1%), tal como publicadas. O valor do Atlântico Nordeste é o da área de pesca 27 da FAO; a Madeira fica na área 34 (Atlântico Centro-Este, 52,9% em 2023). A percentagem dos desembarques vinda de stocks sustentáveis (72,6%) é a do relatório de 2026, citada por fonte secundária. Brutos em raw/sobrepesca-fao/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-01",
+    "note": "Série mundial e áreas de pesca conferidas no catálogo da OWID (FAO, ODS 14.4.1); 2 665 stocks, 62,4% e 72,6% dos desembarques confirmados em fontes secundárias sobre o SOFIA 2026; licença CC BY 4.0. Corrigidos a definição do indicador e o ano da quebra de série (2020)."
+   }
+  },
+  {
+   "id": "expectativas-precos-consumidores-2026",
+   "slug": "expectativas-inflacao-consumidores-portugal-ue-2005-2026",
+   "kind": "atualidade",
+   "theme": "comportamento",
+   "themeLabel": "Ciência do comportamento",
+   "vizType": "linha",
+   "vizLabel": "Linhas mensais · seis séries · cursor por rato e teclado",
+   "interactive": true,
+   "title": "Em março, os portugueses esperaram subidas de preços como só em 2022. Os europeus reagiram menos",
+   "question": "Como reagiram as expectativas dos consumidores sobre os preços ao choque de 2026, em Portugal e na UE?",
+   "finding": "O saldo das expectativas dos consumidores portugueses sobre os preços nos 12 meses seguintes saltou de 46,2 em fevereiro para 70,2 em março de 2026, o segundo valor mais alto desde 1986, depois de março de 2022 (80,0). Na UE, subiu de 25,1 para 41,3. Em novembro, o saldo português desceu para 39,4, ainda acima do europeu (29,9) e do de novembro de 2025 (34,3).",
+   "context": "Todos os meses, a Comissão Europeia pergunta aos consumidores de cada país se esperam que os preços subam mais depressa, ao mesmo ritmo ou mais devagar, que fiquem iguais ou que desçam nos 12 meses seguintes; em Portugal, o inquérito é feito pelo INE. O resultado é um saldo entre −100 e +100, não uma taxa de inflação. Os dados de novembro saíram a 27.",
+   "interpretation": "Os picos portugueses coincidem com os choques de preços e de rendimento, como 2011, o ano do resgate financeiro, 2022 e 2026, e nos três ficaram bem acima dos da UE, embora em anos calmos fique muitas vezes abaixo. As expectativas contam porque podem alimentar a inflação, nos pedidos de aumentos e na fixação de preços. O inquérito mede o que as pessoas esperam, não o que acontece depois.",
+   "chart": {
+    "type": "lines",
+    "dataset": "expectativas-precos-consumidores-2005-2026"
+   },
+   "period": "Janeiro de 2005 – novembro de 2026 (mensal)",
+   "unit": "Saldo de respostas (−100 a +100), corrigido de sazonalidade",
+   "sources": [
+    {
+     "name": "Comissão Europeia (DG ECFIN), inquéritos às empresas e aos consumidores, via Eurostat — Consumers confidence indicator and survey results (ei_bsco_m), atualizado a 27-11-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/ei_bsco_m/default/table",
+     "accessed": "2026-12-01"
+    },
+    {
+     "name": "INE — Inquérito qualitativo de conjuntura aos consumidores, perspetivas sobre a evolução dos preços (indicador 0001167)",
+     "url": "https://www.ine.pt/xurl/indx/0001167",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "method": [
+    "Indicador BS-PT-NY («Price trends over next 12 months»), saldo corrigido de sazonalidade, publicado pelo Eurostat. O saldo pondera as respostas: subir mais depressa conta inteiro, subir ao mesmo ritmo conta metade, ficar igual conta metade com sinal negativo e descer conta inteiro com sinal negativo; subir mais devagar não conta. A série portuguesa começa em junho de 1986. O INE publica a mesma pergunta sem correção de sazonalidade (42,3 em novembro de 2026).",
+    "A UE é a UE27; a zona euro a 20 deixou de ter valores em 2026, com a entrada da Bulgária. A Itália não tem valor em abril de 2020 (inquérito suspenso na pandemia). Antes de 2022, o máximo português foi 62,4, em setembro de 2011. Brutos em raw/expectativas-precos/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-01",
+    "note": "Valores de Portugal, UE e quatro países conferidos na API do Eurostat ei_bsco_m (BS-PT-NY, SA); valor do INE (0001167, 42,3) confirmado. Ajustada a comparação com a UE para incluir 2011."
+   }
+  }
+ ],
+ "chave": {
+  "id": "negligencia-taxa-de-base",
+  "axis": "pensamento",
+  "axisLabel": "Pensamento crítico e modelos mentais",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "A negligência da taxa de base",
+  "concept": "É a tendência para julgar a probabilidade de alguma coisa pela prova mais visível, como um teste positivo, esquecendo quão frequente ela é à partida. Quando o que se procura é raro, mesmo um bom teste pode dar mais alarmes falsos do que verdadeiros.",
+  "lesson": [
+   "Uma mulher de 40 anos faz uma mamografia de rastreio e o resultado é positivo. Qual a probabilidade de ter cancro? No problema de Gerd Gigerenzer e Ulrich Hoffrage (1995), 1% das mulheres tem a doença, o exame deteta 80% dos casos e dá positivo em 9,6% das saudáveis: a resposta é cerca de 8%. Em 1982, David Eddy relatou que a maioria dos médicos respondia perto de 75%.",
+   "O erro está em olhar só para a exatidão do exame e esquecer a taxa de base, a frequência da doença antes de qualquer teste. Contado em pessoas, fica claro: em mil mulheres, dez têm cancro e oito delas têm resultado positivo; das 990 saudáveis, cerca de 95 também. É como um detetor de fumo muito sensível numa cozinha onde quase nunca há fogo: toca sobretudo por causa das torradas.",
+   "A taxa de base certa depende do grupo. Uma mulher com sintomas ou com história familiar não está no grupo do rastreio, e para ela o mesmo resultado pesa muito mais. O teste também não é inútil: levou a probabilidade de 1% para cerca de 8%, e por isso um positivo leva a exames de confirmação. O erro não é confiar no teste, é esquecer o ponto de partida."
+  ],
+  "diagram": {
+   "title": "Em mil mulheres, quem tem um resultado positivo",
+   "svg": "<svg viewBox=\"0 0 340 236\" role=\"img\" aria-label=\"Árvore de frequências do problema da mamografia. De 1 000 mulheres, 10 têm cancro da mama e 990 não têm. Das 10 com cancro, 8 têm mamografia positiva e 2 negativa. Das 990 sem cancro, cerca de 95 têm mamografia positiva e 895 negativa. No total há 103 resultados positivos, e só 8 são de mulheres com cancro, cerca de 8%.\"><rect x=\"115\" y=\"6\" width=\"110\" height=\"28\" rx=\"5\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"170\" y=\"25\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--key-ink)\">1 000 mulheres</text><line x1=\"170\" y1=\"34\" x2=\"85\" y2=\"60\" stroke=\"var(--key-ink-2)\"/><line x1=\"170\" y1=\"34\" x2=\"255\" y2=\"60\" stroke=\"var(--key-ink-2)\"/><rect x=\"35\" y=\"60\" width=\"100\" height=\"28\" rx=\"5\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"85\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--key-ink)\">10 com cancro</text><rect x=\"205\" y=\"60\" width=\"100\" height=\"28\" rx=\"5\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"255\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--key-ink)\">990 sem cancro</text><text x=\"234\" y=\"25\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">taxa de base: 1%</text><line x1=\"85\" y1=\"88\" x2=\"45\" y2=\"114\" stroke=\"var(--key-ink-2)\"/><line x1=\"85\" y1=\"88\" x2=\"125\" y2=\"114\" stroke=\"var(--key-ink-2)\"/><line x1=\"255\" y1=\"88\" x2=\"215\" y2=\"114\" stroke=\"var(--key-ink-2)\"/><line x1=\"255\" y1=\"88\" x2=\"295\" y2=\"114\" stroke=\"var(--key-ink-2)\"/><rect x=\"8\" y=\"114\" width=\"74\" height=\"40\" rx=\"5\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\"/><text x=\"45\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--key-ink)\">8</text><text x=\"45\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">positivos</text><rect x=\"88\" y=\"114\" width=\"74\" height=\"40\" rx=\"5\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"125\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--key-ink)\">2</text><text x=\"125\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">negativos</text><rect x=\"178\" y=\"114\" width=\"74\" height=\"40\" rx=\"5\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\"/><text x=\"215\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--key-ink)\">95</text><text x=\"215\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">positivos</text><rect x=\"258\" y=\"114\" width=\"74\" height=\"40\" rx=\"5\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"295\" y=\"131\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--key-ink)\">895</text><text x=\"295\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">negativos</text><line x1=\"10\" y1=\"172\" x2=\"330\" y2=\"172\" stroke=\"var(--key-ink-2)\"/><text x=\"10\" y=\"194\" font-size=\"12\" font-weight=\"700\" fill=\"var(--key-ink)\">103 positivos, dos quais 8 com cancro: cerca de 8%</text><text x=\"10\" y=\"214\" font-size=\"11\" fill=\"var(--key-ink)\">O exame acerta em 80% das doentes, mas as saudáveis</text><text x=\"10\" y=\"230\" font-size=\"11\" fill=\"var(--key-ink)\">são 99 vezes mais: os alarmes falsos ganham.</text></svg>",
+   "caption": "Esquema com os números do problema da mamografia de Gigerenzer e Hoffrage (1995), arredondados ao inteiro (990 × 9,6% = 95,04). Os números servem para explicar o raciocínio; não descrevem um programa de rastreio atual."
+  },
+  "aside": "Gigerenzer e Hoffrage puseram a estudantes 15 problemas deste tipo. Quando a informação vinha em probabilidades (1%, 80%, 9,6%), só 16% das respostas seguiam o raciocínio correto; quando vinha em frequências naturais (10 em 1 000, 8 em 10, 95 em 990), eram 46%. O artigo foi publicado em 1995 na Psychological Review e ajudou a mudar a forma como se ensina a ler resultados de testes médicos.",
+  "application": "Aparece nos rastreios médicos e nos testes de despistagem de drogas, nos sistemas que assinalam pagamentos com cartão como fraude, no reconhecimento facial em multidões, onde poucas pessoas procuradas se misturam com milhares de inocentes, e nos tribunais, quando a raridade de uma coincidência de ADN é apresentada como se fosse a probabilidade de inocência, a chamada falácia do procurador.",
+  "motto": "Antes de saber quão bom é um teste, convém saber quão raro é o que ele procura.",
+  "sources": [
+   {
+    "name": "Gigerenzer e Hoffrage (1995), «How to improve Bayesian reasoning without instruction: Frequency formats», Psychological Review 102(4): 684–704",
+    "url": "https://doi.org/10.1037/0033-295X.102.4.684",
+    "accessed": "2026-12-01"
+   },
+   {
+    "name": "Eddy (1982), «Probabilistic reasoning in clinical medicine: Problems and opportunities», em Kahneman, Slovic e Tversky (orgs.), Judgment under Uncertainty: Heuristics and Biases, Cambridge University Press, pp. 249–267",
+    "url": "https://doi.org/10.1017/CBO9780511809477.019",
+    "accessed": "2026-12-01"
+   },
+   {
+    "name": "Kahneman e Tversky (1973), «On the psychology of prediction», Psychological Review 80(4): 237–251",
+    "url": "https://doi.org/10.1037/h0034747",
+    "accessed": "2026-12-01"
+   },
+   {
+    "name": "Koehler (1996), «The base rate fallacy reconsidered: Descriptive, normative, and methodological challenges», Behavioral and Brain Sciences 19(1): 1–53",
+    "url": "https://doi.org/10.1017/S0140525X00041157",
+    "accessed": "2026-12-01"
+   },
+   {
+    "name": "Bar-Hillel (1980), «The base-rate fallacy in probability judgments», Acta Psychologica 44(3): 211–233",
+    "url": "https://doi.org/10.1016/0001-6918(80)90046-3",
+    "accessed": "2026-12-01"
+   }
+  ],
+  "notes": [
+   "«Consenso»: a regra de cálculo (teorema de Bayes) é matemática, e a tendência para subestimar a taxa de base está documentada desde Kahneman e Tversky (1973) e Bar-Hillel (1980). A ressalva: a dimensão do efeito varia com a forma como o problema é apresentado, como mostraram Gigerenzer e Hoffrage, e Koehler (1996) defende que tem sido exagerada fora dos problemas de laboratório.",
+   "Os números (1%, 80%, 9,6%) são os do problema da mamografia de Gigerenzer e Hoffrage, próximos dos de Eddy (1982); não são estatísticas atuais de nenhum programa de rastreio. 8 ÷ (8 + 95,04) = 7,8%. O relato de Eddy sobre as respostas dos médicos foi informal e não um estudo controlado. O detetor de fumo é uma analogia, não um dado."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-01",
+   "note": "Números do problema e árvore de frequências recalculados (7,8%); 16% e 46% de Gigerenzer e Hoffrage (1995), relato de Eddy (1982) e dados bibliográficos confirmados por pesquisa (texto integral de G&H 1995 não acessível). Corrigidos: generalização no conceito e posição do rótulo no esquema."
+  }
+ }
+}

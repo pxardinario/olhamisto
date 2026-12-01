@@ -1,8 +1,98 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-11-30T07:32:53.506Z",
- "latest": "2026-11-30",
+ "updated": "2026-12-01T07:37:50.562Z",
+ "latest": "2026-12-01",
  "editions": [
+  {
+   "date": "2026-12-01",
+   "number": 21,
+   "lead": "produtividade-hora-polonia-portugal-2025",
+   "opening": "Quatro histórias para terça-feira, dia da Restauração: o nono país do Leste a passar Portugal na produtividade por hora, o século do 1% mais rico, os stocks de peixe pescados acima do que aguentam e o susto dos consumidores com os preços em março.",
+   "pieces": [
+    {
+     "id": "produtividade-hora-polonia-portugal-2025",
+     "title": "A Polónia passou Portugal na produtividade por hora. É o nono país da UE a fazê-lo desde 1995",
+     "kind": "atualidade",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "halteres",
+     "vizLabel": "Halteres 1995 → 2025 · 27 países · ordenação alternável",
+     "interactive": true,
+     "question": "Como evoluiu a produtividade por hora trabalhada em Portugal face aos países que estavam abaixo dele em 1995?",
+     "finding": "Em 2025, cada hora trabalhada em Portugal produziu o equivalente a 66,7% da média da UE, em padrões de poder de compra, contra 68,3% em 1995. A Polónia, que partiu de 39,3%, chegou aos 68,4% e passou Portugal pela primeira vez. Dos onze países que estavam abaixo de Portugal no início da série, nove ultrapassaram-no; em 2025, só a Bulgária e a Letónia continuavam atrás, a que se juntou a Grécia, que em 1995 estava à frente (72,8%).",
+     "period": "1995 e 2025 (Estónia: 2000)",
+     "dataset": "produtividade-hora-ue-1995-2025",
+     "sourceNames": [
+      "Eurostat — Labour productivity and unit labour costs, annual data (nama_10_lp_ulc), atualizado a 30-11-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "rendimento-1-porcento-portugal-1936-2022",
+     "title": "O 1% mais rico de Portugal recebia 16% do rendimento em 1936 e 6,4% em 1981. Em 2022, 10,4%",
+     "kind": "descoberta",
+     "theme": "historia",
+     "themeLabel": "História e geopolítica",
+     "vizType": "linha",
+     "vizLabel": "Linhas · 87 anos · três países · cursor",
+     "interactive": true,
+     "question": "Que parte do rendimento do país fica com o 1% mais rico, e como mudou desde os anos 1930?",
+     "finding": "Segundo o World Inequality Database, o 1% de adultos com mais rendimento recebia 16,2% de todo o rendimento antes de impostos em 1936. A fatia estava em 10,7% em 1974, caiu para 6,8% em 1979 e chegou ao mínimo de 6,4% em 1981. Desde então subiu para 10,4% em 2022, abaixo da França (12,1%) e cerca de metade da dos EUA (20,7%).",
+     "period": "1936–2022",
+     "dataset": "top1-rendimento-portugal-1936-2022",
+     "sourceNames": [
+      "World Inequality Database (WID.world) — fatias do rendimento antes de impostos (pretax national income), versão de 2026",
+      "Our World in Data — cópia no catálogo de dados (garden/wid/2026-06-18/world_inequality_database/inequality)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "stocks-peixe-sobrepesca-1974-2023",
+     "title": "Em 1974, um em cada dez stocks de peixe era pescado acima do sustentável. Em 2023, quase quatro",
+     "kind": "descoberta",
+     "theme": "ambiente",
+     "themeLabel": "Ambiente e clima",
+     "vizType": "colunas",
+     "vizLabel": "Colunas · 50 anos",
+     "interactive": true,
+     "question": "Que parte dos stocks de peixe marinho foi pescada até ficar abaixo do nível sustentável?",
+     "finding": "Segundo a FAO, a percentagem de stocks de peixe marinho sobre-explorados, abaixo do nível biologicamente sustentável, passou de 10,0% em 1974 para 37,6% em 2023. No Mediterrâneo e mar Negro, a região mais afetada, eram 54,3%; no Atlântico Nordeste, que inclui as águas do continente português e dos Açores, 32,7%. Por volume, 72,6% dos desembarques avaliados em 2023 vieram de stocks sustentáveis.",
+     "period": "1974–2023 (sem 2022)",
+     "dataset": "sobrepesca-stocks-mundo-1974-2023",
+     "sourceNames": [
+      "FAO — Indicadores ODS (FAOSTAT, domínio SDGB), indicador 14.4.1, publicação de 29-09-2026",
+      "FAO — The State of World Fisheries and Aquaculture 2026 (resumo da MSC, secundária)",
+      "Our World in Data — cópia no catálogo de dados (garden/faostat/2026-11-23/additional_variables/share_of_sustainable_and_overexploited_fish)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "expectativas-precos-consumidores-2026",
+     "title": "Em março, os portugueses esperaram subidas de preços como só em 2022. Os europeus reagiram menos",
+     "kind": "atualidade",
+     "theme": "comportamento",
+     "themeLabel": "Ciência do comportamento",
+     "vizType": "linha",
+     "vizLabel": "Linhas mensais · seis séries · cursor por rato e teclado",
+     "interactive": true,
+     "question": "Como reagiram as expectativas dos consumidores sobre os preços ao choque de 2026, em Portugal e na UE?",
+     "finding": "O saldo das expectativas dos consumidores portugueses sobre os preços nos 12 meses seguintes saltou de 46,2 em fevereiro para 70,2 em março de 2026, o segundo valor mais alto desde 1986, depois de março de 2022 (80,0). Na UE, subiu de 25,1 para 41,3. Em novembro, o saldo português desceu para 39,4, ainda acima do europeu (29,9) e do de novembro de 2025 (34,3).",
+     "period": "Janeiro de 2005 – novembro de 2026 (mensal)",
+     "dataset": "expectativas-precos-consumidores-2005-2026",
+     "sourceNames": [
+      "Comissão Europeia (DG ECFIN), inquéritos às empresas e aos consumidores, via Eurostat — Consumers confidence indicator and survey results (ei_bsco_m), atualizado a 27-11-2026",
+      "INE — Inquérito qualitativo de conjuntura aos consumidores, perspetivas sobre a evolução dos preços (indicador 0001167)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "negligencia-taxa-de-base",
+    "title": "A negligência da taxa de base",
+    "axis": "pensamento",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-11-30",
    "number": 20,

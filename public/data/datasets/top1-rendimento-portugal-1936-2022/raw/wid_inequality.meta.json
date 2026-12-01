@@ -1,0 +1,1162 @@
+{
+  "short_name": "inequality",
+  "title": "World Inequality Database (WID)",
+  "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "wid",
+    "short_name": "world_inequality_database",
+    "title": "World Inequality Database (WID)",
+    "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+    "is_public": true,
+    "version": "2026-06-18",
+    "update_period_days": 365,
+    "non_redistributable": false,
+    "jsonld": false,
+    "owners": [
+      "Pablo Arriagada"
+    ],
+    "source_checksum": "6ae6c89d11fa557ee91f38e84c736af2"
+  },
+  "primary_key": [
+    "country",
+    "year",
+    "welfare_type",
+    "extrapolated"
+  ],
+  "dimensions": [
+    {
+      "name": "country",
+      "slug": "country"
+    },
+    {
+      "name": "year",
+      "slug": "year"
+    },
+    {
+      "name": "welfare_type",
+      "slug": "welfare_type"
+    },
+    {
+      "name": "extrapolated",
+      "slug": "extrapolated"
+    }
+  ],
+  "fields": {
+    "country": {
+      "title": "Region name",
+      "description_short": "Region name.",
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ]
+    },
+    "year": {
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ]
+    },
+    "welfare_type": {
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ]
+    },
+    "extrapolated": {
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ]
+    },
+    "gini": {
+      "title": "Gini coefficient (<<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "The [Gini coefficient](#dod:gini) measures inequality on a scale from 0 to 1. Higher values indicate higher inequality. <% if welfare_type == \"before tax\" %>\nInequality is measured here in terms of income before taxes and benefits.\n<%- elif welfare_type in [\"after tax\", \"after tax disposable\"] %>\nInequality is measured here in terms of income after taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nInequality is measured here in terms of net wealth.\n<%- endif %>",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThe Gini coefficient is a common measure of income inequality, which summarizes the distribution and expresses it in terms of a number from 0 to 1. Higher values indicate higher inequality. We explain how it works in our article [Measuring inequality: what is the Gini coefficient?](https://ourworldindata.org/what-is-the-gini-coefficient), and discuss inequality measures and data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- else %>\nThe Gini coefficient is a common measure of wealth inequality, which summarizes the distribution and expresses it in terms of a number from 0 to 1. Higher values indicate higher inequality. We explain how it works in our article [Measuring inequality: what is the Gini coefficient?](https://ourworldindata.org/what-is-the-gini-coefficient), and discuss inequality measures and data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- endif %>",
+        "<% if welfare_type == \"wealth\" %>\nBecause some people have negative net wealth \u2014 their debts are larger than their assets \u2014 the Gini coefficient for wealth can be higher than 1.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "tolerance": 5,
+        "name": "Gini coefficient (<<welfare_type>>)",
+        "numDecimalPlaces": 2
+      },
+      "processing_level": "major",
+      "presentation": {
+        "grapher_config": {
+          "title": "Gini coefficient (<<welfare_type>>)",
+          "subtitle": "The [Gini coefficient](#dod:gini) measures inequality on a scale from 0 to 1. Higher values indicate higher inequality. <% if welfare_type == \"before tax\" %>\nInequality is measured here in terms of income before taxes and benefits.\n<%- elif welfare_type in [\"after tax\", \"after tax disposable\"] %>\nInequality is measured here in terms of income after taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nInequality is measured here in terms of net wealth.\n<%- endif %>",
+          "note": "<% if welfare_type == \"before tax\" %>\nIncome is measured before payment of taxes and non-pension benefits, but after the payment of public and private pensions.\n<%- endif %>",
+          "hasMapTab": true,
+          "tab": "map",
+          "yAxis": {
+            "min": 0
+          },
+          "map": {
+            "colorScale": {
+              "baseColorScheme": "Oranges",
+              "binningStrategy": "manual",
+              "customNumericValues": "<% if welfare_type in [\"after tax\", \"after tax disposable\"] %> [1, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.1]\n<%- elif welfare_type == \"before tax\" %> [1, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.1]\n<%- endif %>"
+            }
+          },
+          "selectedEntityNames": [
+            "Chile",
+            "Brazil",
+            "South Africa",
+            "United States",
+            "France",
+            "China"
+          ]
+        },
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "p50_p10_ratio": {
+      "title": "P50/P10 ratio (<<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "The P50/P10 ratio measures the degree of inequality within the poorest half of the population. A ratio of 2 means that the median <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> is two times higher than that of someone just falling in the poorest tenth of the population.",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>",
+        "<% if welfare_type in [\"after tax\"] %>\nData on income after tax and benefits is less widely available than that before tax. Where it is missing, WID constructs distributions from the more widely available pre-tax data, combined with data on tax revenue and government expenditure. These estimates are more uncertain than where direct data is available. This method is described in more detail in this [technical note](https://wid.world/document/preliminary-estimates-of-global-posttax-income-distributions-world-inequality-lab-technical-note-2023-02/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "tolerance": 5,
+        "name": "P50/P10 ratio (<<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "p90_p10_ratio": {
+      "title": "P90/P10 ratio (<<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "P90 and P10 are the levels of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> below which 90% and 10% of the population live, respectively. This variable gives the ratio of the two. It is a measure of inequality that indicates the gap between the richest and poorest tenth of the population.",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>",
+        "<% if welfare_type in [\"after tax\"] %>\nData on income after tax and benefits is less widely available than that before tax. Where it is missing, WID constructs distributions from the more widely available pre-tax data, combined with data on tax revenue and government expenditure. These estimates are more uncertain than where direct data is available. This method is described in more detail in this [technical note](https://wid.world/document/preliminary-estimates-of-global-posttax-income-distributions-world-inequality-lab-technical-note-2023-02/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "tolerance": 5,
+        "name": "P90/P10 ratio (<<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "p90_p50_ratio": {
+      "title": "P90/P50 ratio (<<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "The P90/P50 ratio measures the degree of inequality within the richest half of the population. A ratio of 2 means that someone just falling in the richest tenth of the population has twice the median <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %>.",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>",
+        "<% if welfare_type in [\"after tax\"] %>\nData on income after tax and benefits is less widely available than that before tax. Where it is missing, WID constructs distributions from the more widely available pre-tax data, combined with data on tax revenue and government expenditure. These estimates are more uncertain than where direct data is available. This method is described in more detail in this [technical note](https://wid.world/document/preliminary-estimates-of-global-posttax-income-distributions-world-inequality-lab-technical-note-2023-02/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "tolerance": 5,
+        "name": "P90/P50 ratio (<<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "palma_ratio": {
+      "title": "Palma ratio (<<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "The Palma ratio is a measure of inequality that divides the share <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 10% by the share of the poorest 40%. Higher values indicate higher inequality. <% if welfare_type == \"before tax\" %>\nInequality is measured here in terms of income before taxes and benefits.\n<%- elif welfare_type in [\"after tax\", \"after tax disposable\"] %>\nInequality is measured here in terms of income after taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nInequality is measured here in terms of net wealth.\n<%- endif %>",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThe Palma ratio is a measure of inequality that compares the income share of the richest 10% to that of the poorest 40%. For example, a value of 2 means the richest 10% receive twice as much as the poorest 40%. We discuss the data and other measures in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- else %>\nThe Palma ratio is a measure of inequality that compares the wealth share of the richest 10% to that of the poorest 40%. For example, a value of 2 means the richest 10% own twice as much as the poorest 40%. We discuss the data and other measures in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "tolerance": 5,
+        "name": "Palma ratio (<<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "grapher_config": {
+          "title": "Palma ratio (<<welfare_type>>)",
+          "subtitle": "The Palma ratio is a measure of inequality that divides the share <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 10% by the share of the poorest 40%. Higher values indicate higher inequality. <% if welfare_type == \"before tax\" %>\nInequality is measured here in terms of income before taxes and benefits.\n<%- elif welfare_type in [\"after tax\", \"after tax disposable\"] %>\nInequality is measured here in terms of income after taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nInequality is measured here in terms of net wealth.\n<%- endif %>",
+          "note": "<% if welfare_type == \"before tax\" %>\nIncome is measured before payment of taxes and non-pension benefits, but after the payment of public and private pensions.\n<%- endif %>",
+          "hasMapTab": true,
+          "tab": "map",
+          "yAxis": {
+            "min": 0
+          },
+          "map": {
+            "colorScale": {
+              "baseColorScheme": "YlOrBr",
+              "binningStrategy": "manual",
+              "customNumericValues": "<% if welfare_type in [\"after tax\", \"after tax disposable\"] %> [0, 1, 2, 3, 4, 5, 6, 7, 1]\n<%- elif welfare_type == \"before tax\" %> [0, 2, 4, 6, 8, 10, 12, 14, 16, 1]\n<%- endif %>"
+            }
+          },
+          "selectedEntityNames": [
+            "Chile",
+            "Brazil",
+            "South Africa",
+            "United States",
+            "France",
+            "China"
+          ]
+        },
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "s80_s20_ratio": {
+      "title": "S80/S20 ratio (<<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "The S80/S20 ratio measures the share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 20% of the population divided by the share <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the poorest 20%. Higher values indicate higher inequality.",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>",
+        "<% if welfare_type in [\"after tax\"] %>\nData on income after tax and benefits is less widely available than that before tax. Where it is missing, WID constructs distributions from the more widely available pre-tax data, combined with data on tax revenue and government expenditure. These estimates are more uncertain than where direct data is available. This method is described in more detail in this [technical note](https://wid.world/document/preliminary-estimates-of-global-posttax-income-distributions-world-inequality-lab-technical-note-2023-02/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "tolerance": 5,
+        "name": "S80/S20 ratio (<<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "s90_s10_ratio": {
+      "title": "S90/S10 ratio (<<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "The S90/S10 ratio measures the share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 10% of the population divided by the share <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the poorest 10%. Higher values indicate higher inequality.",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>",
+        "<% if welfare_type in [\"after tax\"] %>\nData on income after tax and benefits is less widely available than that before tax. Where it is missing, WID constructs distributions from the more widely available pre-tax data, combined with data on tax revenue and government expenditure. These estimates are more uncertain than where direct data is available. This method is described in more detail in this [technical note](https://wid.world/document/preliminary-estimates-of-global-posttax-income-distributions-world-inequality-lab-technical-note-2023-02/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "tolerance": 5,
+        "name": "S90/S10 ratio (<<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "s90_s50_ratio": {
+      "title": "S90/S50 ratio (<<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "The S90/S50 ratio measures the share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 10% of the population divided by the share <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 50%. Higher values indicate higher inequality.",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>",
+        "<% if welfare_type in [\"after tax\"] %>\nData on income after tax and benefits is less widely available than that before tax. Where it is missing, WID constructs distributions from the more widely available pre-tax data, combined with data on tax revenue and government expenditure. These estimates are more uncertain than where direct data is available. This method is described in more detail in this [technical note](https://wid.world/document/preliminary-estimates-of-global-posttax-income-distributions-world-inequality-lab-technical-note-2023-02/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "tolerance": 5,
+        "name": "S90/S50 ratio (<<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "share_bottom_50": {
+      "title": "Share (bottom 50%, <<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "Share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the poorest 50% of the population. <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\nIncome here is measured after taxes and benefits.\n<%- elif welfare_type == \"before tax\" %>\nIncome here is measured before taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nWealth is defined as the total value of non-financial and financial assets (housing, land, deposits, bonds, equities, etc.) held by households, minus their debts.\n<%- endif %>",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThe data shows the share of total income received by different income groups. These income shares are measures of inequality: if incomes were equally distributed, each 1% of the population would receive 1% of total income. Inequality in the distribution of income is present when richer groups receive a more-than-equal share, and poorer groups receive less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- else %>\nThe data shows the share of total wealth owned by different groups of the population. These wealth shares are measures of inequality: if wealth were equally distributed, each 1% of the population would own 1% of total wealth. Inequality in the distribution of wealth is present when richer groups own a more-than-equal share, and poorer groups own less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "%",
+      "short_unit": "%",
+      "display": {
+        "tolerance": 5,
+        "name": "Share (bottom 50%, <<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "grapher_config": {
+          "title": "<% if welfare_type != \"wealth\" %>\nIncome\n<%- else %>\nWealth\n<%- endif %> share of the poorest 50%<% if welfare_type != \"wealth\" %> (<<welfare_type>>) <%- endif %>",
+          "subtitle": "Share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the poorest 50% of the population. <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\nIncome here is measured after taxes and benefits.\n<%- elif welfare_type == \"before tax\" %>\nIncome here is measured before taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nWealth is defined as the total value of non-financial and financial assets (housing, land, deposits, bonds, equities, etc.) held by households, minus their debts.\n<%- endif %>",
+          "note": "<% if welfare_type == \"before tax\" %>\nIncome is measured before payment of taxes and non-pension benefits, but after the payment of public and private pensions.\n<%- endif %>",
+          "hasMapTab": true,
+          "tab": "map",
+          "yAxis": {
+            "min": 0
+          },
+          "map": {
+            "colorScale": {
+              "baseColorScheme": "Blues",
+              "binningStrategy": "manual",
+              "customNumericValues": "<% if welfare_type in [\"after tax\", \"after tax disposable\"] %> [100, 10, 15, 20, 25, 30, 1]\n<%- elif welfare_type == \"before tax\" %> [100, 10, 15, 20, 25, 1]\n<%- endif %>"
+            }
+          },
+          "selectedEntityNames": [
+            "Chile",
+            "Brazil",
+            "South Africa",
+            "United States",
+            "France",
+            "China"
+          ]
+        },
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "share_middle_40": {
+      "title": "Share (middle 40%, <<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "Share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the middle 40% of the population. The middle 40% is the share of the population whose <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> lies between the poorest 50% and the richest 10%. <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\nIncome here is measured after taxes and benefits.\n<%- elif welfare_type == \"before tax\" %>\nIncome here is measured before taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nWealth is defined as the total value of non-financial and financial assets (housing, land, deposits, bonds, equities, etc.) held by households, minus their debts.\n<%- endif %>",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThe data shows the share of total income received by different income groups. These income shares are measures of inequality: if incomes were equally distributed, each 1% of the population would receive 1% of total income. Inequality in the distribution of income is present when richer groups receive a more-than-equal share, and poorer groups receive less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- else %>\nThe data shows the share of total wealth owned by different groups of the population. These wealth shares are measures of inequality: if wealth were equally distributed, each 1% of the population would own 1% of total wealth. Inequality in the distribution of wealth is present when richer groups own a more-than-equal share, and poorer groups own less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "%",
+      "short_unit": "%",
+      "display": {
+        "tolerance": 5,
+        "name": "Share (middle 40%, <<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "share_top_0_1": {
+      "title": "Share (top 0.1%, <<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "Share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 0.1% of the population. <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\nIncome here is measured after taxes and benefits.\n<%- elif welfare_type == \"before tax\" %>\nIncome here is measured before taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nWealth is defined as the total value of non-financial and financial assets (housing, land, deposits, bonds, equities, etc.) held by households, minus their debts.\n<%- endif %>",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThe data shows the share of total income received by different income groups. These income shares are measures of inequality: if incomes were equally distributed, each 1% of the population would receive 1% of total income. Inequality in the distribution of income is present when richer groups receive a more-than-equal share, and poorer groups receive less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- else %>\nThe data shows the share of total wealth owned by different groups of the population. These wealth shares are measures of inequality: if wealth were equally distributed, each 1% of the population would own 1% of total wealth. Inequality in the distribution of wealth is present when richer groups own a more-than-equal share, and poorer groups own less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "%",
+      "short_unit": "%",
+      "display": {
+        "tolerance": 5,
+        "name": "Share (top 0.1%, <<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "grapher_config": {
+          "title": "<% if welfare_type != \"wealth\" %>\nIncome\n<%- else %>\nWealth\n<%- endif %> share of the richest 0.1%<% if welfare_type != \"wealth\" %> (<<welfare_type>>) <%- endif %>",
+          "subtitle": "Share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 0.1% of the population. <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\nIncome here is measured after taxes and benefits.\n<%- elif welfare_type == \"before tax\" %>\nIncome here is measured before taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nWealth is defined as the total value of non-financial and financial assets (housing, land, deposits, bonds, equities, etc.) held by households, minus their debts.\n<%- endif %>",
+          "note": "<% if welfare_type == \"before tax\" %>\nIncome is measured before payment of taxes and non-pension benefits, but after the payment of public and private pensions.\n<%- endif %>",
+          "hasMapTab": true,
+          "tab": "map",
+          "yAxis": {
+            "min": 0
+          },
+          "map": {
+            "colorScale": {
+              "baseColorScheme": "OrRd",
+              "binningStrategy": "manual",
+              "customNumericValues": "<% set quantile = \"Richest 0.1%\" %> <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\n<% if quantile in [\"1\"] %> [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 1]\n<%- elif quantile in [\"2\"] %> [0, 1, 2, 3, 4, 5, 6, 1]\n<%- elif quantile in [\"3\"] %> [0, 1, 2, 3, 4, 5, 6, 7, 1]\n<%- elif quantile in [\"4\"] %> [100, 2, 3, 4, 5, 6, 7, 8, 1]\n<%- elif quantile in [\"5\"] %> [100, 3, 4, 5, 6, 7, 8, 9, 1]\n<%- elif quantile in [\"6\"] %> [100, 4, 5, 6, 7, 8, 9, 10, 1]\n<%- elif quantile in [\"7\"] %> [100, 5, 6, 7, 8, 9, 10, 11, 1]\n<%- elif quantile in [\"8\"] %> [100, 8, 9, 10, 11, 12, 1]\n<%- elif quantile in [\"9\"] %> [100, 10, 12, 14, 16, 1]\n<%- elif quantile in [\"10\"] %> [100, 20, 25, 30, 35, 40, 45, 50, 55, 1]\n<%- elif quantile in [\"Richest 1%\"] %> [0, 5, 10, 15, 20, 1]\n<%- elif quantile in [\"Richest 0.1%\"] %> [0, 1, 2, 3, 4, 5, 6, 7, 8, 1]\n<%- endif %>\n<% elif welfare_type == \"before tax\" %>\n<% if quantile in [\"1\"] %> [0, 0.5, 1, 1.5, 2, 2.5, 3, 1]\n<%- elif quantile in [\"2\"] %> [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 1]\n<%- elif quantile in [\"3\"] %> [100, 2, 3, 4, 5, 1]\n<%- elif quantile in [\"4\"] %> [100, 2, 3, 4, 5, 6, 1]\n<%- elif quantile in [\"5\"] %> [100, 3, 4, 5, 6, 7, 8, 1]\n<%- elif quantile in [\"6\"] %> [100, 3, 4, 5, 6, 7, 8, 9, 1]\n<%- elif quantile in [\"7\"] %> [100, 6, 7, 8, 9, 10, 1]\n<%- elif quantile in [\"8\"] %> [100, 8, 9, 10, 11, 12, 1]\n<%- elif quantile in [\"9\"] %> [100, 10, 12, 14, 16, 1]\n<%- elif quantile in [\"10\"] %> [100, 30, 35, 40, 45, 50, 55, 60, 1]\n<%- elif quantile in [\"Richest 1%\"] %> [0, 5, 10, 15, 20, 25, 1]\n<%- elif quantile in [\"Richest 0.1%\"] %> [0, 2, 4 , 6, 8, 10, 12, 1]\n<%- endif %>\n<% elif welfare_type == \"wealth\" %>\n<% if quantile in [\"10\"] %> [100, 50, 55, 60, 65, 70, 75, 80, 85]\n<%- elif quantile in [\"Richest 1%\"] %> [1000, 20, 25, 30, 35, 40, 45, 50]\n<%- endif %>\n<%- endif %>"
+            }
+          },
+          "selectedEntityNames": [
+            "Chile",
+            "Brazil",
+            "South Africa",
+            "United States",
+            "France",
+            "China"
+          ]
+        },
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "share_top_1": {
+      "title": "Share (top 1%, <<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "Share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 1% of the population. <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\nIncome here is measured after taxes and benefits.\n<%- elif welfare_type == \"before tax\" %>\nIncome here is measured before taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nWealth is defined as the total value of non-financial and financial assets (housing, land, deposits, bonds, equities, etc.) held by households, minus their debts.\n<%- endif %>",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThe data shows the share of total income received by different income groups. These income shares are measures of inequality: if incomes were equally distributed, each 1% of the population would receive 1% of total income. Inequality in the distribution of income is present when richer groups receive a more-than-equal share, and poorer groups receive less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- else %>\nThe data shows the share of total wealth owned by different groups of the population. These wealth shares are measures of inequality: if wealth were equally distributed, each 1% of the population would own 1% of total wealth. Inequality in the distribution of wealth is present when richer groups own a more-than-equal share, and poorer groups own less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "%",
+      "short_unit": "%",
+      "display": {
+        "tolerance": 5,
+        "name": "Share (top 1%, <<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "grapher_config": {
+          "title": "<% if welfare_type != \"wealth\" %>\nIncome\n<%- else %>\nWealth\n<%- endif %> share of the richest 1%<% if welfare_type != \"wealth\" %> (<<welfare_type>>) <%- endif %>",
+          "subtitle": "Share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 1% of the population. <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\nIncome here is measured after taxes and benefits.\n<%- elif welfare_type == \"before tax\" %>\nIncome here is measured before taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nWealth is defined as the total value of non-financial and financial assets (housing, land, deposits, bonds, equities, etc.) held by households, minus their debts.\n<%- endif %>",
+          "note": "<% if welfare_type == \"before tax\" %>\nIncome is measured before payment of taxes and non-pension benefits, but after the payment of public and private pensions.\n<%- endif %>",
+          "hasMapTab": true,
+          "tab": "map",
+          "yAxis": {
+            "min": 0
+          },
+          "map": {
+            "colorScale": {
+              "baseColorScheme": "<% if welfare_type == \"wealth\" %>Purples<% else %>OrRd<% endif %>",
+              "binningStrategy": "manual",
+              "customNumericValues": "<% set quantile = \"Richest 1%\" %> <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\n<% if quantile in [\"1\"] %> [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 1]\n<%- elif quantile in [\"2\"] %> [0, 1, 2, 3, 4, 5, 6, 1]\n<%- elif quantile in [\"3\"] %> [0, 1, 2, 3, 4, 5, 6, 7, 1]\n<%- elif quantile in [\"4\"] %> [100, 2, 3, 4, 5, 6, 7, 8, 1]\n<%- elif quantile in [\"5\"] %> [100, 3, 4, 5, 6, 7, 8, 9, 1]\n<%- elif quantile in [\"6\"] %> [100, 4, 5, 6, 7, 8, 9, 10, 1]\n<%- elif quantile in [\"7\"] %> [100, 5, 6, 7, 8, 9, 10, 11, 1]\n<%- elif quantile in [\"8\"] %> [100, 8, 9, 10, 11, 12, 1]\n<%- elif quantile in [\"9\"] %> [100, 10, 12, 14, 16, 1]\n<%- elif quantile in [\"10\"] %> [100, 20, 25, 30, 35, 40, 45, 50, 55, 1]\n<%- elif quantile in [\"Richest 1%\"] %> [0, 5, 10, 15, 20, 1]\n<%- elif quantile in [\"Richest 0.1%\"] %> [0, 1, 2, 3, 4, 5, 6, 7, 8, 1]\n<%- endif %>\n<% elif welfare_type == \"before tax\" %>\n<% if quantile in [\"1\"] %> [0, 0.5, 1, 1.5, 2, 2.5, 3, 1]\n<%- elif quantile in [\"2\"] %> [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 1]\n<%- elif quantile in [\"3\"] %> [100, 2, 3, 4, 5, 1]\n<%- elif quantile in [\"4\"] %> [100, 2, 3, 4, 5, 6, 1]\n<%- elif quantile in [\"5\"] %> [100, 3, 4, 5, 6, 7, 8, 1]\n<%- elif quantile in [\"6\"] %> [100, 3, 4, 5, 6, 7, 8, 9, 1]\n<%- elif quantile in [\"7\"] %> [100, 6, 7, 8, 9, 10, 1]\n<%- elif quantile in [\"8\"] %> [100, 8, 9, 10, 11, 12, 1]\n<%- elif quantile in [\"9\"] %> [100, 10, 12, 14, 16, 1]\n<%- elif quantile in [\"10\"] %> [100, 30, 35, 40, 45, 50, 55, 60, 1]\n<%- elif quantile in [\"Richest 1%\"] %> [0, 5, 10, 15, 20, 25, 1]\n<%- elif quantile in [\"Richest 0.1%\"] %> [0, 2, 4 , 6, 8, 10, 12, 1]\n<%- endif %>\n<% elif welfare_type == \"wealth\" %>\n<% if quantile in [\"10\"] %> [100, 50, 55, 60, 65, 70, 75, 80, 85]\n<%- elif quantile in [\"Richest 1%\"] %> [1000, 20, 25, 30, 35, 40, 45, 50]\n<%- endif %>\n<%- endif %>"
+            }
+          },
+          "selectedEntityNames": [
+            "Chile",
+            "Brazil",
+            "South Africa",
+            "United States",
+            "France",
+            "China"
+          ]
+        },
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "share_top_10": {
+      "title": "Share (top 10%, <<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "Share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 10% of the population. <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\nIncome here is measured after taxes and benefits.\n<%- elif welfare_type == \"before tax\" %>\nIncome here is measured before taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nWealth is defined as the total value of non-financial and financial assets (housing, land, deposits, bonds, equities, etc.) held by households, minus their debts.\n<%- endif %>",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThe data shows the share of total income received by different income groups. These income shares are measures of inequality: if incomes were equally distributed, each 1% of the population would receive 1% of total income. Inequality in the distribution of income is present when richer groups receive a more-than-equal share, and poorer groups receive less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- else %>\nThe data shows the share of total wealth owned by different groups of the population. These wealth shares are measures of inequality: if wealth were equally distributed, each 1% of the population would own 1% of total wealth. Inequality in the distribution of wealth is present when richer groups own a more-than-equal share, and poorer groups own less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "%",
+      "short_unit": "%",
+      "display": {
+        "tolerance": 5,
+        "name": "Share (top 10%, <<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "grapher_config": {
+          "title": "<% if welfare_type != \"wealth\" %>\nIncome\n<%- else %>\nWealth\n<%- endif %> share of the richest 10%<% if welfare_type != \"wealth\" %> (<<welfare_type>>) <%- endif %>",
+          "subtitle": "Share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the richest 10% of the population. <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\nIncome here is measured after taxes and benefits.\n<%- elif welfare_type == \"before tax\" %>\nIncome here is measured before taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nWealth is defined as the total value of non-financial and financial assets (housing, land, deposits, bonds, equities, etc.) held by households, minus their debts.\n<%- endif %>",
+          "note": "<% if welfare_type == \"before tax\" %>\nIncome is measured before payment of taxes and non-pension benefits, but after the payment of public and private pensions.\n<%- endif %>",
+          "hasMapTab": true,
+          "tab": "map",
+          "yAxis": {
+            "min": 0
+          },
+          "map": {
+            "colorScale": {
+              "baseColorScheme": "<% if welfare_type == \"wealth\" %>Purples<% else %>OrRd<% endif %>",
+              "binningStrategy": "manual",
+              "customNumericValues": "<% set quantile = \"10\" %> <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\n<% if quantile in [\"1\"] %> [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 1]\n<%- elif quantile in [\"2\"] %> [0, 1, 2, 3, 4, 5, 6, 1]\n<%- elif quantile in [\"3\"] %> [0, 1, 2, 3, 4, 5, 6, 7, 1]\n<%- elif quantile in [\"4\"] %> [100, 2, 3, 4, 5, 6, 7, 8, 1]\n<%- elif quantile in [\"5\"] %> [100, 3, 4, 5, 6, 7, 8, 9, 1]\n<%- elif quantile in [\"6\"] %> [100, 4, 5, 6, 7, 8, 9, 10, 1]\n<%- elif quantile in [\"7\"] %> [100, 5, 6, 7, 8, 9, 10, 11, 1]\n<%- elif quantile in [\"8\"] %> [100, 8, 9, 10, 11, 12, 1]\n<%- elif quantile in [\"9\"] %> [100, 10, 12, 14, 16, 1]\n<%- elif quantile in [\"10\"] %> [100, 20, 25, 30, 35, 40, 45, 50, 55, 1]\n<%- elif quantile in [\"Richest 1%\"] %> [0, 5, 10, 15, 20, 1]\n<%- elif quantile in [\"Richest 0.1%\"] %> [0, 1, 2, 3, 4, 5, 6, 7, 8, 1]\n<%- endif %>\n<% elif welfare_type == \"before tax\" %>\n<% if quantile in [\"1\"] %> [0, 0.5, 1, 1.5, 2, 2.5, 3, 1]\n<%- elif quantile in [\"2\"] %> [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 1]\n<%- elif quantile in [\"3\"] %> [100, 2, 3, 4, 5, 1]\n<%- elif quantile in [\"4\"] %> [100, 2, 3, 4, 5, 6, 1]\n<%- elif quantile in [\"5\"] %> [100, 3, 4, 5, 6, 7, 8, 1]\n<%- elif quantile in [\"6\"] %> [100, 3, 4, 5, 6, 7, 8, 9, 1]\n<%- elif quantile in [\"7\"] %> [100, 6, 7, 8, 9, 10, 1]\n<%- elif quantile in [\"8\"] %> [100, 8, 9, 10, 11, 12, 1]\n<%- elif quantile in [\"9\"] %> [100, 10, 12, 14, 16, 1]\n<%- elif quantile in [\"10\"] %> [100, 30, 35, 40, 45, 50, 55, 60, 1]\n<%- elif quantile in [\"Richest 1%\"] %> [0, 5, 10, 15, 20, 25, 1]\n<%- elif quantile in [\"Richest 0.1%\"] %> [0, 2, 4 , 6, 8, 10, 12, 1]\n<%- endif %>\n<% elif welfare_type == \"wealth\" %>\n<% if quantile in [\"10\"] %> [100, 50, 55, 60, 65, 70, 75, 80, 85]\n<%- elif quantile in [\"Richest 1%\"] %> [1000, 20, 25, 30, 35, 40, 45, 50]\n<%- endif %>\n<%- endif %>"
+            }
+          },
+          "selectedEntityNames": [
+            "Chile",
+            "Brazil",
+            "South Africa",
+            "United States",
+            "France",
+            "China"
+          ]
+        },
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    },
+    "share_top_90_99": {
+      "title": "Share (90-99th percentiles, <<welfare_type>>)<% if extrapolated == \"yes\" %>\n - Extrapolated\n<%- endif %>",
+      "description_short": "Share of <% if welfare_type != \"wealth\" %>\nincome\n<%- else %>\nwealth\n<%- endif %> <% if welfare_type != \"wealth\" %>\nreceived\n<%- else %>\nowned\n<%- endif %> by the population between the 90th and 99th percentiles. <% if welfare_type in [\"after tax\", \"after tax disposable\"] %>\nIncome here is measured after taxes and benefits.\n<%- elif welfare_type == \"before tax\" %>\nIncome here is measured before taxes and benefits.\n<%- elif welfare_type == \"wealth\" %>\nWealth is defined as the total value of non-financial and financial assets (housing, land, deposits, bonds, equities, etc.) held by households, minus their debts.\n<%- endif %>",
+      "description_key": [
+        "<% if welfare_type != \"wealth\" %>\nThe data shows the share of total income received by different income groups. These income shares are measures of inequality: if incomes were equally distributed, each 1% of the population would receive 1% of total income. Inequality in the distribution of income is present when richer groups receive a more-than-equal share, and poorer groups receive less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- else %>\nThe data shows the share of total wealth owned by different groups of the population. These wealth shares are measures of inequality: if wealth were equally distributed, each 1% of the population would own 1% of total wealth. Inequality in the distribution of wealth is present when richer groups own a more-than-equal share, and poorer groups own less. We discuss these measures and the data in more detail on our page on [economic inequality](https://ourworldindata.org/economic-inequality).\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nThis data comes from the [World Inequality Database (WID)](https://wid.world/). This source has developed an approach to measuring inequality that aims to more accurately capture what is happening at the very top of the distribution, among the richest individuals. Traditional approaches, based on household survey data, tend to underestimate the incomes of the richest. WID tries to address this by combining data from tax records, surveys, and national accounts. You can read more about their method on our [page](https://ourworldindata.org/economic-inequality#tracking-the-incomes-of-the-richest-data-from-the-world-inequality-database).\n<%- else %>\nThe data comes from the World Inequality Database (WID), and it is constructed using the Mixed Income Capitalization-Survey (MICS) method, which combines capitalized income flows from tax data with survey-based estimates for assets that do not generate taxable income. This is done because wealth distributions are usually not directly available in administrative data, and because wealth surveys coverage is even more limited than for income.\n<%- endif %>",
+        "<% if welfare_type == \"before tax\" %>\nBefore tax income is measured before taxes have been paid and most government benefits have been received. The exception is pensions and other social insurance benefits, such as unemployment insurance \u2014 contributions to these are deducted, and the corresponding benefits are added back as income. [Read more](#dod:wid-income-definition).\n<%- elif welfare_type == \"after tax\" %>\nAfter tax income is measured after taxes have been paid and government benefits have been received. This includes not only cash benefits like social assistance, but also the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure. This is a broader concept of income than used by survey-based data sources.\n<%- elif welfare_type == \"after tax disposable\" %>\nIncome is measured after taxes have been paid and most government benefits have been received. It does not include the value of public services like hospitals and schools, and collective spending, such as defense and infrastructure, so it does not add up to national income.\n<%- elif welfare_type == \"wealth\" %>\nThis measure is related to household net wealth, which is the total value of non-financial (housing, land) and financial assets (deposits, bonds, equities) held by households, minus their debts.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nIncome here refers to national income \u2014 a broad measure of income across the whole economy taken from the [national accounts](#dod:national-accounts). This includes components of income not usually attributed to individuals, or that people wouldn't normally think of as part of their own income, such as retained corporate profits and imputed rent from owner-occupied housing.\n<%- endif %>",
+        "<% if welfare_type != \"wealth\" %>\nFor some countries and years, the underlying data sources (household surveys, tax records) are not available. In these cases, WID estimates the missing values by extrapolating from other years or data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/).\n<%- else %>\nFor some countries and years, the underlying data sources are not available. In these cases, estimates are extrapolated from other years or modeled based on data from other countries, which introduces uncertainty. For more information, see the [WID methodology documentation](https://wid.world/document/distributional-national-accounts-dina-guidelines-2025-methods-and-concepts-used-in-the-world-inequality-database/) and this [technical note](https://wid.world/document/global-wealth-inequality-on-wid-world-estimates-and-imputations-world-inequality-lab-technical-note-2025-01/).\n<%- endif %>"
+      ],
+      "origins": [
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        },
+        {
+          "producer": "World Inequality Database (WID.world)",
+          "title": "World Inequality Database (WID)",
+          "description": "The World Inequality Database (WID.world) aims to provide open and convenient access to the most extensive available database on the historical evolution of the world distribution of income and wealth, both within countries and between countries.",
+          "title_snapshot": "World Inequality Database (WID) \u2013 Key indicators (with extrapolations)",
+          "citation_full": "World Inequality Database (WID), https://wid.world",
+          "attribution_short": "WID",
+          "url_main": "https://wid.world",
+          "date_accessed": "2026-07-07",
+          "date_published": "2026",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://wid.world/"
+          }
+        }
+      ],
+      "unit": "%",
+      "short_unit": "%",
+      "display": {
+        "tolerance": 5,
+        "name": "Share (90-99th percentiles, <<welfare_type>>)",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "title_variant": "<% if extrapolated == \"yes\" %>\nwith extrapolations\n<%- endif %>",
+        "attribution_short": "WID",
+        "topic_tags": [
+          "Economic Inequality"
+        ]
+      },
+      "description_processing": "We extract estimations of Gini, mean, percentile thresholds, averages, and shares via the [`wid` Stata command](https://github.com/world-inequality-database/wid-stata-tool). We calculate threshold and share ratios by dividing different thresholds and shares, respectively.\n\n<% if extrapolated == \"yes\" %>\nInterpolations and extrapolations are included by not using the option `exclude` in the Stata command.\n<%- else %>\nInterpolations and extrapolations are excluded by using the option `exclude` in the Stata command.\n<%- endif %>"
+    }
+  }
+}

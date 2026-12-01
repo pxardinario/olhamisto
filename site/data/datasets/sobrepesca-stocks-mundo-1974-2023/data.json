@@ -1,0 +1,251 @@
+{
+ "rows": [
+  {
+   "cat": "1974",
+   "over": 10
+  },
+  {
+   "cat": "1975",
+   "over": 9.6
+  },
+  {
+   "cat": "1976",
+   "over": 9.3
+  },
+  {
+   "cat": "1977",
+   "over": 8.9
+  },
+  {
+   "cat": "1978",
+   "over": 8.5
+  },
+  {
+   "cat": "1979",
+   "over": 13
+  },
+  {
+   "cat": "1980",
+   "over": 13.3
+  },
+  {
+   "cat": "1981",
+   "over": 13.6
+  },
+  {
+   "cat": "1982",
+   "over": 15.1
+  },
+  {
+   "cat": "1983",
+   "over": 16.7
+  },
+  {
+   "cat": "1984",
+   "over": 17.4
+  },
+  {
+   "cat": "1985",
+   "over": 18.2
+  },
+  {
+   "cat": "1986",
+   "over": 21.3
+  },
+  {
+   "cat": "1987",
+   "over": 24.3
+  },
+  {
+   "cat": "1988",
+   "over": 25.5
+  },
+  {
+   "cat": "1989",
+   "over": 26.6
+  },
+  {
+   "cat": "1990",
+   "over": 18.1
+  },
+  {
+   "cat": "1991",
+   "over": 20.7
+  },
+  {
+   "cat": "1992",
+   "over": 23.2
+  },
+  {
+   "cat": "1993",
+   "over": 24
+  },
+  {
+   "cat": "1994",
+   "over": 24.9
+  },
+  {
+   "cat": "1995",
+   "over": 25.7
+  },
+  {
+   "cat": "1996",
+   "over": 24.3
+  },
+  {
+   "cat": "1997",
+   "over": 23
+  },
+  {
+   "cat": "1998",
+   "over": 24.4
+  },
+  {
+   "cat": "1999",
+   "over": 25.8
+  },
+  {
+   "cat": "2000",
+   "over": 27.2
+  },
+  {
+   "cat": "2001",
+   "over": 26.3
+  },
+  {
+   "cat": "2002",
+   "over": 25.4
+  },
+  {
+   "cat": "2003",
+   "over": 24.5
+  },
+  {
+   "cat": "2004",
+   "over": 23.6
+  },
+  {
+   "cat": "2005",
+   "over": 25.6
+  },
+  {
+   "cat": "2006",
+   "over": 27.6
+  },
+  {
+   "cat": "2007",
+   "over": 30.3
+  },
+  {
+   "cat": "2008",
+   "over": 33
+  },
+  {
+   "cat": "2009",
+   "over": 30.4
+  },
+  {
+   "cat": "2010",
+   "over": 29.7
+  },
+  {
+   "cat": "2011",
+   "over": 28.9
+  },
+  {
+   "cat": "2012",
+   "over": 30.5
+  },
+  {
+   "cat": "2013",
+   "over": 32
+  },
+  {
+   "cat": "2014",
+   "over": 32.7
+  },
+  {
+   "cat": "2015",
+   "over": 33.3
+  },
+  {
+   "cat": "2016",
+   "over": 33.7
+  },
+  {
+   "cat": "2017",
+   "over": 34.2
+  },
+  {
+   "cat": "2018",
+   "over": 34.8
+  },
+  {
+   "cat": "2019",
+   "over": 35.4
+  },
+  {
+   "cat": "2020",
+   "over": 36.6
+  },
+  {
+   "cat": "2021",
+   "over": 35.5
+  },
+  {
+   "cat": "2022",
+   "over": null
+  },
+  {
+   "cat": "2023",
+   "over": 37.6
+  }
+ ],
+ "views": [
+  {
+   "id": "over",
+   "label": "Sobre-explorados",
+   "yLabel": "Stocks de peixe marinho sobre-explorados (abaixo do nível biologicamente sustentável), no mundo (% dos stocks avaliados)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "yMax": 50,
+   "labelEvery": 5,
+   "labelEveryNarrow": 10,
+   "series": [
+    {
+     "key": "over",
+     "label": "Stocks sobre-explorados (%)",
+     "color": "--accent-2"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2021",
+     "text": "2021 e 2023: avaliação alargada a cerca de 2 600 stocks",
+     "short": "Mais stocks"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "w1974": 10,
+  "w1978": 8.5,
+  "w1989": 26.6,
+  "w1990": 18.1,
+  "w2000": 27.2,
+  "w2008": 33,
+  "w2019": 35.4,
+  "w2021": 35.5,
+  "w2023": 37.6,
+  "sust2023": 62.4,
+  "sust2021": 64.5,
+  "med2023": 54.3,
+  "med2021": 64.9,
+  "nea2023": 32.7,
+  "ratio": 3.8
+ }
+}
