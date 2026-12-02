@@ -178,17 +178,6 @@
    "tentativas": 1
   },
   {
-   "id": "utentes-sem-medico-familia-2016-2026",
-   "tema": "saude",
-   "ideia": "Utentes sem médico de família, mensal, 2016–junho de 2026 (série antiga do SNS): mínimo de 0,64 milhões em 2019, máximo de 1,76 milhões em maio de 2023, 1,67 milhões em junho de 2026; Lisboa e Vale do Tejo com 30%",
-   "fonte": "SNS — Portal da Transparência, conjunto utentes-inscritos-em-cuidados-de-saude-primarios (ACSS)",
-   "licenca": "CC BY 4.0 por defeito (dados.gov.pt); uso autorizado pelo Pedro em 2026-11-11",
-   "estado": "pronta",
-   "bloqueio": "2026-11-16: dados acessíveis; adiada porque a peça do dia usou o conjunto novo (por nacionalidade, desde julho de 2026). A série antiga termina em junho de 2026 e não é comparável com a nova (critério de elegibilidade); a peça teria de o dizer. 2026-11-24: adiada de novo (a edição já tinha uma peça de saúde, cesarianas). 2026-11-26: adiada (tema tratado a 16-11 com a série nova). 2026-11-27: não tentada (edição já com peça de sociedade e sem espaço para outra de Portugal).",
-   "registada": "2026-11-16",
-   "tentativas": 0
-  },
-  {
    "id": "compras-vendedores-fora-ue",
    "tema": "marketing",
    "ideia": "Compras online a vendedores de fora da UE (plataformas asiáticas) e a taxa sobre pequenas encomendas",
@@ -365,17 +354,6 @@
    "tentativas": 1
   },
   {
-   "id": "retorno-migrantes-ue",
-   "tema": "geopolitica",
-   "ideia": "Ordens de saída e retornos efetivos na UE (taxa de retorno) a propósito do novo regulamento europeu do retorno",
-   "fonte": "Eurostat migr_eiord1 e migr_eirtn1 (trimestral, até 2026-T3)",
-   "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-26: adiada porque a semana já tinha duas peças de migração (asilo a 17-11, autorizações de residência a 24-11); ordens e retornos não são as mesmas pessoas, a taxa precisa de nota.",
-   "registada": "2026-11-26",
-   "tentativas": 1
-  },
-  {
    "id": "ia-empresas-portugal-2026",
    "tema": "tecnologia",
    "ideia": "Empresas portuguesas que usam IA em 2026 por setor (19,6% no total; 72,3% nas TIC; 9,4% na construção)",
@@ -437,9 +415,9 @@
    "fonte": "Eurostat nrg_stk_oem (mensal, até outubro de 2026)",
    "licenca": "Eurostat: reutilização permitida com atribuição",
    "estado": "bloqueada",
-   "bloqueio": "2026-11-30: dados acessíveis, mas não explorados (o conjunto mistura métodos de cálculo por país, dimensão stk_flow); confirmar se houve libertação coordenada de reservas pela AIE em 2026 antes de procurar a história.",
+   "bloqueio": "2026-11-30: dados acessíveis, mas não explorados (o conjunto mistura métodos de cálculo por país, dimensão stk_flow); confirmar se houve libertação coordenada de reservas pela AIE em 2026 antes de procurar a história. 2026-12-02: confirmada a libertação coordenada da AIE (400 milhões de barris, 11-03-2026; aceleração a 7-10-2026). Mas os stocks em dias equivalentes (STK_EUE_DIR) quase não mexeram (Portugal 93,9 em dez. 2025 e 87,9 em set. 2026), porque os dias se medem face às importações líquidas, que também caíram. Tentar em toneladas (unidade THS_T) e com a soma dos países, ou largar.",
    "registada": "2026-11-30",
-   "tentativas": 0
+   "tentativas": 1
   },
   {
    "id": "vih-novas-infecoes-europa",
@@ -484,6 +462,28 @@
    "bloqueio": "2026-12-01: licença «Copyright © United Nations», sem reutilização aberta clara; procurar uma fonte alternativa aberta (p. ex. catálogo de Jonathan McDowell, CC BY) ou confirmar os termos da UNOOSA. Descartada já: licença sem reutilização aberta.",
    "registada": "2026-12-01",
    "tentativas": 1
+  },
+  {
+   "id": "nascimentos-fora-casamento-ocde",
+   "tema": "sociedade",
+   "ideia": "Percentagem de nascimentos fora do casamento, Portugal entre os países da OCDE (série longa)",
+   "fonte": "OCDE, Family Database (SF2.4); cópia no catálogo da OWID garden/oecd/2026-10-09/family_database",
+   "licenca": "Por confirmar: a cópia da OWID remete para os termos da OCDE; procurar o conjunto no SDMX da OCDE (CC BY 4.0 desde 2024)",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-02: não explorada; confirmar se o conjunto existe no SDMX da OCDE (node tools/oecd-search.mjs births outside marriage) ou usar o INE (nados-vivos fora do casamento) para Portugal.",
+   "registada": "2026-12-02",
+   "tentativas": 0
+  },
+  {
+   "id": "dormidas-tipo-alojamento-regioes",
+   "tema": "turismo",
+   "ideia": "Turismo no espaço rural e de habitação por região (NUTS II) desde 2017: onde cresceu mais",
+   "fonte": "INE 0009808 (mensal desde 2017, por NUTS 2013 e tipo de alojamento)",
+   "licenca": "CC BY 4.0",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-02: a peça nacional saiu hoje; voltar daqui a algumas semanas com o detalhe regional ou com hóspedes e estada média.",
+   "registada": "2026-12-02",
+   "tentativas": 0
   }
  ]
 }

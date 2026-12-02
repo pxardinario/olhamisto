@@ -1,0 +1,1935 @@
+[ {
+  "IndicadorCod" : "0009808",
+  "IndicadorDsg" : "Dormidas (N.º) nos estabelecimentos de alojamento turístico por Localização geográfica (NUTS - 2013) e Tipo (alojamento turístico); Mensal - INE, Inquérito à permanência de hóspedes na hotelaria e outros alojamentos",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0009808&lingua=PT",
+  "DataExtracao" : "2026-12-02T07:19:17.873Z",
+  "DataUltimoAtualizacao" : "2026-11-30",
+  "UltimoPref" : "Outubro de 2026",
+  "Dados" : {
+    "Janeiro de 2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "41 123",
+      "valor" : "41123"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "52 456",
+      "valor" : "52456"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "91 706",
+      "valor" : "91706"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "142 543",
+      "valor" : "142543"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "329 598",
+      "valor" : "329598"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "459 283",
+      "valor" : "459283"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "1 917 575",
+      "valor" : "1917575"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "2 522 545",
+      "valor" : "2522545"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 034 284",
+      "valor" : "3034284"
+    } ],
+    "Fevereiro de 2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "42 333",
+      "valor" : "42333"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "62 459",
+      "valor" : "62459"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "115 719",
+      "valor" : "115719"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "182 890",
+      "valor" : "182890"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "379 528",
+      "valor" : "379528"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "488 542",
+      "valor" : "488542"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "2 093 769",
+      "valor" : "2093769"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "2 814 239",
+      "valor" : "2814239"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 365 240",
+      "valor" : "3365240"
+    } ],
+    "Março de 2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "63 456",
+      "valor" : "63456"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "95 262",
+      "valor" : "95262"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "148 060",
+      "valor" : "148060"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "246 679",
+      "valor" : "246679"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "494 050",
+      "valor" : "494050"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "644 414",
+      "valor" : "644414"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "2 915 001",
+      "valor" : "2915001"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "3 867 246",
+      "valor" : "3867246"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 606 922",
+      "valor" : "4606922"
+    } ],
+    "Abril de 2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "69 640",
+      "valor" : "69640"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "157 489",
+      "valor" : "157489"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "217 431",
+      "valor" : "217431"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "415 931",
+      "valor" : "415931"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "677 492",
+      "valor" : "677492"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "843 605",
+      "valor" : "843605"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "3 599 712",
+      "valor" : "3599712"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "4 980 206",
+      "valor" : "4980206"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 981 300",
+      "valor" : "5981300"
+    } ],
+    "Maio de 2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "76 815",
+      "valor" : "76815"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "162 829",
+      "valor" : "162829"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "213 354",
+      "valor" : "213354"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "445 366",
+      "valor" : "445366"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "729 468",
+      "valor" : "729468"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "944 135",
+      "valor" : "944135"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "3 985 873",
+      "valor" : "3985873"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "5 450 876",
+      "valor" : "5450876"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 557 840",
+      "valor" : "6557840"
+    } ],
+    "Junho de 2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "78 847",
+      "valor" : "78847"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "213 184",
+      "valor" : "213184"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "264 214",
+      "valor" : "264214"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "577 725",
+      "valor" : "577725"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "838 849",
+      "valor" : "838849"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 041 015",
+      "valor" : "1041015"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 163 720",
+      "valor" : "4163720"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "5 923 355",
+      "valor" : "5923355"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 177 554",
+      "valor" : "7177554"
+    } ],
+    "Julho de 2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "79 802",
+      "valor" : "79802"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "275 881",
+      "valor" : "275881"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "353 414",
+      "valor" : "353414"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "738 213",
+      "valor" : "738213"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "1 008 340",
+      "valor" : "1008340"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 216 781",
+      "valor" : "1216781"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 558 799",
+      "valor" : "4558799"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "6 738 568",
+      "valor" : "6738568"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "8 231 230",
+      "valor" : "8231230"
+    } ],
+    "Agosto de 2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "100 521",
+      "valor" : "100521"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "401 182",
+      "valor" : "401182"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "418 396",
+      "valor" : "418396"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "833 468",
+      "valor" : "833468"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "1 144 831",
+      "valor" : "1144831"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 422 773",
+      "valor" : "1422773"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "5 312 256",
+      "valor" : "5312256"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "7 809 472",
+      "valor" : "7809472"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 633 427",
+      "valor" : "9633427"
+    } ],
+    "Setembro de 2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "82 930",
+      "valor" : "82930"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "228 104",
+      "valor" : "228104"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "272 117",
+      "valor" : "272117"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "589 872",
+      "valor" : "589872"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "874 156",
+      "valor" : "874156"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 111 275",
+      "valor" : "1111275"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 466 120",
+      "valor" : "4466120"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "6 285 195",
+      "valor" : "6285195"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 624 574",
+      "valor" : "7624574"
+    } ],
+    "Outubro de 2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "74 522",
+      "valor" : "74522"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "149 127",
+      "valor" : "149127"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "227 322",
+      "valor" : "227322"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "424 164",
+      "valor" : "424164"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "708 987",
+      "valor" : "708987"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "895 751",
+      "valor" : "895751"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "3 878 812",
+      "valor" : "3878812"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "5 313 807",
+      "valor" : "5313807"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "6 358 685",
+      "valor" : "6358685"
+    } ],
+    "Janeiro de 2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "50 304",
+      "valor" : "50304"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "86 822",
+      "valor" : "86822"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "102 702",
+      "valor" : "102702"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "155 176",
+      "valor" : "155176"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "361 849",
+      "valor" : "361849"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "530 417",
+      "valor" : "530417"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "2 372 090",
+      "valor" : "2372090"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "3 026 241",
+      "valor" : "3026241"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 659 360",
+      "valor" : "3659360"
+    } ],
+    "Fevereiro de 2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "56 309",
+      "valor" : "56309"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "104 622",
+      "valor" : "104622"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "120 544",
+      "valor" : "120544"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "197 400",
+      "valor" : "197400"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "437 167",
+      "valor" : "437167"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "593 287",
+      "valor" : "593287"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "2 654 493",
+      "valor" : "2654493"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "3 449 991",
+      "valor" : "3449991"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 163 822",
+      "valor" : "4163822"
+    } ],
+    "Março de 2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "75 348",
+      "valor" : "75348"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "136 504",
+      "valor" : "136504"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "172 880",
+      "valor" : "172880"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "285 088",
+      "valor" : "285088"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "558 805",
+      "valor" : "558805"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "783 231",
+      "valor" : "783231"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "3 544 898",
+      "valor" : "3544898"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "4 600 643",
+      "valor" : "4600643"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 556 754",
+      "valor" : "5556754"
+    } ],
+    "Abril de 2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "82 639",
+      "valor" : "82639"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "212 295",
+      "valor" : "212295"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "264 557",
+      "valor" : "264557"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "427 754",
+      "valor" : "427754"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "749 243",
+      "valor" : "749243"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 042 280",
+      "valor" : "1042280"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 345 031",
+      "valor" : "4345031"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "5 816 962",
+      "valor" : "5816962"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 123 799",
+      "valor" : "7123799"
+    } ],
+    "Maio de 2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "88 944",
+      "valor" : "88944"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "202 680",
+      "valor" : "202680"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "295 043",
+      "valor" : "295043"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "459 879",
+      "valor" : "459879"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "818 476",
+      "valor" : "818476"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 167 806",
+      "valor" : "1167806"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 768 197",
+      "valor" : "4768197"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "6 338 176",
+      "valor" : "6338176"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 801 025",
+      "valor" : "7801025"
+    } ],
+    "Junho de 2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "87 054",
+      "valor" : "87054"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "235 609",
+      "valor" : "235609"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "342 883",
+      "valor" : "342883"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "558 778",
+      "valor" : "558778"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "917 334",
+      "valor" : "917334"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 204 936",
+      "valor" : "1204936"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 727 815",
+      "valor" : "4727815"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "6 526 590",
+      "valor" : "6526590"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "8 074 409",
+      "valor" : "8074409"
+    } ],
+    "Julho de 2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "98 891",
+      "valor" : "98891"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "299 655",
+      "valor" : "299655"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "440 031",
+      "valor" : "440031"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "713 274",
+      "valor" : "713274"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "1 115 654",
+      "valor" : "1115654"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 425 172",
+      "valor" : "1425172"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "5 319 758",
+      "valor" : "5319758"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "7 547 232",
+      "valor" : "7547232"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 412 435",
+      "valor" : "9412435"
+    } ],
+    "Agosto de 2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "115 838",
+      "valor" : "115838"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "357 673",
+      "valor" : "357673"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "603 240",
+      "valor" : "603240"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "797 111",
+      "valor" : "797111"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "1 198 626",
+      "valor" : "1198626"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 629 909",
+      "valor" : "1629909"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "5 998 150",
+      "valor" : "5998150"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "8 467 398",
+      "valor" : "8467398"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "10 700 547",
+      "valor" : "10700547"
+    } ],
+    "Setembro de 2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "94 935",
+      "valor" : "94935"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "221 491",
+      "valor" : "221491"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "364 287",
+      "valor" : "364287"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "554 917",
+      "valor" : "554917"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "895 433",
+      "valor" : "895433"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 283 273",
+      "valor" : "1283273"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "5 095 097",
+      "valor" : "5095097"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "6 861 873",
+      "valor" : "6861873"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "8 509 433",
+      "valor" : "8509433"
+    } ],
+    "Outubro de 2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "87 156",
+      "valor" : "87156"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "205 848",
+      "valor" : "205848"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "264 238",
+      "valor" : "264238"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "476 701",
+      "valor" : "476701"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "818 061",
+      "valor" : "818061"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 072 196",
+      "valor" : "1072196"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 788 197",
+      "valor" : "4788197"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "6 375 963",
+      "valor" : "6375963"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 712 397",
+      "valor" : "7712397"
+    } ],
+    "Janeiro de 2026" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "50 193",
+      "valor" : "50193"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "98 440",
+      "valor" : "98440"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "109 313",
+      "valor" : "109313"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "165 923",
+      "valor" : "165923"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "391 048",
+      "valor" : "391048"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "522 118",
+      "valor" : "522118"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "2 404 917",
+      "valor" : "2404917"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "3 110 521",
+      "valor" : "3110521"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "3 741 952",
+      "valor" : "3741952"
+    } ],
+    "Fevereiro de 2026" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "56 314",
+      "valor" : "56314"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "121 919",
+      "valor" : "121919"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "126 115",
+      "valor" : "126115"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "207 322",
+      "valor" : "207322"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "465 252",
+      "valor" : "465252"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "556 932",
+      "valor" : "556932"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "2 670 008",
+      "valor" : "2670008"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "3 520 815",
+      "valor" : "3520815"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "4 203 862",
+      "valor" : "4203862"
+    } ],
+    "Março de 2026" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "70 555",
+      "valor" : "70555"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "150 067",
+      "valor" : "150067"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "171 071",
+      "valor" : "171071"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "288 988",
+      "valor" : "288988"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "584 362",
+      "valor" : "584362"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "801 962",
+      "valor" : "801962"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "3 558 110",
+      "valor" : "3558110"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "4 652 082",
+      "valor" : "4652082"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "5 625 115",
+      "valor" : "5625115"
+    } ],
+    "Abril de 2026" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "77 118",
+      "valor" : "77118"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "217 583",
+      "valor" : "217583"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "264 455",
+      "valor" : "264455"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "419 316",
+      "valor" : "419316"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "755 296",
+      "valor" : "755296"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 007 134",
+      "valor" : "1007134"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 409 812",
+      "valor" : "4409812"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "5 879 125",
+      "valor" : "5879125"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 150 714",
+      "valor" : "7150714"
+    } ],
+    "Maio de 2026" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "84 331",
+      "valor" : "84331"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "225 487",
+      "valor" : "225487"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "318 800",
+      "valor" : "318800"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "473 680",
+      "valor" : "473680"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "842 330",
+      "valor" : "842330"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 178 114",
+      "valor" : "1178114"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 873 874",
+      "valor" : "4873874"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "6 499 702",
+      "valor" : "6499702"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 996 616",
+      "valor" : "7996616"
+    } ],
+    "Junho de 2026" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "82 337",
+      "valor" : "82337"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "254 946",
+      "valor" : "254946"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "348 097",
+      "valor" : "348097"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "551 847",
+      "valor" : "551847"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "904 004",
+      "valor" : "904004"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 188 101",
+      "valor" : "1188101"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 802 254",
+      "valor" : "4802254"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "6 595 388",
+      "valor" : "6595388"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "8 131 586",
+      "valor" : "8131586"
+    } ],
+    "Julho de 2026" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "94 372",
+      "valor" : "94372"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "334 061",
+      "valor" : "334061"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "467 694",
+      "valor" : "467694"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "737 840",
+      "valor" : "737840"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "1 112 829",
+      "valor" : "1112829"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 408 546",
+      "valor" : "1408546"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "5 428 538",
+      "valor" : "5428538"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "7 707 640",
+      "valor" : "7707640"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "9 583 880",
+      "valor" : "9583880"
+    } ],
+    "Agosto de 2026" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "113 303",
+      "valor" : "113303"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "385 294",
+      "valor" : "385294"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "621 936",
+      "valor" : "621936"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "827 534",
+      "valor" : "827534"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "1 224 267",
+      "valor" : "1224267"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 605 116",
+      "valor" : "1605116"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "6 110 198",
+      "valor" : "6110198"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "8 660 596",
+      "valor" : "8660596"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "10 887 648",
+      "valor" : "10887648"
+    } ],
+    "Setembro de 2026" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "92 001",
+      "valor" : "92001"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "242 330",
+      "valor" : "242330"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "386 261",
+      "valor" : "386261"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "556 257",
+      "valor" : "556257"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "905 352",
+      "valor" : "905352"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 264 901",
+      "valor" : "1264901"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "5 199 636",
+      "valor" : "5199636"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "6 995 576",
+      "valor" : "6995576"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "8 646 738",
+      "valor" : "8646738"
+    } ],
+    "Outubro de 2026" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0103",
+      "dim_3_t" : "Pousadas/Quintas da Madeira",
+      "ind_string" : "87 948",
+      "valor" : "87948"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0105",
+      "dim_3_t" : "Aldeamentos turísticos",
+      "ind_string" : "239 304",
+      "valor" : "239304"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "03",
+      "dim_3_t" : "Turismo no espaço rural e de habitação",
+      "ind_string" : "306 413",
+      "valor" : "306413"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0104",
+      "dim_3_t" : "Apartamentos turísticos",
+      "ind_string" : "483 733",
+      "valor" : "483733"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0102",
+      "dim_3_t" : "Hotéis-apartamentos",
+      "ind_string" : "832 056",
+      "valor" : "832056"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "02",
+      "dim_3_t" : "Alojamento local",
+      "ind_string" : "1 087 539",
+      "valor" : "1087539"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "0101",
+      "dim_3_t" : "Hotéis",
+      "ind_string" : "4 926 870",
+      "valor" : "4926870"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "01",
+      "dim_3_t" : "Hotelaria",
+      "ind_string" : "6 569 911",
+      "valor" : "6569911"
+    }, {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "7 963 863",
+      "valor" : "7963863"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

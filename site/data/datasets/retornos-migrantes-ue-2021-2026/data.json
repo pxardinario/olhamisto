@@ -1,0 +1,326 @@
+{
+ "rows": [
+  {
+   "cat": "T1 2021",
+   "label": "1.º T 2021",
+   "forc": 15030,
+   "vol": 9150,
+   "total": 24180,
+   "orders": 90660,
+   "rate": 26.7
+  },
+  {
+   "cat": "T2 2021",
+   "label": "2.º T 2021",
+   "forc": 13425,
+   "vol": 8855,
+   "total": 22280,
+   "orders": 88500,
+   "rate": 25.2
+  },
+  {
+   "cat": "T3 2021",
+   "label": "3.º T 2021",
+   "forc": 13100,
+   "vol": 9090,
+   "total": 22190,
+   "orders": 85565,
+   "rate": 25.9
+  },
+  {
+   "cat": "T4 2021",
+   "label": "4.º T 2021",
+   "forc": 14535,
+   "vol": 10370,
+   "total": 24905,
+   "orders": 93745,
+   "rate": 26.6
+  },
+  {
+   "cat": "T1 2022",
+   "label": "1.º T 2022",
+   "forc": 14345,
+   "vol": 8940,
+   "total": 23285,
+   "orders": 92835,
+   "rate": 25.1
+  },
+  {
+   "cat": "T2 2022",
+   "label": "2.º T 2022",
+   "forc": 12165,
+   "vol": 10155,
+   "total": 22320,
+   "orders": 97065,
+   "rate": 23
+  },
+  {
+   "cat": "T3 2022",
+   "label": "3.º T 2022",
+   "forc": 13170,
+   "vol": 10995,
+   "total": 24165,
+   "orders": 112395,
+   "rate": 21.5
+  },
+  {
+   "cat": "T4 2022",
+   "label": "4.º T 2022",
+   "forc": 13850,
+   "vol": 11055,
+   "total": 24905,
+   "orders": 125185,
+   "rate": 19.9
+  },
+  {
+   "cat": "T1 2023",
+   "label": "1.º T 2023",
+   "forc": 14190,
+   "vol": 12065,
+   "total": 26255,
+   "orders": 112445,
+   "rate": 23.3
+  },
+  {
+   "cat": "T2 2023",
+   "label": "2.º T 2023",
+   "forc": 14530,
+   "vol": 11280,
+   "total": 25810,
+   "orders": 106505,
+   "rate": 24.2
+  },
+  {
+   "cat": "T3 2023",
+   "label": "3.º T 2023",
+   "forc": 13675,
+   "vol": 11525,
+   "total": 25200,
+   "orders": 108050,
+   "rate": 23.3
+  },
+  {
+   "cat": "T4 2023",
+   "label": "4.º T 2023",
+   "forc": 15060,
+   "vol": 12385,
+   "total": 27445,
+   "orders": 107490,
+   "rate": 25.5
+  },
+  {
+   "cat": "T1 2024",
+   "label": "1.º T 2024",
+   "forc": 14970,
+   "vol": 15335,
+   "total": 30305,
+   "orders": 116340,
+   "rate": 26
+  },
+  {
+   "cat": "T2 2024",
+   "label": "2.º T 2024",
+   "forc": 13780,
+   "vol": 15065,
+   "total": 28845,
+   "orders": 112520,
+   "rate": 25.6
+  },
+  {
+   "cat": "T3 2024",
+   "label": "3.º T 2024",
+   "forc": 13875,
+   "vol": 19675,
+   "total": 33550,
+   "orders": 112335,
+   "rate": 29.9
+  },
+  {
+   "cat": "T4 2024",
+   "label": "4.º T 2024",
+   "forc": 14165,
+   "vol": 19420,
+   "total": 33585,
+   "orders": 125305,
+   "rate": 26.8
+  },
+  {
+   "cat": "T1 2025",
+   "label": "1.º T 2025",
+   "forc": 15340,
+   "vol": 20890,
+   "total": 36230,
+   "orders": 124400,
+   "rate": 29.1
+  },
+  {
+   "cat": "T2 2025",
+   "label": "2.º T 2025",
+   "forc": 15310,
+   "vol": 21610,
+   "total": 36920,
+   "orders": 125375,
+   "rate": 29.4
+  },
+  {
+   "cat": "T3 2025",
+   "label": "3.º T 2025",
+   "forc": 15935,
+   "vol": 26405,
+   "total": 42340,
+   "orders": 116660,
+   "rate": 36.3
+  },
+  {
+   "cat": "T4 2025",
+   "label": "4.º T 2025",
+   "forc": 16155,
+   "vol": 21990,
+   "total": 38145,
+   "orders": 120895,
+   "rate": 31.6
+  },
+  {
+   "cat": "T1 2026",
+   "label": "1.º T 2026",
+   "forc": 16220,
+   "vol": 21615,
+   "total": 37835,
+   "orders": 114820,
+   "rate": 33
+  },
+  {
+   "cat": "T2 2026",
+   "label": "2.º T 2026",
+   "forc": 16190,
+   "vol": 23255,
+   "total": 39445,
+   "orders": 110335,
+   "rate": 35.8
+  }
+ ],
+ "views": [
+  {
+   "id": "tipo",
+   "label": "Retornos por tipo",
+   "yLabel": "Nacionais de países terceiros retornados na sequência de uma ordem de saída, na UE, por trimestre (pessoas)",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    40,
+    50
+   ],
+   "series": [
+    {
+     "key": "forc",
+     "label": "Forçados",
+     "color": "--accent-2"
+    },
+    {
+     "key": "vol",
+     "label": "Voluntários e outros não forçados",
+     "color": "--ink-3"
+    }
+   ],
+   "labelEvery": 4,
+   "labelEveryNarrow": 4,
+   "tipExtra": [
+    {
+     "key": "label",
+     "label": "Trimestre",
+     "suffix": ""
+    },
+    {
+     "key": "total",
+     "label": "Total",
+     "suffix": ""
+    },
+    {
+     "key": "orders",
+     "label": "Ordens de saída",
+     "suffix": ""
+    },
+    {
+     "key": "rate",
+     "label": "Retornos por 100 ordens",
+     "suffix": ""
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "taxa",
+   "label": "Retornos por 100 ordens",
+   "yLabel": "Retornos por cada 100 ordens de saída emitidas no mesmo trimestre, na UE",
+   "unit": "",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "yMax": 40,
+   "series": [
+    {
+     "key": "rate",
+     "label": "Retornos por 100 ordens de saída",
+     "color": "--accent-2"
+    }
+   ],
+   "labelEvery": 4,
+   "labelEveryNarrow": 4,
+   "tipExtra": [
+    {
+     "key": "label",
+     "label": "Trimestre",
+     "suffix": ""
+    },
+    {
+     "key": "total",
+     "label": "Retornos",
+     "suffix": ""
+    },
+    {
+     "key": "orders",
+     "label": "Ordens de saída",
+     "suffix": ""
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "tot22": 94675,
+  "tot25": 153635,
+  "ord22": 427480,
+  "ord25": 487330,
+  "forc22": 53530,
+  "forc25": 62740,
+  "assi22": 19015,
+  "nassi22": 22130,
+  "totH1_26": 77280,
+  "totH1_25": 73150,
+  "ordH1_26": 225155,
+  "ordH1_25": 249775,
+  "forcH1_26": 32410,
+  "q2_26": 39445,
+  "forc_q2_26": 16190,
+  "ord_q2_26": 110335,
+  "thrd25": 136675,
+  "eu25": 12145,
+  "oFlags": 0,
+  "rFlags": 0,
+  "updatedO": "2026-11-27T23:00:00+0100",
+  "updatedR": "2026-11-27T23:00:00+0100",
+  "rate22": 22.1,
+  "rate25": 31.5,
+  "rateH1_26": 34.3,
+  "totRise": 62.3,
+  "forcRise": 17.2,
+  "ordRise": 14,
+  "nonforc22": 41145,
+  "nonforc25": 90895,
+  "nonforcRise": 120.9,
+  "nonforcShareOfRise": 84.4,
+  "forcShare22": 56.5,
+  "forcShare25": 40.8
+ }
+}

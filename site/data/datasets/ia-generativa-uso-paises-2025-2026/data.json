@@ -1,0 +1,280 @@
+{
+ "rows": [
+  {
+   "label": "França",
+   "short": "França",
+   "a": 40.9,
+   "b": 49.6
+  },
+  {
+   "label": "Espanha",
+   "short": "Espanha",
+   "a": 39.7,
+   "b": 45.1
+  },
+  {
+   "label": "Países Baixos",
+   "short": "P. Baixos",
+   "a": 36.3,
+   "b": 43.5
+  },
+  {
+   "label": "Bélgica",
+   "short": "Bélgica",
+   "a": 33.5,
+   "b": 40.3
+  },
+  {
+   "label": "Suécia",
+   "short": "Suécia",
+   "a": 31.2,
+   "b": 37.3
+  },
+  {
+   "label": "Áustria",
+   "short": "Áustria",
+   "a": 29.1,
+   "b": 35.4
+  },
+  {
+   "label": "Hungria",
+   "short": "Hungria",
+   "a": 27.9,
+   "b": 33.3
+  },
+  {
+   "label": "Dinamarca",
+   "short": "Dinamarca",
+   "a": 26.6,
+   "b": 32.4
+  },
+  {
+   "label": "Alemanha",
+   "short": "Alemanha",
+   "a": 26.5,
+   "b": 32.3
+  },
+  {
+   "label": "Polónia",
+   "short": "Polónia",
+   "a": 26.4,
+   "b": 32.3
+  },
+  {
+   "label": "Itália",
+   "short": "Itália",
+   "a": 25.8,
+   "b": 31.4
+  },
+  {
+   "label": "Chéquia",
+   "short": "Chéquia",
+   "a": 26,
+   "b": 31.2
+  },
+  {
+   "label": "Bulgária",
+   "short": "Bulgária",
+   "a": 25.4,
+   "b": 30.7
+  },
+  {
+   "label": "Finlândia",
+   "short": "Finlândia",
+   "a": 25.6,
+   "b": 30.6
+  },
+  {
+   "label": "Eslovénia",
+   "short": "Eslovénia",
+   "a": 24.6,
+   "b": 30.1
+  },
+  {
+   "label": "Portugal",
+   "short": "Portugal",
+   "a": 22.4,
+   "b": 27.4,
+   "highlight": true
+  },
+  {
+   "label": "Eslováquia",
+   "short": "Eslováquia",
+   "a": 22.1,
+   "b": 27.1
+  },
+  {
+   "label": "Croácia",
+   "short": "Croácia",
+   "a": 21.8,
+   "b": 27.2
+  },
+  {
+   "label": "Lituânia",
+   "short": "Lituânia",
+   "a": 21,
+   "b": 25.1
+  },
+  {
+   "label": "Grécia",
+   "short": "Grécia",
+   "a": 17.7,
+   "b": 21.5
+  },
+  {
+   "label": "Roménia",
+   "short": "Roménia",
+   "a": 15.3,
+   "b": 18
+  },
+  {
+   "label": "Irlanda",
+   "short": "Irlanda",
+   "a": 41.7,
+   "b": 49.9
+  },
+  {
+   "label": "Emirados Árabes Unidos",
+   "short": "Emirados",
+   "a": 59.4,
+   "b": 73.3
+  },
+  {
+   "label": "Singapura",
+   "short": "Singapura",
+   "a": 58.6,
+   "b": 64.3
+  },
+  {
+   "label": "Noruega",
+   "short": "Noruega",
+   "a": 45.3,
+   "b": 49.4
+  },
+  {
+   "label": "Reino Unido",
+   "short": "Reino Unido",
+   "a": 36.4,
+   "b": 43.7
+  },
+  {
+   "label": "Suíça",
+   "short": "Suíça",
+   "a": 32.4,
+   "b": 39.1
+  },
+  {
+   "label": "Coreia do Sul",
+   "short": "Coreia do Sul",
+   "a": 25.9,
+   "b": 40.6
+  },
+  {
+   "label": "EUA",
+   "short": "EUA",
+   "a": 26.3,
+   "b": 33
+  },
+  {
+   "label": "Japão",
+   "short": "Japão",
+   "a": 16.7,
+   "b": 24.7
+  },
+  {
+   "label": "Brasil",
+   "short": "Brasil",
+   "a": 15.6,
+   "b": 20.2
+  },
+  {
+   "label": "Índia",
+   "short": "Índia",
+   "a": 14.2,
+   "b": 18.5
+  },
+  {
+   "label": "China",
+   "short": "China",
+   "a": 15.4,
+   "b": 17.5
+  }
+ ],
+ "config": {
+  "aLabel": "1.º semestre de 2025",
+  "bLabel": "2.º trimestre de 2026",
+  "unit": "%",
+  "decimals": 1,
+  "domain": [
+   0,
+   80
+  ],
+  "ref": 18.8,
+  "refLabel": "Mundo: 18,8%",
+  "itemLabel": "país",
+  "labelWidth": 170,
+  "labelWidthNarrow": 96,
+  "sorts": [
+   [
+    "b",
+    "Valor no 2.º trimestre de 2026"
+   ],
+   [
+    "delta",
+    "Subida desde 2025"
+   ]
+  ],
+  "howToRead": "Cada linha é um país: percentagem da população entre os 15 e os 64 anos que usou pelo menos uma vez uma ferramenta de IA generativa no período, segundo estimativas da Microsoft. O ponto cinzento é o 1.º semestre de 2025, o ponto azul o 2.º trimestre de 2026. Portugal está a terracota; a linha tracejada é a média mundial no 2.º trimestre de 2026. Estão os 22 países da UE com estimativa e onze países de fora da UE, para comparação."
+ },
+ "summary": {
+  "pt_h1": 22.4,
+  "pt_h2": 24.2,
+  "pt_q1": 26.4,
+  "pt_q2": 27.4,
+  "es_q2": 45.1,
+  "fr_q2": 49.6,
+  "ie_q2": 49.9,
+  "us_q2": 33,
+  "de_q2": 32.3,
+  "it_q2": 31.4,
+  "el_q2": 21.5,
+  "ro_q2": 18,
+  "pl_q2": 32.3,
+  "ae_q2": 73.3,
+  "sg_q2": 64.3,
+  "no_q2": 49.4,
+  "cn_q2": 17.5,
+  "in_q2": 18.5,
+  "kr_q2": 40.6,
+  "kr_h1": 25.9,
+  "jp_q2": 24.7,
+  "uk_q2": 43.7,
+  "es_h1": 39.7,
+  "fr_h1": 40.9,
+  "us_h1": 26.3,
+  "euAbove": 16,
+  "euCount": 22,
+  "allAbove": 35,
+  "nEconomies": 147,
+  "euBelow": "Eslováquia, Croácia, Lituânia, Grécia, Roménia",
+  "world": [
+   16.3,
+   17.8,
+   18.8
+  ],
+  "north": [
+   24.7,
+   27.5,
+   28.8
+  ],
+  "south": [
+   14.1,
+   15.4,
+   16.2
+  ],
+  "ptGapEs": 17.7,
+  "ptRiseH1Q2": 5,
+  "esRiseH1Q2": 5.4,
+  "frRiseH1Q2": 8.7
+ }
+}

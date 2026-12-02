@@ -1,0 +1,188 @@
+{
+ "rows": [
+  {
+   "label": "Turismo rural e habitação",
+   "short": "Rural e habit.",
+   "v19": 73.5,
+   "v25": 5,
+   "n2019": 1797973,
+   "n2025": 2970405,
+   "n2026": 3120155,
+   "share26": 4.2
+  },
+  {
+   "label": "Hotéis",
+   "short": "Hotéis",
+   "v19": 20.3,
+   "v25": 1.8,
+   "n2019": 36891637,
+   "n2025": 43613726,
+   "n2026": 44384217,
+   "share26": 60
+  },
+  {
+   "label": "Alojamento local",
+   "short": "Aloj. local",
+   "v19": 17.1,
+   "v25": -1,
+   "n2019": 9067574,
+   "n2025": 10732507,
+   "n2026": 10620463,
+   "share26": 14.4
+  },
+  {
+   "label": "Pousadas e Quintas",
+   "short": "Pousadas",
+   "v19": 13.9,
+   "v25": -3.5,
+   "n2019": 709989,
+   "n2025": 837418,
+   "n2026": 808472,
+   "share26": 1.1
+  },
+  {
+   "label": "Hotéis-apartamentos",
+   "short": "Hotéis-ap.",
+   "v19": 11.6,
+   "v25": 1.9,
+   "n2019": 7185299,
+   "n2025": 7870648,
+   "n2026": 8016796,
+   "share26": 10.8
+  },
+  {
+   "label": "Apartamentos turísticos",
+   "short": "Apart. tur.",
+   "v19": 2.5,
+   "v25": 1.9,
+   "n2019": 4596851,
+   "n2025": 4626078,
+   "n2026": 4712440,
+   "share26": 6.4
+  },
+  {
+   "label": "Aldeamentos turísticos",
+   "short": "Aldeam.",
+   "v19": -2.3,
+   "v25": 10,
+   "n2019": 2321733,
+   "n2025": 2063199,
+   "n2026": 2269431,
+   "share26": 3.1
+  },
+  {
+   "label": "Total",
+   "short": "Total",
+   "v19": 18.2,
+   "v25": 1.7,
+   "n2019": 62571056,
+   "n2025": 72713981,
+   "n2026": 73931974,
+   "share26": 100
+  }
+ ],
+ "config": {
+  "views": [
+   {
+    "id": "v19",
+    "label": "Face a 2019",
+    "key": "v19",
+    "axisLabel": "Variação das dormidas de janeiro a outubro de 2026 face ao mesmo período de 2019 (%)",
+    "axisShort": "Variação face a 2019 (%)"
+   },
+   {
+    "id": "v25",
+    "label": "Face a 2025",
+    "key": "v25",
+    "axisLabel": "Variação das dormidas de janeiro a outubro de 2026 face ao mesmo período de 2025 (%)",
+    "axisShort": "Variação face a 2025 (%)"
+   }
+  ],
+  "unit": "%",
+  "decimals": 1,
+  "posLabel": "Subiu",
+  "negLabel": "Desceu",
+  "pinned": [
+   "Total"
+  ],
+  "howToRead": "Cada barra é um tipo de alojamento turístico: quanto mudou o número de dormidas entre janeiro e outubro de 2026 face aos mesmos dez meses de 2019 (ou de 2025, na segunda vista). O total está fixo no topo. «Turismo rural e habitação» é o turismo no espaço rural e de habitação; «Pousadas e Quintas» inclui as Quintas da Madeira. As barras para a direita são subidas; para a esquerda, descidas."
+ },
+ "summary": {
+  "ter": {
+   "n19": 1797973,
+   "n25": 2970405,
+   "n26": 3120155,
+   "v19": 73.5,
+   "v25": 5,
+   "sh19": 2.9,
+   "sh26": 4.2
+  },
+  "hot": {
+   "n19": 36891637,
+   "n25": 43613726,
+   "n26": 44384217,
+   "v19": 20.3,
+   "v25": 1.8,
+   "sh19": 59,
+   "sh26": 60
+  },
+  "al": {
+   "n19": 9067574,
+   "n25": 10732507,
+   "n26": 10620463,
+   "v19": 17.1,
+   "v25": -1,
+   "sh19": 14.5,
+   "sh26": 14.4
+  },
+  "pous": {
+   "n19": 709989,
+   "n25": 837418,
+   "n26": 808472,
+   "v19": 13.9,
+   "v25": -3.5,
+   "sh19": 1.1,
+   "sh26": 1.1
+  },
+  "hap": {
+   "n19": 7185299,
+   "n25": 7870648,
+   "n26": 8016796,
+   "v19": 11.6,
+   "v25": 1.9,
+   "sh19": 11.5,
+   "sh26": 10.8
+  },
+  "apt": {
+   "n19": 4596851,
+   "n25": 4626078,
+   "n26": 4712440,
+   "v19": 2.5,
+   "v25": 1.9,
+   "sh19": 7.3,
+   "sh26": 6.4
+  },
+  "ald": {
+   "n19": 2321733,
+   "n25": 2063199,
+   "n26": 2269431,
+   "v19": -2.3,
+   "v25": 10,
+   "sh19": 3.7,
+   "sh26": 3.1
+  },
+  "tot": {
+   "n19": 62571056,
+   "n25": 72713981,
+   "n26": 73931974,
+   "v19": 18.2,
+   "v25": 1.7,
+   "sh19": 100,
+   "sh26": 100
+  },
+  "terAddShare": 11.6,
+  "hotAddShare": 66,
+  "ter_out19": "149127",
+  "ter_out26": "306413"
+ }
+}

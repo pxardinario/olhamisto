@@ -1,0 +1,252 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-02",
+ "number": 22,
+ "status": "publicada",
+ "opening": "Quatro histórias para quarta-feira: os utentes que o SNS ganhou sem médico de família, os retornos de migrantes na UE, o mapa do uso da IA generativa e o turismo rural, que cresceu mais do que qualquer outro alojamento desde 2019.",
+ "lead": "utentes-sem-medico-familia-2016-2026",
+ "generatedAt": "2026-12-02T08:00:00+00:00",
+ "limitations": [
+  "Edição com quatro peças, abaixo do objetivo de cinco: as outras candidatas com dados acessíveis não tinham descoberta forte (stocks de emergência de petróleo da UE: os dias equivalentes quase não mudaram durante a libertação coordenada da AIE de 2026) ou tinham licença sem reutilização aberta, e não houve tempo para produzir outra com o mesmo rigor.",
+  "Mistura da edição: 2 peças de atualidade (retornos de migrantes na UE, Eurostat de 27 de novembro; dormidas por tipo de alojamento, INE de 30 de novembro) e 2 de descoberta. Peças do tipo «Portugal comparado com a Europa» com fonte oficial: nenhuma. Fonte não oficial: Microsoft AI Diffusion Report (estimativas de modelo, licença MIT). Sem Portugal como ângulo principal: retornos de migrantes na UE. Tipos de gráfico: linha, colunas, halteres e barras (um de cada).",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas, depois de correções (série do SNS só do continente; intervalo da subida da Coreia do Sul; nome da categoria «Pousadas/Quintas da Madeira»; precisões na Chave). O grapher da Our World in Data continua inacessível pela linha de comandos; www.mackinac.org não abriu no WebFetch, e os factos da Chave foram confirmados por resumos de pesquisa e fontes secundárias.",
+  "Candidatas rejeitadas ou adiadas: stocks de emergência de petróleo (descoberta fraca em dias equivalentes; tentar em toneladas), lista TOP500 de supercomputadores (licença «© TOP500.org»), rendimentos de longo prazo do trigo no Reino Unido e na Europa (direitos reservados de autores e editoras), uso de IA no trabalho nos EUA da Gallup (direitos reservados), mortalidade materna de longo prazo em Portugal (dados da OMS com licença não comercial), nascimentos fora do casamento na OCDE (licença da cópia por confirmar), inflação de novembro na zona euro (tema tratado a 4, 12 e 1 de dezembro)."
+ ],
+ "pieces": [
+  {
+   "id": "utentes-sem-medico-familia-2016-2026",
+   "slug": "utentes-sem-medico-familia-sns-2016-2026",
+   "kind": "descoberta",
+   "theme": "saude",
+   "themeLabel": "Saúde",
+   "vizType": "linha",
+   "vizLabel": "Linha mensal · 126 meses · cursor",
+   "interactive": true,
+   "title": "Desde 2019, o SNS ganhou 566 mil utentes inscritos e perdeu 295 mil com médico de família",
+   "question": "Porque é que o número de utentes sem médico de família mais do que duplicou desde 2019?",
+   "finding": "Em junho de 2026, 1 672 130 utentes inscritos nos centros de saúde do continente não tinham médico de família atribuído, 15,5% do total. Em junho de 2019 eram 798 861. Nesses sete anos, os inscritos aumentaram 565 560 e os utentes com médico diminuíram 295 002: a subida dos que não têm médico soma as duas coisas, mais a descida dos que estavam sem médico por opção. O mínimo da série foi em setembro de 2019 (641 228); o máximo, em maio de 2023 (1 757 747).",
+   "context": "O Portal da Transparência do SNS publicou, de janeiro de 2016 a junho de 2026, o número mensal de utentes inscritos nos cuidados de saúde primários, com e sem médico de família atribuído. Em julho de 2026, esta série foi substituída por outra, que só conta residentes com contacto com o SNS nos últimos cinco anos; os números das duas não são comparáveis.",
+   "interpretation": "A linha desce de forma brusca uma ou duas vezes por ano e volta a subir nos meses seguintes, um padrão que se repete em toda a série. Desde 2019, o número de utentes com médico encolheu, enquanto os inscritos aumentavam. A série nova, por nacionalidade, mostrou em novembro, com dados de setembro, que quase metade dos utentes estrangeiros não tem médico de família, contra menos de um em dez portugueses.",
+   "chart": {
+    "type": "lines",
+    "dataset": "utentes-sem-medico-familia-2016-2026"
+   },
+   "period": "janeiro de 2016 – junho de 2026 (mensal)",
+   "unit": "milhares de utentes inscritos",
+   "sources": [
+    {
+     "name": "SNS — Portal da Transparência (ACSS), conjunto utentes-inscritos-em-cuidados-de-saude-primarios",
+     "url": "https://transparencia.sns.gov.pt/explore/dataset/utentes-inscritos-em-cuidados-de-saude-primarios/",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "method": [
+    "Soma mensal das 55 agrupamentos de centros de saúde (ACES) até dezembro de 2023 e das 39 Unidades Locais de Saúde desde janeiro de 2024, tal como publicadas. Em todos os meses, inscritos = com médico + sem médico + sem médico por opção; estes últimos (entre 11 409 e 35 998) não entram na contagem dos sem médico. Entre dezembro de 2023 e março de 2024, na passagem às ULS, o número de inscritos baixou 237 789.",
+    "A série termina em junho de 2026 e não continua na série nova (critério de elegibilidade diferente: residentes com contacto com o SNS nos últimos cinco anos). Só inclui o continente; as regiões autónomas não estão nesta série. Os inscritos não coincidem com a população residente. Comparam-se junhos para evitar o efeito das quedas sazonais. Licença: CC BY 4.0 por omissão (dados de organismos do Estado no dados.gov.pt). Brutos em raw/medico-familia-sns/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-02",
+    "note": "Conferidos 504 valores do gráfico (126 meses) e 22 do texto contra o CSV do Portal da Transparência, descarregado de novo; identidade inscritos = com + sem + por opção em todos os meses. Acrescentado que a série só cobre o continente; afinadas a decomposição da subida e a referência à série nova."
+   }
+  },
+  {
+   "id": "retornos-migrantes-ue-2021-2026",
+   "slug": "retornos-migrantes-situacao-irregular-ue-forcados-voluntarios-2021-2026",
+   "kind": "atualidade",
+   "theme": "geopolitica",
+   "themeLabel": "Geopolítica",
+   "vizType": "colunas",
+   "vizLabel": "Colunas empilhadas · 22 trimestres · duas vistas",
+   "interactive": true,
+   "title": "A UE fez mais 62% de retornos de migrantes em 2025 do que em 2022. Os forçados subiram 17%",
+   "question": "O aumento dos retornos de migrantes em situação irregular na UE veio das expulsões forçadas?",
+   "finding": "Em 2025, os Estados da UE retornaram 153 635 nacionais de países terceiros na sequência de uma ordem de saída, mais 62,3% do que em 2022 (94 675). Os retornos forçados passaram de 53 530 para 62 740 (+17,2%); os outros, sobretudo voluntários, mais do que duplicaram, de 41 145 para 90 895, e explicam 84,4% do aumento. Por cada 100 ordens de saída emitidas, houve 31,5 retornos, contra 22,1 em 2022.",
+   "context": "O Eurostat atualizou a 27 de novembro as estatísticas trimestrais do retorno, agora até meados de 2026. No início de junho, o Parlamento Europeu e o Conselho chegaram a acordo político sobre um regulamento europeu do retorno, que permite, entre outras coisas, centros de retorno fora da UE. A medida mais citada neste debate é a taxa de retorno: retornos efetivos por cada ordem de saída.",
+   "interpretation": "A taxa subiu mais pelos retornos do que pelas ordens, que cresceram 14% entre 2022 e 2025 e baixaram no primeiro semestre de 2026. Ordens e retornos do mesmo período não são as mesmas pessoas: uma ordem pode ser cumprida meses depois, ou nunca. O crescimento veio sobretudo dos retornos não forçados; os forçados pesaram 40,8% do total em 2025, contra 56,5% em 2022.",
+   "chart": {
+    "type": "columns",
+    "dataset": "retornos-migrantes-ue-2021-2026"
+   },
+   "period": "1.º trimestre de 2021 – 2.º trimestre de 2026",
+   "unit": "pessoas; retornos por 100 ordens de saída",
+   "sources": [
+    {
+     "name": "Eurostat — Third-country nationals returned following an order to leave (migr_eirtn1), atualizado a 27-11-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_eirtn1/default/table",
+     "accessed": "2026-12-02"
+    },
+    {
+     "name": "Eurostat — Third country nationals ordered to leave (migr_eiord1), atualizado a 27-11-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/migr_eiord1/default/table",
+     "accessed": "2026-12-02"
+    },
+    {
+     "name": "Comissão Europeia — acordo político sobre o regulamento do retorno (representação no Luxemburgo, 2-6-2026)",
+     "url": "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-welcomes-political-agreement-return-regulation-2026-06-02_fr",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "method": [
+    "Ordens de saída: migr_eiord1 (valores arredondados pelo Eurostat). Retornos: migr_eirtn1, total e retornos forçados, para o agregado UE27 publicado pelo Eurostat; o 3.º trimestre de 2026 ainda só existe para alguns países. «Voluntários e outros não forçados» = total − forçados: a divisão entre voluntários com e sem apoio falta para a UE em quatro trimestres (1.º e 2.º de 2024 e de 2025) e, em 2021, há entre 315 e 590 retornos por trimestre sem tipo especificado.",
+    "Retornos por 100 ordens = retornos do período ÷ ordens de saída do mesmo período × 100. É uma razão entre fluxos, não a percentagem de pessoas com ordem de saída que saíram. Inclui retornos para países terceiros (136 675 em 2025) e para outro país da UE ou da EFTA. Anos completos de 2022 e 2025; no 1.º semestre de 2026 houve 77 280 retornos e 225 155 ordens (34,3 por 100). Brutos em raw/retornos-ue/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-02",
+    "note": "Conferidos 110 valores do gráfico e 24 do texto contra a API do Eurostat (migr_eirtn1 e migr_eiord1, atualizados a 27-11-2026); confirmados o acordo político de 1-6-2026 e as lacunas da decomposição dos voluntários. Sem correções."
+   }
+  },
+  {
+   "id": "ia-generativa-uso-paises-2026",
+   "slug": "ia-generativa-uso-populacao-idade-ativa-paises-portugal-2025-2026",
+   "kind": "descoberta",
+   "theme": "tecnologia",
+   "themeLabel": "Tecnologia",
+   "vizType": "halteres",
+   "vizLabel": "Halteres 2025 → 2026 · 33 países · ordenação alternável",
+   "interactive": true,
+   "title": "Quase metade dos irlandeses e dos franceses em idade ativa usa IA generativa. Em Portugal, 27%",
+   "question": "Em que países a IA generativa já chegou a mais gente, e onde fica Portugal?",
+   "finding": "No 2.º trimestre de 2026, 27,4% da população portuguesa entre os 15 e os 64 anos usou uma ferramenta de IA generativa, segundo as estimativas da Microsoft: acima da média mundial (18,8%), mas abaixo de 16 dos 22 países da UE com estimativa. Na Irlanda foram 49,9%, em França 49,6% e em Espanha 45,1%; nos EUA, 33,0%. Nos Emirados Árabes Unidos, 73,3%.",
+   "context": "A Microsoft estima, a partir de dados de utilização anónimos recolhidos sobretudo em computadores com Windows, que parte da população em idade ativa de cada país usou pelo menos uma vez uma de 19 ferramentas de IA generativa, como o ChatGPT, o Gemini, o Copilot ou o Claude. Os números são ajustados à quota de mercado dos dispositivos, ao acesso à internet e à população.",
+   "interpretation": "A adoção não segue a origem das empresas: os EUA ficam abaixo de Espanha e do Reino Unido (43,7%), e a Coreia do Sul subiu de 25,9% para 40,6% num ano. Segundo a Microsoft, a distância entre o Norte global (28,8%) e o Sul global (16,2%) continua a aumentar. São estimativas de modelo, não inquéritos, e contam quem usou pelo menos uma vez.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "ia-generativa-uso-paises-2025-2026"
+   },
+   "period": "1.º semestre de 2025 e 2.º trimestre de 2026",
+   "unit": "% da população entre os 15 e os 64 anos",
+   "sources": [
+    {
+     "name": "Microsoft AI Economy Institute — AI Diffusion Report, dados e relatório do 2.º trimestre de 2026 (repositório oficial no GitHub, licença MIT)",
+     "url": "https://github.com/microsoft/ai-diffusion-report",
+     "accessed": "2026-12-02"
+    },
+    {
+     "name": "Microsoft AI Economy Institute — Misra, Wang, McCullers, White e Lavista Ferres (2025), «Measuring AI Diffusion: A Population-Normalized Metric for Tracking Global AI Usage», arXiv 2511.02781",
+     "url": "https://arxiv.org/abs/2511.02781",
+     "accessed": "2026-12-02"
+    },
+    {
+     "name": "Our World in Data — descrição do indicador no catálogo de dados (secundária)",
+     "url": "https://catalog.ourworldindata.org/garden/artificial_intelligence/2026-06-12/ai_diffusion_msft/ai_diffusion_msft.meta.json",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "method": [
+    "«AI User Share» do AI Diffusion Report, ficheiro AI_Diffusion_Q22026_Update.csv (versão de 20-09-2026). O 1.º semestre de 2025 é um período de seis meses e o 2.º trimestre de 2026 de três: um período mais longo apanha mais utilizadores ocasionais, pelo que a subida entre os dois pontos tende a ficar subestimada. Os valores do mundo e do Norte e Sul globais são os do relatório do 2.º trimestre de 2026.",
+    "Só entram utilizadores com pelo menos 90 minutos de atividade mensal observada pela Microsoft; nos países sem dados suficientes, a Microsoft atribui a média regional. Chipre, Estónia, Letónia, Luxemburgo e Malta não têm estimativa. A medida conta uso, não frequência nem intensidade, e pode ser revista. Licença MIT. Brutos em raw/ia-difusao-microsoft/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-02",
+    "note": "Conferidos 66 valores do gráfico e 18 do texto contra o CSV e o relatório do 2.º trimestre de 2026 da Microsoft (licença MIT); notas de método confirmadas na descrição da OWID. Corrigido o intervalo da subida da Coreia do Sul (um ano)."
+   }
+  },
+  {
+   "id": "dormidas-tipo-alojamento-2019-2026",
+   "slug": "dormidas-turismo-rural-alojamento-local-hoteis-2019-2026",
+   "kind": "atualidade",
+   "theme": "turismo",
+   "themeLabel": "Turismo",
+   "vizType": "barras",
+   "vizLabel": "Barras horizontais · 7 tipos de alojamento · duas vistas",
+   "interactive": true,
+   "title": "As dormidas no turismo rural subiram 74% desde 2019, quatro vezes mais do que o total",
+   "question": "Que tipo de alojamento ganhou mais com o crescimento do turismo desde antes da pandemia?",
+   "finding": "Entre janeiro e outubro de 2026, o turismo no espaço rural e de habitação teve 3 120 155 dormidas, mais 73,5% do que nos mesmos meses de 2019; o total do alojamento turístico cresceu 18,2%. Os hotéis subiram 20,3% e o alojamento local 17,1%; os aldeamentos turísticos ficaram 2,3% abaixo de 2019. Face a 2025, o total cresceu 1,7% e o alojamento local recuou 1,0%.",
+   "context": "O INE publicou a 30 de novembro os dados da atividade turística de outubro. O inquérito conta as dormidas nos estabelecimentos de alojamento turístico, que divide em três grupos: hotelaria (hotéis, hotéis-apartamentos, pousadas e quintas da Madeira, apartamentos e aldeamentos turísticos), alojamento local com dez ou mais camas e turismo no espaço rural e de habitação, onde entram casas de campo, agroturismo e hotéis rurais.",
+   "interpretation": "O turismo rural continua a ser pequeno, 4,2% das dormidas, contra 2,9% em 2019, mas explica 11,6% do aumento desde então; dois terços do crescimento foram para os hotéis. O ritmo abrandou: em 2026, os dez meses ficaram só 1,7% acima de 2025, e o alojamento local e as pousadas e quintas da Madeira tiveram menos dormidas do que no ano anterior.",
+   "chart": {
+    "type": "bars",
+    "dataset": "dormidas-tipo-alojamento-2019-2026"
+   },
+   "period": "janeiro a outubro de 2019, 2025 e 2026",
+   "unit": "variação das dormidas (%)",
+   "sources": [
+    {
+     "name": "INE — Dormidas nos estabelecimentos de alojamento turístico por tipo, mensal (indicador 0009808), atualizado a 30-11-2026",
+     "url": "https://www.ine.pt/xurl/indx/0009808",
+     "accessed": "2026-12-02"
+    }
+   ],
+   "method": [
+    "Soma das dormidas mensais de janeiro a outubro em Portugal, por tipo de alojamento, comparada com os mesmos dez meses de 2019 e de 2025, para evitar efeitos de sazonalidade. Os dados de janeiro a setembro de 2026 são provisórios e os de outubro preliminares. Hotelaria = soma dos cinco tipos; total = hotelaria + alojamento local + turismo no espaço rural e de habitação (conferido nos três anos).",
+    "O alojamento local só entra no inquérito a partir de dez camas, pelo que a maior parte das unidades pequenas fica de fora. O crescimento de cada tipo reflete a procura e também a abertura de novos estabelecimentos; os dados não permitem separar as duas coisas. Em outubro, o turismo rural teve 306 413 dormidas, contra 149 127 em outubro de 2019. Brutos em raw/turismo-tipos-out26/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-02",
+    "note": "Conferidos 56 valores do gráfico e 17 do texto contra a API do INE (0009808, atualizado a 30-11-2026) e os metadados; somas da hotelaria e do total conferidas. Corrigido o nome da categoria «Pousadas/Quintas da Madeira»."
+   }
+  }
+ ],
+ "chave": {
+  "id": "janela-de-overton",
+  "axis": "geopolitica",
+  "axisLabel": "Geopolítica e história",
+  "certainty": "Tese debatida",
+  "title": "A janela de Overton",
+  "concept": "É o intervalo de ideias que, num dado momento, um político pode defender sem parecer extremista. O que fica dentro é discutível; o que fica fora parece impensável. A tese diz que a janela se desloca com o tempo, e que a deslocam sobretudo a opinião pública e quem a tenta mudar, não os políticos.",
+  "lesson": [
+   "Em meados dos anos 1990, Joseph Overton, vice-presidente do Mackinac Center, um centro de estudos liberal do Michigan, tentou explicar aos financiadores para que servia o seu trabalho. Desenhou as opções possíveis para um tema, do mais ao menos intervencionista, e pôs por cima uma janela deslizante: o que um político podia defender sem perder eleições. Chegou a fazer uma maquete em cartão.",
+   "O mecanismo é simples. Os políticos raramente empurram a janela; detetam onde está e escolhem dentro dela. Quem a desloca são os argumentos, os acontecimentos e os grupos que defendem ideias nas margens até elas parecerem razoáveis. Funciona como uma moldura sobre uma régua: a régua fica igual, a moldura anda. Em 2006, o escritor Joshua Treviño propôs seis graus: impensável, radical, aceitável, sensato, popular e política pública.",
+   "É um conceito criado por um centro de estudos, útil para descrever, não uma lei testada. Não diz porque é que a janela se move nem quanto tempo demora, e explica com facilidade qualquer mudança depois de ela acontecer. Reduz a política a um só eixo, quando os temas se cruzam. E não é uma receita garantida: defender o extremo não torna automaticamente aceitável o que fica ao lado."
+  ],
+  "diagram": {
+   "title": "A mesma régua de opções, em dois momentos",
+   "svg": "<svg viewBox=\"0 0 340 268\" role=\"img\" aria-label=\"Esquema da janela de Overton. Uma coluna de onze opções para um mesmo tema, ordenadas pelo grau de aceitação proposto por Joshua Treviño: impensável, radical, aceitável, sensato, popular, política pública, popular, sensato, aceitável, radical, impensável. No primeiro momento, a janela cobre as sete opções do meio, de aceitável a aceitável. No segundo momento, a mesma janela desceu duas posições: duas opções de cima ficaram de fora e duas de baixo, antes radicais ou impensáveis, ficaram dentro. Os políticos tendem a escolher dentro da janela. Esquema ilustrativo, sem dados reais.\"><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><text x=\"173\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-ink)\">Momento 1</text><text x=\"283\" y=\"22\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-ink)\">Momento 2</text><g font-size=\"10.5\" fill=\"var(--key-ink-2)\" text-anchor=\"end\"><text x=\"118\" y=\"46\">Impensável</text><text x=\"118\" y=\"63\">Radical</text><text x=\"118\" y=\"80\">Aceitável</text><text x=\"118\" y=\"97\">Sensato</text><text x=\"118\" y=\"114\">Popular</text><text x=\"118\" y=\"131\" font-weight=\"700\" fill=\"var(--key-ink)\">Política pública</text><text x=\"118\" y=\"148\">Popular</text><text x=\"118\" y=\"165\">Sensato</text><text x=\"118\" y=\"182\">Aceitável</text><text x=\"118\" y=\"199\">Radical</text><text x=\"118\" y=\"216\">Impensável</text></g><g fill=\"none\" stroke=\"var(--key-rule)\"><rect x=\"128\" y=\"34\" width=\"90\" height=\"187\"/><rect x=\"238\" y=\"34\" width=\"90\" height=\"187\"/><path d=\"M128 51H218M128 68H218M128 85H218M128 102H218M128 119H218M128 136H218M128 153H218M128 170H218M128 187H218M128 204H218M238 51H328M238 68H328M238 85H328M238 102H328M238 119H328M238 136H328M238 153H328M238 170H328M238 187H328M238 204H328\"/></g><rect x=\"124\" y=\"68\" width=\"98\" height=\"119\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"2\"/><rect x=\"234\" y=\"102\" width=\"98\" height=\"119\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"2\"/><text x=\"173\" y=\"131\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">janela</text><text x=\"283\" y=\"165\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">janela</text><line x1=\"222\" y1=\"128\" x2=\"234\" y2=\"160\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.5\" marker-end=\"url(#chave-seta)\"/><text x=\"10\" y=\"242\" font-size=\"11\" fill=\"var(--key-ink)\">A régua de opções não muda; a moldura desliza.</text><text x=\"10\" y=\"260\" font-size=\"11\" fill=\"var(--key-ink)\">O que era radical pode passar a aceitável.</text></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais. Os graus de aceitação são os propostos por Joshua Treviño em 2006; os nomes de cada linha referem-se à posição no momento 1."
+  },
+  "aside": "Joseph Overton nunca usou a expressão «janela de Overton». Morreu a 30 de junho de 2003, aos 43 anos, num acidente de ultraleve no Michigan, e foi o colega Joseph Lehman quem deu à ideia o nome dele, em sua homenagem. Em 2010, Glenn Beck publicou um romance intitulado «The Overton Window», que tornou a expressão conhecida fora dos centros de estudos.",
+  "application": "Debates de políticas públicas em que uma medida passa, em poucos anos, de proposta marginal a programa de governo, ou o contrário; a estratégia declarada de centros de estudos e movimentos que defendem posições nas margens para deslocar o centro da discussão; a leitura que os partidos fazem das sondagens, mais perto de seguir a janela do que de a criar; e a análise de discursos que mudam o que se considera dizível em público.",
+  "motto": "Os políticos raramente abrem a janela; costumam ver para onde ela já se mexeu.",
+  "sources": [
+   {
+    "name": "Mackinac Center for Public Policy — «The Overton Window» (página do conceito)",
+    "url": "https://www.mackinac.org/31215",
+    "accessed": "2026-12-02"
+   },
+   {
+    "name": "Mackinac Center for Public Policy — Larry Reed e Joe Lehman sobre a janela de Overton e Joe Overton (podcast)",
+    "url": "https://www.mackinac.org/podcasts/the-overton-window/larry-reed-and-joe-lehman-on-the-overton-window-and-joe-overton",
+    "accessed": "2026-12-02"
+   },
+   {
+    "name": "Associated Press, notícia da morte de Joseph Overton (reproduzida pelo Mackinac Center)",
+    "url": "https://mackinac.org/5535",
+    "accessed": "2026-12-02"
+   },
+   {
+    "name": "Reason — «Joseph P. Overton, RIP» (2-7-2003)",
+    "url": "https://reason.com/2003/07/02/joseph-p-overton-rip/printer",
+    "accessed": "2026-12-02"
+   },
+   {
+    "name": "Wikipedia — Overton window (secundária; inclui os graus de Treviño e a crítica ao conceito)",
+    "url": "https://en.wikipedia.org/wiki/Overton_window",
+    "accessed": "2026-12-02"
+   },
+   {
+    "name": "The New Republic — «The flaws of the Overton window theory» (2016)",
+    "url": "https://newrepublic.com/article/138003/flaws-overton-window-theory",
+    "accessed": "2026-12-02"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: «tese debatida». A janela de Overton é um modelo descritivo criado num centro de estudos para explicar a sua estratégia, não uma teoria testada empiricamente; não tem medida nem previsões verificáveis, e há críticos que a consideram demasiado simples (um único eixo) e fácil de aplicar depois dos factos.",
+   "A ordem dos acontecimentos (ideia de Overton em meados dos anos 1990, nome dado por Joseph Lehman depois da morte de Overton em 2003, graus de Joshua Treviño em 2006, romance de Glenn Beck) segue as páginas do Mackinac Center, a notícia da Associated Press e a Wikipedia. As páginas do Mackinac Center não abriram neste ambiente; o conteúdo foi confirmado por resumos de pesquisa e fontes secundárias. O romance de Glenn Beck saiu em junho de 2010."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-02",
+   "note": "Rotação de eixos conferida (geopolítica, o eixo elegível que saiu há mais tempo); factos confirmados por pesquisa (origem no Mackinac Center, maquete, nome dado por Joseph Lehman, morte a 30-06-2003 aos 43 anos, graus de Treviño em 2006, romance de 2010); regras do esquema SVG cumpridas. Precisados o tipo de avião e a data do romance."
+  }
+ }
+}

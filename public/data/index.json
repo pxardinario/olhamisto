@@ -1,8 +1,98 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-01T07:37:50.562Z",
- "latest": "2026-12-01",
+ "updated": "2026-12-02T07:31:28.876Z",
+ "latest": "2026-12-02",
  "editions": [
+  {
+   "date": "2026-12-02",
+   "number": 22,
+   "lead": "utentes-sem-medico-familia-2016-2026",
+   "opening": "Quatro histórias para quarta-feira: os utentes que o SNS ganhou sem médico de família, os retornos de migrantes na UE, o mapa do uso da IA generativa e o turismo rural, que cresceu mais do que qualquer outro alojamento desde 2019.",
+   "pieces": [
+    {
+     "id": "utentes-sem-medico-familia-2016-2026",
+     "title": "Desde 2019, o SNS ganhou 566 mil utentes inscritos e perdeu 295 mil com médico de família",
+     "kind": "descoberta",
+     "theme": "saude",
+     "themeLabel": "Saúde",
+     "vizType": "linha",
+     "vizLabel": "Linha mensal · 126 meses · cursor",
+     "interactive": true,
+     "question": "Porque é que o número de utentes sem médico de família mais do que duplicou desde 2019?",
+     "finding": "Em junho de 2026, 1 672 130 utentes inscritos nos centros de saúde do continente não tinham médico de família atribuído, 15,5% do total. Em junho de 2019 eram 798 861. Nesses sete anos, os inscritos aumentaram 565 560 e os utentes com médico diminuíram 295 002: a subida dos que não têm médico soma as duas coisas, mais a descida dos que estavam sem médico por opção. O mínimo da série foi em setembro de 2019 (641 228); o máximo, em maio de 2023 (1 757 747).",
+     "period": "janeiro de 2016 – junho de 2026 (mensal)",
+     "dataset": "utentes-sem-medico-familia-2016-2026",
+     "sourceNames": [
+      "SNS — Portal da Transparência (ACSS), conjunto utentes-inscritos-em-cuidados-de-saude-primarios"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "retornos-migrantes-ue-2021-2026",
+     "title": "A UE fez mais 62% de retornos de migrantes em 2025 do que em 2022. Os forçados subiram 17%",
+     "kind": "atualidade",
+     "theme": "geopolitica",
+     "themeLabel": "Geopolítica",
+     "vizType": "colunas",
+     "vizLabel": "Colunas empilhadas · 22 trimestres · duas vistas",
+     "interactive": true,
+     "question": "O aumento dos retornos de migrantes em situação irregular na UE veio das expulsões forçadas?",
+     "finding": "Em 2025, os Estados da UE retornaram 153 635 nacionais de países terceiros na sequência de uma ordem de saída, mais 62,3% do que em 2022 (94 675). Os retornos forçados passaram de 53 530 para 62 740 (+17,2%); os outros, sobretudo voluntários, mais do que duplicaram, de 41 145 para 90 895, e explicam 84,4% do aumento. Por cada 100 ordens de saída emitidas, houve 31,5 retornos, contra 22,1 em 2022.",
+     "period": "1.º trimestre de 2021 – 2.º trimestre de 2026",
+     "dataset": "retornos-migrantes-ue-2021-2026",
+     "sourceNames": [
+      "Eurostat — Third-country nationals returned following an order to leave (migr_eirtn1), atualizado a 27-11-2026",
+      "Eurostat — Third country nationals ordered to leave (migr_eiord1), atualizado a 27-11-2026",
+      "Comissão Europeia — acordo político sobre o regulamento do retorno (representação no Luxemburgo, 2-6-2026)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "ia-generativa-uso-paises-2026",
+     "title": "Quase metade dos irlandeses e dos franceses em idade ativa usa IA generativa. Em Portugal, 27%",
+     "kind": "descoberta",
+     "theme": "tecnologia",
+     "themeLabel": "Tecnologia",
+     "vizType": "halteres",
+     "vizLabel": "Halteres 2025 → 2026 · 33 países · ordenação alternável",
+     "interactive": true,
+     "question": "Em que países a IA generativa já chegou a mais gente, e onde fica Portugal?",
+     "finding": "No 2.º trimestre de 2026, 27,4% da população portuguesa entre os 15 e os 64 anos usou uma ferramenta de IA generativa, segundo as estimativas da Microsoft: acima da média mundial (18,8%), mas abaixo de 16 dos 22 países da UE com estimativa. Na Irlanda foram 49,9%, em França 49,6% e em Espanha 45,1%; nos EUA, 33,0%. Nos Emirados Árabes Unidos, 73,3%.",
+     "period": "1.º semestre de 2025 e 2.º trimestre de 2026",
+     "dataset": "ia-generativa-uso-paises-2025-2026",
+     "sourceNames": [
+      "Microsoft AI Economy Institute — AI Diffusion Report, dados e relatório do 2.º trimestre de 2026 (repositório oficial no GitHub, licença MIT)",
+      "Microsoft AI Economy Institute — Misra, Wang, McCullers, White e Lavista Ferres (2025), «Measuring AI Diffusion: A Population-Normalized Metric for Tracking Global AI Usage», arXiv 2511.02781",
+      "Our World in Data — descrição do indicador no catálogo de dados (secundária)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "dormidas-tipo-alojamento-2019-2026",
+     "title": "As dormidas no turismo rural subiram 74% desde 2019, quatro vezes mais do que o total",
+     "kind": "atualidade",
+     "theme": "turismo",
+     "themeLabel": "Turismo",
+     "vizType": "barras",
+     "vizLabel": "Barras horizontais · 7 tipos de alojamento · duas vistas",
+     "interactive": true,
+     "question": "Que tipo de alojamento ganhou mais com o crescimento do turismo desde antes da pandemia?",
+     "finding": "Entre janeiro e outubro de 2026, o turismo no espaço rural e de habitação teve 3 120 155 dormidas, mais 73,5% do que nos mesmos meses de 2019; o total do alojamento turístico cresceu 18,2%. Os hotéis subiram 20,3% e o alojamento local 17,1%; os aldeamentos turísticos ficaram 2,3% abaixo de 2019. Face a 2025, o total cresceu 1,7% e o alojamento local recuou 1,0%.",
+     "period": "janeiro a outubro de 2019, 2025 e 2026",
+     "dataset": "dormidas-tipo-alojamento-2019-2026",
+     "sourceNames": [
+      "INE — Dormidas nos estabelecimentos de alojamento turístico por tipo, mensal (indicador 0009808), atualizado a 30-11-2026"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "janela-de-overton",
+    "title": "A janela de Overton",
+    "axis": "geopolitica",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-01",
    "number": 21,
