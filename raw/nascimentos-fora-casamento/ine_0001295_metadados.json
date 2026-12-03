@@ -1,0 +1,488 @@
+[ {
+  "IndicadorCod" : "0001295",
+  "IndicadorNome" : "Nados-vivos fora do casamento (%); Anual - INE, Nados-vivos",
+  "Periodic" : "Anual",
+  "PrimeiroPeriodo" : "1970",
+  "UltimoPeriodo" : "2025",
+  "UnidadeMedida" : "Percentagem (%)",
+  "Potencia10" : "0",
+  "PrecisaoDecimal" : "2",
+  "Lingua" : "PT",
+  "DataUltimaAtualizacao" : "2026-04-30",
+  "DataExtracao" : "2026-12-03T07:20:07.742Z",
+  "Dimensoes" : {
+    "Descricao_Dim" : [ {
+      "dim_num" : "1",
+      "abrv" : "Período de referência dos dados",
+      "versao" : "XXXXX",
+      "nota_dsg" : "Dados referentes a 2025 apurados com base em informação registada nas Conservatórias do Registo Civil até março de 2026."
+    }, {
+      "dim_num" : "2",
+      "abrv" : "Local de residência (Portugal)",
+      "versao" : "05361"
+    } ],
+    "Categoria_Dim" : [ {
+      "Dim_Num1_S7A1970" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1970",
+        "categ_cod" : "S7A1970",
+        "categ_dsg" : "1970",
+        "categ_ord" : "19700101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1971" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1971",
+        "categ_cod" : "S7A1971",
+        "categ_dsg" : "1971",
+        "categ_ord" : "19710101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1972" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1972",
+        "categ_cod" : "S7A1972",
+        "categ_dsg" : "1972",
+        "categ_ord" : "19720101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1973" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1973",
+        "categ_cod" : "S7A1973",
+        "categ_dsg" : "1973",
+        "categ_ord" : "19730101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1974" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1974",
+        "categ_cod" : "S7A1974",
+        "categ_dsg" : "1974",
+        "categ_ord" : "19740101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1975" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1975",
+        "categ_cod" : "S7A1975",
+        "categ_dsg" : "1975",
+        "categ_ord" : "19750101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1976" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1976",
+        "categ_cod" : "S7A1976",
+        "categ_dsg" : "1976",
+        "categ_ord" : "19760101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1977" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1977",
+        "categ_cod" : "S7A1977",
+        "categ_dsg" : "1977",
+        "categ_ord" : "19770101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1978" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1978",
+        "categ_cod" : "S7A1978",
+        "categ_dsg" : "1978",
+        "categ_ord" : "19780101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1979" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1979",
+        "categ_cod" : "S7A1979",
+        "categ_dsg" : "1979",
+        "categ_ord" : "19790101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1980" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1980",
+        "categ_cod" : "S7A1980",
+        "categ_dsg" : "1980",
+        "categ_ord" : "19800101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1981" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1981",
+        "categ_cod" : "S7A1981",
+        "categ_dsg" : "1981",
+        "categ_ord" : "19810101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1982" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1982",
+        "categ_cod" : "S7A1982",
+        "categ_dsg" : "1982",
+        "categ_ord" : "19820101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1983" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1983",
+        "categ_cod" : "S7A1983",
+        "categ_dsg" : "1983",
+        "categ_ord" : "19830101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1984" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1984",
+        "categ_cod" : "S7A1984",
+        "categ_dsg" : "1984",
+        "categ_ord" : "19840101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1985" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1985",
+        "categ_cod" : "S7A1985",
+        "categ_dsg" : "1985",
+        "categ_ord" : "19850101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1986" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1986",
+        "categ_cod" : "S7A1986",
+        "categ_dsg" : "1986",
+        "categ_ord" : "19860101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1987" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1987",
+        "categ_cod" : "S7A1987",
+        "categ_dsg" : "1987",
+        "categ_ord" : "19870101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1988" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1988",
+        "categ_cod" : "S7A1988",
+        "categ_dsg" : "1988",
+        "categ_ord" : "19880101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1989" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1989",
+        "categ_cod" : "S7A1989",
+        "categ_dsg" : "1989",
+        "categ_ord" : "19890101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1990" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1990",
+        "categ_cod" : "S7A1990",
+        "categ_dsg" : "1990",
+        "categ_ord" : "19900101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1991" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1991",
+        "categ_cod" : "S7A1991",
+        "categ_dsg" : "1991",
+        "categ_ord" : "19910101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1992" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1992",
+        "categ_cod" : "S7A1992",
+        "categ_dsg" : "1992",
+        "categ_ord" : "19920101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1993" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1993",
+        "categ_cod" : "S7A1993",
+        "categ_dsg" : "1993",
+        "categ_ord" : "19930101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1994" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1994",
+        "categ_cod" : "S7A1994",
+        "categ_dsg" : "1994",
+        "categ_ord" : "19940101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1995" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1995",
+        "categ_cod" : "S7A1995",
+        "categ_dsg" : "1995",
+        "categ_ord" : "19950101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1996" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1996",
+        "categ_cod" : "S7A1996",
+        "categ_dsg" : "1996",
+        "categ_ord" : "19960101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1997" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1997",
+        "categ_cod" : "S7A1997",
+        "categ_dsg" : "1997",
+        "categ_ord" : "19970101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1998" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1998",
+        "categ_cod" : "S7A1998",
+        "categ_dsg" : "1998",
+        "categ_ord" : "19980101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A1999" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A1999",
+        "categ_cod" : "S7A1999",
+        "categ_dsg" : "1999",
+        "categ_ord" : "19990101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2000" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2000",
+        "categ_cod" : "S7A2000",
+        "categ_dsg" : "2000",
+        "categ_ord" : "20000101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2001" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2001",
+        "categ_cod" : "S7A2001",
+        "categ_dsg" : "2001",
+        "categ_ord" : "20010101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2002" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2002",
+        "categ_cod" : "S7A2002",
+        "categ_dsg" : "2002",
+        "categ_ord" : "20020101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2003" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2003",
+        "categ_cod" : "S7A2003",
+        "categ_dsg" : "2003",
+        "categ_ord" : "20030101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2004" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2004",
+        "categ_cod" : "S7A2004",
+        "categ_dsg" : "2004",
+        "categ_ord" : "20040101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2005" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2005",
+        "categ_cod" : "S7A2005",
+        "categ_dsg" : "2005",
+        "categ_ord" : "20050101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2006" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2006",
+        "categ_cod" : "S7A2006",
+        "categ_dsg" : "2006",
+        "categ_ord" : "20060101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2007" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2007",
+        "categ_cod" : "S7A2007",
+        "categ_dsg" : "2007",
+        "categ_ord" : "20070101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2008" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2008",
+        "categ_cod" : "S7A2008",
+        "categ_dsg" : "2008",
+        "categ_ord" : "20080101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2009" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2009",
+        "categ_cod" : "S7A2009",
+        "categ_dsg" : "2009",
+        "categ_ord" : "20090101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2010" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2010",
+        "categ_cod" : "S7A2010",
+        "categ_dsg" : "2010",
+        "categ_ord" : "20100101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2011" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2011",
+        "categ_cod" : "S7A2011",
+        "categ_dsg" : "2011",
+        "categ_ord" : "20110101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2012" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2012",
+        "categ_cod" : "S7A2012",
+        "categ_dsg" : "2012",
+        "categ_ord" : "20120101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2013" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2013",
+        "categ_cod" : "S7A2013",
+        "categ_dsg" : "2013",
+        "categ_ord" : "20130101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2014" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2014",
+        "categ_cod" : "S7A2014",
+        "categ_dsg" : "2014",
+        "categ_ord" : "20140101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2015" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2015",
+        "categ_cod" : "S7A2015",
+        "categ_dsg" : "2015",
+        "categ_ord" : "20150101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2016" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2016",
+        "categ_cod" : "S7A2016",
+        "categ_dsg" : "2016",
+        "categ_ord" : "20160101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2017" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2017",
+        "categ_cod" : "S7A2017",
+        "categ_dsg" : "2017",
+        "categ_ord" : "20170101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2018" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2018",
+        "categ_cod" : "S7A2018",
+        "categ_dsg" : "2018",
+        "categ_ord" : "20180101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2019" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2019",
+        "categ_cod" : "S7A2019",
+        "categ_dsg" : "2019",
+        "categ_ord" : "20190101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2020" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2020",
+        "categ_cod" : "S7A2020",
+        "categ_dsg" : "2020",
+        "categ_ord" : "20200101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2021" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2021",
+        "categ_cod" : "S7A2021",
+        "categ_dsg" : "2021",
+        "categ_ord" : "20210101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2022" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2022",
+        "categ_cod" : "S7A2022",
+        "categ_dsg" : "2022",
+        "categ_ord" : "20220101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2023" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2023",
+        "categ_cod" : "S7A2023",
+        "categ_dsg" : "2023",
+        "categ_ord" : "20230101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2024" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2024",
+        "categ_cod" : "S7A2024",
+        "categ_dsg" : "2024",
+        "categ_ord" : "20240101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num1_S7A2025" : [ {
+        "dim_num" : "1",
+        "cat_id" : "S7A2025",
+        "categ_cod" : "S7A2025",
+        "categ_dsg" : "2025",
+        "categ_ord" : "20250101",
+        "categ_nivel" : "1"
+      } ],
+      "Dim_Num2_PT" : [ {
+        "dim_num" : "2",
+        "cat_id" : "PT",
+        "categ_cod" : "PT",
+        "categ_dsg" : "Portugal",
+        "categ_ord" : "1",
+        "categ_nivel" : "1"
+      } ]
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

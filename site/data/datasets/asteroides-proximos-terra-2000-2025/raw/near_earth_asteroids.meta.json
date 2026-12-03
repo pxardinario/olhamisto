@@ -1,0 +1,149 @@
+{
+  "short_name": "near_earth_asteroids",
+  "title": "Near-Earth Asteroids",
+  "description": "The NASA Center for Near-Earth Objects Studies (CNEOS) maintains a catalog of all Near-Earth Asteroids known to date. A near-Earth asteroid is an asteroid whose orbit brings it into proximity with Earth. By convention, a Solar System body is considered \"near Earth\" if its closest approach to the Sun is less than 1.3 astronomical units (AU).",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "space",
+    "short_name": "near_earth_asteroids",
+    "title": "Near-Earth Asteroids",
+    "description": "The NASA Center for Near-Earth Objects Studies (CNEOS) maintains a catalog of all Near-Earth Asteroids known to date. A near-Earth asteroid is an asteroid whose orbit brings it into proximity with Earth. By convention, a Solar System body is considered \"near Earth\" if its closest approach to the Sun is less than 1.3 astronomical units (AU).",
+    "is_public": true,
+    "version": "2026-01-08",
+    "update_period_days": 365,
+    "non_redistributable": false,
+    "jsonld": false,
+    "owners": [
+      "Pablo Rosado"
+    ],
+    "source_checksum": "3f28d1ab10a203164ef748074eb63d5c"
+  },
+  "primary_key": [
+    "country",
+    "year"
+  ],
+  "dimensions": [
+    {
+      "name": "country",
+      "slug": "country"
+    },
+    {
+      "name": "year",
+      "slug": "year"
+    }
+  ],
+  "fields": {
+    "country": {},
+    "year": {
+      "origins": [
+        {
+          "producer": "NASA Center for Near-Earth Object Studies",
+          "title": "Near-Earth Asteroids",
+          "description": "The NASA Center for Near-Earth Objects Studies (CNEOS) maintains a catalog of all Near-Earth Asteroids known to date. A near-Earth asteroid is an asteroid whose orbit brings it into proximity with Earth. By convention, a Solar System body is considered \"near Earth\" if its closest approach to the Sun is less than 1.3 astronomical units (AU).",
+          "citation_full": "CNEOS (2026). Discovery Statistics: Cumulative Totals of Near-Earth Asteroids (NEAs). Center for Near-Earth Object Studies. Jet Propulsion Laboratory, NASA. Retrieved from https://cneos.jpl.nasa.gov/stats/totals.html",
+          "attribution_short": "NASA CNEOS",
+          "url_main": "https://cneos.jpl.nasa.gov/stats/totals.html",
+          "date_accessed": "2026-01-08",
+          "date_published": "2026-01-08",
+          "license": {
+            "name": "CC0",
+            "url": "https://science.data.nasa.gov/about/license"
+          }
+        }
+      ]
+    },
+    "larger_than_1km": {
+      "title": "Near-Earth asteroids larger than 1 kilometer",
+      "description_short": "Cumulative number of discovered asteroids with an orbit that brings them into proximity with Earth and a size larger than 1 kilometer.",
+      "origins": [
+        {
+          "producer": "NASA Center for Near-Earth Object Studies",
+          "title": "Near-Earth Asteroids",
+          "description": "The NASA Center for Near-Earth Objects Studies (CNEOS) maintains a catalog of all Near-Earth Asteroids known to date. A near-Earth asteroid is an asteroid whose orbit brings it into proximity with Earth. By convention, a Solar System body is considered \"near Earth\" if its closest approach to the Sun is less than 1.3 astronomical units (AU).",
+          "citation_full": "CNEOS (2026). Discovery Statistics: Cumulative Totals of Near-Earth Asteroids (NEAs). Center for Near-Earth Object Studies. Jet Propulsion Laboratory, NASA. Retrieved from https://cneos.jpl.nasa.gov/stats/totals.html",
+          "attribution_short": "NASA CNEOS",
+          "url_main": "https://cneos.jpl.nasa.gov/stats/totals.html",
+          "date_accessed": "2026-01-08",
+          "date_published": "2026-01-08",
+          "license": {
+            "name": "CC0",
+            "url": "https://science.data.nasa.gov/about/license"
+          }
+        }
+      ],
+      "unit": "asteroids",
+      "short_unit": "",
+      "display": {
+        "numDecimalPlaces": 0
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Space Exploration & Satellites"
+        ]
+      }
+    },
+    "between_140m_and_1km": {
+      "title": "Near-Earth asteroids between 140 meters and 1 kilometer",
+      "description_short": "Cumulative number of discovered asteroids with an orbit that brings them into proximity with Earth and a size between 140 meters and 1 kilometer.",
+      "origins": [
+        {
+          "producer": "NASA Center for Near-Earth Object Studies",
+          "title": "Near-Earth Asteroids",
+          "description": "The NASA Center for Near-Earth Objects Studies (CNEOS) maintains a catalog of all Near-Earth Asteroids known to date. A near-Earth asteroid is an asteroid whose orbit brings it into proximity with Earth. By convention, a Solar System body is considered \"near Earth\" if its closest approach to the Sun is less than 1.3 astronomical units (AU).",
+          "citation_full": "CNEOS (2026). Discovery Statistics: Cumulative Totals of Near-Earth Asteroids (NEAs). Center for Near-Earth Object Studies. Jet Propulsion Laboratory, NASA. Retrieved from https://cneos.jpl.nasa.gov/stats/totals.html",
+          "attribution_short": "NASA CNEOS",
+          "url_main": "https://cneos.jpl.nasa.gov/stats/totals.html",
+          "date_accessed": "2026-01-08",
+          "date_published": "2026-01-08",
+          "license": {
+            "name": "CC0",
+            "url": "https://science.data.nasa.gov/about/license"
+          }
+        }
+      ],
+      "unit": "asteroids",
+      "short_unit": "",
+      "display": {
+        "numDecimalPlaces": 0
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Space Exploration & Satellites"
+        ]
+      }
+    },
+    "smaller_than_140m": {
+      "title": "Near-Earth asteroids smaller than 140 meters",
+      "description_short": "Cumulative number of discovered asteroids with an orbit that brings them into proximity with Earth and a size smaller than 140 meters.",
+      "origins": [
+        {
+          "producer": "NASA Center for Near-Earth Object Studies",
+          "title": "Near-Earth Asteroids",
+          "description": "The NASA Center for Near-Earth Objects Studies (CNEOS) maintains a catalog of all Near-Earth Asteroids known to date. A near-Earth asteroid is an asteroid whose orbit brings it into proximity with Earth. By convention, a Solar System body is considered \"near Earth\" if its closest approach to the Sun is less than 1.3 astronomical units (AU).",
+          "citation_full": "CNEOS (2026). Discovery Statistics: Cumulative Totals of Near-Earth Asteroids (NEAs). Center for Near-Earth Object Studies. Jet Propulsion Laboratory, NASA. Retrieved from https://cneos.jpl.nasa.gov/stats/totals.html",
+          "attribution_short": "NASA CNEOS",
+          "url_main": "https://cneos.jpl.nasa.gov/stats/totals.html",
+          "date_accessed": "2026-01-08",
+          "date_published": "2026-01-08",
+          "license": {
+            "name": "CC0",
+            "url": "https://science.data.nasa.gov/about/license"
+          }
+        }
+      ],
+      "unit": "asteroids",
+      "short_unit": "",
+      "display": {
+        "numDecimalPlaces": 0
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Space Exploration & Satellites"
+        ]
+      }
+    }
+  }
+}

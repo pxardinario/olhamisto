@@ -1,0 +1,351 @@
+[ {
+  "IndicadorCod" : "0001295",
+  "IndicadorDsg" : "Nados-vivos fora do casamento (%); Anual - INE, Nados-vivos",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0001295&lingua=PT",
+  "DataExtracao" : "2026-12-03T07:19:51.669Z",
+  "DataUltimoAtualizacao" : "2026-04-30",
+  "UltimoPref" : "2025",
+  "Dados" : {
+    "1970" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "6,91",
+      "valor" : "6.91"
+    } ],
+    "1971" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "7,57",
+      "valor" : "7.57"
+    } ],
+    "1972" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "7,12",
+      "valor" : "7.12"
+    } ],
+    "1973" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "7,16",
+      "valor" : "7.16"
+    } ],
+    "1974" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "7,24",
+      "valor" : "7.24"
+    } ],
+    "1975" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "7,17",
+      "valor" : "7.17"
+    } ],
+    "1976" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "7,33",
+      "valor" : "7.33"
+    } ],
+    "1977" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "7,18",
+      "valor" : "7.18"
+    } ],
+    "1978" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "7,70",
+      "valor" : "7.7"
+    } ],
+    "1979" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "8,21",
+      "valor" : "8.21"
+    } ],
+    "1980" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "9,20",
+      "valor" : "9.2"
+    } ],
+    "1981" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "9,50",
+      "valor" : "9.5"
+    } ],
+    "1982" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "10,04",
+      "valor" : "10.04"
+    } ],
+    "1983" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "10,71",
+      "valor" : "10.71"
+    } ],
+    "1984" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "11,48",
+      "valor" : "11.48"
+    } ],
+    "1985" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "12,34",
+      "valor" : "12.34"
+    } ],
+    "1986" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "12,76",
+      "valor" : "12.76"
+    } ],
+    "1987" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "13,25",
+      "valor" : "13.25"
+    } ],
+    "1988" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "13,71",
+      "valor" : "13.71"
+    } ],
+    "1989" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "14,55",
+      "valor" : "14.55"
+    } ],
+    "1990" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "14,71",
+      "valor" : "14.71"
+    } ],
+    "1991" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "15,60",
+      "valor" : "15.6"
+    } ],
+    "1992" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "16,09",
+      "valor" : "16.09"
+    } ],
+    "1993" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "16,96",
+      "valor" : "16.96"
+    } ],
+    "1994" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "17,84",
+      "valor" : "17.84"
+    } ],
+    "1995" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "18,67",
+      "valor" : "18.67"
+    } ],
+    "1996" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "18,66",
+      "valor" : "18.66"
+    } ],
+    "1997" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "19,56",
+      "valor" : "19.56"
+    } ],
+    "1998" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "20,14",
+      "valor" : "20.14"
+    } ],
+    "1999" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "20,86",
+      "valor" : "20.86"
+    } ],
+    "2000" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "22,22",
+      "valor" : "22.22"
+    } ],
+    "2001" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "23,79",
+      "valor" : "23.79"
+    } ],
+    "2002" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "25,48",
+      "valor" : "25.48"
+    } ],
+    "2003" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "26,89",
+      "valor" : "26.89"
+    } ],
+    "2004" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "29,07",
+      "valor" : "29.07"
+    } ],
+    "2005" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "30,10",
+      "valor" : "30.1"
+    } ],
+    "2006" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "31,61",
+      "valor" : "31.61"
+    } ],
+    "2007" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "33,61",
+      "valor" : "33.61"
+    } ],
+    "2008" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "36,19",
+      "valor" : "36.19"
+    } ],
+    "2009" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "38,12",
+      "valor" : "38.12"
+    } ],
+    "2010" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "41,27",
+      "valor" : "41.27"
+    } ],
+    "2011" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "42,85",
+      "valor" : "42.85"
+    } ],
+    "2012" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "45,58",
+      "valor" : "45.58"
+    } ],
+    "2013" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "47,63",
+      "valor" : "47.63"
+    } ],
+    "2014" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "49,35",
+      "valor" : "49.35"
+    } ],
+    "2015" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "50,71",
+      "valor" : "50.71"
+    } ],
+    "2016" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "52,76",
+      "valor" : "52.76"
+    } ],
+    "2017" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "54,92",
+      "valor" : "54.92"
+    } ],
+    "2018" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "55,88",
+      "valor" : "55.88"
+    } ],
+    "2019" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "56,76",
+      "valor" : "56.76"
+    } ],
+    "2020" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "57,93",
+      "valor" : "57.93"
+    } ],
+    "2021" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "60,04",
+      "valor" : "60.04"
+    } ],
+    "2022" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "60,15",
+      "valor" : "60.15"
+    } ],
+    "2023" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "59,50",
+      "valor" : "59.5"
+    } ],
+    "2024" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "59,24",
+      "valor" : "59.24"
+    } ],
+    "2025" : [ {
+      "geocod" : "PT",
+      "geodsg" : "Portugal",
+      "ind_string" : "59,16",
+      "valor" : "59.16"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

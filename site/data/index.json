@@ -1,8 +1,103 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-02T07:31:28.876Z",
- "latest": "2026-12-02",
+ "updated": "2026-12-03T07:34:05.782Z",
+ "latest": "2026-12-03",
  "editions": [
+  {
+   "date": "2026-12-03",
+   "number": 23,
+   "lead": "carros-eletricos-ue-2025",
+   "opening": "Quatro histórias para quinta-feira: os carros elétricos que Portugal compra mais do que quase todo o Sul da Europa, o porto de Sines, os asteroides que ainda ninguém viu e os bebés que nascem fora do casamento.",
+   "pieces": [
+    {
+     "id": "carros-eletricos-ue-2025",
+     "title": "Em 2025, quase um em cada quatro carros novos matriculados em Portugal era 100% elétrico. Em Espanha, menos de um em dez",
+     "kind": "atualidade",
+     "theme": "tecnologia",
+     "themeLabel": "Tecnologia",
+     "vizType": "halteres",
+     "vizLabel": "Halteres 2019 → 2025 · 27 países e UE · ordenação alternável",
+     "interactive": true,
+     "question": "Onde fica Portugal na passagem para o carro elétrico, comparado com o resto da UE?",
+     "finding": "Em 2025, 23,3% dos automóveis ligeiros de passageiros novos matriculados em Portugal eram elétricos a bateria (52 436 em 225 243), contra 3,1% em 2019. Portugal ficou em 8.º lugar na UE, acima da média (17,3%), da França (19,4%) e da Alemanha (19,1%), e muito à frente de Espanha (8,7%) e Itália (6,1%). A Dinamarca chegou aos 67,8%.",
+     "period": "2019 e 2025",
+     "dataset": "carros-eletricos-ue-2019-2025",
+     "sourceNames": [
+      "Eurostat — New passenger cars by type of motor energy (road_eqr_carpda), atualizado a 02-12-2026",
+      "Eurostat — metadados das estatísticas de equipamento de transporte rodoviário (road_eqs_esms)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "portos-contentores-sines",
+     "title": "Em 2005, Sines movimentou o equivalente a 51 mil contentores. Em 2025, a 1,7 milhões, mais do que Leixões e Lisboa juntos",
+     "kind": "atualidade",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "linha",
+     "vizLabel": "Linhas · 5 portos · escala log ⇄ linear · cursor",
+     "interactive": true,
+     "question": "Como mudou o lugar dos portos portugueses no tráfego europeu de contentores?",
+     "finding": "Sines passou de 51 mil TEU em 2005 para 1,72 milhões em 2025, 33,7 vezes mais, e movimenta desde 2014 mais contentores do que Leixões e Lisboa juntos (em 2025, 1,5 vezes). Foi o 13.º na lista dos grandes portos de contentores da UE do Eurostat em 2025, apesar de ter caído 10% face ao máximo de 2024. Lisboa movimentou menos do que em 2005.",
+     "period": "2005–2025 (anual)",
+     "dataset": "portos-contentores-sines-2005-2025",
+     "sourceNames": [
+      "Eurostat — Volume of containers handled in the top 20 EU main ports by loading status (mar_mg_am_pvh), atualizado a 02-12-2026",
+      "AMT — Autoridade da Mobilidade e dos Transportes, relatório de acompanhamento do mercado portuário (dezembro de 2025)",
+      "ECO — «Porto de Sines fecha 2025 com quebra de 12%. Instabilidade laboral “não foi alheia” à descida» (05-02-2026)",
+      "Lloyd's List — One Hundred Ports, Marsaxlokk (secundária)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "asteroides-proximos-terra",
+     "title": "Conhecem-se 40 mil asteroides próximos da Terra. Dos que têm mais de 140 metros, falta encontrar cerca de metade",
+     "kind": "descoberta",
+     "theme": "ciencia",
+     "themeLabel": "Ciência",
+     "vizType": "colunas",
+     "vizLabel": "Colunas empilhadas · 26 anos · duas vistas",
+     "interactive": true,
+     "question": "Quantos dos asteroides próximos da Terra já foram encontrados, e quantos faltam?",
+     "finding": "No fim de 2025, a NASA contava 40 207 asteroides próximos da Terra, 71,4% com menos de 140 metros. Dos de 140 metros ou mais conheciam-se 11 501, entre 46% e 58% dos que se estima existirem (de 20 mil a 25 mil, conforme a estimativa). Os maiores de 1 km quase deixaram de aparecer: só mais 46 desde 2015.",
+     "period": "2000–2025 (acumulado no fim de cada ano)",
+     "dataset": "asteroides-proximos-terra-2000-2025",
+     "sourceNames": [
+      "NASA CNEOS (JPL) — Discovery Statistics: Cumulative Totals of Near-Earth Asteroids",
+      "Our World in Data — catálogo de dados, near_earth_asteroids (cópia secundária dos totais da CNEOS, recolhida a 08-01-2026)",
+      "NASA — Report of the Near-Earth Object Science Definition Team (2017)",
+      "Nesvorný et al. (2024), «NEOMOD 3: The debiased size distribution of Near Earth Objects», Icarus 417, 116110",
+      "NASA — Planetary Defense, Near-Earth Asteroids"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "nascimentos-fora-casamento",
+     "title": "Em 1970, sete em cada cem bebés nasciam fora do casamento em Portugal. Desde 2015, são mais de metade",
+     "kind": "descoberta",
+     "theme": "sociedade",
+     "themeLabel": "Sociedade",
+     "vizType": "linha",
+     "vizLabel": "Linha anual · 56 anos · cursor",
+     "interactive": true,
+     "question": "Como mudou, em meio século, a relação entre casamento e filhos em Portugal?",
+     "finding": "A proporção de nados-vivos fora do casamento passou de 6,9% em 1970 para 59,2% em 2025, com o máximo em 2022 (60,2%), e passou de metade em 2015. A subida mais rápida foi entre 2000 e 2010: mais 19,1 pontos. Em 2025, quase três em cada quatro destes bebés tinham pais a viver juntos.",
+     "period": "1970–2025 (anual)",
+     "dataset": "nascimentos-fora-casamento-1970-2025",
+     "sourceNames": [
+      "INE — Nados-vivos fora do casamento (%), indicador 0001295 (Portugal, 1970–2025)",
+      "INE — Nados-vivos fora do casamento (%) por local de residência (NUTS 2024), indicador 0012452, e com coabitação dos pais (%), indicador 0012451 (2021–2025)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "lei-do-quadrado-cubo",
+    "title": "A lei do quadrado-cubo",
+    "axis": "ciencia",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-02",
    "number": 22,

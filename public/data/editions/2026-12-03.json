@@ -1,0 +1,279 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-03",
+ "number": 23,
+ "status": "publicada",
+ "opening": "Quatro histórias para quinta-feira: os carros elétricos que Portugal compra mais do que quase todo o Sul da Europa, o porto de Sines, os asteroides que ainda ninguém viu e os bebés que nascem fora do casamento.",
+ "lead": "carros-eletricos-ue-2025",
+ "generatedAt": "2026-12-03T08:30:00+00:00",
+ "limitations": [
+  "Edição com quatro peças, abaixo do objetivo de cinco: as outras candidatas com dados acessíveis repetiam temas recentes ou seriam a terceira comparação «Portugal e a Europa» (quota renováveis 2025 da UE, publicada a 2 de dezembro), e não houve tempo para produzir outra com o mesmo rigor.",
+  "Mistura da edição: 2 peças de atualidade (carros elétricos e portos de contentores, Eurostat de 2 de dezembro) e 2 de descoberta. Peças do tipo «Portugal comparado com a Europa» com fonte oficial: duas (carros elétricos; portos). Fonte não oficial: NASA CNEOS, base de dados científica de asteroides. Sem Portugal como ângulo principal: asteroides. Tipos de gráfico: halteres, colunas e duas linhas.",
+  "Candidatas rejeitadas ou adiadas: receitas da NVIDIA por segmento (licença «© NVIDIA»), objetos em órbita baixa da Força Espacial dos EUA (contagens de detritos difíceis de verificar sem acesso ao Space-Track), nascimentos nacionais contra estimativas da ONU (terceiro tema de natalidade em três semanas), descendência final das gerações na Europa (adiada pela mesma razão), quota de renováveis de 2025 (quota de comparações com a Europa).",
+  "Acesso: o grapher da Our World in Data e a API do Banco Mundial falharam no teste inicial; www.nasa.gov, arxiv.org e o PDF da AMT não abriram no WebFetch, e os factos que deles dependem foram confirmados por resumos de pesquisa. O verificador também não abriu cneos.jpl.nasa.gov, harpers.org nem ui.adsabs.harvard.edu.",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas, depois de correções (Malta acima de Portugal e subida acelerada nos carros elétricos; posição de Sines sem Marsaxlokk; registo da coabitação desde 1995; nota sobre tamanhos estimados pelo brilho nos asteroides)."
+ ],
+ "pieces": [
+  {
+   "id": "carros-eletricos-ue-2025",
+   "slug": "carros-novos-eletricos-portugal-uniao-europeia-2019-2025",
+   "kind": "atualidade",
+   "theme": "tecnologia",
+   "themeLabel": "Tecnologia",
+   "vizType": "halteres",
+   "vizLabel": "Halteres 2019 → 2025 · 27 países e UE · ordenação alternável",
+   "interactive": true,
+   "title": "Em 2025, quase um em cada quatro carros novos matriculados em Portugal era 100% elétrico. Em Espanha, menos de um em dez",
+   "question": "Onde fica Portugal na passagem para o carro elétrico, comparado com o resto da UE?",
+   "finding": "Em 2025, 23,3% dos automóveis ligeiros de passageiros novos matriculados em Portugal eram elétricos a bateria (52 436 em 225 243), contra 3,1% em 2019. Portugal ficou em 8.º lugar na UE, acima da média (17,3%), da França (19,4%) e da Alemanha (19,1%), e muito à frente de Espanha (8,7%) e Itália (6,1%). A Dinamarca chegou aos 67,8%.",
+   "context": "O Eurostat publicou a 2 de dezembro as matrículas de automóveis ligeiros de passageiros novos de 2025 por tipo de energia, a partir do questionário comum sobre transportes. Os números contam só os carros elétricos a bateria: os híbridos plug-in, que também carregam na tomada, ficam de fora. Em 2019, os elétricos eram 3,1% das matrículas em Portugal e 1,9% na média da UE.",
+   "interpretation": "Entre os grandes mercados do Sul da Europa, Portugal é a exceção: a proporção de elétricos é quase três vezes a espanhola e quase quatro vezes a italiana. Em 2025 passou de 19,9% para 23,3%, e os híbridos plug-in somaram outros 15,1% das matrículas portuguesas. A Dinamarca, que passou de 2,4% em 2019 para 67,8%, mostra até onde a mudança pode chegar em poucos anos.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "carros-eletricos-ue-2019-2025"
+   },
+   "period": "2019 e 2025",
+   "unit": "% dos automóveis ligeiros de passageiros novos matriculados",
+   "sources": [
+    {
+     "name": "Eurostat — New passenger cars by type of motor energy (road_eqr_carpda), atualizado a 02-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqr_carpda/default/table",
+     "accessed": "2026-12-03"
+    },
+    {
+     "name": "Eurostat — metadados das estatísticas de equipamento de transporte rodoviário (road_eqs_esms)",
+     "url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_eqs_esms.htm",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "method": [
+    "Proporção = carros novos elétricos a bateria (código ELC) a dividir pelo total de automóveis ligeiros de passageiros novos matriculados no ano, em cada país; os híbridos plug-in (ELC_PET_PI e ELC_DIE_PI) não entram. Os 27 países da UE e o agregado da UE calculado pelo Eurostat. Brutos em raw/carros-eletricos-ue/.",
+    "Há uma quebra de série entre 2024 e 2025: desde 2025, os veículos para fins especiais (por exemplo autocaravanas) entram na categoria M1 de automóveis de passageiros; Portugal, França e Eslovénia têm a marca «b» em 2025. Os valores de 2019 e 2025 da Bulgária, da Polónia e da Eslováquia e os de 2025 da Irlanda foram imputados pelo Eurostat a partir de dados da EAFO ou da ACEA (marca «i»)."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-03",
+    "note": "Conferidos cerca de 66 valores contra o Eurostat (56 percentagens do gráfico, contagens, rácios, posição) e a quebra de série de 2025 nos metadados. Corrigidas duas frases da interpretação (Malta está acima de Portugal; a subida acelerou em 2025, não abrandou) e a lista de valores imputados."
+   }
+  },
+  {
+   "id": "portos-contentores-sines",
+   "slug": "sines-contentores-portos-uniao-europeia-2005-2025",
+   "kind": "atualidade",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "linha",
+   "vizLabel": "Linhas · 5 portos · escala log ⇄ linear · cursor",
+   "interactive": true,
+   "title": "Em 2005, Sines movimentou o equivalente a 51 mil contentores. Em 2025, a 1,7 milhões, mais do que Leixões e Lisboa juntos",
+   "question": "Como mudou o lugar dos portos portugueses no tráfego europeu de contentores?",
+   "finding": "Sines passou de 51 mil TEU em 2005 para 1,72 milhões em 2025, 33,7 vezes mais, e movimenta desde 2014 mais contentores do que Leixões e Lisboa juntos (em 2025, 1,5 vezes). Foi o 13.º na lista dos grandes portos de contentores da UE do Eurostat em 2025, apesar de ter caído 10% face ao máximo de 2024. Lisboa movimentou menos do que em 2005.",
+   "context": "O Eurostat atualizou a 2 de dezembro as estatísticas dos portos de 2025, incluindo os contentores movimentados nos maiores portos da UE. A unidade é o TEU, o equivalente a um contentor de 20 pés: um contentor de 40 pés conta como dois. Os números incluem contentores cheios e vazios, carregados e descarregados em cada porto ao longo do ano.",
+   "interpretation": "Sines cresceu como Gdansk, na Polónia (de 63 mil para 2,6 milhões de TEU), enquanto Roterdão, o maior porto da UE, cresceu 50%. Segundo a Autoridade da Mobilidade e dos Transportes, o tráfego de Sines está mais exposto ao transbordo entre navios e às mudanças nas redes das companhias de navegação: em 2025, perdeu um serviço regular a meio do ano. A administração do porto aponta também a instabilidade laboral.",
+   "chart": {
+    "type": "lines",
+    "dataset": "portos-contentores-sines-2005-2025"
+   },
+   "period": "2005–2025 (anual)",
+   "unit": "milhares de TEU",
+   "sources": [
+    {
+     "name": "Eurostat — Volume of containers handled in the top 20 EU main ports by loading status (mar_mg_am_pvh), atualizado a 02-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/mar_mg_am_pvh/default/table",
+     "accessed": "2026-12-03"
+    },
+    {
+     "name": "AMT — Autoridade da Mobilidade e dos Transportes, relatório de acompanhamento do mercado portuário (dezembro de 2025)",
+     "url": "https://amt-autoridade.pt/media/5822/relatório_dezembro_2025.pdf",
+     "accessed": "2026-12-03"
+    },
+    {
+     "name": "ECO — «Porto de Sines fecha 2025 com quebra de 12%. Instabilidade laboral “não foi alheia” à descida» (05-02-2026)",
+     "url": "https://eco.sapo.pt/2026/02/05/porto-de-sines-fecha-2025-com-quebra-de-12-instabilidade-laboral-nao-foi-alheia-a-descida/",
+     "accessed": "2026-12-03"
+    },
+    {
+     "name": "Lloyd's List — One Hundred Ports, Marsaxlokk (secundária)",
+     "url": "https://www.lloydslist.com/LL1157760/76-Marsaxlokk-Malta",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "method": [
+    "Contentores movimentados por ano, cheios e vazios, em milhares de TEU, segundo o Eurostat. Escolheram-se os três portos portugueses da lista (Sines, Leixões e Lisboa), o maior porto da UE (Roterdão) e Gdansk, o de crescimento mais próximo do de Sines. Antuérpia-Bruges e HAROPA só aparecem como portos fundidos nos anos recentes e ficam de fora. Brutos em raw/portos-contentores-ue/.",
+    "A posição de Sines (13.º) é a ordem dos 30 portos com valor em 2025 na tabela do Eurostat, que reúne os portos que estiveram entre os 20 maiores da UE em algum ano. O papel do transbordo e a perda de um serviço regular em 2025 vêm do relatório da AMT, consultado através de resumos de pesquisa (o PDF não abriu neste ambiente). A lista do Eurostat não inclui Marsaxlokk (Malta), que movimentou cerca de 2,9 milhões de TEU em 2025, segundo a Lloyd's List; contando esse porto, Sines seria 14.º."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-03",
+    "note": "Conferidas as 105 células da série e a ordenação dos 30 portos contra o Eurostat; cálculos confirmados. A afirmação da AMT foi confirmada por pesquisa. Corrigida a posição de Sines: 13.º na lista do Eurostat, que não inclui Marsaxlokk (Malta)."
+   }
+  },
+  {
+   "id": "asteroides-proximos-terra",
+   "slug": "asteroides-proximos-terra-conhecidos-tamanho-2000-2025",
+   "kind": "descoberta",
+   "theme": "ciencia",
+   "themeLabel": "Ciência",
+   "vizType": "colunas",
+   "vizLabel": "Colunas empilhadas · 26 anos · duas vistas",
+   "interactive": true,
+   "title": "Conhecem-se 40 mil asteroides próximos da Terra. Dos que têm mais de 140 metros, falta encontrar cerca de metade",
+   "question": "Quantos dos asteroides próximos da Terra já foram encontrados, e quantos faltam?",
+   "finding": "No fim de 2025, a NASA contava 40 207 asteroides próximos da Terra, 71,4% com menos de 140 metros. Dos de 140 metros ou mais conheciam-se 11 501, entre 46% e 58% dos que se estima existirem (de 20 mil a 25 mil, conforme a estimativa). Os maiores de 1 km quase deixaram de aparecer: só mais 46 desde 2015.",
+   "context": "Um asteroide próximo da Terra é um asteroide cuja órbita o aproxima a menos de 1,3 unidades astronómicas do Sol. Em 2005, o Congresso dos EUA pediu à NASA que encontrasse 90% dos que têm 140 metros ou mais até 2020. O centro CNEOS, do Laboratório de Propulsão a Jato da NASA, publica o número acumulado de descobertas por classe de tamanho.",
+   "interpretation": "As descobertas aceleraram sobretudo nos objetos pequenos, mas a meta de 2020 ficou longe: nesse ano conheciam-se 9 399 asteroides de 140 metros ou mais, 38% da estimativa da NASA de 2017. Os de mais de 1 km, os mais brilhantes, estão quase todos identificados, e a NASA dá como encontrados mais de 90%. Os tamanhos são calculados a partir do brilho, não medidos.",
+   "chart": {
+    "type": "columns",
+    "dataset": "asteroides-proximos-terra-2000-2025"
+   },
+   "period": "2000–2025 (acumulado no fim de cada ano)",
+   "unit": "número de asteroides conhecidos",
+   "sources": [
+    {
+     "name": "NASA CNEOS (JPL) — Discovery Statistics: Cumulative Totals of Near-Earth Asteroids",
+     "url": "https://cneos.jpl.nasa.gov/stats/totals.html",
+     "accessed": "2026-12-03"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, near_earth_asteroids (cópia secundária dos totais da CNEOS, recolhida a 08-01-2026)",
+     "url": "https://catalog.ourworldindata.org/garden/space/2026-01-08/near_earth_asteroids/near_earth_asteroids.meta.json",
+     "accessed": "2026-12-03"
+    },
+    {
+     "name": "NASA — Report of the Near-Earth Object Science Definition Team (2017)",
+     "url": "https://cneos.jpl.nasa.gov/doc/2017_neo_sdt_final_e-version.pdf",
+     "accessed": "2026-12-03"
+    },
+    {
+     "name": "Nesvorný et al. (2024), «NEOMOD 3: The debiased size distribution of Near Earth Objects», Icarus 417, 116110",
+     "url": "https://ui.adsabs.harvard.edu/abs/2024Icar..41716110N",
+     "accessed": "2026-12-03"
+    },
+    {
+     "name": "NASA — Planetary Defense, Near-Earth Asteroids",
+     "url": "https://science.nasa.gov/science-research/planetary-science/planetary-defense/near-earth-asteroids/",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "method": [
+    "Totais acumulados de asteroides próximos da Terra descobertos até ao fim de cada ano, nas três classes de tamanho da CNEOS (mais de 1 km; de 140 m a 1 km; menos de 140 m), lidos no catálogo da Our World in Data sem alteração (licença CC0). A CNEOS atribui o tamanho a partir da magnitude absoluta (brilho), com uma refletividade média assumida; um objeto escuro pode ser maior do que a classe indica. Brutos em raw/asteroides-neo/.",
+    "As percentagens encontradas dividem os 11 501 asteroides conhecidos de 140 m ou mais por duas estimativas da população total: cerca de 25 mil (equipa científica da NASA, 2017) e 20 mil ± 2 mil (modelo NEOMOD 3, 2024). As estimativas e a meta de 2005 foram confirmadas por resumos de pesquisa; os documentos originais não abriram neste ambiente.",
+    "As classes da CNEOS são de magnitude absoluta (H ≤ 22 para cerca de 140 m; H ≤ 17,75 para cerca de 1 km) e as estimativas são de diâmetro, pelo que as percentagens são aproximadas: o NEOMOD 3 estima 830 ± 60 asteroides com mais de 1 km, menos do que os 877 catalogados nessa classe."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-03",
+    "note": "Conferidas as 78 células de 2000 a 2025 contra o catálogo da OWID e os cálculos; estimativas da NASA (2017) e do NEOMOD 3, meta de 2005 e definição de asteroide próximo da Terra confirmadas por pesquisa. Acrescentadas a nota sobre magnitude absoluta e a fonte da NASA para os maiores de 1 km."
+   }
+  },
+  {
+   "id": "nascimentos-fora-casamento",
+   "slug": "nascimentos-fora-casamento-portugal-1970-2025",
+   "kind": "descoberta",
+   "theme": "sociedade",
+   "themeLabel": "Sociedade",
+   "vizType": "linha",
+   "vizLabel": "Linha anual · 56 anos · cursor",
+   "interactive": true,
+   "title": "Em 1970, sete em cada cem bebés nasciam fora do casamento em Portugal. Desde 2015, são mais de metade",
+   "question": "Como mudou, em meio século, a relação entre casamento e filhos em Portugal?",
+   "finding": "A proporção de nados-vivos fora do casamento passou de 6,9% em 1970 para 59,2% em 2025, com o máximo em 2022 (60,2%), e passou de metade em 2015. A subida mais rápida foi entre 2000 e 2010: mais 19,1 pontos. Em 2025, quase três em cada quatro destes bebés tinham pais a viver juntos.",
+   "context": "O INE classifica cada nascimento como dentro ou fora do casamento dos pais. Um bebé nascido fora do casamento pode ter pais em união de facto, pais que não vivem juntos ou uma mãe sozinha; o INE regista também, desde 1995, os casos em que os pais coabitam. Os dados de 2025 usam a informação registada nas conservatórias até março de 2026.",
+   "interpretation": "A mudança foi lenta até ao fim do século: nos anos 1970 o valor quase não mexeu, e só passou de um quarto em 2002. Hoje, nascer fora do casamento é o mais comum em todas as sub-regiões do país, do Ave (50,6%) ao Alto Alentejo (75,3%). A maioria destes bebés tem pais que vivem juntos sem casar: cerca de 43,5% de todos os nascimentos de 2025.",
+   "chart": {
+    "type": "lines",
+    "dataset": "nascimentos-fora-casamento-1970-2025"
+   },
+   "period": "1970–2025 (anual)",
+   "unit": "% dos nados-vivos",
+   "sources": [
+    {
+     "name": "INE — Nados-vivos fora do casamento (%), indicador 0001295 (Portugal, 1970–2025)",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0001295&contexto=bd&selTab=tab2",
+     "accessed": "2026-12-03"
+    },
+    {
+     "name": "INE — Nados-vivos fora do casamento (%) por local de residência (NUTS 2024), indicador 0012452, e com coabitação dos pais (%), indicador 0012451 (2021–2025)",
+     "url": "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0012451&contexto=bd&selTab=tab2",
+     "accessed": "2026-12-03"
+    }
+   ],
+   "method": [
+    "Série anual do INE (indicador 0001295), sem transformações. Os valores regionais de 2025 são do indicador 0012452 (sub-regiões NUTS III de 2024). A proporção com coabitação dos pais (0012451, versão com NUTS 2024 de uma série que o INE publica desde 1995 nos indicadores 0000258 e 0008282) é calculada pelo INE sobre os nados-vivos fora do casamento; os 43,5% de todos os nascimentos resultam de multiplicar 59,16% por 73,6% (cálculo da redação). Brutos em raw/nascimentos-fora-casamento/.",
+    "A série conta nascimentos, não famílias: um casal pode casar depois do nascimento, e a proporção depende também de quantos filhos têm os casados e os não casados. Os valores de 2025 podem ser revistos."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-03",
+    "note": "Conferidas as 56 células da série, os valores regionais e a coabitação contra a API do INE; o denominador do indicador 0012451 confirmado pelos valores. Corrigida a data de início do registo da coabitação (desde 1995, não 2021)."
+   }
+  }
+ ],
+ "chave": {
+  "id": "lei-do-quadrado-cubo",
+  "axis": "ciencia",
+  "axisLabel": "Ciência e tecnologia",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "A lei do quadrado-cubo",
+  "concept": "Quando um objeto cresce sem mudar de forma, a área da sua superfície aumenta com o quadrado do tamanho, e o volume, e com ele o peso, com o cubo. Duplicar a altura multiplica a superfície por quatro e o peso por oito.",
+  "lesson": [
+   "Em 1638, no livro «Duas Novas Ciências», Galileu Galilei explicou porque não podem existir gigantes com as proporções de um homem. A resposta estava nos ossos: a resistência de um osso depende da área do seu corte, mas o peso que tem de suportar depende do volume do corpo. Para o mostrar, desenhou um osso três vezes mais comprido, que teria de ser desproporcionadamente grosso para fazer o mesmo serviço.",
+   "O mecanismo é aritmético. Um cubo com 1 centímetro de lado tem 6 cm² de superfície e 1 cm³ de volume; com 3 centímetros de lado, tem 54 cm² e 27 cm³, e a superfície por unidade de volume cai para um terço. É o que acontece ao gelo: partido em pedaços, derrete mais depressa, porque expõe mais superfície. Um animal pequeno, pela mesma razão, perde calor depressa.",
+   "A lei vale para formas iguais ampliadas, e a vida raramente amplia sem mudar. Os mamíferos grandes não engrossam os ossos tanto quanto a conta pediria: compensam sobretudo com uma postura mais direita, que alinha as pernas com o peso, como mostrou o biólogo Andrew Biewener em 1989. O preço, segundo o mesmo estudo, é menos capacidade de acelerar e de manobrar."
+  ],
+  "diagram": {
+   "title": "Três cubos com a mesma forma",
+   "svg": "<svg viewBox=\"0 0 340 258\" role=\"img\" aria-label=\"Esquema da lei do quadrado-cubo com três cubos da mesma forma e lados de 1, 2 e 3 unidades. Cubo de lado 1: superfície 6, volume 1, superfície por unidade de volume 6. Cubo de lado 2: superfície 24, volume 8, rácio 3. Cubo de lado 3: superfície 54, volume 27, rácio 2. Quando o lado triplica, a superfície fica nove vezes maior e o volume vinte e sete vezes maior, pelo que a superfície por unidade de volume cai para um terço. Valores exatos de geometria, não dados de seres vivos.\"><g fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"1.6\"><rect x=\"30\" y=\"112\" width=\"20\" height=\"20\"/><path d=\"M30 112 L38 104 L58 104 L50 112 Z M50 112 L58 104 L58 124 L50 132 Z\"/><rect x=\"108\" y=\"92\" width=\"40\" height=\"40\"/><path d=\"M108 92 L124 76 L164 76 L148 92 Z M148 92 L164 76 L164 116 L148 132 Z\"/><rect x=\"216\" y=\"72\" width=\"60\" height=\"60\"/><path d=\"M216 72 L240 48 L300 48 L276 72 Z M276 72 L300 48 L300 108 L276 132 Z\"/></g><g font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-ink)\" text-anchor=\"middle\"><text x=\"44\" y=\"24\">Lado 1</text><text x=\"136\" y=\"24\">Lado 2</text><text x=\"258\" y=\"24\">Lado 3</text></g><line x1=\"10\" y1=\"148\" x2=\"330\" y2=\"148\" stroke=\"var(--key-rule)\"/><g font-size=\"10.5\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\"><text x=\"44\" y=\"168\">superfície 6</text><text x=\"136\" y=\"168\">superfície 24</text><text x=\"258\" y=\"168\">superfície 54</text><text x=\"44\" y=\"186\">volume 1</text><text x=\"136\" y=\"186\">volume 8</text><text x=\"258\" y=\"186\">volume 27</text></g><g font-size=\"10.5\" font-weight=\"700\" fill=\"var(--key-ink)\" text-anchor=\"middle\"><text x=\"44\" y=\"206\">rácio 6</text><text x=\"136\" y=\"206\">rácio 3</text><text x=\"258\" y=\"206\">rácio 2</text></g><text x=\"10\" y=\"232\" font-size=\"11\" fill=\"var(--key-ink)\">Lado × 3: superfície × 9, volume (e peso) × 27.</text><text x=\"10\" y=\"248\" font-size=\"11\" fill=\"var(--key-ink)\">Superfície por unidade de volume: um terço.</text></svg>",
+   "caption": "Esquema: valores exatos de geometria para cubos com 1, 2 e 3 unidades de lado; não são dados de seres vivos. O rácio é a superfície a dividir pelo volume."
+  },
+  "aside": "Em março de 1926, o biólogo J. B. S. Haldane publicou na Harper's Magazine o ensaio «On Being the Right Size», com um dos exemplos mais citados da lei. Um rato atirado a um poço de mina com mil jardas (cerca de 900 metros) apanha, no fundo, um ligeiro choque e afasta-se, se o chão for macio; uma ratazana morre, um homem parte-se, um cavalo desfaz-se. A razão é a resistência do ar, proporcional à superfície.",
+  "application": "Na engenharia, em que uma ponte ou um avião não se constroem à escala de uma maqueta sem rever a estrutura; na cozinha, em que uma peça grande de carne demora proporcionalmente mais a cozinhar por dentro; na fisiologia, em que os animais pequenos comem mais para o seu peso do que os grandes; e no cinema, em que os monstros gigantes das histórias não aguentariam o próprio peso.",
+  "motto": "Ampliar sem mudar a forma é a maneira mais segura de partir alguma coisa.",
+  "sources": [
+   {
+    "name": "Scientific American — «388 years ago, Galileo worked out why human giants can't exist and explained a law of nature»",
+    "url": "https://scientificamerican.com/article/388-years-ago-galileo-worked-out-why-human-giants-cant-exist-and-explained-a-law-of-nature",
+    "accessed": "2026-12-03"
+   },
+   {
+    "name": "Wikipedia — Square–cube law (secundária)",
+    "url": "https://en.wikipedia.org/wiki/Square%E2%80%93cube_law",
+    "accessed": "2026-12-03"
+   },
+   {
+    "name": "Wikipedia — Two New Sciences (secundária)",
+    "url": "https://en.wikipedia.org/wiki/Two_New_Sciences",
+    "accessed": "2026-12-03"
+   },
+   {
+    "name": "J. B. S. Haldane — «On Being the Right Size», Harper's Magazine, março de 1926 (arquivo da revista)",
+    "url": "https://harpers.org/archive/1926/03/on-being-the-right-size",
+    "accessed": "2026-12-03"
+   },
+   {
+    "name": "J. B. S. Haldane — «On Being the Right Size» (reprodução do texto)",
+    "url": "https://www.cs.utexas.edu/~witchel/380L/papers/right-size.html",
+    "accessed": "2026-12-03"
+   },
+   {
+    "name": "Andrew A. Biewener (1989), «Scaling body support in mammals: limb posture and muscle mechanics», Science 245, 45–48",
+    "url": "https://doi.org/10.1126/science.2740914",
+    "accessed": "2026-12-03"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: «consenso, com uma ressalva». A relação entre superfície e volume é geometria exata; a ressalva é que os seres vivos não são ampliações da mesma forma: a postura, a forma dos ossos e os materiais mudam com o tamanho, e por isso a lei impõe limites e tendências, não proporções fixas.",
+   "A citação de Haldane segue a primeira versão do ensaio (Harper's, 1926); na versão do livro «Possible Worlds» (1927) a frase sobre a ratazana e o homem foi alterada. Os textos de Galileu, de Haldane e de Biewener foram confirmados por resumos de pesquisa e reproduções; as páginas originais não abriram neste ambiente."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-03",
+   "note": "Rotação de eixos conferida (ciência, o eixo elegível que saiu há mais tempo); contas do esquema, regras do SVG e factos (Galileu 1638, Haldane 1926, Biewener 1989) confirmados por pesquisa. Ajustada a frase sobre o exemplo de Haldane e a altura do esquema."
+  }
+ }
+}

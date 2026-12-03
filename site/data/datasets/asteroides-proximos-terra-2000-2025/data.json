@@ -1,0 +1,311 @@
+{
+ "rows": [
+  {
+   "cat": "2000",
+   "big": 299,
+   "mid": 466,
+   "small": 117,
+   "total": 882,
+   "ge140": 765
+  },
+  {
+   "cat": "2001",
+   "big": 378,
+   "mid": 695,
+   "small": 172,
+   "total": 1245,
+   "ge140": 1073
+  },
+  {
+   "cat": "2002",
+   "big": 440,
+   "mid": 982,
+   "small": 269,
+   "total": 1691,
+   "ge140": 1422
+  },
+  {
+   "cat": "2003",
+   "big": 504,
+   "mid": 1299,
+   "small": 375,
+   "total": 2178,
+   "ge140": 1803
+  },
+  {
+   "cat": "2004",
+   "big": 557,
+   "mid": 1569,
+   "small": 497,
+   "total": 2623,
+   "ge140": 2126
+  },
+  {
+   "cat": "2005",
+   "big": 606,
+   "mid": 1866,
+   "small": 692,
+   "total": 3164,
+   "ge140": 2472
+  },
+  {
+   "cat": "2006",
+   "big": 654,
+   "mid": 2201,
+   "small": 945,
+   "total": 3800,
+   "ge140": 2855
+  },
+  {
+   "cat": "2007",
+   "big": 685,
+   "mid": 2542,
+   "small": 1216,
+   "total": 4443,
+   "ge140": 3227
+  },
+  {
+   "cat": "2008",
+   "big": 710,
+   "mid": 2853,
+   "small": 1532,
+   "total": 5095,
+   "ge140": 3563
+  },
+  {
+   "cat": "2009",
+   "big": 730,
+   "mid": 3214,
+   "small": 1957,
+   "total": 5901,
+   "ge140": 3944
+  },
+  {
+   "cat": "2010",
+   "big": 768,
+   "mid": 3909,
+   "small": 2881,
+   "total": 7558,
+   "ge140": 4677
+  },
+  {
+   "cat": "2011",
+   "big": 786,
+   "mid": 4286,
+   "small": 3418,
+   "total": 8490,
+   "ge140": 5072
+  },
+  {
+   "cat": "2012",
+   "big": 802,
+   "mid": 4653,
+   "small": 3998,
+   "total": 9453,
+   "ge140": 5455
+  },
+  {
+   "cat": "2013",
+   "big": 812,
+   "mid": 5039,
+   "small": 4650,
+   "total": 10501,
+   "ge140": 5851
+  },
+  {
+   "cat": "2014",
+   "big": 818,
+   "mid": 5512,
+   "small": 5658,
+   "total": 11988,
+   "ge140": 6330
+  },
+  {
+   "cat": "2015",
+   "big": 831,
+   "mid": 6010,
+   "small": 6644,
+   "total": 13485,
+   "ge140": 6841
+  },
+  {
+   "cat": "2016",
+   "big": 838,
+   "mid": 6563,
+   "small": 8097,
+   "total": 15498,
+   "ge140": 7401
+  },
+  {
+   "cat": "2017",
+   "big": 845,
+   "mid": 7075,
+   "small": 9577,
+   "total": 17497,
+   "ge140": 7920
+  },
+  {
+   "cat": "2018",
+   "big": 851,
+   "mid": 7507,
+   "small": 11029,
+   "total": 19387,
+   "ge140": 8358
+  },
+  {
+   "cat": "2019",
+   "big": 858,
+   "mid": 8011,
+   "small": 12932,
+   "total": 21801,
+   "ge140": 8869
+  },
+  {
+   "cat": "2020",
+   "big": 861,
+   "mid": 8538,
+   "small": 15306,
+   "total": 24705,
+   "ge140": 9399
+  },
+  {
+   "cat": "2021",
+   "big": 866,
+   "mid": 9028,
+   "small": 18044,
+   "total": 27938,
+   "ge140": 9894
+  },
+  {
+   "cat": "2022",
+   "big": 870,
+   "mid": 9466,
+   "small": 20762,
+   "total": 31098,
+   "ge140": 10336
+  },
+  {
+   "cat": "2023",
+   "big": 873,
+   "mid": 9869,
+   "small": 23196,
+   "total": 33938,
+   "ge140": 10742
+  },
+  {
+   "cat": "2024",
+   "big": 873,
+   "mid": 10256,
+   "small": 25771,
+   "total": 36900,
+   "ge140": 11129
+  },
+  {
+   "cat": "2025",
+   "big": 877,
+   "mid": 10624,
+   "small": 28706,
+   "total": 40207,
+   "ge140": 11501
+  }
+ ],
+ "views": [
+  {
+   "id": "todos",
+   "label": "Todos os tamanhos",
+   "yLabel": "Asteroides próximos da Terra conhecidos no fim de cada ano, por tamanho",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    44,
+    52
+   ],
+   "series": [
+    {
+     "key": "big",
+     "label": "Mais de 1 km",
+     "color": "--ink"
+    },
+    {
+     "key": "mid",
+     "label": "De 140 m a 1 km",
+     "color": "--accent-2"
+    },
+    {
+     "key": "small",
+     "label": "Menos de 140 m",
+     "color": "--muted"
+    }
+   ],
+   "labelEvery": 5,
+   "labelEveryNarrow": 10,
+   "tipExtra": [
+    {
+     "key": "total",
+     "label": "Total",
+     "suffix": ""
+    },
+    {
+     "key": "ge140",
+     "label": "Com 140 m ou mais",
+     "suffix": ""
+    }
+   ]
+  },
+  {
+   "id": "grandes",
+   "label": "Só os maiores de 1 km",
+   "yLabel": "Asteroides próximos da Terra com mais de 1 km conhecidos no fim de cada ano",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    34,
+    44
+   ],
+   "yMax": 1000,
+   "series": [
+    {
+     "key": "big",
+     "label": "Mais de 1 km",
+     "color": "--ink"
+    }
+   ],
+   "labelEvery": 5,
+   "labelEveryNarrow": 10,
+   "notes": [
+    {
+     "cat": "2005",
+     "text": "2005: lei dos EUA pede 90% dos de 140 m ou mais até 2020",
+     "short": "2005: meta de 2020"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "big05": 606,
+  "big10": 768,
+  "big20": 861,
+  "big25": 877,
+  "mid05": 1866,
+  "mid20": 8538,
+  "mid25": 10624,
+  "small05": 692,
+  "small25": 28706,
+  "tot00": 882,
+  "tot05": 3164,
+  "tot25": 40207,
+  "ge140_05": 2472,
+  "ge140_20": 9399,
+  "ge140_25": 11501,
+  "bigAdd1525": 46,
+  "midAdd1525": 4614,
+  "smallAdd1525": 22062,
+  "est140_nasa2017": 25000,
+  "est140_neomod3": 20000,
+  "est1km_neomod3": 830,
+  "pct140_nasa": 46,
+  "pct140_neomod": 57.5,
+  "pct140_2020_nasa": 37.6,
+  "smallShare25": 71.4
+ }
+}

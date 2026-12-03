@@ -1,0 +1,231 @@
+{
+ "rows": [
+  {
+   "label": "Bélgica",
+   "short": "Bélgica",
+   "a": 1.6,
+   "b": 34.1
+  },
+  {
+   "label": "Bulgária",
+   "short": "Bulgária",
+   "a": 0.6,
+   "b": 4.9
+  },
+  {
+   "label": "Chéquia",
+   "short": "Chéquia",
+   "a": 0.3,
+   "b": 5.9
+  },
+  {
+   "label": "Dinamarca",
+   "short": "Dinamarca",
+   "a": 2.4,
+   "b": 67.8
+  },
+  {
+   "label": "Alemanha",
+   "short": "Alemanha",
+   "a": 1.8,
+   "b": 19.1
+  },
+  {
+   "label": "Estónia",
+   "short": "Estónia",
+   "a": 0.3,
+   "b": 6.6
+  },
+  {
+   "label": "Irlanda",
+   "short": "Irlanda",
+   "a": 2.9,
+   "b": 18.6
+  },
+  {
+   "label": "Grécia",
+   "short": "Grécia",
+   "a": 0.2,
+   "b": 6.2
+  },
+  {
+   "label": "Espanha",
+   "short": "Espanha",
+   "a": 0.8,
+   "b": 8.7
+  },
+  {
+   "label": "França",
+   "short": "França",
+   "a": 1.9,
+   "b": 19.4
+  },
+  {
+   "label": "Croácia",
+   "short": "Croácia",
+   "a": 0.4,
+   "b": 1.9
+  },
+  {
+   "label": "Itália",
+   "short": "Itália",
+   "a": 0.5,
+   "b": 6.1
+  },
+  {
+   "label": "Chipre",
+   "short": "Chipre",
+   "a": 0.5,
+   "b": 10.1
+  },
+  {
+   "label": "Letónia",
+   "short": "Letónia",
+   "a": 0.6,
+   "b": 7.1
+  },
+  {
+   "label": "Lituânia",
+   "short": "Lituânia",
+   "a": 0.7,
+   "b": 8.8
+  },
+  {
+   "label": "Luxemburgo",
+   "short": "Luxemb.",
+   "a": 1.8,
+   "b": 26.6
+  },
+  {
+   "label": "Hungria",
+   "short": "Hungria",
+   "a": 1.2,
+   "b": 8.5
+  },
+  {
+   "label": "Malta",
+   "short": "Malta",
+   "a": 3.7,
+   "b": 37.6
+  },
+  {
+   "label": "Países Baixos",
+   "short": "P. Baixos",
+   "a": 13.8,
+   "b": 40.2
+  },
+  {
+   "label": "Áustria",
+   "short": "Áustria",
+   "a": 2.8,
+   "b": 21.3
+  },
+  {
+   "label": "Polónia",
+   "short": "Polónia",
+   "a": 0.3,
+   "b": 7.2
+  },
+  {
+   "label": "Portugal",
+   "short": "Portugal",
+   "a": 3.1,
+   "b": 23.3,
+   "highlight": true
+  },
+  {
+   "label": "Roménia",
+   "short": "Roménia",
+   "a": 0.9,
+   "b": 5.6
+  },
+  {
+   "label": "Eslovénia",
+   "short": "Eslovénia",
+   "a": 1,
+   "b": 11.1
+  },
+  {
+   "label": "Eslováquia",
+   "short": "Eslováquia",
+   "a": 0.2,
+   "b": 4.7
+  },
+  {
+   "label": "Finlândia",
+   "short": "Finlândia",
+   "a": 1.7,
+   "b": 37.2
+  },
+  {
+   "label": "Suécia",
+   "short": "Suécia",
+   "a": 4.3,
+   "b": 36.4
+  },
+  {
+   "label": "UE",
+   "short": "UE",
+   "a": 1.9,
+   "b": 17.3
+  }
+ ],
+ "config": {
+  "aLabel": "2019",
+  "bLabel": "2025",
+  "unit": "%",
+  "decimals": 1,
+  "domain": [
+   0,
+   70
+  ],
+  "ref": 17.3,
+  "refLabel": "UE em 2025: 17,3%",
+  "itemLabel": "país",
+  "labelWidth": 120,
+  "labelWidthNarrow": 84,
+  "sorts": [
+   [
+    "b",
+    "Valor em 2025"
+   ],
+   [
+    "delta",
+    "Subida desde 2019"
+   ]
+  ],
+  "howToRead": "Cada linha é um país da UE: percentagem dos automóveis ligeiros de passageiros novos matriculados no ano que eram 100% elétricos (a bateria; os híbridos plug-in não contam). O ponto cinzento é 2019, o ponto azul 2025. Portugal está a terracota; a linha tracejada é a média da UE em 2025."
+ },
+ "summary": {
+  "updated": "2026-12-02T23:00:00+0100",
+  "pt19": 3.1,
+  "pt24": 19.9,
+  "pt25": 23.3,
+  "eu19": 1.9,
+  "eu24": 13.5,
+  "eu25": 17.3,
+  "ptElc25": 52436,
+  "ptTot25": 225243,
+  "ptElc19": 6880,
+  "ptTot19": 223674,
+  "rankPT25": 8,
+  "rankPT19": 4,
+  "top25": "DK,NL,MT,FI,SE,BE,LU,PT",
+  "es25": 8.7,
+  "it25": 6.1,
+  "fr25": 19.4,
+  "de25": 19.1,
+  "dk25": 67.8,
+  "nl25": 40.2,
+  "el25": 6.2,
+  "hr25": 1.9,
+  "pl25": 7.2,
+  "ptPhev25": 15.1,
+  "flagsPT": "b,b",
+  "euElc25": 1897340,
+  "euTot25": 10998546,
+  "ptVsEs": 2.7,
+  "ptVsIt": 3.8,
+  "dk19": 2.4
+ }
+}

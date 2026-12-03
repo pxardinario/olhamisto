@@ -1,0 +1,317 @@
+{
+ "rows": [
+  {
+   "x": 2005,
+   "sines": 51,
+   "leix": 352,
+   "lis": 512,
+   "gdn": 63,
+   "rtm": 9195
+  },
+  {
+   "x": 2006,
+   "sines": 122,
+   "leix": 378,
+   "lis": 512,
+   "gdn": 76,
+   "rtm": 9575
+  },
+  {
+   "x": 2007,
+   "sines": 150,
+   "leix": 434,
+   "lis": 555,
+   "gdn": 95,
+   "rtm": 10773
+  },
+  {
+   "x": 2008,
+   "sines": 220,
+   "leix": 450,
+   "lis": 556,
+   "gdn": 183,
+   "rtm": 10631
+  },
+  {
+   "x": 2009,
+   "sines": 253,
+   "leix": 450,
+   "lis": 500,
+   "gdn": 233,
+   "rtm": 9579
+  },
+  {
+   "x": 2010,
+   "sines": 382,
+   "leix": 482,
+   "lis": 512,
+   "gdn": 510,
+   "rtm": 11017
+  },
+  {
+   "x": 2011,
+   "sines": 447,
+   "leix": 514,
+   "lis": 543,
+   "gdn": 685,
+   "rtm": 11340
+  },
+  {
+   "x": 2012,
+   "sines": 553,
+   "leix": 633,
+   "lis": 487,
+   "gdn": 933,
+   "rtm": 11418
+  },
+  {
+   "x": 2013,
+   "sines": 931,
+   "leix": 620,
+   "lis": 550,
+   "gdn": 1189,
+   "rtm": 11021
+  },
+  {
+   "x": 2014,
+   "sines": 1228,
+   "leix": 627,
+   "lis": 503,
+   "gdn": 1232,
+   "rtm": 11634
+  },
+  {
+   "x": 2015,
+   "sines": 1332,
+   "leix": 568,
+   "lis": 483,
+   "gdn": 1041,
+   "rtm": 11669
+  },
+  {
+   "x": 2016,
+   "sines": 1513,
+   "leix": 603,
+   "lis": 393,
+   "gdn": 1559,
+   "rtm": 11853
+  },
+  {
+   "x": 2017,
+   "sines": 1669,
+   "leix": 581,
+   "lis": 497,
+   "gdn": 1473,
+   "rtm": 13233
+  },
+  {
+   "x": 2018,
+   "sines": 1750,
+   "leix": 614,
+   "lis": 430,
+   "gdn": 1736,
+   "rtm": 13973
+  },
+  {
+   "x": 2019,
+   "sines": 1423,
+   "leix": 621,
+   "lis": 463,
+   "gdn": 1800,
+   "rtm": 14356
+  },
+  {
+   "x": 2020,
+   "sines": 1612,
+   "leix": 638,
+   "lis": 300,
+   "gdn": 1623,
+   "rtm": 14119
+  },
+  {
+   "x": 2021,
+   "sines": 1824,
+   "leix": 649,
+   "lis": 360,
+   "gdn": 1846,
+   "rtm": 14791
+  },
+  {
+   "x": 2022,
+   "sines": 1663,
+   "leix": 646,
+   "lis": 387,
+   "gdn": 1824,
+   "rtm": 13933
+  },
+  {
+   "x": 2023,
+   "sines": 1665,
+   "leix": 647,
+   "lis": 411,
+   "gdn": 2156,
+   "rtm": 13057
+  },
+  {
+   "x": 2024,
+   "sines": 1910,
+   "leix": 659,
+   "lis": 464,
+   "gdn": 2051,
+   "rtm": 13354
+  },
+  {
+   "x": 2025,
+   "sines": 1719,
+   "leix": 651,
+   "lis": 482,
+   "gdn": 2583,
+   "rtm": 13811
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 2005,
+   "max": 2025,
+   "ticks": [
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "tableLabel": "Ano"
+  },
+  "y": {
+   "label": "Milhares de TEU movimentados",
+   "suffix": "",
+   "decimals": 0,
+   "logDefault": true,
+   "logMin": 40,
+   "logMax": 20000,
+   "linMin": 0,
+   "linMax": 15000,
+   "logTicks": [
+    50,
+    100,
+    200,
+    500,
+    1000,
+    2000,
+    5000,
+    10000,
+    20000
+   ],
+   "linTicks": [
+    0,
+    2500,
+    5000,
+    7500,
+    10000,
+    12500,
+    15000
+   ]
+  },
+  "scaleToggle": true,
+  "dots": false,
+  "labelMargin": [
+   66,
+   112
+  ],
+  "series": [
+   {
+    "key": "rtm",
+    "label": "Roterdão",
+    "short": "Rot.",
+    "color": "--ink-3",
+    "width": 1.6
+   },
+   {
+    "key": "gdn",
+    "label": "Gdansk",
+    "short": "Gdan.",
+    "color": "--accent-2",
+    "width": 2
+   },
+   {
+    "key": "sines",
+    "label": "Sines",
+    "short": "Sines",
+    "color": "--accent",
+    "width": 2.8
+   },
+   {
+    "key": "leix",
+    "label": "Leixões",
+    "short": "Leix.",
+    "color": "--ink",
+    "width": 1.6,
+    "dash": true
+   },
+   {
+    "key": "lis",
+    "label": "Lisboa",
+    "short": "Lisb.",
+    "color": "--ink-2",
+    "width": 1.6
+   }
+  ],
+  "annotations": [
+   {
+    "x": 2005,
+    "key": "sines",
+    "text": "2005: 51 mil",
+    "short": "51 mil",
+    "dx": 6,
+    "dy": 16,
+    "anchor": "start",
+    "strong": true,
+    "logOnly": true
+   },
+   {
+    "x": 2024,
+    "key": "sines",
+    "text": "2024: 1,91 milhões",
+    "short": "1,91 M",
+    "dx": -6,
+    "dy": -10,
+    "anchor": "end",
+    "strong": true
+   }
+  ],
+  "howToRead": "Cada linha é um porto: contentores carregados e descarregados por ano, em milhares de TEU (a unidade é um contentor de 20 pés; um de 40 pés conta como dois). Na escala logarítmica, que aparece primeiro, a mesma inclinação significa o mesmo ritmo de crescimento; a escala linear mostra os volumes absolutos. Sines está a terracota."
+ },
+ "summary": {
+  "updated": "2026-12-02T23:00:00+0100",
+  "sines05": 51,
+  "sines10": 382,
+  "sines15": 1332,
+  "sines19": 1423,
+  "sines24": 1910,
+  "sines25": 1719,
+  "sinesMaxY": 2024,
+  "leix05": 352,
+  "leix25": 651,
+  "lis05": 512,
+  "lis25": 482,
+  "lisMax": 556,
+  "gdn05": 63,
+  "gdn25": 2583,
+  "rtm05": 9195,
+  "rtm25": 13811,
+  "top20_25": 81936,
+  "top20_05": 49963,
+  "sinesMult": 33.7,
+  "gdnMult": 41,
+  "sines2425": -10,
+  "crossY": 2014,
+  "sinesVsOthers25": 1.5,
+  "n25": 30,
+  "rankSines25": 13,
+  "sumTop25": 87669,
+  "gioia24": 5813,
+  "gioia25": 4231,
+  "top20growth": 64,
+  "rtmRise": 50.2
+ }
+}
