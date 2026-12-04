@@ -140,7 +140,7 @@
    "fonte": "NASA GISTEMP / NOAA / Copernicus ERA5",
    "licenca": "Domínio público (NASA, NOAA); Copernicus com atribuição",
    "estado": "bloqueada",
-   "bloqueio": "2026-11-12: NASA, NOAA e Copernicus inacessíveis pela linha de comandos; a cópia no GitHub (datasets/global-temp) só chega a julho de 2026. Tentar quando o ano fechar (janeiro de 2027). 2026-11-26: o catálogo da OWID tem a ERA5 do Copernicus por país e mundial até outubro de 2026 (garden/climate/2026-11-11/surface_temperature); publicada a peça de Portugal (jan.–out.). Para o mundo, esperar pelo ano completo.",
+   "bloqueio": "2026-11-12: NASA, NOAA e Copernicus inacessíveis pela linha de comandos; a cópia no GitHub (datasets/global-temp) só chega a julho de 2026. Tentar quando o ano fechar (janeiro de 2027). 2026-11-26: o catálogo da OWID tem a ERA5 do Copernicus por país e mundial até outubro de 2026 (garden/climate/2026-11-11/surface_temperature); publicada a peça de Portugal (jan.–out.). Para o mundo, esperar pelo ano completo. 2026-12-04: o Pedro desbloqueou data.giss.nasa.gov; o CSV GISTEMP (tabledata_v4/GLB.Ts+dSST.csv) descarrega-se. Continua a esperar pelo ano completo de 2026.",
    "registada": "2026-11-12",
    "tentativas": 1
   },
