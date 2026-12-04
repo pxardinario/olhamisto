@@ -33,6 +33,7 @@
    },
    "period": "1940–2026 (janeiro a outubro de cada ano)",
    "unit": "°C (diferença para a média de 1991–2020)",
+   "chartTitle": "Temperatura média em Portugal de janeiro a outubro: diferença para a média de 1991–2020 (°C)",
    "sources": [
     {
      "name": "Copernicus Climate Change Service (C3S/ECMWF) — ERA5 monthly averaged data on single levels from 1940 to present (Hersbach et al., 2023), temperatura a 2 m, dados de 06-11-2026",
@@ -76,6 +77,7 @@
    },
    "period": "Janeiro de 2020 a setembro de 2026 (mensal)",
    "unit": "Índice (média de 2020 = 100)",
+   "chartTitle": "Preços pagos aos produtores agrícolas em Portugal (índice, média de 2020 = 100)",
    "sources": [
     {
      "name": "INE — Índice de preços de produtos agrícolas no produtor (Base - 2020) por produto agrícola, mensal (0014466), atualizado a 20-11-2026",
@@ -114,6 +116,7 @@
    },
    "period": "1960–2024 (índice ajustado até 2023)",
    "unit": "Filhos por mulher",
+   "chartTitle": "Fecundidade em Portugal, observada e ajustada ao adiamento dos nascimentos (filhos por mulher)",
    "sources": [
     {
      "name": "Human Fertility Database — Max Planck Institute for Demographic Research e Vienna Institute of Demography, Portugal (a partir de dados do INE), dados publicados a 02-07-2026, descarregados pela OWID a 22-10-2026",
@@ -162,6 +165,7 @@
    },
    "period": "1992–2025 (ano de descoberta)",
    "unit": "Planetas confirmados por ano",
+   "chartTitle": "Exoplanetas confirmados, por ano de descoberta e método de deteção (número de planetas)",
    "sources": [
     {
      "name": "NASA Exoplanet Archive (NExScI/Caltech) — planetas confirmados por ano de descoberta e método, recolhido a 08-01-2026",
@@ -215,6 +219,7 @@
    },
    "period": "2025 (série de regressos desde 1965)",
    "unit": "Milhares de pessoas",
+   "chartTitle": "Refugiados regressados e ainda no estrangeiro, nos dez países de origem com mais regressos (milhares)",
    "sources": [
     {
      "name": "ACNUR (UNHCR) — Refugee Population Statistics Database, dados até ao fim de 2025",

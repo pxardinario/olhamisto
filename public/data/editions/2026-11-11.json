@@ -36,6 +36,7 @@
    },
    "period": "1960–2024",
    "unit": "% da população mundial; filhos por mulher",
+   "chartTitle": "População mundial em países com fecundidade abaixo de 2,1 filhos por mulher, e fecundidade mundial (%; filhos por mulher)",
    "sources": [
     {
      "name": "Banco Mundial — World Development Indicators, SP.DYN.TFRT.IN (índice sintético de fecundidade) e SP.POP.TOTL (população), a partir das Nações Unidas, World Population Prospects, e de institutos nacionais (CC BY 4.0)",
@@ -74,6 +75,7 @@
    },
    "period": "Setembro de 2026 (comparações desde agosto de 2022)",
    "unit": "Beneficiários por mil habitantes; milhares de pessoas",
+   "chartTitle": "Ucranianos com proteção temporária, por país da UE (por mil habitantes; milhares de pessoas)",
    "sources": [
     {
      "name": "Eurostat — Beneficiários de proteção temporária no fim do mês, por cidadania (migr_asytpsm), cidadãos da Ucrânia",
@@ -122,6 +124,7 @@
    },
    "period": "Janeiro de 2021 a setembro de 2026",
    "unit": "Taxa de juro anual (%)",
+   "chartTitle": "Juro dos novos depósitos a prazo das famílias em Portugal e na zona euro, e taxa de depósito do BCE (% ao ano)",
    "sources": [
     {
      "name": "BCE — Estatísticas das taxas de juro das IFM (MIR): novos depósitos de famílias com prazo acordado até 1 ano, Portugal e zona euro",
@@ -165,6 +168,7 @@
    },
    "period": "2006 e 2025 (série desde 1992)",
    "unit": "% da população de 18 a 24 anos",
+   "chartTitle": "Abandono precoce de educação e formação, por país da UE (% dos jovens de 18 a 24 anos)",
    "sources": [
     {
      "name": "Eurostat — Abandono precoce de educação e formação, 18–24 anos (edat_lfse_14), inquérito às forças de trabalho",
@@ -213,6 +217,7 @@
    },
    "period": "24 de agosto de 2015",
    "unit": "Número de filmes",
+   "chartTitle": "Filmes no Fandango, por diferença entre as estrelas mostradas e a média dos votos",
    "sources": [
     {
      "name": "FiveThirtyEight — fandango_scrape.csv e fandango_score_comparison.csv (CC BY 4.0)",

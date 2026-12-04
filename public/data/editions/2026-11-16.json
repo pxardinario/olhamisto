@@ -34,6 +34,7 @@
    },
    "period": "Setembro de 2026",
    "unit": "% dos utentes elegíveis sem médico de família atribuído",
+   "chartTitle": "Utentes sem médico de família, por ULS do continente e nacionalidade (% dos utentes elegíveis)",
    "sources": [
     {
      "name": "SNS — Portal da Transparência (ACSS, Registo Nacional de Utentes), «Inscritos em Cuidados de Saúde Primários» (inscritoscuidadosdesaudeprimarios), julho a setembro de 2026",
@@ -78,6 +79,7 @@
    },
    "period": "Janeiro de 2007 a outubro de 2026",
    "unit": "% (média mensal)",
+   "chartTitle": "Taxa de juro da dívida pública a dez anos, por país (%)",
    "sources": [
     {
      "name": "BCE — Taxas de juro de longo prazo para efeitos de convergência, obrigações do Tesouro a 10 anos (IRS.M.<país>.L.L40.CI.0000.EUR.N.Z)",
@@ -126,6 +128,7 @@
    },
    "period": "1900 a 2025",
    "unit": "Número de países",
+   "chartTitle": "Países do mundo por tipo de regime político, segundo o V-Dem (número de países)",
    "sources": [
     {
      "name": "V-Dem — Country-Year Dataset v16 (2026), variável v2x_regime (Regimes of the World), CC BY-SA 4.0",
@@ -180,6 +183,7 @@
    },
    "period": "2006 a 2025 (e janeiro a setembro de 2026)",
    "unit": "Milhões de espetadores por ano",
+   "chartTitle": "Espetadores de cinema em Portugal (milhões por ano)",
    "sources": [
     {
      "name": "ICA — Instituto do Cinema e Audiovisual, espetadores de cinema (metodologia de 2006), via INE, indicadores 0004095, 0008345, 0010724 e 0012252",
@@ -223,6 +227,7 @@
    },
    "period": "2021 e 2025",
    "unit": "% das pessoas dos 16 aos 74 anos",
+   "chartTitle": "Pessoas que fizeram compras pela internet nos últimos 12 meses, por país da UE (% dos 16 aos 74 anos)",
    "sources": [
     {
      "name": "Eurostat — Internet purchases by individuals (2020 onwards), isoc_ec_ib20, inquérito à utilização de TIC pelas famílias",

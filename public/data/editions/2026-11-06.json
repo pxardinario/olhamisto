@@ -35,6 +35,7 @@
    },
    "period": "2007 a 3 de novembro de 2026 (cotações diárias)",
    "unit": "Número de dias por ano com variação diária do preço de ±5% ou mais",
+   "chartTitle": "Dias por ano em que o preço do Brent variou 5% ou mais num só dia",
    "sources": [
     {
      "name": "U.S. Energy Information Administration (EIA) — Europe Brent Spot Price FOB, série diária RBRTE (domínio público)",
@@ -79,6 +80,7 @@
    },
    "period": "Décadas de 1530 a 2010 (a última vai de 2010 a 2018)",
    "unit": "PIB por habitante de Portugal em % do de cada país (razão das médias da década, dólares internacionais de 2011)",
+   "chartTitle": "PIB por habitante de Portugal face ao do Reino Unido, Espanha, Países Baixos e Itália (% do de cada país)",
    "sources": [
     {
      "name": "Maddison Project Database, versão 2020 (Bolt e van Zanden, 2020), via Our World in Data — owid-datasets (CC BY 4.0)",
@@ -123,6 +125,7 @@
    },
    "period": "Estudos originais de 2008; réplicas de 2011 a 2015",
    "unit": "Tamanho do efeito como coeficiente de correlação r (0 = nenhum efeito; 1 = máximo)",
+   "chartTitle": "Tamanho do efeito nos estudos de psicologia originais e nas réplicas (correlação r)",
    "sources": [
     {
      "name": "Open Science Collaboration (2015), «Estimating the reproducibility of psychological science», Science, 349(6251), aac4716",
@@ -167,6 +170,7 @@
    },
    "period": "1 de janeiro de 2000 a 31 de dezembro de 2014 (5 479 dias)",
    "unit": "Nascimentos por dia (média por dia da semana)",
+   "chartTitle": "Nascimentos por dia nos EUA, por dia da semana (média)",
    "sources": [
     {
      "name": "FiveThirtyEight — births, US_births_2000-2014_SSA.csv (dados da Social Security Administration; CC BY 4.0)",
@@ -211,6 +215,7 @@
    },
    "period": "1300–1984 (estimativas por período, no ponto médio)",
    "unit": "Homicídios por 100 mil habitantes por ano",
+   "chartTitle": "Homicídios por 100 mil habitantes em regiões da Europa ocidental",
    "sources": [
     {
      "name": "Eisner, M. (2003), «Long-Term Historical Trends in Violent Crime», Crime and Justice, 30, 83–142 (quadro 1)",

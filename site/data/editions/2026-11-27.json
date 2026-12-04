@@ -33,6 +33,7 @@
    },
    "period": "2005–2025 (outubro, novembro e dezembro de cada ano)",
    "unit": "% (volume de vendas de dezembro face a novembro)",
+   "chartTitle": "Volume de vendas do retalho não alimentar (sem combustíveis) em dezembro face a novembro, Portugal e quatro países da UE (%)",
    "sources": [
     {
      "name": "Eurostat — Turnover and volume of sales in wholesale and retail trade, monthly data (sts_trtu_m), volume de vendas, dados não ajustados, atualizado a 25-11-2026",
@@ -71,6 +72,7 @@
    },
    "period": "2008–2024 (algumas categorias desde 2016)",
    "unit": "% (variação da taxa por 100 mil habitantes)",
+   "chartTitle": "Variação da taxa de crimes registados por 100 mil habitantes em Portugal, por tipo de crime (%)",
    "sources": [
     {
      "name": "Eurostat — Police-recorded offences by offence category (crim_off_cat), dados da Direção-Geral da Política de Justiça, atualizado a 25-11-2026",
@@ -109,6 +111,7 @@
    },
    "period": "2013 e 2024 (Portugal também em 2025)",
    "unit": "% dos alunos do nível de ensino",
+   "chartTitle": "Alunos que estudam cada língua estrangeira, Portugal e UE (% dos alunos do nível de ensino)",
    "sources": [
     {
      "name": "Eurostat — Pupils by education level and modern foreign language studied (educ_uoe_lang01), atualizado a 25-11-2026",
@@ -152,6 +155,7 @@
    },
    "period": "1751–2024 (Suécia); 1940–2023 (Portugal)",
    "unit": "Anos",
+   "chartTitle": "Esperança de vida à nascença e idade média à morte de quem chega aos 10 anos, Suécia e Portugal (anos)",
    "sources": [
     {
      "name": "Human Mortality Database — University of California, Berkeley, e Max Planck Institute for Demographic Research, tábuas de mortalidade do período, dados publicados a 25-09-2025, CC BY 4.0",
@@ -195,6 +199,7 @@
    },
    "period": "Primeiro e último inquérito harmonizado de cada país (2003–2024)",
    "unit": "% da população em pobreza multidimensional",
+   "chartTitle": "População em pobreza multidimensional no primeiro e no último inquérito, em 17 países de África e da Ásia (%)",
    "sources": [
     {
      "name": "OPHI, Universidade de Oxford — Alkire, S., Mishra, R. e Suppa, N. (2026), «The Global Multidimensional Poverty Index (MPI) 2026: Country Results and Methodological Note», OPHI MPI Methodological Note 64, CC BY 4.0",

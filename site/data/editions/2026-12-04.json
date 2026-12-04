@@ -33,6 +33,7 @@
    },
    "period": "2015 e 2025 (anual)",
    "unit": "% do consumo final bruto de energia",
+   "chartTitle": "Quota de energia renovável no consumo final bruto de energia, por país da UE (%)",
    "sources": [
     {
      "name": "Eurostat — Renewable energy share (nrg_ind_ren), atualizado a 02-12-2026",
@@ -76,6 +77,7 @@
    },
    "period": "janeiro de 2024 – novembro de 2026 (mensal)",
    "unit": "taxa de variação homóloga (%)",
+   "chartTitle": "Inflação homóloga da zona euro, total e por componente (%)",
    "sources": [
     {
      "name": "Eurostat — HICP, ECOICOP ver. 2, indices and rates of change, monthly data (prc_hicp_minr), atualizado a 01-12-2026",
@@ -114,6 +116,7 @@
    },
    "period": "2019–2026 (2026 até 10 de novembro)",
    "unit": "número de modelos",
+   "chartTitle": "Modelos de IA notáveis dos EUA e da China, segundo o acesso aos pesos (número de modelos por ano)",
    "sources": [
     {
      "name": "Epoch AI — Data on AI Models (modelos notáveis), publicação de 24-11-2026, CC BY 4.0",
@@ -157,6 +160,7 @@
    },
    "period": "1971–2024 (anual)",
    "unit": "índice, 2000 = 100",
+   "chartTitle": "Produção alimentar e terra agrícola (total, cultivo e pastagens) no mundo (índice, 2000 = 100)",
    "sources": [
     {
      "name": "FAO — FAOSTAT, Land Use (RL), publicação de 02-10-2026, CC BY 4.0",
@@ -205,6 +209,7 @@
    },
    "period": "2010, 2013, 2016, 2020 e 2023",
    "unit": "% das explorações e da superfície agrícola utilizada",
+   "chartTitle": "Explorações agrícolas e superfície agrícola em Portugal, por idade do gestor (% do total)",
    "sources": [
     {
      "name": "Eurostat — Farm indicators by age and sex of the manager, economic size of the farm, utilised agricultural area and NUTS 2 region (ef_m_farmang), atualizado a 02-12-2026",

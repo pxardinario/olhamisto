@@ -34,6 +34,7 @@
    },
    "period": "1 de janeiro de 2021 e de 2025 (série de Portugal desde 1960)",
    "unit": "anos (idade mediana)",
+   "chartTitle": "Idade mediana da população residente, por país da UE (anos)",
    "sources": [
     {
      "name": "Eurostat — Population structure indicators at national level (demo_pjanind), idade mediana, atualizado a 19-11-2026",
@@ -77,6 +78,7 @@
    },
    "period": "2011–2025 (anual; reciclagem desde 2015)",
    "unit": "% dos resíduos urbanos",
+   "chartTitle": "Resíduos urbanos em Portugal reciclados, recolhidos seletivamente e depositados em aterro (%)",
    "sources": [
     {
      "name": "INE / Agência Portuguesa do Ambiente — Taxa de reciclagem de resíduos urbanos (0013541), atualizado a 20-11-2026",
@@ -140,6 +142,7 @@
    },
    "period": "Quatro trimestres até setembro de 2022 e até setembro de 2026 (série desde 2019)",
    "unit": "% dos anúncios de emprego online",
+   "chartTitle": "Anúncios de emprego online para especialistas em TIC, por país da UE (% dos anúncios)",
    "sources": [
     {
      "name": "Eurostat — Labour market demand for ICT specialists in online job advertisements (isoc_sk_oja1), estatísticas em desenvolvimento, atualizado a 16-11-2026",
@@ -188,6 +191,7 @@
    },
    "period": "1970–2022 (anual)",
    "unit": "índice, 1970 = 100",
+   "chartTitle": "Índice Planeta Vivo: populações vigiadas de vertebrados selvagens, no mundo e por região (1970 = 100)",
    "sources": [
     {
      "name": "WWF e Zoological Society of London — Living Planet Index 2026 (Living Planet Report 2026), CC BY 4.0",

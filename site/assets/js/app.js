@@ -182,7 +182,7 @@ function pieceHTML(p, i, edition, opts = {}) {
       <p class="text context">${esc(p.context)}</p>
     </div>
     <figure class="figure" aria-labelledby="h-${p.id}">
-      <div class="fig-head"><div><p class="fig-title">${esc(p.unit)}</p><p class="fig-sub">${esc(p.period)}</p></div><div class="fig-controls"></div></div>
+      <div class="fig-head"><div><p class="fig-title">${esc(p.chartTitle || p.unit)}</p><p class="fig-sub">${esc(p.period)}</p></div><div class="fig-controls"></div></div>
       <div class="chart" data-chart="${p.chart.type}"></div>
       <div class="fig-legend"></div>
       <figcaption class="fig-foot">
@@ -367,7 +367,7 @@ function viewMethod() {
 async function openModal(p, edition) {
   const m = $("#modal"), body = $("#modal-body");
   body.innerHTML = `<h2 style="font-family:var(--serif);margin:.5rem 0 1rem">${esc(p.title)}</h2>
-    <figure class="figure"><div class="fig-head"><div><p class="fig-title">${esc(p.unit)}</p><p class="fig-sub">${esc(p.period)}</p></div><div class="fig-controls"></div></div><div class="chart"></div><div class="fig-legend"></div></figure>`;
+    <figure class="figure"><div class="fig-head"><div><p class="fig-title">${esc(p.chartTitle || p.unit)}</p><p class="fig-sub">${esc(p.period)}</p></div><div class="fig-controls"></div></div><div class="chart"></div><div class="fig-legend"></div></figure>`;
   m.classList.add("open"); document.body.style.overflow = "hidden";
   const data = await loadDataset(p.chart.dataset);
   const c = CHARTS[p.chart.type]({ chart: $(".chart", body), controls: $(".fig-controls", body), legend: $(".fig-legend", body) }, data, { large: true });

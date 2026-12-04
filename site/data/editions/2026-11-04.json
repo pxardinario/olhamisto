@@ -35,6 +35,7 @@
    },
    "period": "Outubro de 2025 a setembro de 2026 (mensal)",
    "unit": "Contributos em pontos percentuais; inflação homóloga (IHPC) em %",
+   "chartTitle": "Inflação homóloga da zona euro, contributos por componente e preço do Brent (%, pontos percentuais e dólares por barril)",
    "sources": [
     {
      "name": "Eurostat — Euro indicators: Annual inflation up to 3.8% in the euro area (16 out. 2026, dados de setembro)",
@@ -90,6 +91,7 @@
    },
    "period": "2014 e 2025 (estimativa publicada em agosto de 2025, dados até junho; revisões de julho de 2026 para três países)",
    "unit": "Despesa de defesa em % do PIB real (preços de 2021)",
+   "chartTitle": "Despesa de defesa dos aliados da NATO (% do PIB)",
    "sources": [
     {
      "name": "NATO — Defence Expenditure of NATO Countries (2014-2025), tabela 3",
@@ -140,6 +142,7 @@
    },
    "period": "2015–2027 (variação face ao ano anterior; base: 2014)",
    "unit": "Meses de variação face ao ano anterior",
+   "chartTitle": "Variação anual da idade normal de acesso à pensão de velhice em Portugal (meses)",
    "sources": [
     {
      "name": "APCMC — Idade de acesso à reforma em 2027 e fator de sustentabilidade em 2026 (quadro histórico com as portarias 2014–2027)",
@@ -195,6 +198,7 @@
    },
    "period": "1975–2025 (anual)",
    "unit": "Dólares de 2025 por watt de potência",
+   "chartTitle": "Preço médio dos módulos fotovoltaicos (dólares de 2025 por watt)",
    "sources": [
     {
      "name": "Our World in Data — Solar photovoltaic module price (IRENA 2025 e 2026; Nemet 2009; Farmer e Lafond 2016)",
@@ -240,6 +244,7 @@
    },
    "period": "1950–2020 de cinco em cinco anos; 2020–2024 anual",
    "unit": "Mortes antes dos 5 anos por 100 nados-vivos",
+   "chartTitle": "Mortalidade antes dos cinco anos em seis países europeus (mortes por 100 nados-vivos)",
    "sources": [
     {
      "name": "Our World in Data — Child mortality rate (UN IGME 2025; Gapminder 2015), atualizado a 9 jun. 2026",

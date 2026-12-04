@@ -35,6 +35,7 @@
    },
    "period": "2022 e 2025 (dados anuais notificados em outubro de 2026)",
    "unit": "Dívida bruta das administrações públicas em % do PIB (conceito de Maastricht)",
+   "chartTitle": "Dívida pública dos países da UE (% do PIB)",
    "sources": [
     {
      "name": "Eurostat — Euro indicators: Euro area government deficit at 3.0% and EU at 3.1% of GDP (21 out. 2026)",
@@ -74,6 +75,7 @@
    },
    "period": "1990–2024 (anual)",
    "unit": "Toneladas de CO₂ por habitante (combustíveis fósseis e indústria)",
+   "chartTitle": "Emissões de CO₂ fóssil e da indústria por habitante: Portugal, UE, China, EUA, Índia e mundo (toneladas)",
    "sources": [
     {
      "name": "Global Carbon Project — Global Carbon Budget 2025, via Our World in Data, CO₂ and Greenhouse Gas Emissions dataset (CC BY 4.0)",
@@ -113,6 +115,7 @@
    },
    "period": "Setembro de 2026 face a setembro de 2025",
    "unit": "Variação homóloga das dormidas no alojamento turístico (%)",
+   "chartTitle": "Variação homóloga das dormidas no alojamento turístico, por região de Portugal e residência dos hóspedes (%)",
    "sources": [
     {
      "name": "INE — Atividade Turística, setembro de 2026: Estatísticas Rápidas (30 out. 2026), quadro 1",
@@ -152,6 +155,7 @@
    },
    "period": "1960–2025 (anual; variações a partir de 1961)",
    "unit": "Milhares de pessoas (variação anual); milhões de pessoas (população)",
+   "chartTitle": "População residente em Portugal e variação anual (milhões de pessoas; variação em milhares)",
    "sources": [
     {
      "name": "Banco Mundial — World Development Indicators, Population, total (SP.POP.TOTL), Portugal (CC BY 4.0)",

@@ -37,6 +37,7 @@
    },
    "period": "Janeiro de 1999 a outubro de 2026",
    "unit": "Taxa de variação homóloga (%)",
+   "chartTitle": "Inflação homóloga da zona euro, por mandato dos presidentes do BCE (%)",
    "sources": [
     {
      "name": "Eurostat — IHPC, ECOICOP 2, taxa de variação homóloga, zona euro (prc_hicp_minr)",
@@ -86,6 +87,7 @@
    },
    "period": "3.º trimestre de 2026 (e 3.º trimestre de 2025)",
    "unit": "Variação homóloga do PIB em volume (%)",
+   "chartTitle": "Crescimento homólogo do PIB em volume, nos países da UE com estimativa publicada (%)",
    "sources": [
     {
      "name": "Eurostat — Contas nacionais trimestrais, PIB em volume, variação homóloga, ajustado de sazonalidade (namq_10_gdp)",
@@ -125,6 +127,7 @@
    },
    "period": "2015 a 2025",
    "unit": "Dormidas (milhões)",
+   "chartTitle": "Dormidas de não residentes em Portugal, por país de residência (milhões)",
    "sources": [
     {
      "name": "INE — Dormidas nos estabelecimentos de alojamento turístico por local de residência (país), anual (indicador 0009182)",
@@ -164,6 +167,7 @@
    },
    "period": "2011 a 2025",
    "unit": "Nados-vivos (milhares) e percentagem do total",
+   "chartTitle": "Nados-vivos de mães residentes em Portugal, por nacionalidade da mãe (milhares; % do total)",
    "sources": [
     {
      "name": "INE — Nados-vivos por local de residência da mãe (NUTS 2024) e nacionalidade da mãe, 2021–2025 (indicador 0012437)",
@@ -207,6 +211,7 @@
    },
    "period": "1971 a 2021",
    "unit": "MHz, milhares de transístores, SpecINT × 1000 e núcleos lógicos (escala logarítmica)",
+   "chartTitle": "Frequência, transístores, desempenho e núcleos de microprocessadores (MHz, milhares, SpecINT × 1000, núcleos)",
    "sources": [
     {
      "name": "Karl Rupp — «Microprocessor Trend Data» (dados até 2010 de M. Horowitz, F. Labonte, O. Shacham, K. Olukotun, L. Hammond e C. Batten), CC BY 4.0",

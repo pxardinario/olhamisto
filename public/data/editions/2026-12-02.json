@@ -33,6 +33,7 @@
    },
    "period": "janeiro de 2016 – junho de 2026 (mensal)",
    "unit": "milhares de utentes inscritos",
+   "chartTitle": "Utentes inscritos no SNS sem médico de família, no continente (milhares)",
    "sources": [
     {
      "name": "SNS — Portal da Transparência (ACSS), conjunto utentes-inscritos-em-cuidados-de-saude-primarios",
@@ -71,6 +72,7 @@
    },
    "period": "1.º trimestre de 2021 – 2.º trimestre de 2026",
    "unit": "pessoas; retornos por 100 ordens de saída",
+   "chartTitle": "Retornos de nacionais de países terceiros com ordem de saída na UE, por tipo, e retornos por 100 ordens",
    "sources": [
     {
      "name": "Eurostat — Third-country nationals returned following an order to leave (migr_eirtn1), atualizado a 27-11-2026",
@@ -119,6 +121,7 @@
    },
    "period": "1.º semestre de 2025 e 2.º trimestre de 2026",
    "unit": "% da população entre os 15 e os 64 anos",
+   "chartTitle": "Uso de IA generativa, por país (% da população dos 15 aos 64 anos)",
    "sources": [
     {
      "name": "Microsoft AI Economy Institute — AI Diffusion Report, dados e relatório do 2.º trimestre de 2026 (repositório oficial no GitHub, licença MIT)",
@@ -167,6 +170,7 @@
    },
    "period": "janeiro a outubro de 2019, 2025 e 2026",
    "unit": "variação das dormidas (%)",
+   "chartTitle": "Variação das dormidas em Portugal, por tipo de alojamento (%)",
    "sources": [
     {
      "name": "INE — Dormidas nos estabelecimentos de alojamento turístico por tipo, mensal (indicador 0009808), atualizado a 30-11-2026",

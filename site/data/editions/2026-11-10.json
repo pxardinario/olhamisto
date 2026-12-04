@@ -37,6 +37,7 @@
    },
    "period": "Empresas nascidas em 2021, seguidas até 2024 (taxa de natalidade de 2024 citada no texto)",
    "unit": "Percentagem: nascimentos em % das empresas ativas; sobreviventes em % das nascidas",
+   "chartTitle": "Taxa de natalidade de empresas e sobrevivência a três anos, por país da UE (% das ativas; % das nascidas)",
    "sources": [
     {
      "name": "Eurostat — Business demography by size class and NACE Rev. 2 activity (bd_size)",
@@ -81,6 +82,7 @@
    },
    "period": "2015 a 2025 (médias anuais)",
    "unit": "Variação percentual dos índices (2015 = 100)",
+   "chartTitle": "Variação dos preços das casas, das rendas e do rácio entre os dois, por país da UE (%)",
    "sources": [
     {
      "name": "Eurostat — House price index, annual data (prc_hpi_a)",
@@ -126,6 +128,7 @@
    },
    "period": "2000 a 2025 (2025 provisório)",
    "unit": "Milhares de toneladas (produção) e milhares de hectares (área)",
+   "chartTitle": "Produção e área de amêndoa em Portugal (milhares de toneladas; milhares de hectares)",
    "sources": [
     {
      "name": "Eurostat — Crop production in EU standard humidity (apro_cpsh1), amêndoa (F4300); dados de Portugal transmitidos pelo INE",
@@ -165,6 +168,7 @@
    },
    "period": "66.º Congresso (1919) a 118.º Congresso (2023)",
    "unit": "Idade mediana no primeiro dia de cada Congresso (anos)",
+   "chartTitle": "Idade mediana no Senado e na Câmara dos Representantes dos EUA, no primeiro dia de cada legislatura (anos)",
    "sources": [
     {
      "name": "FiveThirtyEight — congress-demographics, data_aging_congress.csv (dados do Biographical Directory of the United States Congress e de VoteView; CC BY 4.0)",
@@ -209,6 +213,7 @@
    },
    "period": "1 de janeiro de 1990 a 1 de janeiro de 2025",
    "unit": "Índice da população residente (1990 = 100)",
+   "chartTitle": "População residente no Leste, no Oeste e em Berlim, Alemanha (índice, 1990 = 100)",
    "sources": [
     {
      "name": "Eurostat — Population on 1 January by age, sex and NUTS 2 region (demo_r_d2jan), regiões NUTS 1 da Alemanha; dados do Destatis",

@@ -26,6 +26,13 @@ for (const p of ed.pieces) {
   if (ids.has(p.id)) err(`${where} id duplicado`); ids.add(p.id);
   for (const k of ["title", "context", "interpretation", "question", "finding", "period", "unit", "kind", "theme", "themeLabel", "vizType"]) if (!p[k]) err(`${where} falta ${k}`);
   if (!["atualidade", "descoberta"].includes(p.kind)) err(`${where} kind inválido`);
+  // Título do gráfico (cabeçalho da figura): diz o quê, onde e em que unidade; não é a unidade sozinha nem o título da peça
+  if (!p.chartTitle) err(`${where} falta chartTitle (título do gráfico: o quê, onde e em que unidade; ver docs/regras-visualizacao.md)`);
+  else {
+    if (p.chartTitle.trim() === p.unit?.trim()) err(`${where} chartTitle igual à unidade: tem de dizer o que se mede`);
+    if (p.chartTitle.trim() === p.title?.trim()) err(`${where} chartTitle igual ao título da peça`);
+    if (p.chartTitle.length < 20 || p.chartTitle.length > 140) warn(`${where} chartTitle com ${p.chartTitle.length} caracteres (alvo 20–140)`);
+  }
   const wc = words(p.context), wi = words(p.interpretation);
   if (wc < 30 || wc > 80) warn(`${where} contexto com ${wc} palavras (alvo 40–70)`);
   if (wi < 30 || wi > 80) warn(`${where} interpretação com ${wi} palavras (alvo 40–70)`);

@@ -1,6 +1,7 @@
 # Regras de visualização
 
 - **Formato depois da história.** Barras para comparar categorias; linhas para tempo; dispersão para relações; mapas só quando a geografia é parte da explicação; cronologias para processos; tabelas quando os valores exatos importam.
+- **Título do gráfico (`chartTitle`).** O cabeçalho da figura diz **o quê**, **onde** e, entre parênteses, **a unidade**: «Nascimentos fora do casamento em Portugal (% dos nados-vivos)», e não «% dos nados-vivos». Não repete o título da peça (que conta a descoberta) nem o período (que aparece por baixo). Quem vir só o gráfico, por exemplo no PNG partilhado, tem de perceber o que está a ver. O validador recusa uma edição sem `chartTitle` ou com o título igual à unidade.
 - **Sem circulares** quando houver alternativa mais clara. **Sem 3D.**
 - **Barras começam em zero.** Séries de índice podem começar noutro valor — sempre assinalado no gráfico («escala começa em 60») e na nota metodológica.
 - **Sem eixos duplos** para sugerir relações.

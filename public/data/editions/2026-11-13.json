@@ -34,6 +34,7 @@
    },
    "period": "1985 a 2025",
    "unit": "Terawatts-hora (TWh) por ano",
+   "chartTitle": "Produção mundial de eletricidade por fonte (TWh por ano)",
    "sources": [
     {
      "name": "Ember — Yearly Electricity Data (2026), CC BY 4.0",
@@ -93,6 +94,7 @@
    },
    "period": "Janeiro de 2007 a setembro de 2026",
    "unit": "Fogos (milhares)",
+   "chartTitle": "Fogos licenciados em construções novas para habitação familiar em Portugal (milhares)",
    "sources": [
     {
      "name": "INE — Inquérito aos projetos de obras de edificação e de demolição de edifícios; indicador 0008066, fogos licenciados em construções novas para habitação familiar (mensal)",
@@ -137,6 +139,7 @@
    },
    "period": "2024 e 2025 (série desde 2018)",
    "unit": "% do rendimento nacional bruto (RNB)",
+   "chartTitle": "Ajuda pública ao desenvolvimento dos países do CAD da OCDE (% do rendimento nacional bruto)",
    "sources": [
     {
      "name": "OCDE — DAC1: Flows by provider (ODA+OOF+Private), APD em equivalente-subvenção e em % do RNB (dados preliminares de 2025)",
@@ -186,6 +189,7 @@
    },
    "period": "2025",
    "unit": "% de pessoas de cada grupo etário",
+   "chartTitle": "Pessoas que usaram IA generativa nos últimos três meses, por idade, nos países da UE (%)",
    "sources": [
     {
      "name": "Eurostat — Individuals - use of generative AI tools (isoc_ai_iaiu), inquérito à utilização de TIC pelas famílias, 2025",
@@ -224,6 +228,7 @@
    },
    "period": "1870 a 1990 (anos de referência)",
    "unit": "Horas por semana",
+   "chartTitle": "Semana de trabalho a tempo inteiro na Europa e nos EUA, Canadá e Austrália (horas)",
    "sources": [
     {
      "name": "Michael Huberman e Chris Minns (2007), «The times they are not changin': Days and hours of work in Old and New Worlds, 1870–2000», Explorations in Economic History 44(4), pp. 538–567",

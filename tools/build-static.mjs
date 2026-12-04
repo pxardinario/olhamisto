@@ -72,7 +72,7 @@ function pieceStatic(p, date, i, heading = "h2") {
   <div class="kicker"><span class="num">${String(i + 1).padStart(2, "0")}</span><span class="kind">${p.kind === "atualidade" ? "Atualidade" : "Descoberta"}</span><span>${esc(p.themeLabel)}</span><span class="ai-tag">Feito por IA</span></div>
   <${heading}><a class="title-link" href="${pieceUrl(date, p.id)}">${esc(p.title)}</a></${heading}>
   <p class="text">${esc(p.context)}</p>
-  <figure class="figure"><p class="fig-title">${esc(p.unit)}</p><p class="fig-sub">${esc(p.period)}</p>
+  <figure class="figure"><p class="fig-title">${esc(p.chartTitle || p.unit)}</p><p class="fig-sub">${esc(p.period)}</p>
     <p class="empty">Visualização interativa: ative o JavaScript para a ver. Descoberta principal: ${esc(p.finding)}</p></figure>
   <p class="text">${esc(p.interpretation)}</p>
   <details class="meta"><summary>Fontes e método</summary><div class="meta-body"><ul>${src}</ul><ul>${p.method.map((m) => `<li>${esc(m)}</li>`).join("")}</ul></div></details>

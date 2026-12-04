@@ -36,6 +36,7 @@
    },
    "period": "Janeiro de 2004 a setembro de 2026 (dados mensais)",
    "unit": "Taxa de variação anual dos empréstimos das instituições financeiras monetárias às famílias para aquisição de habitação (%)",
+   "chartTitle": "Crescimento anual do crédito à habitação, Portugal e zona euro (%)",
    "sources": [
     {
      "name": "Banco Central Europeu — Data Portal, BSI: empréstimos às famílias para aquisição de habitação, Portugal e zona euro (dados de Portugal compilados pelo Banco de Portugal)",
@@ -80,6 +81,7 @@
    },
    "period": "1959 a 2025 (médias anuais)",
    "unit": "Aumento da concentração média anual de CO₂ face ao ano anterior, em partes por milhão (ppm)",
+   "chartTitle": "Aumento anual da concentração de CO₂ na atmosfera, em Mauna Loa (ppm)",
    "sources": [
     {
      "name": "NOAA Global Monitoring Laboratory e Scripps Institution of Oceanography — CO₂ em Mauna Loa, médias anuais (domínio público)",
@@ -129,6 +131,7 @@
    },
    "period": "2021, 2024 e 2025",
    "unit": "Percentagem de empresas com 10 ou mais pessoas ao serviço que usam pelo menos uma tecnologia de inteligência artificial",
+   "chartTitle": "Empresas que usam inteligência artificial, por país da UE (% das empresas com 10 ou mais pessoas)",
    "sources": [
     {
      "name": "Eurostat — Artificial intelligence by size class of enterprise (isoc_eb_ai)",
@@ -172,6 +175,7 @@
    },
    "period": "2010 e 2025 (anos do inquérito)",
    "unit": "Percentagem da população que vive em agregados sem capacidade para pagar uma semana de férias por ano fora de casa",
+   "chartTitle": "População sem dinheiro para uma semana de férias por ano fora de casa, por país da UE (%)",
    "sources": [
     {
      "name": "Eurostat — Inability to afford paying for one week annual holiday away from home (ilc_mdes02), EU-SILC",
@@ -215,6 +219,7 @@
    },
    "period": "1500–1550, 1550–1600, 1650–1700 e 1750–1800 (médias de meio século)",
    "unit": "Consumo anual estimado de livros impressos por 100 habitantes",
+   "chartTitle": "Consumo de livros impressos por 100 habitantes e por ano, por país europeu",
    "sources": [
     {
      "name": "Eltjo Buringh e Jan Luiten van Zanden (2009), «Charting the \"Rise of the West\": Manuscripts and Printed Books in Europe», The Journal of Economic History 69(2), pp. 409–445",

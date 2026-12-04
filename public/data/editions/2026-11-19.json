@@ -34,6 +34,7 @@
    },
    "period": "Outubro de 2011 a abril de 2026, trimestral",
    "unit": "euros por mês (correntes e a preços de abril de 2026)",
+   "chartTitle": "Remuneração base média mensal na função pública, nominal e real (euros)",
    "sources": [
     {
      "name": "DGAEP — Evolução das remunerações base e ganho médio nas administrações públicas (dados.gov.pt)",
@@ -87,6 +88,7 @@
    },
    "period": "2019, 2024 e 2025",
    "unit": "% e milhões de passageiros embarcados",
+   "chartTitle": "Passageiros embarcados em cinco aeroportos portugueses: variação e total (% e milhões)",
    "sources": [
     {
      "name": "INE — Passageiros embarcados nos aeroportos, por aeroporto e nacionalidade da transportadora, anual (indicador 0003864)",
@@ -135,6 +137,7 @@
    },
    "period": "1975 a 2025",
    "unit": "milhares de fogos concluídos por ano",
+   "chartTitle": "Fogos concluídos em construções novas para habitação familiar em Portugal (milhares por ano)",
    "sources": [
     {
      "name": "INE — Fogos concluídos em construções novas para habitação familiar, série longa desde 1975 (indicador 0011725)",
@@ -178,6 +181,7 @@
    },
    "period": "1301 a 2006, anual",
    "unit": "libras esterlinas de 2000 por milhão de lúmenes-hora",
+   "chartTitle": "Preço real da luz no Reino Unido (libras de 2000 por milhão de lúmenes-hora)",
    "sources": [
     {
      "name": "Fouquet e Pearson (2012), «The long run demand for lighting: elasticities and rebound effects in different phases of economic development», Economics of Energy and Environmental Policy 1: 83–100",

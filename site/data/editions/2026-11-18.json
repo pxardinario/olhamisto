@@ -33,6 +33,7 @@
    },
    "period": "Janeiro de 2004 a agosto de 2026 (somas de 12 meses desde dezembro de 2004)",
    "unit": "milhões de passageiros em 12 meses",
+   "chartTitle": "Passageiros de comboio em Portugal, por tipo de serviço (milhões em 12 meses)",
    "sources": [
     {
      "name": "INE — Passageiros transportados pelas empresas exploradoras de sistema ferroviário pesado, por tipo de tráfego, mensal (indicador 0000901)",
@@ -81,6 +82,7 @@
    },
    "period": "Janeiro a outubro de cada ano, 2020 a 2026",
    "unit": "compras por levantamento; milhões de operações",
+   "chartTitle": "Compras com cartão por levantamento no Multibanco, e número de cada operação, em Portugal (rácio; milhões)",
    "sources": [
     {
      "name": "SIBS, via INE — Levantamentos em caixas automáticas Multibanco, número e valor, mensal (indicadores 0012845 e 0012846)",
@@ -124,6 +126,7 @@
    },
    "period": "1900 a 2018",
    "unit": "baleias mortas por ano",
+   "chartTitle": "Grandes baleias mortas no mundo, por espécie (número por ano)",
    "sources": [
     {
      "name": "Rocha et al. (2014) — Rocha, Clapham e Ivashchenko, «Emptying the oceans: a summary of industrial whaling catches in the 20th century», Marine Fisheries Review 76(4), NOAA",
@@ -172,6 +175,7 @@
    },
    "period": "2000 a 2025 (ciclos do PISA)",
    "unit": "% de alunos de 15 anos abaixo do nível 2",
+   "chartTitle": "Alunos de 15 anos abaixo do nível mínimo do PISA em matemática e leitura, Portugal e UE (%)",
    "sources": [
     {
      "name": "Eurostat — Alunos de 15 anos com baixo desempenho em leitura, matemática e ciências (educ_outc_pisa), a partir do PISA da OCDE",
@@ -215,6 +219,7 @@
    },
    "period": "2024 e 2025",
    "unit": "mil milhões de euros (variação anual)",
+   "chartTitle": "Variação das importações e exportações de bens da UE, por parceiro comercial (mil milhões de euros)",
    "sources": [
     {
      "name": "Eurostat — Comércio extra-UE por parceiro (ext_lt_maineu)",

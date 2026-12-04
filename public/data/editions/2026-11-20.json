@@ -34,6 +34,7 @@
    },
    "period": "Posição no fim de 2025 (série 2013–2025 nas notas)",
    "unit": "mil milhões de euros",
+   "chartTitle": "Investimento direto estrangeiro em Portugal, por país do investidor imediato e do investidor final (mil milhões de euros)",
    "sources": [
     {
      "name": "Eurostat — Posições de investimento direto da UE por país, contraparte imediata e final e atividade (BPM6) (bop_fdi6_pos), dados do Banco de Portugal",
@@ -72,6 +73,7 @@
    },
    "period": "2013–2024",
    "unit": "número de estudantes",
+   "chartTitle": "Estudantes vindos de outro país para o ensino superior em Portugal, por região de origem (número)",
    "sources": [
     {
      "name": "Eurostat — Estudantes em mobilidade vindos do estrangeiro, por nível de ensino, sexo e país de origem (educ_uoe_mobs02)",
@@ -120,6 +122,7 @@
    },
    "period": "1.º trimestre de 2015 – 3.º trimestre de 2026",
    "unit": "índice, média de 2019 = 100",
+   "chartTitle": "Declarações de falência de empresas, UE e Portugal (índice, média de 2019 = 100)",
    "sources": [
     {
      "name": "Eurostat — Índice de registos e de declarações de falência de empresas, por atividade, trimestral (sts_rb_q)",
@@ -158,6 +161,7 @@
    },
    "period": "1945–2019",
    "unit": "testes por ano",
+   "chartTitle": "Testes de armas nucleares no mundo, por país (número por ano)",
    "sources": [
     {
      "name": "Arms Control Association — «The Nuclear Testing Tally»",

@@ -34,6 +34,7 @@
    },
    "period": "2008–2025 (anual)",
    "unit": "número de primeiras autorizações de residência",
+   "chartTitle": "Primeiras autorizações de residência emitidas em Portugal a cidadãos de fora da UE, por motivo (número por ano)",
    "sources": [
     {
      "name": "Eurostat — First permits by reason, length of validity and citizenship (migr_resfirst), dados da AIMA, atualizado a 23-11-2026",
@@ -87,6 +88,7 @@
    },
    "period": "2015 e 2024 (série portuguesa desde 1990)",
    "unit": "cesarianas por 100 nados-vivos",
+   "chartTitle": "Cesarianas em Portugal e noutros 24 países da UE (por 100 nados-vivos)",
    "sources": [
     {
      "name": "Eurostat — Caesarean section surgical procedures (hlth_co_ces), atualizado a 20-11-2026",
@@ -130,6 +132,7 @@
    },
    "period": "Janeiro de 2014 a agosto de 2026 (mensal)",
    "unit": "mil milhões de dólares correntes por mês",
+   "chartTitle": "Despesa em construção de centros de dados e de escritórios nos EUA (mil milhões de dólares por mês)",
    "sources": [
     {
      "name": "U.S. Census Bureau — Value of Construction Put in Place Survey (VIP), Private Construction Spending, publicação de 1-10-2026",
@@ -173,6 +176,7 @@
    },
    "period": "1979–2025 (média anual); setembro de 2026",
    "unit": "milhões de km² acima ou abaixo da média de 1981–2010",
+   "chartTitle": "Extensão do gelo marinho na Antártida e no Ártico face à média de 1981–2010 (milhões de km²)",
    "sources": [
     {
      "name": "National Snow and Ice Data Center (NSIDC) — Sea Ice Index, versão 4 (G02135), Fetterer et al., publicação de 10-11-2026",
@@ -226,6 +230,7 @@
    },
    "period": "1695–2011 (anual)",
    "unit": "cêntimos de dólar de 2010 por prego",
+   "chartTitle": "Preço real de um prego de 2 polegadas em Inglaterra e nos EUA (cêntimos de dólar de 2010)",
    "sources": [
     {
      "name": "Sichel, D. E. (2022), «The Price of Nails since 1695: A Window into Economic Change», Journal of Economic Perspectives 36(1): 125–150 (versão NBER w29617)",

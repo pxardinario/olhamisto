@@ -34,6 +34,7 @@
    },
    "period": "2019 e 2025",
    "unit": "% dos automóveis ligeiros de passageiros novos matriculados",
+   "chartTitle": "Automóveis novos 100% elétricos, por país da UE (% dos ligeiros de passageiros matriculados)",
    "sources": [
     {
      "name": "Eurostat — New passenger cars by type of motor energy (road_eqr_carpda), atualizado a 02-12-2026",
@@ -77,6 +78,7 @@
    },
    "period": "2005–2025 (anual)",
    "unit": "milhares de TEU",
+   "chartTitle": "Contentores movimentados em Sines, Leixões, Lisboa, Roterdão e Gdansk (milhares de TEU)",
    "sources": [
     {
      "name": "Eurostat — Volume of containers handled in the top 20 EU main ports by loading status (mar_mg_am_pvh), atualizado a 02-12-2026",
@@ -130,6 +132,7 @@
    },
    "period": "2000–2025 (acumulado no fim de cada ano)",
    "unit": "número de asteroides conhecidos",
+   "chartTitle": "Asteroides próximos da Terra conhecidos no fim de cada ano, por tamanho (número de asteroides)",
    "sources": [
     {
      "name": "NASA CNEOS (JPL) — Discovery Statistics: Cumulative Totals of Near-Earth Asteroids",
@@ -189,6 +192,7 @@
    },
    "period": "1970–2025 (anual)",
    "unit": "% dos nados-vivos",
+   "chartTitle": "Nascimentos fora do casamento em Portugal (% dos nados-vivos)",
    "sources": [
     {
      "name": "INE — Nados-vivos fora do casamento (%), indicador 0001295 (Portugal, 1970–2025)",

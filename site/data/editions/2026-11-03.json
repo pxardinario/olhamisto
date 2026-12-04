@@ -30,6 +30,7 @@
       },
       "period": "1945–2011 (última admissão: Sudão do Sul, 2011)",
       "unit": "Estados-membros; ano de admissão",
+      "chartTitle": "Estados-membros da ONU, por ano de admissão",
       "sources": [
         {
           "name": "Nações Unidas — Growth in United Nations membership",
@@ -74,6 +75,7 @@
       },
       "period": "1.º trimestre de 1988 – 1.º trimestre de 2026",
       "unit": "Índice real (2010 = 100), deflacionado pelo IPC",
+      "chartTitle": "Preço real das casas em Portugal e na zona euro (índice, 2010 = 100, deflacionado pelo IPC)",
       "sources": [
         {
           "name": "BIS Residential Property Price database, via FRED — Real Residential Property Prices for Portugal (QPTR628BIS)",
@@ -117,6 +119,7 @@
       },
       "period": "Eleições intercalares de 1946 a 2022 (série completa desde 1934 na tabela)",
       "unit": "Lugares ganhos/perdidos pelo partido do presidente",
+      "chartTitle": "Lugares na Câmara dos Representantes ganhos ou perdidos pelo partido do presidente nas intercalares dos EUA, e aprovação do presidente (lugares; %)",
       "sources": [
         {
           "name": "The American Presidency Project (UC Santa Barbara) — Seats in Congress Gained/Lost by the President's Party in Mid-Term Elections",
@@ -156,6 +159,7 @@
       },
       "period": "2015–2025, anual",
       "unit": "Gigawatts-hora (GWh) de eletricidade medida",
+      "chartTitle": "Consumo de eletricidade medido na Irlanda: centros de dados e restantes consumidores (GWh e % do total)",
       "sources": [
         {
           "name": "CSO — Data Centres Metered Electricity Consumption 2025 (Tabela 1 e comentário do estatístico), 07-07-2026",
@@ -200,6 +204,7 @@
       },
       "period": "Intervalos de 20 minutos a 31 dias",
       "unit": "Poupança no tempo de reaprendizagem (%)",
+      "chartTitle": "Quanto se poupa a reaprender o que se esqueceu, por tempo decorrido (% do tempo inicial)",
       "sources": [
         {
           "name": "Ebbinghaus, H. (1885/1913). Memory: A Contribution to Experimental Psychology, cap. VII, §28–30",

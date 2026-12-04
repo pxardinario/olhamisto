@@ -33,6 +33,7 @@
    },
    "period": "Semanas de 11 de janeiro de 2021 a 16 de novembro de 2026 (série desde 2005 nas notas)",
    "unit": "euros por litro",
+   "chartTitle": "Preço médio de venda do gasóleo e da gasolina em Portugal, com e sem impostos (euros por litro)",
    "sources": [
     {
      "name": "Comissão Europeia, DG Energia — Boletim Petrolífero Semanal (Weekly Oil Bulletin), histórico de preços com e sem impostos",
@@ -71,6 +72,7 @@
    },
    "period": "Outubro de cada ano, 2009–2026 (série mensal desde janeiro de 2009 nas notas)",
    "unit": "euros por mês; %",
+   "chartTitle": "Prestação média do crédito à habitação em Portugal, taxa de juro e capital em dívida (euros por mês; %; euros)",
    "sources": [
     {
      "name": "INE — Indicador de taxas de juro implícitas no crédito à habitação, outubro de 2026 (indicadores 0008867, 0008868, 0008869, 0008870 e 0008871)",
@@ -109,6 +111,7 @@
    },
    "period": "1950 – agosto de 2026",
    "unit": "FLOP (operações de vírgula flutuante)",
+   "chartTitle": "Computação usada para treinar modelos de IA notáveis (FLOP, escala logarítmica)",
    "sources": [
     {
      "name": "Epoch AI — Notable AI Models (Parameter, Compute and Data Trends in Machine Learning), CC BY 4.0",
@@ -152,6 +155,7 @@
    },
    "period": "1989–2025",
    "unit": "mortes por ano; número de conflitos",
+   "chartTitle": "Mortes em conflitos armados no mundo, por região, e conflitos ativos, por tipo (número por ano)",
    "sources": [
     {
      "name": "UCDP, Universidade de Uppsala — Georeferenced Event Dataset v26.1, UCDP/PRIO Armed Conflict Dataset v26.1, CC BY 4.0",
@@ -200,6 +204,7 @@
    },
    "period": "2025 (estimativas)",
    "unit": "% da produção mundial",
+   "chartTitle": "Parte da produção mundial de minerais críticos do maior produtor e da China (%)",
    "sources": [
     {
      "name": "USGS, National Minerals Information Center — Mineral Commodity Summaries 2026 Data Release (CC0 1.0)",

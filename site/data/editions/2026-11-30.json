@@ -34,6 +34,7 @@
    },
    "period": "janeiro de 2023 a setembro de 2026 (comparações desde 2017)",
    "unit": "% da produção líquida do mês; GWh",
+   "chartTitle": "Produção líquida de eletricidade em Portugal, por fonte (% do total do mês e GWh)",
    "sources": [
     {
      "name": "Eurostat — Net electricity generation by type of fuel, monthly data (nrg_cb_pem), atualizado a 26-11-2026",
@@ -72,6 +73,7 @@
    },
    "period": "março de 2022 a setembro de 2026",
    "unit": "viagens concluídas com passageiros por mês",
+   "chartTitle": "Viagens concluídas com passageiros em robotáxis na Califórnia (viagens por mês)",
    "sources": [
     {
      "name": "California Public Utilities Commission (CPUC) — AV Passenger Service Deployment programs, Quarterly Reports",
@@ -125,6 +127,7 @@
    },
    "period": "1900–1950",
    "unit": "% da população recenseada que sabe ler",
+   "chartTitle": "População recenseada que sabe ler, Portugal e sete outros países (% dos recenseados)",
    "sources": [
     {
      "name": "UNESCO (1953) — «Progress of literacy in various countries: a preliminary statistical study of available census data since 1900», Monographs on Fundamental Education, VI",

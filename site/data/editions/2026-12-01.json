@@ -33,6 +33,7 @@
    },
    "period": "1995 e 2025 (Estónia: 2000)",
    "unit": "% da média da UE (UE27 = 100), em padrões de poder de compra",
+   "chartTitle": "Produtividade por hora trabalhada, por país da UE (% da média da UE, em PPC)",
    "sources": [
     {
      "name": "Eurostat — Labour productivity and unit labour costs, annual data (nama_10_lp_ulc), atualizado a 30-11-2026",
@@ -71,6 +72,7 @@
    },
    "period": "1936–2022",
    "unit": "% do rendimento antes de impostos recebido pelo 1% de adultos com mais rendimento",
+   "chartTitle": "Parte do rendimento antes de impostos recebida pelo 1% mais rico, Portugal, França e EUA (%)",
    "sources": [
     {
      "name": "World Inequality Database (WID.world) — fatias do rendimento antes de impostos (pretax national income), versão de 2026",
@@ -114,6 +116,7 @@
    },
    "period": "1974–2023 (sem 2022)",
    "unit": "% dos stocks de peixe marinho avaliados",
+   "chartTitle": "Stocks de peixe marinho sobre-explorados no mundo (% dos stocks avaliados)",
    "sources": [
     {
      "name": "FAO — Indicadores ODS (FAOSTAT, domínio SDGB), indicador 14.4.1, publicação de 29-09-2026",
@@ -162,6 +165,7 @@
    },
    "period": "Janeiro de 2005 – novembro de 2026 (mensal)",
    "unit": "Saldo de respostas (−100 a +100), corrigido de sazonalidade",
+   "chartTitle": "Expectativas dos consumidores sobre os preços nos 12 meses seguintes, Portugal, UE e quatro maiores economias (saldo)",
    "sources": [
     {
      "name": "Comissão Europeia (DG ECFIN), inquéritos às empresas e aos consumidores, via Eurostat — Consumers confidence indicator and survey results (ei_bsco_m), atualizado a 27-11-2026",

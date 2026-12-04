@@ -35,6 +35,7 @@
    },
    "period": "Janeiro de 2014 a agosto de 2026",
    "unit": "Pessoas que pedem asilo pela primeira vez, por mês (milhares)",
+   "chartTitle": "Primeiros pedidos de asilo na UE, total e de cidadãos sírios, por mês (milhares)",
    "sources": [
     {
      "name": "Eurostat — Requerentes de asilo por tipo, cidadania, idade e sexo, dados mensais (migr_asyappctzm)",
@@ -78,6 +79,7 @@
    },
    "period": "2019, 2024 e 2025",
    "unit": "Milhões de toneladas de CO₂ (Mt)",
+   "chartTitle": "Variação das emissões de CO₂ fóssil, por país e região (milhões de toneladas)",
    "sources": [
     {
      "name": "Global Carbon Project — Andrew e Peters, «The Global Carbon Project's fossil CO2 emissions dataset», versão 2026v11 (Global Carbon Budget 2026), Zenodo, CC BY 4.0",
@@ -116,6 +118,7 @@
    },
    "period": "2019 e 2024 (e 2001 para Portugal)",
    "unit": "Mortos na estrada por milhão de habitantes",
+   "chartTitle": "Mortos na estrada nos países da UE (por milhão de habitantes)",
    "sources": [
     {
      "name": "Eurostat — Pessoas mortas em acidentes rodoviários por tipo de utente (tran_sf_roadus)",
@@ -165,6 +168,7 @@
    },
    "period": "2011 a 2025",
    "unit": "Milhões de espetadores; milhões de euros (nominais)",
+   "chartTitle": "Espetadores e receitas de bilheteira dos espetáculos ao vivo em Portugal, por modalidade (milhões; milhões de euros)",
    "sources": [
     {
      "name": "INE — Espetadores de espetáculos ao vivo por modalidade (indicador 0007578), Inquérito aos espetáculos ao vivo",
@@ -219,6 +223,7 @@
    },
    "period": "1995 a 2025",
    "unit": "% dos casamentos entre pessoas de sexo oposto",
+   "chartTitle": "Casamentos católicos em Portugal e em quatro regiões (% dos casamentos entre pessoas de sexo oposto)",
    "sources": [
     {
      "name": "INE — Proporção de casamentos católicos por local de registo (indicadores 0000602, 0008209 e 0012705)",
