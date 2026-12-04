@@ -1,0 +1,44 @@
+{
+ "id": "fecundidade-geracoes-europa",
+ "slug": "fecundidade-geracoes-1950-1970-europa-espanha-suecia",
+ "kind": "descoberta",
+ "theme": "sociedade",
+ "themeLabel": "Sociedade",
+ "vizType": "halteres",
+ "vizLabel": "Halteres · 22 países · gerações de 1950 → 1970 · ordenação alternável",
+ "interactive": true,
+ "title": "Das mulheres nascidas em 1950 às nascidas em 1970, Espanha perdeu 0,68 filhos por mulher. A Suécia, 0,01",
+ "question": "Quando a fecundidade caiu na Europa, as mulheres passaram a ter menos filhos ou só os tiveram mais tarde?",
+ "finding": "As espanholas nascidas em 1970 tiveram, ao longo da vida, 1,48 filhos em média; as nascidas em 1950 tinham tido 2,15. No Japão, em Itália e em Portugal, a descida entre as duas gerações foi de 0,40 a 0,50 filhos; na Suécia, de 0,01. Na Chéquia, o índice sintético anual desceu até 1,14 em 1999, mas as mulheres nascidas em 1970 acabaram por ter 1,88 filhos.",
+ "context": "O número de filhos por mulher citado todos os anos, o índice sintético, resume um só ano e desce quando os nascimentos se adiam. A descendência final mede outra coisa: quantos filhos tiveram, de facto, as mulheres de uma geração até ao fim da vida fértil. A Human Fertility Database tem-na, para as gerações de 1950 e de 1970, em 22 países.",
+ "interpretation": "Entre estas duas gerações, a queda foi real no Sul da Europa e no Japão: Espanha, Itália e Japão ficaram abaixo de 1,5 filhos; Portugal desceu de 2,09 para 1,69. Na Suécia, Dinamarca, Finlândia, França e EUA, a variação foi inferior a 0,12. Na Chéquia, Hungria e Estónia, o índice anual afundou, mas a geração de 1970 chegou a 1,87 ou 1,88: foi sobretudo adiamento.",
+ "chart": {
+  "type": "dumbbell",
+  "dataset": "fecundidade-geracoes-1950-1970"
+ },
+ "period": "Gerações de 1950 e de 1970; índice sintético anual de 1985 a 2014",
+ "unit": "Filhos por mulher",
+ "chartTitle": "Descendência final das mulheres nascidas em 1950 e em 1970, por país (filhos por mulher)",
+ "sources": [
+  {
+   "name": "Human Fertility Database — Max Planck Institute for Demographic Research e Vienna Institute of Demography, indicadores de geração e de período, descarregados pela OWID a 22-10-2026, CC BY 4.0",
+   "url": "https://www.humanfertility.org/",
+   "accessed": "2026-11-26"
+  },
+  {
+   "name": "Our World in Data — Human Fertility Database (catálogo de dados, tabelas garden/hmd/2026-10-22/hfd/cohort e /period; cópia secundária)",
+   "url": "https://catalog.ourworldindata.org/garden/hmd/2026-10-22/hfd/cohort.meta.json",
+   "accessed": "2026-11-26"
+  }
+ ],
+ "method": [
+  "Descendência final (completed cohort fertility, CCF) e índice sintético de fecundidade (TFR), todas as ordens de nascimento, tal como calculados pela Human Fertility Database. Entram os 22 países (Inglaterra e País de Gales e Escócia contam em separado, como na base) com valor para as gerações de 1950 e de 1970; ficam de fora, por exemplo, a Alemanha, a Polónia, a Noruega e a Irlanda, sem uma das duas gerações. Brutos em raw/fecundidade-hfd/; transformação e verificações em tools/prepare-fecundidade-geracoes.mjs.",
+  "O círculo vazio é o valor mais baixo do índice sintético entre 1985 e 2014, os anos em que a geração de 1970 tinha entre 15 e 44 anos; a diferença face à descendência final indica o peso do adiamento, mas não o mede com rigor, porque o índice anual junta muitas gerações. Os valores da HFD podem diferir ligeiramente dos dos institutos nacionais de estatística."
+ ],
+ "verification": {
+  "status": "pendente",
+  "by": "",
+  "date": "",
+  "note": ""
+ }
+}

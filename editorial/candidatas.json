@@ -367,11 +367,11 @@
   {
    "id": "fecundidade-geracoes-europa",
    "tema": "sociedade",
-   "ideia": "Descendência final das gerações de 1950 a 1974 em 30 países (HFD): onde a queda foi real e onde foi adiamento",
+   "ideia": "Descendência final das gerações de 1950 e 1970 em 22 países (HFD): onde a queda foi real e onde foi adiamento",
    "fonte": "Human Fertility Database via catálogo da OWID (garden/hmd/2026-10-22/hfd/cohort)",
    "licenca": "CC BY 4.0",
    "estado": "pronta",
-   "bloqueio": "2026-11-26: dados acessíveis; adiada porque a peça de Portugal (índice ajustado) saiu hoje. Usar daqui a algumas semanas, com ângulo europeu.",
+   "bloqueio": "2026-11-26: dados acessíveis; adiada porque a peça de Portugal (índice ajustado) saiu hoje. 2026-12-04: PEÇA PRODUZIDA a pedido do Pedro, para a próxima edição: texto em editorial/pecas-prontas/fecundidade-geracoes-1950-1970.json (copiar o objeto para pieces da edição e retirar o ficheiro), dados em site/data/datasets/fecundidade-geracoes-1950-1970/ (gerados por node tools/prepare-fecundidade-geracoes.mjs). Ver o campo verification do ficheiro.",
    "registada": "2026-11-26",
    "tentativas": 0
   },
