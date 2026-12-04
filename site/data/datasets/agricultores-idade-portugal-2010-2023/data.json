@@ -1,0 +1,199 @@
+{
+ "rows": [
+  {
+   "cat": "2010",
+   "h_lt35": 2.6,
+   "h_3544": 8.2,
+   "h_4554": 17.8,
+   "h_5564": 24.9,
+   "h_ge65": 46.5,
+   "h_tot": 305270,
+   "a_lt35": 6.7,
+   "a_3544": 16.1,
+   "a_4554": 24.9,
+   "a_5564": 23.5,
+   "a_ge65": 28.8,
+   "a_tot": 3668150
+  },
+  {
+   "cat": "2013",
+   "h_lt35": 2.5,
+   "h_3544": 7.2,
+   "h_4554": 16.6,
+   "h_5564": 23.6,
+   "h_ge65": 50.1,
+   "h_tot": 264420,
+   "a_lt35": 4.8,
+   "a_3544": 16,
+   "a_4554": 23,
+   "a_5564": 24.7,
+   "a_ge65": 31.5,
+   "a_tot": 3641600
+  },
+  {
+   "cat": "2016",
+   "h_lt35": 1.9,
+   "h_3544": 6.4,
+   "h_4554": 15.6,
+   "h_5564": 24.1,
+   "h_ge65": 52,
+   "h_tot": 258350,
+   "a_lt35": 4.7,
+   "a_3544": 13.7,
+   "a_4554": 23.4,
+   "a_5564": 26.2,
+   "a_ge65": 32,
+   "a_tot": 3528340
+  },
+  {
+   "cat": "2020",
+   "h_lt35": 3.1,
+   "h_3544": 8.4,
+   "h_4554": 14.9,
+   "h_5564": 23.3,
+   "h_ge65": 50.3,
+   "h_tot": 290230,
+   "a_lt35": 6,
+   "a_3544": 14.9,
+   "a_4554": 21.9,
+   "a_5564": 25.4,
+   "a_ge65": 31.8,
+   "a_tot": 3963940
+  },
+  {
+   "cat": "2023",
+   "h_lt35": 2.3,
+   "h_3544": 7.1,
+   "h_4554": 14.4,
+   "h_5564": 24.4,
+   "h_ge65": 51.9,
+   "h_tot": 261500,
+   "a_lt35": 4.5,
+   "a_3544": 12.8,
+   "a_4554": 22.2,
+   "a_5564": 26.6,
+   "a_ge65": 34,
+   "a_tot": 3861150
+  }
+ ],
+ "views": [
+  {
+   "id": "exploracoes",
+   "label": "Explorações",
+   "yLabel": "Explorações agrícolas em Portugal por idade do gestor (% do total)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "series": [
+    {
+     "key": "h_lt35",
+     "label": "Menos de 35 anos",
+     "color": "--ink"
+    },
+    {
+     "key": "h_3544",
+     "label": "35 a 44",
+     "color": "--ink-2"
+    },
+    {
+     "key": "h_4554",
+     "label": "45 a 54",
+     "color": "--ink-3"
+    },
+    {
+     "key": "h_5564",
+     "label": "55 a 64",
+     "color": "--muted"
+    },
+    {
+     "key": "h_ge65",
+     "label": "65 ou mais",
+     "color": "--accent-2"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "h_tot",
+     "label": "Explorações",
+     "suffix": ""
+    }
+   ]
+  },
+  {
+   "id": "superficie",
+   "label": "Superfície agrícola",
+   "yLabel": "Superfície agrícola utilizada em Portugal por idade do gestor (% do total)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "series": [
+    {
+     "key": "a_lt35",
+     "label": "Menos de 35 anos",
+     "color": "--ink"
+    },
+    {
+     "key": "a_3544",
+     "label": "35 a 44",
+     "color": "--ink-2"
+    },
+    {
+     "key": "a_4554",
+     "label": "45 a 54",
+     "color": "--ink-3"
+    },
+    {
+     "key": "a_5564",
+     "label": "55 a 64",
+     "color": "--muted"
+    },
+    {
+     "key": "a_ge65",
+     "label": "65 ou mais",
+     "color": "--accent-2"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "a_tot",
+     "label": "Hectares",
+     "suffix": ""
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "updated": "2026-12-02T23:00:00+0100",
+  "pt10_ge65": 46.5,
+  "pt13_ge65": 50.1,
+  "pt16_ge65": 52,
+  "pt20_ge65": 50.3,
+  "pt23_ge65": 51.9,
+  "pt23_lt35": 2.3,
+  "pt10_lt35": 2.6,
+  "pt23_lt45": 9.3,
+  "pt23_n": 261500,
+  "pt23_n65": 135710,
+  "pt10_n": 305270,
+  "pt23_ha_ge65": 34,
+  "pt23_ha_lt35": 4.5,
+  "pt23_ha": 3861150,
+  "eu20_ge65": 33.2,
+  "eu20_lt35": 6.5,
+  "cy23": 52.3,
+  "n23": 20,
+  "rankPT23": 2,
+  "missing23": "BG,EL,ES,IT,LT,PL,SI",
+  "top3": "CY,PT,MT",
+  "de23": 14.6,
+  "fr23": 11.4,
+  "at23": 6.8,
+  "dropFarms": 14
+ }
+}

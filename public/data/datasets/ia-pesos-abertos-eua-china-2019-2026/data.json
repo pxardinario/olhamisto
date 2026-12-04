@@ -1,0 +1,271 @@
+{
+ "rows": [
+  {
+   "cat": "2019",
+   "us_open": 22,
+   "us_api": 0,
+   "us_nr": 18,
+   "us_tot": 40,
+   "us_pct": 55,
+   "cn_open": 0,
+   "cn_api": 0,
+   "cn_nr": 0,
+   "cn_tot": 0,
+   "cn_pct": null
+  },
+  {
+   "cat": "2020",
+   "us_open": 15,
+   "us_api": 1,
+   "us_nr": 10,
+   "us_tot": 26,
+   "us_pct": 57.7,
+   "cn_open": 3,
+   "cn_api": 0,
+   "cn_nr": 2,
+   "cn_tot": 5,
+   "cn_pct": 60
+  },
+  {
+   "cat": "2021",
+   "us_open": 14,
+   "us_api": 4,
+   "us_nr": 15,
+   "us_tot": 33,
+   "us_pct": 42.4,
+   "cn_open": 7,
+   "cn_api": 3,
+   "cn_nr": 4,
+   "cn_tot": 14,
+   "cn_pct": 50
+  },
+  {
+   "cat": "2022",
+   "us_open": 23,
+   "us_api": 11,
+   "us_nr": 18,
+   "us_tot": 52,
+   "us_pct": 44.2,
+   "cn_open": 5,
+   "cn_api": 1,
+   "cn_nr": 0,
+   "cn_tot": 6,
+   "cn_pct": 83.3
+  },
+  {
+   "cat": "2023",
+   "us_open": 22,
+   "us_api": 20,
+   "us_nr": 24,
+   "us_tot": 66,
+   "us_pct": 33.3,
+   "cn_open": 12,
+   "cn_api": 3,
+   "cn_nr": 4,
+   "cn_tot": 19,
+   "cn_pct": 63.2
+  },
+  {
+   "cat": "2024",
+   "us_open": 15,
+   "us_api": 28,
+   "us_nr": 10,
+   "us_tot": 53,
+   "us_pct": 28.3,
+   "cn_open": 12,
+   "cn_api": 12,
+   "cn_nr": 3,
+   "cn_tot": 27,
+   "cn_pct": 44.4
+  },
+  {
+   "cat": "2025",
+   "us_open": 7,
+   "us_api": 48,
+   "us_nr": 7,
+   "us_tot": 62,
+   "us_pct": 11.3,
+   "cn_open": 27,
+   "cn_api": 7,
+   "cn_nr": 0,
+   "cn_tot": 34,
+   "cn_pct": 79.4
+  },
+  {
+   "cat": "2026*",
+   "us_open": 4,
+   "us_api": 50,
+   "us_nr": 5,
+   "us_tot": 59,
+   "us_pct": 6.8,
+   "cn_open": 23,
+   "cn_api": 11,
+   "cn_nr": 0,
+   "cn_tot": 34,
+   "cn_pct": 67.6
+  }
+ ],
+ "views": [
+  {
+   "id": "eua",
+   "label": "EUA",
+   "yLabel": "Modelos de IA notáveis dos EUA por ano, segundo o acesso aos pesos",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "yMax": 70,
+   "series": [
+    {
+     "key": "us_nr",
+     "label": "Não disponibilizado",
+     "color": "--muted"
+    },
+    {
+     "key": "us_api",
+     "label": "Só por API ou serviço",
+     "color": "--ink"
+    },
+    {
+     "key": "us_open",
+     "label": "Pesos abertos",
+     "color": "--accent-2"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "us_tot",
+     "label": "Total",
+     "suffix": ""
+    },
+    {
+     "key": "us_pct",
+     "label": "Com pesos abertos",
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "label": "China",
+   "yLabel": "Modelos de IA notáveis da China por ano, segundo o acesso aos pesos",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "yMax": 70,
+   "series": [
+    {
+     "key": "cn_nr",
+     "label": "Não disponibilizado",
+     "color": "--muted"
+    },
+    {
+     "key": "cn_api",
+     "label": "Só por API ou serviço",
+     "color": "--ink"
+    },
+    {
+     "key": "cn_open",
+     "label": "Pesos abertos",
+     "color": "--accent-2"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "cn_tot",
+     "label": "Total",
+     "suffix": ""
+    },
+    {
+     "key": "cn_pct",
+     "label": "Com pesos abertos",
+     "suffix": "%"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "lastDate": "2026-11-10",
+  "license": "CC BY 4.0",
+  "us19": {
+   "cat": "2019",
+   "us_open": 22,
+   "us_api": 0,
+   "us_nr": 18,
+   "us_tot": 40,
+   "us_pct": 55,
+   "cn_open": 0,
+   "cn_api": 0,
+   "cn_nr": 0,
+   "cn_tot": 0,
+   "cn_pct": null
+  },
+  "us23": {
+   "cat": "2023",
+   "us_open": 22,
+   "us_api": 20,
+   "us_nr": 24,
+   "us_tot": 66,
+   "us_pct": 33.3,
+   "cn_open": 12,
+   "cn_api": 3,
+   "cn_nr": 4,
+   "cn_tot": 19,
+   "cn_pct": 63.2
+  },
+  "us24": {
+   "cat": "2024",
+   "us_open": 15,
+   "us_api": 28,
+   "us_nr": 10,
+   "us_tot": 53,
+   "us_pct": 28.3,
+   "cn_open": 12,
+   "cn_api": 12,
+   "cn_nr": 3,
+   "cn_tot": 27,
+   "cn_pct": 44.4
+  },
+  "us25": {
+   "cat": "2025",
+   "us_open": 7,
+   "us_api": 48,
+   "us_nr": 7,
+   "us_tot": 62,
+   "us_pct": 11.3,
+   "cn_open": 27,
+   "cn_api": 7,
+   "cn_nr": 0,
+   "cn_tot": 34,
+   "cn_pct": 79.4
+  },
+  "us26": {
+   "cat": "2026*",
+   "us_open": 4,
+   "us_api": 50,
+   "us_nr": 5,
+   "us_tot": 59,
+   "us_pct": 6.8,
+   "cn_open": 23,
+   "cn_api": 11,
+   "cn_nr": 0,
+   "cn_tot": 34,
+   "cn_pct": 67.6
+  },
+  "cn23": "12/19",
+  "cn25": "27/34",
+  "cn26": "23/34",
+  "usOpen2526": 11,
+  "cnOpen2526": 50,
+  "usTot2526": 121,
+  "cnTot2526": 68,
+  "all26": 103,
+  "allOpen26": 36,
+  "cnShareOfOpen26": 63.9
+ }
+}

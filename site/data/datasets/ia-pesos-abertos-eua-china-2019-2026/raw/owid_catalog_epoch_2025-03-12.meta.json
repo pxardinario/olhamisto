@@ -1,0 +1,519 @@
+{
+  "short_name": "epoch",
+  "title": "Data on AI Models",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "artificial_intelligence",
+    "short_name": "epoch",
+    "title": "Data on AI Models",
+    "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+    "is_public": true,
+    "version": "2025-03-12",
+    "update_period_days": 31,
+    "non_redistributable": false,
+    "dataset_page": false,
+    "owners": [
+      "Lucas Rod\u00e9s-Guirao",
+      "Edouard Mathieu"
+    ],
+    "source_checksum": "638653b7e58fecefc7692c75719f32a2"
+  },
+  "primary_key": [
+    "days_since_1949",
+    "model"
+  ],
+  "dimensions": [
+    {
+      "name": "Model",
+      "slug": "days_since_1949"
+    },
+    {
+      "name": "Model",
+      "slug": "model"
+    }
+  ],
+  "fields": {
+    "days_since_1949": {},
+    "model": {
+      "title": "Model",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        },
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI also records how it found each model\u2019s training compute. Sometimes the developers report it. Otherwise, Epoch AI estimates it from what is known about the model, such as its size and training data, the hardware it was trained on and for how long, its training cost, or its benchmark scores.",
+          "title_snapshot": "All AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/all_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ]
+    },
+    "publication_date": {
+      "title": "Publication date",
+      "description_short": "Date when the AI model was first published.",
+      "description_from_producer": "The publication, announcement, or release date of the model, in YYYY-MM-DD format. If the year and month are known but the day is unknown, the day is filled in as YYYY-MM-15. If the year is known but the month and day are unknown, the month and day are filled in as YYYY-07-01.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "",
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      }
+    },
+    "domain": {
+      "title": "Domain",
+      "description_short": "Broad area of machine learning that an AI model is designed for, such as language, vision, or games.",
+      "description_from_producer": "The machine learning domain(s) of application associated with the model. This is fairly high-level, for example \u201cLanguage\u201d incorporates many different ML tasks.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "zeroDay": "1949-01-01",
+        "timeInterval": "day"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      },
+      "description_processing": "We group models that Epoch AI lists under several domains as \u201cMultiple domains\u201d, and domains with fewer than 20 notable models as \u201cOther\u201d."
+    },
+    "organization_categorization": {
+      "title": "Researcher affiliation",
+      "description_short": "Type of organization that the authors of an AI model work for, such as companies or universities.",
+      "description_from_producer": "Categorization of the organization(s), automatically populated from the Organization entry. Models are categorized as \u201cIndustry\u201d if their authors are affiliated with private sector organizations, \u201cAcademia\u201d if the authors are affiliated with universities or academic institutions, or \u201cIndustry - Academia Collaboration\u201d when at least 30% of the authors are from each.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      },
+      "description_processing": "When Epoch AI lists several types of organization for a model, we combine them, as in \u201cAcademia and industry collaboration\u201d. Combinations with fewer than 20 notable models are grouped as \u201cOther\u201d, and models with no type listed as \u201cNot specified\u201d."
+    },
+    "parameters": {
+      "title": "Number of parameters",
+      "description_short": "Number of values, also called weights, that an AI model adjusts during training to learn from its data.",
+      "description_from_producer": "Number of learnable parameters in the model. For neural networks, these are the weights and biases.\n\nParameter counts are often reported by the model developer, but if parameter count is not stated, it can sometimes be estimated based on provided architectural details. Similar to estimating compute, estimating parameter count requires finding a description of the architecture, i.e. type, number, and configuration of the layers, then calculating the parameters in each layer and summing them. Alternatively, if an architecture implementation is available in code, it can be simpler to load an architecture in code and count the number of parameters.\n\nThe confidence statuses specify the following bounds as 90% confidence intervals:\n\n- Confident - \u00b13x (~0.5 orders of magnitude).\n- Likely - \u00b110x (1 order of magnitude).\n- Speculative - \u00b131x (~1.5 orders of magnitude).\n\nConfidence applies to the recorded values for Training compute, Parameters, and Training dataset size. It describes confidence for the most uncertain of these values, for the ones that have a non-empty entry.\n\n**Confident:** This is based on primary or reliable sources who are providing specific technical details that allow us to make this estimate using a methodology we are confident is correct. If a lab discloses in a technical paper that a model was trained on 30,000 H100s for 45 days, we would make a confident estimate.\n\n**Likely:** Similar to confident in terms of methodology, but the inputs to the methodology are not as reliable. For instance, we might base an estimate of how many GPUs were used for a training run on a detailed leak, a less reliable source (ie, what an engineer discusses on a podcast), the size of a datacenter we are tracking, or a vague but trustworthy source.\n\n**Speculative:** Our best guess, based on methodologies or sources we think are informative but don\u2019t have confidence in. For instance, we might base an estimate on the compute used to train other models with similar capabilities. Speculative estimates may change substantially as more information comes to light.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "",
+      "display": {
+        "numDecimalPlaces": 0,
+        "zeroDay": "1949-01-01",
+        "timeInterval": "day"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      }
+    },
+    "training_dataset_size__total": {
+      "title": "Training dataset size",
+      "description_short": "Number of data points used to train an AI model.",
+      "description_from_producer": "The confidence statuses specify the following bounds as 90% confidence intervals:\n\n- Confident - \u00b13x (~0.5 orders of magnitude).\n- Likely - \u00b110x (1 order of magnitude).\n- Speculative - \u00b131x (~1.5 orders of magnitude).\n\nConfidence applies to the recorded values for Training compute, Parameters, and Training dataset size. It describes confidence for the most uncertain of these values, for the ones that have a non-empty entry.\n\n**Confident:** This is based on primary or reliable sources who are providing specific technical details that allow us to make this estimate using a methodology we are confident is correct. If a lab discloses in a technical paper that a model was trained on 30,000 H100s for 45 days, we would make a confident estimate.\n\n**Likely:** Similar to confident in terms of methodology, but the inputs to the methodology are not as reliable. For instance, we might base an estimate of how many GPUs were used for a training run on a detailed leak, a less reliable source (ie, what an engineer discusses on a podcast), the size of a datacenter we are tracking, or a vague but trustworthy source.\n\n**Speculative:** Our best guess, based on methodologies or sources we think are informative but don\u2019t have confidence in. For instance, we might base an estimate on the compute used to train other models with similar capabilities. Speculative estimates may change substantially as more information comes to light.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "data points",
+      "display": {
+        "numDecimalPlaces": 0,
+        "zeroDay": "1949-01-01",
+        "timeInterval": "day"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      }
+    },
+    "training_compute_flop": {
+      "title": "Training computation",
+      "description_short": "Total number of [floating-point operations](#dod:flop) used to train an AI model.",
+      "description_from_producer": "Quantity of compute used to train the model, in FLOP. This is the total training compute for a given model, i.e. pretrain + finetune. It should be filled in here when directly reported, or calculated via GPU-hours or backpropagation gradient updates.\n\nCompute is measured in units of floating point operations (FLOP). For older models, sometimes the relevant operations were integer operations - in this case we report these instead. We do not apply any multiplier to adjust for operations potentially being more valuable under different tensor formats or precisions, for example FP16 versus FP32 or BF16. Some sources report compute in multiplications-and-addition operations, fused multiply-adds (FMAs), or similar. We treat one multadd/FMA as being equivalent to two FLOP to match typical reporting of chip performance.\n\nIn the simplest case, training compute is directly reported in a paper, and we enter this figure into the database. When compute is not reported, we use two main methods to estimate it: hardware details and usage, and counting the operations based on model architecture and data. When there is enough information to count the operations, this is preferred in our dataset, because typically hardware-based estimates require assumptions about utilization, which may reduce the estimates\u2019 accuracy.\n\nWhen details about model architecture, training data, hardware, and development time are scarce, it may be informative to compare the model\u2019s performance on benchmarks to that of other models.\n\nThe confidence statuses specify the following bounds as 90% confidence intervals:\n\n- Confident - \u00b13x (~0.5 orders of magnitude).\n- Likely - \u00b110x (1 order of magnitude).\n- Speculative - \u00b131x (~1.5 orders of magnitude).\n\nConfidence applies to the recorded values for Training compute, Parameters, and Training dataset size. It describes confidence for the most uncertain of these values, for the ones that have a non-empty entry.\n\n**Confident:** This is based on primary or reliable sources who are providing specific technical details that allow us to make this estimate using a methodology we are confident is correct. If a lab discloses in a technical paper that a model was trained on 30,000 H100s for 45 days, we would make a confident estimate.\n\n**Likely:** Similar to confident in terms of methodology, but the inputs to the methodology are not as reliable. For instance, we might base an estimate of how many GPUs were used for a training run on a detailed leak, a less reliable source (ie, what an engineer discusses on a podcast), the size of a datacenter we are tracking, or a vague but trustworthy source.\n\n**Speculative:** Our best guess, based on methodologies or sources we think are informative but don\u2019t have confidence in. For instance, we might base an estimate on the compute used to train other models with similar capabilities. Speculative estimates may change substantially as more information comes to light.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "FLOP",
+      "short_unit": "",
+      "display": {
+        "numDecimalPlaces": 0,
+        "zeroDay": "1949-01-01",
+        "timeInterval": "day"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      }
+    },
+    "training_computation_petaflop": {
+      "title": "Training computation (petaFLOP)",
+      "description_short": "Total number of [floating-point operations](#dod:flop) used to train an AI model, in petaFLOP. One petaFLOP is 10\u00b9\u2075 (1 quadrillion) FLOP.",
+      "description_from_producer": "Quantity of compute used to train the model, in FLOP. This is the total training compute for a given model, i.e. pretrain + finetune. It should be filled in here when directly reported, or calculated via GPU-hours or backpropagation gradient updates.\n\nCompute is measured in units of floating point operations (FLOP). For older models, sometimes the relevant operations were integer operations - in this case we report these instead. We do not apply any multiplier to adjust for operations potentially being more valuable under different tensor formats or precisions, for example FP16 versus FP32 or BF16. Some sources report compute in multiplications-and-addition operations, fused multiply-adds (FMAs), or similar. We treat one multadd/FMA as being equivalent to two FLOP to match typical reporting of chip performance.\n\nIn the simplest case, training compute is directly reported in a paper, and we enter this figure into the database. When compute is not reported, we use two main methods to estimate it: hardware details and usage, and counting the operations based on model architecture and data. When there is enough information to count the operations, this is preferred in our dataset, because typically hardware-based estimates require assumptions about utilization, which may reduce the estimates\u2019 accuracy.\n\nWhen details about model architecture, training data, hardware, and development time are scarce, it may be informative to compare the model\u2019s performance on benchmarks to that of other models.\n\nThe confidence statuses specify the following bounds as 90% confidence intervals:\n\n- Confident - \u00b13x (~0.5 orders of magnitude).\n- Likely - \u00b110x (1 order of magnitude).\n- Speculative - \u00b131x (~1.5 orders of magnitude).\n\nConfidence applies to the recorded values for Training compute, Parameters, and Training dataset size. It describes confidence for the most uncertain of these values, for the ones that have a non-empty entry.\n\n**Confident:** This is based on primary or reliable sources who are providing specific technical details that allow us to make this estimate using a methodology we are confident is correct. If a lab discloses in a technical paper that a model was trained on 30,000 H100s for 45 days, we would make a confident estimate.\n\n**Likely:** Similar to confident in terms of methodology, but the inputs to the methodology are not as reliable. For instance, we might base an estimate of how many GPUs were used for a training run on a detailed leak, a less reliable source (ie, what an engineer discusses on a podcast), the size of a datacenter we are tracking, or a vague but trustworthy source.\n\n**Speculative:** Our best guess, based on methodologies or sources we think are informative but don\u2019t have confidence in. For instance, we might base an estimate on the compute used to train other models with similar capabilities. Speculative estimates may change substantially as more information comes to light.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "petaFLOP",
+      "display": {
+        "numDecimalPlaces": 0,
+        "zeroDay": "1949-01-01",
+        "timeInterval": "day"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "grapher_config": {
+          "title": "Training computation"
+        },
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      },
+      "description_processing": "We converted Epoch AI\u2019s training compute from FLOP to petaFLOP by dividing it by 10\u00b9\u2075."
+    },
+    "training_compute_confidence": {
+      "title": "Confidence in training compute",
+      "description_short": "Epoch AI\u2019s confidence in the training compute figure for a notable AI model, labeled \u201cConfident\u201d, \u201cLikely\u201d, or \u201cSpeculative\u201d.",
+      "description_from_producer": "The confidence statuses specify the following bounds as 90% confidence intervals:\n\n- Confident - \u00b13x (~0.5 orders of magnitude).\n- Likely - \u00b110x (1 order of magnitude).\n- Speculative - \u00b131x (~1.5 orders of magnitude).\n\nConfidence applies to the recorded values for Training compute, Parameters, and Training dataset size. It describes confidence for the most uncertain of these values, for the ones that have a non-empty entry.\n\n**Confident:** This is based on primary or reliable sources who are providing specific technical details that allow us to make this estimate using a methodology we are confident is correct. If a lab discloses in a technical paper that a model was trained on 30,000 H100s for 45 days, we would make a confident estimate.\n\n**Likely:** Similar to confident in terms of methodology, but the inputs to the methodology are not as reliable. For instance, we might base an estimate of how many GPUs were used for a training run on a detailed leak, a less reliable source (ie, what an engineer discusses on a podcast), the size of a datacenter we are tracking, or a vague but trustworthy source.\n\n**Speculative:** Our best guess, based on methodologies or sources we think are informative but don\u2019t have confidence in. For instance, we might base an estimate on the compute used to train other models with similar capabilities. Speculative estimates may change substantially as more information comes to light.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "zeroDay": "1949-01-01",
+        "timeInterval": "day"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      },
+      "type": "ordinal",
+      "sort": [
+        "Confident",
+        "Likely",
+        "Speculative"
+      ]
+    },
+    "training_compute_reporting": {
+      "title": "Source of training compute",
+      "description_short": "Whether the developer of an AI model reported how much computation was used to train it, or Epoch AI estimated it.",
+      "description_from_producer": "Indicates how the quantity of training compute was found or estimated. Options include: \"Reported\", when the developers report how much training compute was used. \"Operation counting\", when the parameters, training data, and/or architecture are known, and these are used to estimate the number of operations performed while training. \"Hardware\", when the training time and/or hardware type are known, allowing an estimate based on the rate of computation. \"Cost\", when the training cost is known and the compute is estimated through the hardware usage budget. \"Benchmarks\", when the model's training compute was estimated using its benchmark performance.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI also records how it found each model\u2019s training compute. Sometimes the developers report it. Otherwise, Epoch AI estimates it from what is known about the model, such as its size and training data, the hardware it was trained on and for how long, its training cost, or its benchmark scores.",
+          "title_snapshot": "All AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/all_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "zeroDay": "1949-01-01",
+        "timeInterval": "day"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      },
+      "description_processing": "Epoch AI lists one or more methods for how it found each model\u2019s training compute. We count a model as \u201cReported by the developer\u201d when one of them is \u201cReported\u201d, and as \u201cEstimated by Epoch AI\u201d otherwise, including the few models whose method Epoch AI has not recorded yet. Models without a training compute figure have no value.",
+      "type": "ordinal",
+      "sort": [
+        "Reported by the developer",
+        "Estimated by Epoch AI"
+      ]
+    },
+    "developer_group": {
+      "title": "Developer",
+      "description_short": "Company that developed an AI model.",
+      "description_from_producer": "Organization(s) who created the model. Organizations may have multiple different names, but we aim to standardize organization names where they refer to the same organization. Therefore, organizations are periodically reviewed in Airtable and standardized to the most common name for them. For example, \u201cUniversity of California, Berkeley\u201d and \u201cBerkeley\u201d have been changed to \u201cUC Berkeley\u201d. Note that some organizations have similar names but genuinely are different organizations, for example Google Brain versus Google versus Google DeepMind.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "zeroDay": "1949-01-01",
+        "timeInterval": "day"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      },
+      "description_processing": "We show OpenAI, Google, Anthropic, xAI, and Meta separately, and group all other developers as \u201cOther\u201d. A model counts toward one of these companies when it is among the organizations that developed it, even alongside universities or other organizations. Google includes the AI labs that Epoch AI lists separately, such as DeepMind and Google Brain, and Meta includes Facebook AI Research. Models developed by several of these companies count as \u201cOther\u201d.",
+      "type": "ordinal",
+      "sort": [
+        "OpenAI",
+        "Google",
+        "Anthropic",
+        "xAI",
+        "Meta",
+        "Other"
+      ]
+    },
+    "country_group": {
+      "title": "Country of developer",
+      "description_short": "Country of the organizations that developed an AI model.",
+      "description_from_producer": "Country/countries associated with the developing organization(s). Multinational is used to mark organizations associated with multiple countries.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "zeroDay": "1949-01-01",
+        "timeInterval": "day"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      },
+      "description_processing": "We show the United States, China, the United Kingdom, South Korea, and France separately, and group all other countries as \u201cOther\u201d. Models developed by organizations in several countries, or by organizations that Epoch AI marks as multinational, count as \u201cMultiple countries\u201d.",
+      "type": "ordinal",
+      "sort": [
+        "United States",
+        "China",
+        "United Kingdom",
+        "South Korea",
+        "France",
+        "Multiple countries",
+        "Other"
+      ]
+    },
+    "weights_availability": {
+      "title": "Availability of model weights",
+      "description_short": "Whether the weights of an AI model are openly available, whether the model can only be used through an API or another hosted service, or whether it was not released.",
+      "description_from_producer": "The accessibility of the model in terms of whether the model weights can be downloaded or, if the model weights are not accessible, whether the model can be used in an API or product.\n\n\u201cOpen weights (unrestricted)\u201d, \u201cOpen weights (restricted use)\u201d and \u201cOpen weights (non-commercial)\u201d all mean that the model weights are downloadable by the public, but with different restrictions on use. \u201cAPI access\u201d means the model can only be interacted with via an application programming interface, and possibly also a hosted service. \u201cHosted access (no API)\u201d means the model can only be interacted with via a hosted service. \u201cUnreleased\u201d means there is no way for the public to access the model.",
+      "origins": [
+        {
+          "producer": "Epoch AI",
+          "title": "Data on AI Models",
+          "description": "Epoch AI tracks over 3,700 machine learning models, from the 1950s to today. For each model, it records details such as the publication date, the developer, the number of parameters, the size of the training data, and the amount of computation used to train it.\n\nEpoch AI marks a model as notable if it met at least one of these criteria: it improved on the state of the art, was highly cited, had over a million monthly users, was historically significant, or cost over one million dollars to train.",
+          "title_snapshot": "Notable AI models",
+          "citation_full": "Epoch AI, \u2018Data on AI models\u2019. Published online at epoch.ai. Retrieved from \u2018https://epoch.ai/data/ai-models\u2019 [online resource]",
+          "url_main": "https://epoch.ai/data/ai-models",
+          "url_download": "https://epoch.ai/data/epochdb/notable_ai_models.csv",
+          "date_accessed": "2026-11-26",
+          "date_published": "2026-11-24",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://epoch.ai/data/ai-models"
+          }
+        }
+      ],
+      "unit": "",
+      "short_unit": "",
+      "display": {
+        "zeroDay": "1949-01-01",
+        "timeInterval": "day"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Artificial Intelligence"
+        ]
+      },
+      "description_processing": "We group Epoch AI\u2019s categories as follows: \u201cOpen weights\u201d covers open weights with unrestricted, non-commercial, or restricted use; \u201cAPI or hosted access only\u201d covers API access, hosted access without an API, and limited access; and \u201cNot released\u201d covers unreleased models. Models whose accessibility Epoch AI has not recorded have no value.",
+      "type": "ordinal",
+      "sort": [
+        "Open weights",
+        "API or hosted access only",
+        "Not released"
+      ]
+    }
+  }
+}

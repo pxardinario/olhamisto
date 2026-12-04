@@ -1,0 +1,236 @@
+{
+ "rows": [
+  {
+   "label": "Bélgica",
+   "short": "Bélgica",
+   "a": 8.06,
+   "b": 14.9
+  },
+  {
+   "label": "Bulgária",
+   "short": "Bulgária",
+   "a": 18.261,
+   "b": 22.7
+  },
+  {
+   "label": "Chéquia",
+   "short": "Chéquia",
+   "a": 15.07,
+   "b": 19.1
+  },
+  {
+   "label": "Dinamarca",
+   "short": "Dinamarca",
+   "a": 30.469,
+   "b": 48.2
+  },
+  {
+   "label": "Alemanha",
+   "short": "Alemanha",
+   "a": 14.901,
+   "b": 23.9
+  },
+  {
+   "label": "Estónia",
+   "short": "Estónia",
+   "a": 28.987,
+   "b": 42.3
+  },
+  {
+   "label": "Irlanda",
+   "short": "Irlanda",
+   "a": 9.083,
+   "b": 17.2
+  },
+  {
+   "label": "Grécia",
+   "short": "Grécia",
+   "a": 15.69,
+   "b": 26.9
+  },
+  {
+   "label": "Espanha",
+   "short": "Espanha",
+   "a": 16.221,
+   "b": 26
+  },
+  {
+   "label": "França",
+   "short": "França",
+   "a": 14.803,
+   "b": 23.9
+  },
+  {
+   "label": "Croácia",
+   "short": "Croácia",
+   "a": 28.969,
+   "b": 28.5
+  },
+  {
+   "label": "Itália",
+   "short": "Itália",
+   "a": 17.525,
+   "b": 20.5
+  },
+  {
+   "label": "Chipre",
+   "short": "Chipre",
+   "a": 9.903,
+   "b": 21.5
+  },
+  {
+   "label": "Letónia",
+   "short": "Letónia",
+   "a": 37.538,
+   "b": 46.3
+  },
+  {
+   "label": "Lituânia",
+   "short": "Lituânia",
+   "a": 25.748,
+   "b": 38.5
+  },
+  {
+   "label": "Luxemburgo",
+   "short": "Luxemb.",
+   "a": 4.987,
+   "b": 20.2
+  },
+  {
+   "label": "Hungria",
+   "short": "Hungria",
+   "a": 14.495,
+   "b": 19.6
+  },
+  {
+   "label": "Malta",
+   "short": "Malta",
+   "a": 5.119,
+   "b": 18.8
+  },
+  {
+   "label": "Países Baixos",
+   "short": "P. Baixos",
+   "a": 5.714,
+   "b": 22.7
+  },
+  {
+   "label": "Áustria",
+   "short": "Áustria",
+   "a": 33.497,
+   "b": 44.2
+  },
+  {
+   "label": "Polónia",
+   "short": "Polónia",
+   "a": 11.881,
+   "b": 18.7
+  },
+  {
+   "label": "Portugal",
+   "short": "Portugal",
+   "a": 30.514,
+   "b": 36.7,
+   "highlight": true
+  },
+  {
+   "label": "Roménia",
+   "short": "Roménia",
+   "a": 24.785,
+   "b": 25.6
+  },
+  {
+   "label": "Eslovénia",
+   "short": "Eslovénia",
+   "a": 22.879,
+   "b": 25.4
+  },
+  {
+   "label": "Eslováquia",
+   "short": "Eslováquia",
+   "a": 12.882,
+   "b": 16.3
+  },
+  {
+   "label": "Finlândia",
+   "short": "Finlândia",
+   "a": 39.23,
+   "b": 53
+  },
+  {
+   "label": "Suécia",
+   "short": "Suécia",
+   "a": 52.22,
+   "b": 65.4
+  },
+  {
+   "label": "UE",
+   "short": "UE",
+   "a": 17.82,
+   "b": 26.2
+  }
+ ],
+ "config": {
+  "aLabel": "2015",
+  "bLabel": "2025 (provisório)",
+  "unit": "%",
+  "decimals": 1,
+  "domain": [
+   0,
+   70
+  ],
+  "ref": 42.5,
+  "refLabel": "Meta 2030: 42,5%",
+  "itemLabel": "país",
+  "labelWidth": 120,
+  "labelWidthNarrow": 84,
+  "sorts": [
+   [
+    "b",
+    "Valor em 2025"
+   ],
+   [
+    "delta",
+    "Subida desde 2015"
+   ]
+  ],
+  "howToRead": "Cada linha é um país da UE: percentagem do consumo final bruto de energia (eletricidade, aquecimento e arrefecimento, transportes) que vem de fontes renováveis. O ponto cinzento é 2015, o ponto azul 2025. Portugal está a terracota. A linha tracejada é a meta de 42,5% para 2030, que se aplica à UE no conjunto, não a cada país."
+ },
+ "summary": {
+  "updated": "2026-12-02T11:00:00+0100",
+  "eu04": 9.605,
+  "eu05": 10.182,
+  "eu15": 17.82,
+  "eu20": 22.038,
+  "eu24": 25.241,
+  "eu25": 26.2,
+  "pt05": 19.523,
+  "pt15": 30.514,
+  "pt24": 36.319,
+  "pt25": 36.7,
+  "rankPT25": 8,
+  "above": "SE,FI,DK,LV,AT",
+  "nAbove": 5,
+  "se25": 65.4,
+  "fi25": 53,
+  "dk25": 48.2,
+  "lv25": 46.3,
+  "at25": 44.2,
+  "ee25": 42.3,
+  "be25": 14.9,
+  "ie25": 17.2,
+  "lu15": 4.987,
+  "lu25": 20.2,
+  "nl15": 5.714,
+  "nl25": 22.7,
+  "fell": "BG,CZ,SK",
+  "needPP": 16.3,
+  "need5y": 3.3,
+  "pp1525": 8.4,
+  "pp0525": 16,
+  "pace1525": 0.8,
+  "pp2425": 1,
+  "ptpp1525": 6.2,
+  "ptpp2425": 0.4
+ }
+}

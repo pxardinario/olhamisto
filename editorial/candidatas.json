@@ -62,8 +62,8 @@
    "ideia": "Idade média de saída de casa dos pais, Portugal e UE",
    "fonte": "Eurostat yth_demo_030",
    "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-09: dados acessíveis, mas a série portuguesa tem um salto em 2021 (33,3 anos, contra 29,9 em 2020 e 30,1 em 2022) que parece quebra metodológica; confirmar nos metadados antes de usar.",
+   "estado": "descartada",
+   "bloqueio": "2026-11-09: dados acessíveis, mas a série portuguesa tem um salto em 2021 (33,3 anos, contra 29,9 em 2020 e 30,1 em 2022) que parece quebra metodológica; confirmar nos metadados antes de usar. 2026-12-04: descartada para manter a lista com 30 entradas ativas; a quebra de 2021 continua por esclarecer.",
    "registada": "2026-11-09",
    "tentativas": 1
   },
@@ -338,7 +338,7 @@
    "fonte": "Eurostat avia_paoc (trimestral)",
    "licenca": "CC BY 4.0",
    "estado": "bloqueada",
-   "bloqueio": "2026-11-25: o 3.º trimestre de 2026 só existia para seis países; tentar em dezembro. 2026-11-27: avia_paoc já tem o 3.º trimestre de 2026, mas só para Áustria, Bulgária, Chipre, Lituânia, Luxemburgo e Eslováquia; continua sem Portugal, Espanha ou a UE.",
+   "bloqueio": "2026-11-25: o 3.º trimestre de 2026 só existia para seis países; tentar em dezembro. 2026-11-27: avia_paoc já tem o 3.º trimestre de 2026, mas só para Áustria, Bulgária, Chipre, Lituânia, Luxemburgo e Eslováquia; continua sem Portugal, Espanha ou a UE. 2026-12-04: avia_paoc foi atualizado a 03-12 com o 3.º trimestre de 2026; não confirmado hoje se já inclui Portugal (o pedido de teste usou um código de horário inválido).",
    "registada": "2026-11-25",
    "tentativas": 2
   },
@@ -486,17 +486,6 @@
    "tentativas": 0
   },
   {
-   "id": "renovaveis-quota-ue-2025",
-   "tema": "ambiente",
-   "ideia": "Quota de renováveis no consumo final bruto de energia em 2025, por país, face à meta europeia de 42,5% em 2030",
-   "fonte": "Eurostat nrg_ind_ren (atualizado a 02-12-2026, até 2025)",
-   "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "pronta",
-   "bloqueio": "2026-12-03: adiada para não ter três comparações «Portugal e a Europa» na mesma edição; dados acessíveis, falta encontrar a descoberta (p. ex. por setor: eletricidade, transportes, aquecimento).",
-   "registada": "2026-12-03",
-   "tentativas": 0
-  },
-  {
    "id": "objetos-orbita-baixa",
    "tema": "tecnologia",
    "ideia": "Satélites em órbita baixa multiplicaram-se por quatro desde 2019 (constelações como a Starlink); em 2025, mais cargas úteis do que detritos catalogados",
@@ -517,6 +506,28 @@
    "bloqueio": "2026-12-03: adiada por excesso de peças sobre natalidade em novembro; confirmar os valores nacionais de alguns países nas fontes primárias.",
    "registada": "2026-12-03",
    "tentativas": 0
+  },
+  {
+   "id": "perdas-economicas-clima-ue",
+   "tema": "ambiente",
+   "ideia": "Perdas económicas por fenómenos meteorológicos e climáticos na UE, 1980–2025, por tipo (meteorológicos, hidrológicos, climatológicos), com a média móvel de 30 anos",
+   "fonte": "Eurostat cli_iad_loss (indicador da Agência Europeia do Ambiente com dados da CATDAT/Risklayer), atualizado a 01-12-2026",
+   "licenca": "Por confirmar: os metadados dizem que a CATDAT é uma base proprietária, cedida à AEA por acordo institucional",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-04: dados acessíveis, mas a fonte de base é proprietária; confirmar se o indicador da AEA (CC BY 4.0 no sítio da AEA) permite reutilizar os valores anuais por país antes de publicar.",
+   "registada": "2026-12-04",
+   "tentativas": 1
+  },
+  {
+   "id": "gestores-agricolas-idade-ue-2023",
+   "tema": "agricultura",
+   "ideia": "Comparação europeia da idade dos gestores agrícolas em 2023, quando o Eurostat publicar os países em falta (Espanha, Itália, Grécia, Polónia, Bulgária, Lituânia, Eslovénia) e o total da UE",
+   "fonte": "Eurostat ef_m_farmang",
+   "licenca": "Eurostat: reutilização permitida com atribuição",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-04: a peça de Portugal saiu hoje (agricultores-idade-portugal-2023); voltar só com a UE completa e um ângulo novo (p. ex. sucessão ou dimensão económica).",
+   "registada": "2026-12-04",
+   "tentativas": 1
   }
  ]
 }

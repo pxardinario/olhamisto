@@ -1,0 +1,6 @@
+# Fonte — Explorações agrícolas e superfície agrícola utilizada por idade do gestor, 2010–2023
+
+- Eurostat, `ef_m_farmang` («Farm indicators by age and sex of the manager, economic size of the farm, utilised agricultural area and NUTS 2 region»), atualizado a 02-12-2026 (23:00 CET). Pedido: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ef_m_farmang?format=JSON&lang=EN&statinfo=TOTAL&sex=T&so_eur=TOTAL&uaarea=TOTAL&unit=HLD&unit=HA&geo=PT&geo=CY&geo=EU27_2020`. Descarregado em 2026-12-04. Reutilização permitida com atribuição.
+- `HLD` = número de explorações; `HA` = superfície agrícola utilizada (hectares). Idade do gestor (chefe da exploração). 2010 e 2020 são recenseamentos agrícolas; 2013, 2016 e 2023 são inquéritos à estrutura das explorações. Os valores vêm arredondados às dezenas, pelo que a soma dos escalões pode diferir do total em algumas dezenas.
+- Em 2010 e 2013 o escalão dos 35 aos 44 anos vem inteiro (`Y35-44`); desde 2016, dividido em `Y35-39` e `Y40-44`.
+- A UE ainda não tem agregado para 2023 (faltam, entre outros, Espanha, Itália, Grécia e Polónia na data da descarga). Para a comparação entre países em 2023 guardou-se também `eurostat_ef_m_farmang_todos_paises_hld.json` (pedido `…/ef_m_farmang?format=JSON&lang=EN&statinfo=TOTAL&sex=T&so_eur=TOTAL&uaarea=TOTAL&unit=HLD`, todos os países e regiões).

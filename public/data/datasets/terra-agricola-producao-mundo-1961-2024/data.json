@@ -1,0 +1,493 @@
+{
+ "rows": [
+  {
+   "x": 1971,
+   "food": 53.7,
+   "ag": 95.7,
+   "crop": 91.9,
+   "past": 97.5
+  },
+  {
+   "x": 1972,
+   "food": 53.3,
+   "ag": 96,
+   "crop": 92.3,
+   "past": 97.6
+  },
+  {
+   "x": 1973,
+   "food": 56.4,
+   "ag": 96.1,
+   "crop": 92.5,
+   "past": 97.7
+  },
+  {
+   "x": 1974,
+   "food": 56.9,
+   "ag": 96.2,
+   "crop": 92.7,
+   "past": 97.8
+  },
+  {
+   "x": 1975,
+   "food": 58.1,
+   "ag": 96.3,
+   "crop": 92.8,
+   "past": 97.9
+  },
+  {
+   "x": 1976,
+   "food": 59.6,
+   "ag": 96.2,
+   "crop": 93.2,
+   "past": 97.5
+  },
+  {
+   "x": 1977,
+   "food": 60.9,
+   "ag": 96.2,
+   "crop": 93.7,
+   "past": 97.4
+  },
+  {
+   "x": 1978,
+   "food": 63.8,
+   "ag": 96.5,
+   "crop": 94.5,
+   "past": 97.4
+  },
+  {
+   "x": 1979,
+   "food": 64.5,
+   "ag": 96.5,
+   "crop": 94.9,
+   "past": 97.3
+  },
+  {
+   "x": 1980,
+   "food": 64.5,
+   "ag": 96.7,
+   "crop": 95.2,
+   "past": 97.4
+  },
+  {
+   "x": 1981,
+   "food": 66.6,
+   "ag": 96.7,
+   "crop": 95.5,
+   "past": 97.3
+  },
+  {
+   "x": 1982,
+   "food": 68.7,
+   "ag": 97,
+   "crop": 96.2,
+   "past": 97.3
+  },
+  {
+   "x": 1983,
+   "food": 69.1,
+   "ag": 97,
+   "crop": 96.6,
+   "past": 97.2
+  },
+  {
+   "x": 1984,
+   "food": 72.3,
+   "ag": 97.5,
+   "crop": 97.8,
+   "past": 97.4
+  },
+  {
+   "x": 1985,
+   "food": 73.6,
+   "ag": 98,
+   "crop": 98.7,
+   "past": 97.7
+  },
+  {
+   "x": 1986,
+   "food": 75.3,
+   "ag": 97.9,
+   "crop": 99,
+   "past": 97.4
+  },
+  {
+   "x": 1987,
+   "food": 76,
+   "ag": 98.1,
+   "crop": 99.2,
+   "past": 97.6
+  },
+  {
+   "x": 1988,
+   "food": 76.5,
+   "ag": 98.3,
+   "crop": 99.2,
+   "past": 98
+  },
+  {
+   "x": 1989,
+   "food": 79.4,
+   "ag": 98.5,
+   "crop": 99.2,
+   "past": 98.1
+  },
+  {
+   "x": 1990,
+   "food": 81.2,
+   "ag": 98.6,
+   "crop": 99.4,
+   "past": 98.2
+  },
+  {
+   "x": 1991,
+   "food": 80.6,
+   "ag": 98.5,
+   "crop": 99.6,
+   "past": 98.1
+  },
+  {
+   "x": 1992,
+   "food": 79.9,
+   "ag": 99.2,
+   "crop": 99.4,
+   "past": 99.2
+  },
+  {
+   "x": 1993,
+   "food": 81.1,
+   "ag": 98.8,
+   "crop": 99.5,
+   "past": 98.5
+  },
+  {
+   "x": 1994,
+   "food": 86.1,
+   "ag": 99.1,
+   "crop": 99.4,
+   "past": 99
+  },
+  {
+   "x": 1995,
+   "food": 87.9,
+   "ag": 99.1,
+   "crop": 99.5,
+   "past": 98.9
+  },
+  {
+   "x": 1996,
+   "food": 91.4,
+   "ag": 99.3,
+   "crop": 99.5,
+   "past": 99.1
+  },
+  {
+   "x": 1997,
+   "food": 92.8,
+   "ag": 99.6,
+   "crop": 99.8,
+   "past": 99.6
+  },
+  {
+   "x": 1998,
+   "food": 94.9,
+   "ag": 99.9,
+   "crop": 99.8,
+   "past": 99.9
+  },
+  {
+   "x": 1999,
+   "food": 98.1,
+   "ag": 99.9,
+   "crop": 100.1,
+   "past": 99.8
+  },
+  {
+   "x": 2000,
+   "food": 100,
+   "ag": 100,
+   "crop": 100,
+   "past": 100
+  },
+  {
+   "x": 2001,
+   "food": 101.3,
+   "ag": 100,
+   "crop": 100.1,
+   "past": 100
+  },
+  {
+   "x": 2002,
+   "food": 102.9,
+   "ag": 99.8,
+   "crop": 100,
+   "past": 99.7
+  },
+  {
+   "x": 2003,
+   "food": 105.6,
+   "ag": 99.4,
+   "crop": 100.3,
+   "past": 99
+  },
+  {
+   "x": 2004,
+   "food": 110.1,
+   "ag": 98.5,
+   "crop": 100.7,
+   "past": 97.5
+  },
+  {
+   "x": 2005,
+   "food": 111.9,
+   "ag": 98.7,
+   "crop": 101.1,
+   "past": 97.6
+  },
+  {
+   "x": 2006,
+   "food": 114.1,
+   "ag": 98.6,
+   "crop": 101.1,
+   "past": 97.5
+  },
+  {
+   "x": 2007,
+   "food": 117.4,
+   "ag": 98.4,
+   "crop": 101.2,
+   "past": 97.1
+  },
+  {
+   "x": 2008,
+   "food": 122.2,
+   "ag": 98.1,
+   "crop": 101.3,
+   "past": 96.6
+  },
+  {
+   "x": 2009,
+   "food": 123.5,
+   "ag": 98,
+   "crop": 101.7,
+   "past": 96.3
+  },
+  {
+   "x": 2010,
+   "food": 126.6,
+   "ag": 98.1,
+   "crop": 102.2,
+   "past": 96.2
+  },
+  {
+   "x": 2011,
+   "food": 130.9,
+   "ag": 98.4,
+   "crop": 102.7,
+   "past": 96.5
+  },
+  {
+   "x": 2012,
+   "food": 132.2,
+   "ag": 98.4,
+   "crop": 103.1,
+   "past": 96.2
+  },
+  {
+   "x": 2013,
+   "food": 138,
+   "ag": 98.1,
+   "crop": 103.4,
+   "past": 95.7
+  },
+  {
+   "x": 2014,
+   "food": 141.2,
+   "ag": 98.1,
+   "crop": 103.9,
+   "past": 95.5
+  },
+  {
+   "x": 2015,
+   "food": 143.3,
+   "ag": 97.7,
+   "crop": 104.4,
+   "past": 94.6
+  },
+  {
+   "x": 2016,
+   "food": 145.7,
+   "ag": 97.5,
+   "crop": 104.6,
+   "past": 94.4
+  },
+  {
+   "x": 2017,
+   "food": 148.6,
+   "ag": 98.2,
+   "crop": 104.9,
+   "past": 95.1
+  },
+  {
+   "x": 2018,
+   "food": 150.6,
+   "ag": 97.9,
+   "crop": 105.2,
+   "past": 94.5
+  },
+  {
+   "x": 2019,
+   "food": 152.1,
+   "ag": 97.9,
+   "crop": 105.2,
+   "past": 94.6
+  },
+  {
+   "x": 2020,
+   "food": 155.3,
+   "ag": 97.8,
+   "crop": 105.5,
+   "past": 94.2
+  },
+  {
+   "x": 2021,
+   "food": 159.1,
+   "ag": 98,
+   "crop": 105.9,
+   "past": 94.4
+  },
+  {
+   "x": 2022,
+   "food": 160.6,
+   "ag": 97.9,
+   "crop": 105.8,
+   "past": 94.2
+  },
+  {
+   "x": 2023,
+   "food": 163.7,
+   "ag": 97.8,
+   "crop": 106.1,
+   "past": 94.1
+  },
+  {
+   "x": 2024,
+   "food": 166,
+   "ag": 97.9,
+   "crop": 106.3,
+   "past": 94.1
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 1971,
+   "max": 2024,
+   "ticks": [
+    1971,
+    1980,
+    1990,
+    2000,
+    2010,
+    2024
+   ],
+   "tableLabel": "Ano"
+  },
+  "y": {
+   "label": "Índice, 2000 = 100",
+   "suffix": "",
+   "decimals": 1,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 180,
+   "linTicks": [
+    0,
+    40,
+    80,
+    120,
+    160
+   ]
+  },
+  "scaleToggle": false,
+  "dots": false,
+  "labelMargin": [
+   84,
+   172
+  ],
+  "refLine": {
+   "value": 100,
+   "label": "Nível de 2000",
+   "short": "2000",
+   "at": 1977
+  },
+  "series": [
+   {
+    "key": "past",
+    "label": "Pastagens",
+    "short": "Past.",
+    "color": "--ink-3",
+    "width": 1.6,
+    "dash": true
+   },
+   {
+    "key": "crop",
+    "label": "Terra de cultivo",
+    "short": "Cultivo",
+    "color": "--ink-2",
+    "width": 1.6
+   },
+   {
+    "key": "ag",
+    "label": "Terra agrícola",
+    "short": "Terra",
+    "color": "--ink",
+    "width": 2.6
+   },
+   {
+    "key": "food",
+    "label": "Produção alimentar",
+    "short": "Comida",
+    "color": "--accent-2",
+    "width": 2.6
+   }
+  ],
+  "annotations": [
+   {
+    "x": 2000,
+    "key": "ag",
+    "text": "2000: máximo da terra agrícola",
+    "short": "máximo",
+    "dx": 0,
+    "dy": -12,
+    "anchor": "middle"
+   }
+  ],
+  "howToRead": "Todas as linhas estão em índice, com o valor de 2000 igual a 100: acima de 100 é mais do que em 2000, abaixo é menos. A linha azul é a produção alimentar mundial em volume; a preta, a terra agrícola total, que soma a terra de cultivo e as pastagens permanentes (linhas cinzentas)."
+ },
+ "summary": {
+  "peak": 2000,
+  "ag2000": 4792272400,
+  "ag2024": 4689512000,
+  "crop2000": 1494266600,
+  "crop2024": 1587711500,
+  "past2000": 3297896700,
+  "past2024": 3103183400,
+  "ag1971": 4588550700,
+  "food1971": 37.45,
+  "food2000": 69.74,
+  "food2024": 115.78,
+  "agri2000": 69.74,
+  "agri2024": 115.53,
+  "agChg": -2.1,
+  "cropChg": 6.3,
+  "pastChg": -5.9,
+  "foodChg": 66,
+  "agriChg": 66,
+  "lostMha": 103,
+  "agBnHa2024": 4.69,
+  "agBnHa2000": 4.79,
+  "food7100": 86,
+  "ag7100": 4.4,
+  "ptTimes": 11.2
+ }
+}

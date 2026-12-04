@@ -1,0 +1,5 @@
+# Fonte — Modelos de IA notáveis por disponibilidade dos pesos e país, 2019–2026
+
+- Epoch AI, «Data on AI Models» (base de dados de modelos notáveis), publicação de 2026-11-24, https://epoch.ai/data/ai-models. Licença: CC BY 4.0.
+- Cópia usada (epoch.ai não está acessível neste ambiente): catálogo de dados da Our World in Data, tabela `garden/artificial_intelligence/2025-03-12/epoch/epoch` (https://catalog.ourworldindata.org/garden/artificial_intelligence/2025-03-12/epoch/epoch.feather); segundo os metadados, a OWID recolheu os dados a 2026-11-26. Descarregado em 2026-12-04 e convertido de feather para CSV sem alterar valores; metadados em `owid_catalog_epoch_2025-03-12.meta.json`.
+- `weights_availability`: «Open weights» (pesos descarregáveis), «API or hosted access only» (uso só através de um serviço do criador), «Not released». `country_group`: país das organizações que desenvolveram o modelo («Multiple countries» quando são de vários países). Última data de publicação na tabela: 2026-11-10.
