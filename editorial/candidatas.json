@@ -85,7 +85,7 @@
    "fonte": "NCD-RisC (2016), «A century of trends in adult human height», eLife; cópia em owid-datasets («Human Height - NCD RisC (2017)»)",
    "licenca": "Por confirmar: o artigo é CC BY 4.0, mas a licença dos dados descarregáveis não foi confirmada",
    "estado": "bloqueada",
-   "bloqueio": "2026-11-10: ncdrisc.org e elifesciences.org inacessíveis neste ambiente; o datapackage da OWID não indica licença. Pedir ao Pedro para autorizar ncdrisc.org ou encontrar a declaração de licença.",
+   "bloqueio": "2026-11-10: ncdrisc.org e elifesciences.org inacessíveis neste ambiente; o datapackage da OWID não indica licença. Pedir ao Pedro para autorizar ncdrisc.org ou encontrar a declaração de licença. 2026-12-04: o Pedro desbloqueou ncdrisc.org; o domínio responde pela linha de comandos. Tentar de novo (confirmar a licença).",
    "registada": "2026-11-10",
    "tentativas": 1
   },
@@ -151,7 +151,7 @@
    "fonte": "Silberzahn et al. (2018), Advances in Methods and Practices in Psychological Science; dados no OSF (osf.io/gvm2z)",
    "licenca": "Por confirmar no projeto OSF",
    "estado": "bloqueada",
-   "bloqueio": "2026-11-13: osf.io responde, mas os ficheiros estão em files.osf.io e api.osf.io, que o proxy recusa (403). Procurar uma cópia no GitHub dos resultados por equipa (tabela do artigo) ou pedir ao Pedro para autorizar files.osf.io.",
+   "bloqueio": "2026-11-13: osf.io responde, mas os ficheiros estão em files.osf.io e api.osf.io, que o proxy recusa (403). Procurar uma cópia no GitHub dos resultados por equipa (tabela do artigo) ou pedir ao Pedro para autorizar files.osf.io. 2026-12-04: o Pedro desbloqueou files.osf.io; o domínio responde pela linha de comandos. Tentar de novo (confirmar a licença).",
    "registada": "2026-11-13",
    "tentativas": 1
   },
@@ -206,7 +206,7 @@
    "fonte": "Harvard Dataverse doi:10.7910/DVN/YKBODN; cópia secundária em github.com/bonjwow/lost-wallet (inputs/data/behavioral-data.csv, 17 303 observações)",
    "licenca": "por confirmar (Dataverse costuma usar CC0)",
    "estado": "bloqueada",
-   "bloqueio": "2026-11-17: dataverse.harvard.edu não responde neste ambiente; a licença do depósito original não foi confirmada. Pedir ao Pedro para autorizar dataverse.harvard.edu ou confirmar a licença por pesquisa.",
+   "bloqueio": "2026-11-17: dataverse.harvard.edu não responde neste ambiente; a licença do depósito original não foi confirmada. Pedir ao Pedro para autorizar dataverse.harvard.edu ou confirmar a licença por pesquisa. 2026-12-04: o Pedro desbloqueou dataverse.harvard.edu; o domínio responde pela linha de comandos. Tentar de novo (confirmar a licença).",
    "registada": "2026-11-17",
    "tentativas": 1
   },
@@ -367,11 +367,11 @@
   {
    "id": "fecundidade-geracoes-europa",
    "tema": "sociedade",
-   "ideia": "Descendência final das gerações de 1950 a 1974 em 30 países (HFD): onde a queda foi real e onde foi adiamento",
+   "ideia": "Descendência final das gerações de 1950 e 1970 em 22 países (HFD): onde a queda foi real e onde foi adiamento",
    "fonte": "Human Fertility Database via catálogo da OWID (garden/hmd/2026-10-22/hfd/cohort)",
    "licenca": "CC BY 4.0",
    "estado": "pronta",
-   "bloqueio": "2026-11-26: dados acessíveis; adiada porque a peça de Portugal (índice ajustado) saiu hoje. Usar daqui a algumas semanas, com ângulo europeu.",
+   "bloqueio": "2026-11-26: dados acessíveis; adiada porque a peça de Portugal (índice ajustado) saiu hoje. 2026-12-04: PEÇA PRODUZIDA a pedido do Pedro, para a próxima edição: texto em editorial/pecas-prontas/fecundidade-geracoes-1950-1970.json (copiar o objeto para pieces da edição e retirar o ficheiro), dados em site/data/datasets/fecundidade-geracoes-1950-1970/ (gerados por node tools/prepare-fecundidade-geracoes.mjs). Verificada pelo agente H a 2026-12-04 (com correções aplicadas).",
    "registada": "2026-11-26",
    "tentativas": 0
   },

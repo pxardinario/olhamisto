@@ -36,6 +36,7 @@ Cada edição fecha com «A Chave do Dia»: uma lição sobre um conceito, em te
 7. Verificação independente (agente H) das peças **e da Chave do Dia** e correções.
 8. `node tools/build-static.mjs`; servir `public/`; `node tools/og-images.mjs`; `node tools/build-static.mjs` de novo; `node tests/site.mjs` → tem de passar; rever capturas.
 8b. Atualizar `editorial/candidatas.json` (e `docs/fontes.md` se aprendeste algo sobre uma fonte).
+8c. **Domínios a desbloquear:** se uma fonte útil foi recusada pelo proxy ou não respondeu por falta de acesso de rede, a mensagem final ao Pedro lista os domínios exatos (p. ex. `files.osf.io`) e a peça ou candidata que deles depende. O Pedro pediu para ser sempre avisado; é ele quem os acrescenta ao ambiente.
 9. `git add -A && git commit` e `git push` para `main` (a Cloudflare publica automaticamente).
 10. Se algo falhar: **não publicar** (não fazer push); a última edição válida mantém-se.
 
