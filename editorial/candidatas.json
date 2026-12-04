@@ -1,5 +1,5 @@
 {
- "_sobre": "Lista de espera editorial. Cada edição começa por aqui (ver AGENTS.md e docs/politica-editorial.md). Estados: pronta (dados e licença confirmados, falta produzir), bloqueada (falta resolver o campo bloqueio), descartada (não insistir; motivo em bloqueio). Não é publicada no site.",
+ "_sobre": "Lista de espera editorial. Cada edição começa por aqui (ver AGENTS.md e docs/politica-editorial.md). Estados: pronta (dados e licença confirmados, falta produzir), bloqueada (há um problema técnico, de licença ou de método por resolver; a pista está no campo bloqueio), adiada (nada de técnico por resolver: espera por uma data conhecida — dados novos, valor oficial — ou por uma razão editorial — repetição de tema, quota, falta de ângulo; o campo retomar diz a partir de quando vale a pena tentar), descartada (não insistir; motivo em bloqueio). Não é publicada no site.",
  "candidatas": [
   {
    "id": "nudges-revistas-vs-governo",
@@ -117,10 +117,11 @@
    "ideia": "Dependência dos países da UE do crude dos países do Golfo (estreito de Ormuz)",
    "fonte": "Eurostat nrg_ti_oil (importações por parceiro)",
    "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-11: seria a terceira peça «Portugal comparado com a Europa»; a origem do crude não é a rota (parte do petróleo saudita e emiradense sai sem passar em Ormuz) — precisa de uma nota metodológica cuidada.",
+   "estado": "adiada",
+   "bloqueio": "2026-11-11: seria a terceira peça «Portugal comparado com a Europa»; a origem do crude não é a rota (parte do petróleo saudita e emiradense sai sem passar em Ormuz) — precisa de uma nota metodológica cuidada. 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-11-11",
-   "tentativas": 1
+   "tentativas": 1,
+   "retomar": "2026-12-07"
   },
   {
    "id": "voto-popular-compacto-eua",
@@ -139,10 +140,11 @@
    "ideia": "2026 entre os quatro anos mais quentes (OMM, novembro de 2026): anomalia mensal da temperatura global",
    "fonte": "NASA GISTEMP / NOAA / Copernicus ERA5",
    "licenca": "Domínio público (NASA, NOAA); Copernicus com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-12: NASA, NOAA e Copernicus inacessíveis pela linha de comandos; a cópia no GitHub (datasets/global-temp) só chega a julho de 2026. Tentar quando o ano fechar (janeiro de 2027). 2026-11-26: o catálogo da OWID tem a ERA5 do Copernicus por país e mundial até outubro de 2026 (garden/climate/2026-11-11/surface_temperature); publicada a peça de Portugal (jan.–out.). Para o mundo, esperar pelo ano completo. 2026-12-04: o Pedro desbloqueou data.giss.nasa.gov; o CSV GISTEMP (tabledata_v4/GLB.Ts+dSST.csv) descarrega-se. Continua a esperar pelo ano completo de 2026.",
+   "estado": "adiada",
+   "bloqueio": "2026-11-12: NASA, NOAA e Copernicus inacessíveis pela linha de comandos; a cópia no GitHub (datasets/global-temp) só chega a julho de 2026. Tentar quando o ano fechar (janeiro de 2027). 2026-11-26: o catálogo da OWID tem a ERA5 do Copernicus por país e mundial até outubro de 2026 (garden/climate/2026-11-11/surface_temperature); publicada a peça de Portugal (jan.–out.). Para o mundo, esperar pelo ano completo. 2026-12-04: o Pedro desbloqueou data.giss.nasa.gov; o CSV GISTEMP (tabledata_v4/GLB.Ts+dSST.csv) descarrega-se. Continua a esperar pelo ano completo de 2026. 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-11-12",
-   "tentativas": 1
+   "tentativas": 1,
+   "retomar": "2027-01-15"
   },
   {
    "id": "many-analysts-arbitros",
@@ -238,10 +240,11 @@
    "ideia": "Remuneração bruta mensal média por trabalhador deflacionada pelo IPC desde 2014 (o choque de 2022 e a recuperação)",
    "fonte": "INE 0011130 (DMR da Segurança Social e CGA, trimestral desde 2014) e IPC 0014640",
    "licenca": "CC BY 4.0",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-18: dados acessíveis; o salário real regular subiu 14% entre o 3.º trimestre de 2014 e o de 2026, com queda de 5% em 2022, mas a média é afetada pela composição do emprego (2020) e não houve uma descoberta forte. Tentar com a mediana ou por setor (0011130 por atividade).",
+   "estado": "adiada",
+   "bloqueio": "2026-11-18: dados acessíveis; o salário real regular subiu 14% entre o 3.º trimestre de 2014 e o de 2026, com queda de 5% em 2022, mas a média é afetada pela composição do emprego (2020) e não houve uma descoberta forte. Tentar com a mediana ou por setor (0011130 por atividade). 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-11-18",
-   "tentativas": 1
+   "tentativas": 1,
+   "retomar": "2026-12-07"
   },
   {
    "id": "rendimento-disponivel-ajustado-ue-2025",
@@ -249,10 +252,11 @@
    "ideia": "Rendimento disponível bruto ajustado das famílias por habitante, em PPC, 2014–2025: Portugal passou de 80% para 86% da média da UE; Polónia e Lituânia quase alcançaram",
    "fonte": "Eurostat tec00113",
    "licenca": "Eurostat: reutilização com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-19: dados acessíveis (atualizados a 16/11/2026), mas sem descoberta forte e seria mais uma comparação Portugal–UE. Usar só com um ângulo novo (p. ex. regiões ou contraste com o PIB por habitante).",
+   "estado": "adiada",
+   "bloqueio": "2026-11-19: dados acessíveis (atualizados a 16/11/2026), mas sem descoberta forte e seria mais uma comparação Portugal–UE. Usar só com um ângulo novo (p. ex. regiões ou contraste com o PIB por habitante). 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-11-19",
-   "tentativas": 1
+   "tentativas": 1,
+   "retomar": "2026-12-07"
   },
   {
    "id": "salario-minimo-ocde",
@@ -260,10 +264,11 @@
    "ideia": "Salário mínimo real e em relação ao mediano, OCDE, 2000–2025",
    "fonte": "OCDE, DSD_EARNINGS@RMW e @MIN2AVE (SDMX)",
    "licenca": "CC BY 4.0",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-19: Portugal fica a meio da tabela (salário mínimo real +44,7% de 2014 a 2025 em dólares PPC; 58,9% do salário mediano em 2025); sem surpresa. Pode servir quando for fixado o salário mínimo de 2027. 2026-11-30: o OE2027 prevê 970 euros em 2027, mas o valor ainda não tinha sido aprovado em Conselho de Ministros; tentar quando for fixado (habitualmente em dezembro).",
+   "estado": "adiada",
+   "bloqueio": "2026-11-19: Portugal fica a meio da tabela (salário mínimo real +44,7% de 2014 a 2025 em dólares PPC; 58,9% do salário mediano em 2025); sem surpresa. Pode servir quando for fixado o salário mínimo de 2027. 2026-11-30: o OE2027 prevê 970 euros em 2027, mas o valor ainda não tinha sido aprovado em Conselho de Ministros; tentar quando for fixado (habitualmente em dezembro). 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-11-19",
-   "tentativas": 1
+   "tentativas": 1,
+   "retomar": "2026-12-14"
   },
   {
    "id": "temperatura-estacoes-2025",
@@ -304,10 +309,11 @@
    "ideia": "Buraco do ozono: 2026 foi o maior numa década (7.º maior em 48 anos, segundo a NASA e a NOAA), por causa do vórtice polar, mas a recuperação mantém-se",
    "fonte": "NASA Ozone Watch, via catálogo da OWID (garden/climate/<versão>/nasa_ozone_hole)",
    "licenca": "CC BY (NASA)",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-23: a tabela da OWID (versão 2026-11-11) só vai até 2025; ozonewatch.gsfc.nasa.gov é recusado pelo proxy. Tentar quando a OWID acrescentar 2026 (provavelmente em dezembro).",
+   "estado": "adiada",
+   "bloqueio": "2026-11-23: a tabela da OWID (versão 2026-11-11) só vai até 2025; ozonewatch.gsfc.nasa.gov é recusado pelo proxy. Tentar quando a OWID acrescentar 2026 (provavelmente em dezembro). 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-11-23",
-   "tentativas": 1
+   "tentativas": 1,
+   "retomar": "2026-12-14"
   },
   {
    "id": "fomes-historicas-wpf",
@@ -337,10 +343,11 @@
    "ideia": "Passageiros aéreos na UE no verão de 2026 face a 2019 e 2025",
    "fonte": "Eurostat avia_paoc (trimestral)",
    "licenca": "CC BY 4.0",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-25: o 3.º trimestre de 2026 só existia para seis países; tentar em dezembro. 2026-11-27: avia_paoc já tem o 3.º trimestre de 2026, mas só para Áustria, Bulgária, Chipre, Lituânia, Luxemburgo e Eslováquia; continua sem Portugal, Espanha ou a UE. 2026-12-04: avia_paoc foi atualizado a 03-12 com o 3.º trimestre de 2026; não confirmado hoje se já inclui Portugal (o pedido de teste usou um código de horário inválido).",
+   "estado": "adiada",
+   "bloqueio": "2026-11-25: o 3.º trimestre de 2026 só existia para seis países; tentar em dezembro. 2026-11-27: avia_paoc já tem o 3.º trimestre de 2026, mas só para Áustria, Bulgária, Chipre, Lituânia, Luxemburgo e Eslováquia; continua sem Portugal, Espanha ou a UE. 2026-12-04: avia_paoc foi atualizado a 03-12 com o 3.º trimestre de 2026; não confirmado hoje se já inclui Portugal (o pedido de teste usou um código de horário inválido). 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-11-25",
-   "tentativas": 2
+   "tentativas": 2,
+   "retomar": "2026-12-07"
   },
   {
    "id": "sacos-plastico-leves-ue",
@@ -359,10 +366,11 @@
    "ideia": "Empresas portuguesas que usam IA em 2026 por setor (19,6% no total; 72,3% nas TIC; 9,4% na construção)",
    "fonte": "INE 0015009 (inquérito TIC nas empresas 2026, CAE Rev.4)",
    "licenca": "CC BY 4.0",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-26: série nova (CAE Rev.4) sem comparação direta com 2025; a peça de 09-11 já tratou a IA nas empresas. Esperar pelo Eurostat de 2026 para comparar com a UE.",
+   "estado": "adiada",
+   "bloqueio": "2026-11-26: série nova (CAE Rev.4) sem comparação direta com 2025; a peça de 09-11 já tratou a IA nas empresas. Esperar pelo Eurostat de 2026 para comparar com a UE. 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-11-26",
-   "tentativas": 1
+   "tentativas": 1,
+   "retomar": "2026-12-14"
   },
   {
    "id": "fecundidade-geracoes-europa",
@@ -436,10 +444,11 @@
    "ideia": "Idade normal de acesso à pensão em 2028, a partir da esperança de vida aos 65 anos de 2024–2026 (20,29 anos, provisória, INE 27-11-2026; mais 0,10 do que em 2023–2025)",
    "fonte": "INE 0001723 (tábuas completas de mortalidade) e portaria do Governo",
    "licenca": "INE: CC BY 4.0",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-01: o valor da idade para 2028 só é oficial com a portaria (esperada em dezembro); não calcular a idade legal por conta própria. A peça idade-reforma-pt de 2026-11-04 já tratou a série; voltar só com o valor oficial e o fator de sustentabilidade de 2027.",
+   "estado": "adiada",
+   "bloqueio": "2026-12-01: o valor da idade para 2028 só é oficial com a portaria (esperada em dezembro); não calcular a idade legal por conta própria. A peça idade-reforma-pt de 2026-11-04 já tratou a série; voltar só com o valor oficial e o fator de sustentabilidade de 2027. 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-12-01",
-   "tentativas": 0
+   "tentativas": 0,
+   "retomar": "2026-12-14"
   },
   {
    "id": "imigracao-ue-2024",
@@ -480,10 +489,11 @@
    "ideia": "Turismo no espaço rural e de habitação por região (NUTS II) desde 2017: onde cresceu mais",
    "fonte": "INE 0009808 (mensal desde 2017, por NUTS 2013 e tipo de alojamento)",
    "licenca": "CC BY 4.0",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-02: a peça nacional saiu hoje; voltar daqui a algumas semanas com o detalhe regional ou com hóspedes e estada média.",
+   "estado": "adiada",
+   "bloqueio": "2026-12-02: a peça nacional saiu hoje; voltar daqui a algumas semanas com o detalhe regional ou com hóspedes e estada média. 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-12-02",
-   "tentativas": 0
+   "tentativas": 0,
+   "retomar": "2026-12-23"
   },
   {
    "id": "objetos-orbita-baixa",
@@ -502,10 +512,11 @@
    "ideia": "Nascimentos registados pelos institutos nacionais contra as estimativas da ONU: onde a ONU sobrestima a natalidade recente",
    "fonte": "OWID, garden/demography/2026-11-27/births_fertility_national_vs_un (CC BY 4.0; ONU WPP 2024, CC BY 3.0 IGO)",
    "licenca": "CC BY 4.0 / CC BY 3.0 IGO",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-03: adiada por excesso de peças sobre natalidade em novembro; confirmar os valores nacionais de alguns países nas fontes primárias.",
+   "estado": "adiada",
+   "bloqueio": "2026-12-03: adiada por excesso de peças sobre natalidade em novembro; confirmar os valores nacionais de alguns países nas fontes primárias. 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-12-03",
-   "tentativas": 0
+   "tentativas": 0,
+   "retomar": "2026-12-14"
   },
   {
    "id": "perdas-economicas-clima-ue",
@@ -524,10 +535,11 @@
    "ideia": "Comparação europeia da idade dos gestores agrícolas em 2023, quando o Eurostat publicar os países em falta (Espanha, Itália, Grécia, Polónia, Bulgária, Lituânia, Eslovénia) e o total da UE",
    "fonte": "Eurostat ef_m_farmang",
    "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-04: a peça de Portugal saiu hoje (agricultores-idade-portugal-2023); voltar só com a UE completa e um ângulo novo (p. ex. sucessão ou dimensão económica).",
+   "estado": "adiada",
+   "bloqueio": "2026-12-04: a peça de Portugal saiu hoje (agricultores-idade-portugal-2023); voltar só com a UE completa e um ângulo novo (p. ex. sucessão ou dimensão económica). 2026-12-04: passou de «bloqueada» a «adiada» (sem problema técnico por resolver).",
    "registada": "2026-12-04",
-   "tentativas": 1
+   "tentativas": 1,
+   "retomar": "2027-01-15"
   }
  ]
 }

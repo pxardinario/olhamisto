@@ -39,8 +39,10 @@ Se a quota obrigar a publicar menos peças, publica-se menos; nunca se enfraquec
 **Política de qualidade.** Se não houver cinco histórias com dados verificáveis, publica-se menos e regista-se porquê em `limitations`. Candidatas rejeitadas por falta de dados também são registadas.
 
 **Lista de espera (`editorial/candidatas.json`).** A pesquisa de cada dia não começa do zero:
-1. **Antes de pesquisar**, lê a lista. Escolhe primeiro as candidatas `pronta`. Depois tenta resolver 1 ou 2 `bloqueada` usando a pista do campo `bloqueio` e o mapa `docs/fontes.md`; se resolver, produz a peça.
-2. **Depois de fechar a edição**, atualiza a lista: retira as que foram publicadas; acrescenta as candidatas promissoras rejeitadas hoje (com fonte, licença, estado e o bloqueio concreto); incrementa `tentativas` das que voltaram a falhar. Com `tentativas` ≥ 3, passa a `descartada` e diz porquê.
+1. **Antes de pesquisar**, lê a lista. Escolhe primeiro as candidatas `pronta`. A seguir, vê as `adiada` cujo campo `retomar` já passou: se o motivo do adiamento desapareceu (os dados saíram, o tema já não se repete, a quota permite), produz a peça; se não, empurra `retomar` para a frente e acrescenta a razão ao campo `bloqueio`. Depois tenta resolver 1 ou 2 `bloqueada` usando a pista do campo `bloqueio` e o mapa `docs/fontes.md`; se resolver, produz a peça.
+   - `bloqueada`: há um problema técnico, de licença ou de método por resolver (fonte inacessível, licença por confirmar, série incoerente).
+   - `adiada`: não há nada de técnico por resolver; espera por uma data conhecida (dados novos, valor oficial) ou por uma razão editorial (repetição de tema, quota de variedade, falta de ângulo). Tem sempre o campo `retomar` (AAAA-MM-DD). Se a fonte ficar inacessível ou aparecer um problema nos dados, passa a `bloqueada`.
+2. **Depois de fechar a edição**, atualiza a lista: retira as que foram publicadas; acrescenta as candidatas promissoras rejeitadas hoje (com fonte, licença, estado e o bloqueio concreto); incrementa `tentativas` das que voltaram a falhar. Com `tentativas` ≥ 3, passa a `descartada` e diz porquê. Uma `adiada` só conta uma tentativa quando é trabalhada e falha; adiá-la outra vez por razão editorial não conta. Uma candidata nova rejeitada só por razão editorial entra como `adiada`, com `retomar`.
 3. Mantém a lista curta e útil: no máximo 30 entradas ativas; remove as descartadas com mais de 30 dias.
 4. Uma candidata de atualidade que perdeu a atualidade sai da lista, a não ser que funcione como descoberta.
 

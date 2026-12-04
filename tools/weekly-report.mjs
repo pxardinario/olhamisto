@@ -74,5 +74,9 @@ const st = count(cand.map((c) => c.estado));
 lines.push(`Lista de espera: ${cand.length} candidatas (${fmt(st)})`);
 const stuck = cand.filter((c) => c.estado === "bloqueada" && (c.tentativas || 0) >= 2).map((c) => c.id);
 if (stuck.length) lines.push(`Bloqueadas há 2+ tentativas: ${stuck.join(", ")}`);
+const due = cand.filter((c) => c.estado === "adiada" && c.retomar && c.retomar <= today).map((c) => `${c.id} (desde ${c.retomar})`);
+if (due.length) lines.push(`Adiadas com data de retoma já passada: ${due.join(", ")}`);
+const noDate = cand.filter((c) => c.estado === "adiada" && !c.retomar).map((c) => c.id);
+if (noDate.length) lines.push(`Adiadas sem campo retomar: ${noDate.join(", ")}`);
 
 console.log(lines.join("\n"));
