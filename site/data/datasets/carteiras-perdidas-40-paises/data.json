@@ -1,0 +1,458 @@
+{
+ "rows": [
+  {
+   "label": "Emirados Árabes Unidos",
+   "short": "Emirados",
+   "a": 16,
+   "b": 35,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Argentina",
+   "short": "Argentina",
+   "a": 46,
+   "b": 49,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Austrália",
+   "short": "Austrália",
+   "a": 52.3,
+   "b": 69,
+   "nA": 199,
+   "nB": 200
+  },
+  {
+   "label": "Brasil",
+   "short": "Brasil",
+   "a": 34,
+   "b": 48.7,
+   "nA": 200,
+   "nB": 199
+  },
+  {
+   "label": "Canadá",
+   "short": "Canadá",
+   "a": 46.5,
+   "b": 63.5,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Suíça",
+   "short": "Suíça",
+   "a": 73.9,
+   "b": 79,
+   "nA": 199,
+   "nB": 200
+  },
+  {
+   "label": "Chile",
+   "short": "Chile",
+   "a": 35.4,
+   "b": 36.9,
+   "nA": 198,
+   "nB": 198
+  },
+  {
+   "label": "China",
+   "short": "China",
+   "a": 7,
+   "b": 21.5,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Chéquia",
+   "short": "Chéquia",
+   "a": 62,
+   "b": 78,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Alemanha",
+   "short": "Alemanha",
+   "a": 55,
+   "b": 65,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Dinamarca",
+   "short": "Dinamarca",
+   "a": 68,
+   "b": 82,
+   "nA": 150,
+   "nB": 150
+  },
+  {
+   "label": "Espanha",
+   "short": "Espanha",
+   "a": 49.5,
+   "b": 58.5,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "França",
+   "short": "França",
+   "a": 53.6,
+   "b": 58.4,
+   "nA": 401,
+   "nB": 401
+  },
+  {
+   "label": "Reino Unido",
+   "short": "Reino Unido",
+   "a": 37.5,
+   "b": 60.6,
+   "nA": 200,
+   "nB": 533
+  },
+  {
+   "label": "Gana",
+   "short": "Gana",
+   "a": 17.4,
+   "b": 22,
+   "nA": 149,
+   "nB": 150
+  },
+  {
+   "label": "Grécia",
+   "short": "Grécia",
+   "a": 37,
+   "b": 53.5,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Croácia",
+   "short": "Croácia",
+   "a": 52,
+   "b": 66.7,
+   "nA": 150,
+   "nB": 150
+  },
+  {
+   "label": "Indonésia",
+   "short": "Indonésia",
+   "a": 17,
+   "b": 33,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Índia",
+   "short": "Índia",
+   "a": 22.4,
+   "b": 43.7,
+   "nA": 201,
+   "nB": 199
+  },
+  {
+   "label": "Israel",
+   "short": "Israel",
+   "a": 43.3,
+   "b": 50,
+   "nA": 150,
+   "nB": 150
+  },
+  {
+   "label": "Itália",
+   "short": "Itália",
+   "a": 36,
+   "b": 47.5,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Cazaquistão",
+   "short": "Cazaquist.",
+   "a": 14.1,
+   "b": 20.9,
+   "nA": 199,
+   "nB": 201
+  },
+  {
+   "label": "Quénia",
+   "short": "Quénia",
+   "a": 15.3,
+   "b": 19,
+   "nA": 137,
+   "nB": 137
+  },
+  {
+   "label": "Marrocos",
+   "short": "Marrocos",
+   "a": 13.5,
+   "b": 22.1,
+   "nA": 207,
+   "nB": 195
+  },
+  {
+   "label": "México",
+   "short": "México",
+   "a": 24,
+   "b": 18,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Malásia",
+   "short": "Malásia",
+   "a": 16,
+   "b": 22.5,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Países Baixos",
+   "short": "P. Baixos",
+   "a": 68.5,
+   "b": 74,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Noruega",
+   "short": "Noruega",
+   "a": 70.7,
+   "b": 78.7,
+   "nA": 150,
+   "nB": 150
+  },
+  {
+   "label": "Nova Zelândia",
+   "short": "N. Zelândia",
+   "a": 61.5,
+   "b": 80,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Peru",
+   "short": "Peru",
+   "a": 14.1,
+   "b": 13.4,
+   "nA": 199,
+   "nB": 201
+  },
+  {
+   "label": "Polónia",
+   "short": "Polónia",
+   "a": 65.5,
+   "b": 68.5,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Portugal",
+   "short": "Portugal",
+   "a": 40,
+   "b": 45,
+   "highlight": true,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Roménia",
+   "short": "Roménia",
+   "a": 48.5,
+   "b": 61,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Rússia",
+   "short": "Rússia",
+   "a": 49,
+   "b": 58.9,
+   "nA": 151,
+   "nB": 151
+  },
+  {
+   "label": "Sérvia",
+   "short": "Sérvia",
+   "a": 53.3,
+   "b": 56,
+   "nA": 150,
+   "nB": 150
+  },
+  {
+   "label": "Suécia",
+   "short": "Suécia",
+   "a": 67,
+   "b": 81.5,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Tailândia",
+   "short": "Tailândia",
+   "a": 24,
+   "b": 40,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "Turquia",
+   "short": "Turquia",
+   "a": 20,
+   "b": 41.5,
+   "nA": 200,
+   "nB": 200
+  },
+  {
+   "label": "EUA",
+   "short": "EUA",
+   "a": 38.7,
+   "b": 57.3,
+   "nA": 300,
+   "nB": 300
+  },
+  {
+   "label": "África do Sul",
+   "short": "Áfr. do Sul",
+   "a": 29,
+   "b": 38.7,
+   "nA": 200,
+   "nB": 199
+  }
+ ],
+ "config": {
+  "aLabel": "Sem dinheiro",
+  "bLabel": "Com dinheiro",
+  "unit": "%",
+  "decimals": 1,
+  "domain": [
+   0,
+   90
+  ],
+  "itemLabel": "país",
+  "labelWidth": 170,
+  "labelWidthNarrow": 92,
+  "sorts": [
+   [
+    "b",
+    "Com dinheiro"
+   ],
+   [
+    "delta",
+    "Diferença"
+   ]
+  ],
+  "howToRead": "Cada linha é um país: percentagem das carteiras perdidas cujo dono foi contactado. O ponto cinzento são as carteiras sem dinheiro; o ponto azul, as que levavam dinheiro. Quando o ponto azul está à direita do cinzento, devolveram-se mais carteiras com dinheiro. Portugal está a terracota. Em cada país e condição há entre 137 e 533 carteiras; diferenças de poucos pontos podem ser acaso."
+ },
+ "summary": {
+  "n": 17303,
+  "nA": 7890,
+  "nB": 8214,
+  "allA": 39.9,
+  "allB": 51,
+  "bigN": 599,
+  "big": 72,
+  "nUp": 38,
+  "down": "Mexico,Peru",
+  "ptA": 40,
+  "ptB": 45,
+  "ptNA": 200,
+  "ptNB": 200,
+  "ptRankB": 25,
+  "ptRankA": 20,
+  "topB": "Dinamarca 82; Suécia 81.5; Nova Zelândia 80",
+  "botB": "Quénia 19; México 18; Peru 13.4",
+  "bigByC": {
+   "UK": [
+    37.5,
+    60.6,
+    73.4,
+    199
+   ],
+   "Poland": [
+    65.5,
+    68.5,
+    77,
+    200
+   ],
+   "USA": [
+    38.7,
+    57.3,
+    65.5,
+    200
+   ]
+  },
+  "es": {
+   "label": "Espanha",
+   "short": "Espanha",
+   "a": 49.5,
+   "b": 58.5,
+   "nA": 200,
+   "nB": 200
+  },
+  "ch": {
+   "label": "Suíça",
+   "short": "Suíça",
+   "a": 73.9,
+   "b": 79,
+   "nA": 199,
+   "nB": 200
+  },
+  "cn": {
+   "label": "China",
+   "short": "China",
+   "a": 7,
+   "b": 21.5,
+   "nA": 200,
+   "nB": 200
+  },
+  "dk": {
+   "label": "Dinamarca",
+   "short": "Dinamarca",
+   "a": 68,
+   "b": 82,
+   "nA": 150,
+   "nB": 150
+  },
+  "mx": {
+   "label": "México",
+   "short": "México",
+   "a": 24,
+   "b": 18,
+   "nA": 200,
+   "nB": 200
+  },
+  "pe": {
+   "label": "Peru",
+   "short": "Peru",
+   "a": 14.1,
+   "b": 13.4,
+   "nA": 199,
+   "nB": 201
+  },
+  "gr": {
+   "label": "Grécia",
+   "short": "Grécia",
+   "a": 37,
+   "b": 53.5,
+   "nA": 200,
+   "nB": 200
+  },
+  "it": {
+   "label": "Itália",
+   "short": "Itália",
+   "a": 36,
+   "b": 47.5,
+   "nA": 200,
+   "nB": 200
+  },
+  "cond3": 600,
+  "cond3C": "UK,Poland,USA",
+  "cond3rate": 54.3,
+  "minN": 137,
+  "maxN": 533,
+  "nAboveEqA": 20
+ }
+}

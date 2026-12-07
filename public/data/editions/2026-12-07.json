@@ -1,0 +1,256 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-07",
+ "number": 25,
+ "status": "publicada",
+ "opening": "Quatro histórias para segunda-feira: o gás com que a UE entra no inverno, as carteiras perdidas que voltam mais quando levam dinheiro, as remessas que já pesaram quase um décimo da economia portuguesa e os filhos que as gerações de 1950 e 1970 tiveram de facto.",
+ "lead": "gas-armazenado-ue-setembro-2026",
+ "generatedAt": "2026-12-07T08:30:00+00:00",
+ "limitations": [
+  "Edição com quatro peças: não houve uma quinta candidata com dados verificáveis e licença aberta a tempo. Mistura: 1 de atualidade (gás armazenado, Eurostat de 4 de dezembro) e 3 de descoberta. Comparações oficiais «Portugal e a Europa»: nenhuma. Fontes não oficiais: estudo das carteiras perdidas (Science, 2019) e Human Fertility Database. Sem Portugal como ângulo principal: gás, carteiras e fecundidade. Tipos de gráfico: duas linhas e dois halteres.",
+  "Candidatas rejeitadas ou adiadas: passageiros aéreos de 2026 (o Eurostat ainda não tem o 3.º trimestre nem os meses de verão para Portugal); altura dos europeus por geração (NCD-RisC: o sítio indica «All Rights Reserved», sem licença aberta); «Many Analysts» dos árbitros (api.osf.io recusado pelo proxy); salário mínimo de 2027 (valor ainda não fixado por decreto); notícias de dezembro de 2026 (a pesquisa devolveu sobretudo resultados antigos).",
+  "Verificação independente (agente H): as quatro peças e a Chave do Dia ficaram verificadas, depois de correções obrigatórias (início do agregado do gás em 2014; «recorde nominal» nas remessas; ressalva da medida por email nas carteiras; analogia e esquema da Chave). A fecundidade das gerações já tinha sido verificada a 4 de dezembro e foi reconferida. O verificador não conseguiu abrir www.nobelprize.org, doi.org, ideas.repec.org, pubmed.ncbi.nlm.nih.gov nem api.crossref.org; esses factos foram confirmados por resumos de pesquisa.",
+  "Acesso: a API do INE recusou a ligação e o grapher da Our World in Data respondeu 403 durante a execução; o catálogo da OWID respondeu, mas não foi possível instalar o leitor dos ficheiros (pyarrow) nesta sessão. O ficheiro original das carteiras perdidas no Harvard Dataverse exige um registo de visitante; usou-se uma cópia idêntica no GitHub."
+ ],
+ "pieces": [
+  {
+   "id": "gas-armazenado-ue-setembro-2026",
+   "slug": "gas-natural-armazenado-uniao-europeia-setembro-2026",
+   "kind": "atualidade",
+   "theme": "energia",
+   "themeLabel": "Energia",
+   "vizType": "linha",
+   "vizLabel": "Linha · stock no fim de cada mês · UE · 2015–2026 · cursor",
+   "interactive": true,
+   "title": "No fim de setembro, a UE tinha 14% menos gás armazenado do que há um ano. A Alemanha, 26% menos",
+   "question": "Com quanto gás armazenado entra a UE no inverno de 2026–2027?",
+   "finding": "No fim de setembro de 2026, os países da UE tinham 77,1 mil milhões de m³ de gás natural armazenado, contra 89,9 um ano antes (−14,2%) e 104,5 em 2023. É o valor de setembro mais baixo desde que há agregado da UE, em 2014 (sem dados de 2019 a fevereiro de 2021), e fica abaixo do máximo anual de todos os anos anteriores com dados.",
+   "context": "Os armazéns de gás enchem-se de abril a outubro e esvaziam-se no inverno, quando o consumo para aquecimento dispara. O Eurostat publicou a 4 de dezembro os stocks mensais, até setembro para a UE e até outubro para a maioria dos países. A UE saiu do inverno passado com 31,6 mil milhões de m³ no fim de março, o valor mais baixo desde 2022.",
+   "interpretation": "De março a setembro de 2026 entraram nos armazéns, em termos líquidos, 45,5 mil milhões de m³, menos do que os 51,6 de 2025 e mais do que os 38,3 de 2024. Pouco mais de metade da diferença face a 2025 vem do ponto de partida mais baixo; o resto, do enchimento mais lento. A Alemanha explica cerca de um terço da descida. Portugal tinha 0,42 mil milhões de m³, menos 9%.",
+   "chart": {
+    "type": "lines",
+    "dataset": "gas-armazenado-ue-2015-2026"
+   },
+   "period": "Janeiro de 2015 a setembro de 2026 (sem agregado da UE de janeiro de 2019 a fevereiro de 2021)",
+   "unit": "Mil milhões de metros cúbicos",
+   "chartTitle": "Gás natural armazenado nos países da UE no fim de cada mês (mil milhões de m³)",
+   "sources": [
+    {
+     "name": "Eurostat — Gas products stock levels, monthly data (nrg_stk_gasm), stock no fim do mês no território nacional, milhões de m³, atualizado a 04-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_stk_gasm/default/table",
+     "accessed": "2026-12-07"
+    }
+   ],
+   "method": [
+    "Stock de gás natural no fim de cada mês no território de cada país (STKCL_NAT), em milhões de metros cúbicos, convertido em mil milhões e arredondado a uma casa decimal. O agregado da UE (27 países) é a soma dos países, o que se confirmou para todos os meses; a Eslovénia, sem armazéns, aparece com 0 até 2022 e sem valores desde 2023. Conta o gás armazenado no território, seja qual for o dono. Brutos em raw/gas-armazenado-ue/; transformação e verificações em tools/prepare-2026-12-07.mjs.",
+    "O Eurostat não publica o agregado da UE de janeiro de 2019 a fevereiro de 2021, que fica em branco; o gráfico começa em 2015, mas o agregado da UE existe desde janeiro de 2014 (setembro de 2014: 83,7 mil milhões de m³), o que não altera as comparações, feitas com os anos com dados. Agosto de 2026 também fica em branco: Espanha aparece com 0, contra 2 605 milhões de m³ em julho e 2 749 em setembro, o que indica falta de dados e não armazéns vazios. A série não inclui a capacidade dos armazéns, por isso não dá a percentagem de enchimento. Outubro de 2026 ainda não tem agregado (falta a Alemanha)."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-07",
+    "note": "Valores recalculados a partir do JSON-stat do Eurostat, idêntico ao descarregado de novo; agregado UE = soma dos países confirmado. Corrigidos o início da série (agregado desde 2014, não 2015) e a nota sobre a Eslovénia; «em termos líquidos» acrescentado ao enchimento."
+   }
+  },
+  {
+   "id": "carteiras-perdidas-honestidade-40-paises",
+   "slug": "carteiras-perdidas-dinheiro-honestidade-civica-40-paises",
+   "kind": "descoberta",
+   "theme": "comportamento",
+   "themeLabel": "Comportamento",
+   "vizType": "halteres",
+   "vizLabel": "Halteres · 40 países · sem dinheiro → com dinheiro · ordenação alternável",
+   "interactive": true,
+   "title": "Em 38 de 40 países, as carteiras perdidas com dinheiro foram mais devolvidas do que as vazias. Em Portugal, 45% contra 40%",
+   "question": "Uma carteira perdida com dinheiro tem menos hipóteses de voltar ao dono, como faria supor o interesse próprio?",
+   "finding": "Nas 16 104 carteiras das duas condições principais, entregues como perdidas em 40 países, o dono foi contactado em 39,9% dos casos quando a carteira não tinha dinheiro e em 51,0% quando tinha. Só no México e no Peru se devolveram menos carteiras com dinheiro. Em Portugal, 40,0% sem dinheiro e 45,0% com dinheiro; na Dinamarca, 68,0% e 82,0%; na China, 7,0% e 21,5%.",
+   "context": "Uma equipa de investigadores entregou carteiras «encontradas na rua» a funcionários de bancos, hotéis, museus, correios e esquadras em 355 cidades de 40 países. Cada carteira, transparente, tinha cartões de visita com um email, uma lista de compras e uma chave; metade levava também dinheiro, o equivalente a 13,45 dólares. Mediu-se em quantos casos o dono foi contactado. O estudo saiu na Science em 2019.",
+   "interpretation": "O dinheiro aumentou a devolução quase em todo o lado, ao contrário do que previram economistas e leigos inquiridos pelos autores. Nos EUA, no Reino Unido e na Polónia, uma terceira versão, com 94,15 dólares, chegou a 72,0%. Os autores ligam o efeito ao altruísmo e à aversão a ver-se como ladrão. Em Portugal, a diferença de cinco pontos, com 200 carteiras por condição, pode ser acaso.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "carteiras-perdidas-40-paises"
+   },
+   "period": "Trabalho de campo entre 2013 e 2016",
+   "unit": "% das carteiras cujo dono foi contactado",
+   "chartTitle": "Carteiras perdidas cujo dono foi contactado, sem e com dinheiro, por país (% das carteiras)",
+   "sources": [
+    {
+     "name": "Cohn et al. (2019) — Cohn, A., Maréchal, M. A., Tannenbaum, D. e Zünd, C. L., «Civic honesty around the globe», Science, 365(6448), 70–73",
+     "url": "https://doi.org/10.1126/science.aau8712",
+     "accessed": "2026-12-07"
+    },
+    {
+     "name": "Cohn et al. — dados de replicação no Harvard Dataverse (doi:10.7910/DVN/YKBODN), CC0 1.0",
+     "url": "https://doi.org/10.7910/DVN/YKBODN",
+     "accessed": "2026-12-07"
+    },
+    {
+     "name": "Yang, Z. et al. (2023), «Unraveling controversies over civic honesty measurement: An extended field replication in China», PNAS, 120(29), e2213824120",
+     "url": "https://doi.org/10.1073/pnas.2213824120",
+     "accessed": "2026-12-07"
+    },
+    {
+     "name": "GitHub, bonjwow/lost-wallet — cópia secundária do ficheiro «behavioral data» do Dataverse",
+     "url": "https://github.com/bonjwow/lost-wallet",
+     "accessed": "2026-12-07"
+    }
+   ],
+   "method": [
+    "Percentagem de carteiras cujo dono (fictício) recebeu um email do destinatário, por país, nas condições sem dinheiro (7 890 carteiras) e com dinheiro (8 214), calculada a partir dos dados individuais do estudo. O depósito original no Harvard Dataverse (licença CC0) exige um registo de visitante para descarregar; usou-se uma cópia do mesmo ficheiro no GitHub, com 17 303 observações, cujos totais coincidem com os do artigo. Brutos em raw/carteiras-perdidas/; transformação em tools/prepare-2026-12-07.mjs.",
+    "Em cada país e condição há entre 137 (Quénia) e 533 carteiras (Reino Unido), quase sempre 150 a 200; com 200 carteiras, a margem de erro de uma percentagem perto de 40% é de cerca de 7 pontos, por isso diferenças pequenas dentro de um país não são conclusivas. O valor em dinheiro foi ajustado ao poder de compra de cada país. A condição com 94,15 dólares só existiu nos EUA, no Reino Unido e na Polónia e não entra no gráfico. Os locais e cidades não representam a população de cada país. A medida é só o contacto por email; numa réplica na China (Yang et al., PNAS, 2023), a percentagem de emails foi semelhante, mas a maioria das carteiras foi recuperada, por isso os valores baixos de países onde o email é menos usado devem ler-se com cautela."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-07",
+    "note": "Taxas recalculadas dos microdados; a cópia do GitHub tem o mesmo MD5 do ficheiro original no Harvard Dataverse (CC0). Números do artigo confirmados por resumos e imprensa (o texto completo da Science não abriu). Acrescentada a ressalva da réplica na China (Yang et al., PNAS, 2023) sobre a medida por email."
+   }
+  },
+  {
+   "id": "remessas-emigrantes-imigrantes-1975-2025",
+   "slug": "remessas-emigrantes-recebidas-imigrantes-enviadas-portugal-1975-2025",
+   "kind": "descoberta",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "linha",
+   "vizLabel": "Linhas · % do PIB · 1975–2025 · cursor",
+   "interactive": true,
+   "title": "Em 1979, as remessas dos emigrantes valiam 9,2% do PIB português. Em 2025, 1,4%, apesar do recorde nominal de 4,4 mil milhões",
+   "question": "Quanto pesa hoje o dinheiro que os emigrantes mandam para Portugal, e quanto mandam para fora os imigrantes que cá vivem?",
+   "finding": "Em 2025, os emigrantes enviaram para Portugal 4 388 milhões de euros, o valor mais alto em euros correntes da série do Banco de Portugal, que começa em 1975, mas só 1,43% do PIB; em 1979, 599 milhões valiam 9,2% do PIB. No sentido contrário, os imigrantes residentes em Portugal enviaram 916 milhões em 2025, mais 73% do que em 2019, antes da pandemia: 21 euros por cada 100 recebidos.",
+   "context": "As remessas são transferências de pessoas que trabalham num país para familiares ou contas noutro. Nos anos 1970, o dinheiro dos emigrantes em França e na Alemanha foi uma das maiores fontes de divisas de Portugal. O Banco de Portugal regista as remessas recebidas desde 1975 e as enviadas pelos imigrantes desde 1993; os dados mensais chegam a setembro de 2026.",
+   "interpretation": "O peso das remessas recebidas no PIB caiu sobretudo até meados dos anos 2000, de 4,4% em 1993 para 1,44% em 2005, e desde então oscila entre 1,30% e 1,87%, a descer há cinco anos. Descontada a inflação, os 4,4 mil milhões de 2025 valem menos do que vários anos desde 1977. De janeiro a setembro de 2026, as enviadas cresceram 6,3% e as recebidas desceram 0,4%.",
+   "chart": {
+    "type": "lines",
+    "dataset": "remessas-migrantes-portugal-1975-2025"
+   },
+   "period": "1975–2025 (enviadas desde 1993); dados mensais até setembro de 2026",
+   "unit": "% do PIB",
+   "chartTitle": "Remessas de emigrantes recebidas e de imigrantes enviadas por Portugal (% do PIB)",
+   "sources": [
+    {
+     "name": "Banco de Portugal, BPstat — Remessas de emigrantes recebidas, anual (série 12513885) e Remessas de migrantes enviadas, anual (série 12514852), balança de pagamentos, milhões de euros, atualizado a 02-12-2026",
+     "url": "https://bpstat.bportugal.pt/serie/12513885",
+     "accessed": "2026-12-07"
+    },
+    {
+     "name": "Banco de Portugal, BPstat — séries mensais 12511630 (recebidas) e 12512597 (enviadas)",
+     "url": "https://bpstat.bportugal.pt/serie/12512597",
+     "accessed": "2026-12-07"
+    },
+    {
+     "name": "Banco Mundial — PIB de Portugal a preços correntes, em euros (NY.GDP.MKTP.CN), CC BY 4.0",
+     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CN?locations=PT",
+     "accessed": "2026-12-07"
+    }
+   ],
+   "method": [
+    "Remessas em milhões de euros correntes (os valores anteriores a 1999 estão convertidos de escudos à taxa fixa), divididas pelo PIB nominal do mesmo ano, do Banco Mundial; percentagens arredondadas a duas casas no ficheiro de dados. «Recebidas» são transferências de emigrantes portugueses para Portugal (crédito); «enviadas» são transferências de migrantes residentes em Portugal para o estrangeiro (débito). Valores nominais, sem correção da inflação; descontada a inflação (IPC do Banco Mundial), o valor recebido em 2025 fica abaixo do de vários anos entre 1977 e 2024 (IPC em raw/remessas-migrantes/; cálculo em tools/prepare-2026-12-07.mjs; não entra no gráfico). Brutos em raw/remessas-migrantes/; transformação e verificações em tools/prepare-2026-12-07.mjs.",
+    "O PIB anterior a 1995 vem de séries de contas nacionais mais antigas, retropoladas, e as percentagens desses anos são aproximadas. De 2001 para 2002, as remessas recebidas descem 24,6% e as enviadas sobem entre 2000 e 2001, mudanças que podem refletir alterações na forma de registo, que não se confirmaram nos metadados. As remessas por canais informais não entram nas estatísticas. A comparação de janeiro a setembro usa as séries mensais."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-07",
+    "note": "Valores do BPstat e do Banco Mundial recalculados e conferidos com novas descargas; somas mensais de 2025 iguais ao anual. Corrigido «recorde» para «recorde nominal» (a preços constantes, 2025 fica abaixo de 28 anos da série); base da subida das enviadas mudada para 2019; Suíça retirada do contexto."
+   }
+  },
+  {
+   "id": "fecundidade-geracoes-europa",
+   "slug": "fecundidade-geracoes-1950-1970-europa-espanha-suecia",
+   "kind": "descoberta",
+   "theme": "sociedade",
+   "themeLabel": "Sociedade",
+   "vizType": "halteres",
+   "vizLabel": "Halteres · 22 países · gerações de 1950 → 1970 · ordenação alternável",
+   "interactive": true,
+   "title": "Das mulheres nascidas em 1950 às nascidas em 1970, Espanha perdeu 0,68 filhos por mulher. A Suécia, 0,01",
+   "question": "Quando a fecundidade caiu na Europa, as mulheres passaram a ter menos filhos ou só os tiveram mais tarde?",
+   "finding": "As espanholas nascidas em 1970 tiveram, ao longo da vida, 1,48 filhos em média; as nascidas em 1950 tinham tido 2,15. No Japão, em Itália e em Portugal, a descida entre as duas gerações foi de 0,40 a 0,50 filhos; na Suécia, de 0,01. Na Chéquia, o índice sintético anual desceu até 1,14 em 1999, mas as mulheres nascidas em 1970 acabaram por ter 1,88 filhos.",
+   "context": "O número de filhos por mulher citado todos os anos, o índice sintético, resume um só ano e desce quando os nascimentos se adiam. A descendência final mede outra coisa: quantos filhos tiveram, de facto, as mulheres de uma geração até ao fim da vida fértil. A Human Fertility Database tem-na, para as gerações de 1950 e de 1970, em 22 países.",
+   "interpretation": "Entre estas duas gerações, houve queda real no Sul da Europa, no Japão, na Islândia e na Bulgária: Espanha, Itália e Japão ficaram abaixo de 1,5 filhos; Portugal desceu de 2,09 para 1,69. Na Suécia, Dinamarca, Finlândia, França e EUA, a variação não passou de 0,12. Na Chéquia, Hungria e Estónia, o índice anual afundou, mas a geração de 1970 chegou a 1,87 ou 1,88: foi sobretudo adiamento.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "fecundidade-geracoes-1950-1970"
+   },
+   "period": "Gerações de 1950 e de 1970; índice sintético anual de 1985 a 2014",
+   "unit": "Filhos por mulher",
+   "chartTitle": "Descendência final das mulheres nascidas em 1950 e em 1970, por país (filhos por mulher)",
+   "sources": [
+    {
+     "name": "Human Fertility Database — Max Planck Institute for Demographic Research e Vienna Institute of Demography, indicadores de geração e de período, descarregados pela OWID a 22-10-2026, CC BY 4.0",
+     "url": "https://www.humanfertility.org/",
+     "accessed": "2026-11-26"
+    },
+    {
+     "name": "Our World in Data — Human Fertility Database (catálogo de dados, tabelas garden/hmd/2026-10-22/hfd/cohort e /period; cópia secundária)",
+     "url": "https://catalog.ourworldindata.org/garden/hmd/2026-10-22/hfd/cohort.meta.json",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "method": [
+    "Descendência final (completed cohort fertility, CCF) e índice sintético de fecundidade (TFR), todas as ordens de nascimento, tal como calculados pela Human Fertility Database. Entram os 22 países (Inglaterra e País de Gales e Escócia contam em separado, como na base) com valor para as gerações de 1950 e de 1970; ficam de fora, por exemplo, a Alemanha, a Polónia, a Noruega e a Irlanda, sem uma das duas gerações. Brutos em raw/fecundidade-hfd/; transformação e verificações em tools/prepare-fecundidade-geracoes.mjs.",
+    "O círculo vazio é o valor mais baixo do índice sintético entre 1985 e 2014, os anos em que a geração de 1970 tinha entre 15 e 44 anos; a diferença face à descendência final indica o peso do adiamento, mas não o mede com rigor, porque o índice anual junta muitas gerações. Os valores da HFD podem diferir ligeiramente dos dos institutos nacionais de estatística. As diferenças entre gerações calculam-se antes de arredondar (Espanha: 2,151 − 1,476 = 0,675, arredondado a 0,68). Em cinco países (Islândia, EUA, Dinamarca, Bélgica e Países Baixos), o mínimo da janela é o de 1985; o ano de cada mínimo está no ficheiro de dados (campo note)."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-04",
+    "note": "Valores recalculados de forma independente a partir dos CSV da HFD (catálogo OWID, versão de 22-10-2026, idêntica à publicada a 04-12-2026), com as 22 linhas e todos os números do texto confirmados; licença CC BY 4.0 confirmada em humanfertility.org. Corrigido «inferior a 0,12» para «não passou de 0,12» (EUA +0,115) e acrescentadas a Islândia e a Bulgária às quedas reais."
+   }
+  }
+ ],
+ "chave": {
+  "id": "mercado-dos-limoes",
+  "axis": "economia",
+  "axisLabel": "Economia e finanças",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "O mercado dos limões",
+  "concept": "Quando quem vende sabe mais sobre a qualidade do que quem compra, o comprador só aceita pagar por uma qualidade média. Os donos dos melhores produtos retiram-se, a qualidade do que fica à venda desce e o mercado pode encolher. Os economistas chamam-lhe seleção adversa.",
+  "lesson": [
+   "Num anúncio de carros usados, dois automóveis do mesmo modelo e ano têm o mesmo aspeto. Um foi bem tratado, o outro esconde uma avaria, e só os donos sabem qual é qual. Nos Estados Unidos chama-se «limão» ao carro defeituoso. Em 1970, o economista George Akerlof usou este caso para mostrar que a desconfiança do comprador pode estragar um mercado inteiro.",
+   "Sem saber distinguir, o comprador oferece um preço médio. Para quem tem um bom carro, esse preço é baixo e o carro não chega a ser posto à venda; sobram sobretudo os limões, o que baixa a qualidade média e o preço seguinte. É como uma feira de onde os melhores produtores se retiram. Em 2001, Akerlof recebeu o Nobel da Economia com Michael Spence e Joseph Stiglitz.",
+   "O modelo descreve um risco, não um destino. Garantias, inspeções, marcas com reputação e históricos de manutenção existem para reduzir a diferença de informação. Em 1982, o economista Eric Bond comparou carrinhas de caixa aberta compradas em segunda mão com outras compradas novas e, descontadas a idade e a quilometragem, não encontrou diferenças nos custos de manutenção."
+  ],
+  "diagram": {
+   "title": "O ciclo da seleção adversa",
+   "svg": "<svg viewBox=\"0 0 340 300\" role=\"img\" aria-label=\"Esquema ilustrativo da seleção adversa, em ciclo de quatro passos. Um: o comprador não distingue os carros bons dos defeituosos. Dois: por isso só aceita pagar um preço médio. Três: os donos dos carros bons acham o preço baixo e retiram-se do mercado. Quatro: a qualidade média dos carros à venda desce, e o preço médio que o comprador aceita desce também, o que recomeça o ciclo. Ao centro: garantias, inspeções e reputação podem travar o ciclo.\"><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><rect x=\"95\" y=\"8\" width=\"150\" height=\"46\" rx=\"6\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"1.4\"/><text x=\"170\" y=\"27\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"var(--key-ink)\">1. O comprador não</text><text x=\"170\" y=\"43\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"var(--key-ink)\">distingue bom de mau</text><rect x=\"214\" y=\"118\" width=\"120\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"var(--key-rule)\" stroke-width=\"1.4\"/><text x=\"274\" y=\"137\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--key-ink)\">2. Só paga um</text><text x=\"274\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--key-ink)\">preço médio</text><rect x=\"95\" y=\"228\" width=\"150\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"var(--key-rule)\" stroke-width=\"1.4\"/><text x=\"170\" y=\"247\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--key-ink)\">3. Quem tem um bom</text><text x=\"170\" y=\"263\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--key-ink)\">carro não vende</text><rect x=\"6\" y=\"118\" width=\"120\" height=\"46\" rx=\"6\" fill=\"none\" stroke=\"var(--key-rule)\" stroke-width=\"1.4\"/><text x=\"66\" y=\"137\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--key-ink)\">4. Ficam os «limões»</text><text x=\"66\" y=\"153\" font-size=\"11\" text-anchor=\"middle\" fill=\"var(--key-ink)\">e o preço desce</text><path d=\"M245,40 Q290,55 284,112\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\" marker-end=\"url(#chave-seta)\"/><path d=\"M284,170 Q290,225 250,248\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\" marker-end=\"url(#chave-seta)\"/><path d=\"M95,250 Q50,235 56,170\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\" marker-end=\"url(#chave-seta)\"/><path d=\"M56,112 Q50,55 90,36\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\" marker-end=\"url(#chave-seta)\"/><text x=\"170\" y=\"182\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"var(--key-ink-2)\">Travões: garantias,</text><text x=\"170\" y=\"196\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"var(--key-ink-2)\">inspeções, reputação</text></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais. Cada volta do ciclo baixa a qualidade média e o preço; garantias, inspeções e reputação reduzem a diferença de informação que o alimenta."
+  },
+  "aside": "O artigo foi recusado três vezes. Em 1967, Akerlof enviou-o à American Economic Review, que respondeu que não publicava artigos sobre temas tão triviais; a Review of Economic Studies recusou-o pela mesma razão; o Journal of Political Economy enviou dois pareceres a argumentar que estava errado. Saiu em 1970 no Quarterly Journal of Economics e valeu a Akerlof o Nobel 31 anos depois.",
+  "application": "Nos carros usados vendidos entre particulares; nos seguros de saúde, em que quem espera precisar mais de cuidados tende a procurar mais cobertura; no crédito, em que o banco não conhece o risco de cada cliente; no mercado de trabalho, em que diplomas e certificações servem de sinal; e nas plataformas digitais, que usam avaliações para substituir a confiança entre desconhecidos.",
+  "motto": "Quando só o vendedor sabe, o comprador paga pela dúvida.",
+  "sources": [
+   {
+    "name": "Akerlof, G. A. (1970), «The Market for \"Lemons\": Quality Uncertainty and the Market Mechanism», Quarterly Journal of Economics, 84(3), 488–500",
+    "url": "https://doi.org/10.2307/1879431",
+    "accessed": "2026-12-07"
+   },
+   {
+    "name": "Fundação Nobel — comunicado do Prémio de Ciências Económicas de 2001 (Akerlof, Spence e Stiglitz, «pelas análises de mercados com informação assimétrica»)",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/press-release/",
+    "accessed": "2026-12-07"
+   },
+   {
+    "name": "Akerlof, G. A. (2001), «Writing the \"The Market for 'Lemons'\": A Personal and Interpretive Essay», Fundação Nobel",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/article/",
+    "accessed": "2026-12-07"
+   },
+   {
+    "name": "Bond, E. W. (1982), «A Direct Test of the \"Lemons\" Model: The Market for Used Pickup Trucks», American Economic Review, 72(4), 836–840",
+    "url": "https://ideas.repec.org/a/aea/aecrev/v72y1982i4p836-40.html",
+    "accessed": "2026-12-07"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: o mecanismo da seleção adversa é consenso na teoria económica e foi reconhecido com o Nobel de 2001. A ressalva é empírica: o colapso descrito por Akerlof é um caso-limite, e no mercado de carros usados as provas de seleção adversa são fracas ou mistas, em parte porque garantias, inspeções e reputação reduzem a diferença de informação, como sugere o estudo de Bond (1982).",
+   "A história das recusas vem do ensaio do próprio Akerlof publicado pela Fundação Nobel. O estudo de Bond (1982) e o ensaio foram confirmados por registos bibliográficos e resumos de pesquisa; os textos completos não foram abertos neste ambiente."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-07",
+   "note": "Factos confirmados pelo ensaio de Akerlof no sítio do Nobel e por resumos (Akerlof 1970; Nobel 2001; recusas da AER, RES e JPE; Bond 1982). Corrigidas a analogia da fruta, que contradizia o mecanismo, e o texto da caixa 4 do esquema; SVG, voz e rotação conferidos. Os textos completos não abriram neste ambiente."
+  }
+ }
+}

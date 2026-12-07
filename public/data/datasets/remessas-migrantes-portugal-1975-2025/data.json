@@ -1,0 +1,522 @@
+{
+ "rows": [
+  {
+   "x": 1975,
+   "rec": 4.24,
+   "env": null,
+   "recM": 104.62,
+   "envM": null,
+   "pib": 2467
+  },
+  {
+   "x": 1976,
+   "rec": 4.49,
+   "env": null,
+   "recM": 137.78,
+   "envM": null,
+   "pib": 3066
+  },
+  {
+   "x": 1977,
+   "rec": 5.48,
+   "env": null,
+   "recM": 224.32,
+   "envM": null,
+   "pib": 4093
+  },
+  {
+   "x": 1978,
+   "rec": 7.18,
+   "env": null,
+   "recM": 369.71,
+   "envM": null,
+   "pib": 5148
+  },
+  {
+   "x": 1979,
+   "rec": 9.23,
+   "env": null,
+   "recM": 599.43,
+   "envM": null,
+   "pib": 6496
+  },
+  {
+   "x": 1980,
+   "rec": 8.9,
+   "env": null,
+   "recM": 731.18,
+   "envM": null,
+   "pib": 8214
+  },
+  {
+   "x": 1981,
+   "rec": 8.9,
+   "env": null,
+   "recM": 873.52,
+   "envM": null,
+   "pib": 9817
+  },
+  {
+   "x": 1982,
+   "rec": 8.59,
+   "env": null,
+   "recM": 1039.4,
+   "envM": null,
+   "pib": 12101
+  },
+  {
+   "x": 1983,
+   "rec": 7.93,
+   "env": null,
+   "recM": 1194.01,
+   "envM": null,
+   "pib": 15053
+  },
+  {
+   "x": 1984,
+   "rec": 8.58,
+   "env": null,
+   "recM": 1579.68,
+   "envM": null,
+   "pib": 18414
+  },
+  {
+   "x": 1985,
+   "rec": 7.65,
+   "env": null,
+   "recM": 1764.07,
+   "envM": null,
+   "pib": 23046
+  },
+  {
+   "x": 1986,
+   "rec": 6.65,
+   "env": null,
+   "recM": 1920.98,
+   "envM": null,
+   "pib": 28908
+  },
+  {
+   "x": 1987,
+   "rec": 6.76,
+   "env": null,
+   "recM": 2289.19,
+   "envM": null,
+   "pib": 33858
+  },
+  {
+   "x": 1988,
+   "rec": 6.03,
+   "env": null,
+   "recM": 2438.51,
+   "envM": null,
+   "pib": 40457
+  },
+  {
+   "x": 1989,
+   "rec": 5.89,
+   "env": null,
+   "recM": 2802.84,
+   "envM": null,
+   "pib": 47591
+  },
+  {
+   "x": 1990,
+   "rec": 5.38,
+   "env": null,
+   "recM": 3011.41,
+   "envM": null,
+   "pib": 55973
+  },
+  {
+   "x": 1991,
+   "rec": 5.08,
+   "env": null,
+   "recM": 3267.51,
+   "envM": null,
+   "pib": 64311
+  },
+  {
+   "x": 1992,
+   "rec": 4.29,
+   "env": null,
+   "recM": 3106.44,
+   "envM": null,
+   "pib": 72453
+  },
+  {
+   "x": 1993,
+   "rec": 4.4,
+   "env": 0.42,
+   "recM": 3352.64,
+   "envM": 323.11,
+   "pib": 76207
+  },
+  {
+   "x": 1994,
+   "rec": 3.67,
+   "env": 0.32,
+   "recM": 3025.45,
+   "envM": 264.3,
+   "pib": 82542
+  },
+  {
+   "x": 1995,
+   "rec": 3.21,
+   "env": 0.38,
+   "recM": 2853.5,
+   "envM": 334.26,
+   "pib": 89029
+  },
+  {
+   "x": 1996,
+   "rec": 2.9,
+   "env": 0.17,
+   "recM": 2737.49,
+   "envM": 155.88,
+   "pib": 94352
+  },
+  {
+   "x": 1997,
+   "rec": 2.87,
+   "env": 0.09,
+   "recM": 2932.55,
+   "envM": 89.42,
+   "pib": 102331
+  },
+  {
+   "x": 1998,
+   "rec": 2.71,
+   "env": 0.09,
+   "recM": 3016.29,
+   "envM": 101.47,
+   "pib": 111353
+  },
+  {
+   "x": 1999,
+   "rec": 2.61,
+   "env": 0.11,
+   "recM": 3121.68,
+   "envM": 133.28,
+   "pib": 119603
+  },
+  {
+   "x": 2000,
+   "rec": 2.69,
+   "env": 0.15,
+   "recM": 3458.12,
+   "envM": 188.96,
+   "pib": 128414
+  },
+  {
+   "x": 2001,
+   "rec": 2.75,
+   "env": 0.3,
+   "recM": 3736.82,
+   "envM": 410.1,
+   "pib": 135775
+  },
+  {
+   "x": 2002,
+   "rec": 1.98,
+   "env": 0.31,
+   "recM": 2817.88,
+   "envM": 435.5,
+   "pib": 142554
+  },
+  {
+   "x": 2003,
+   "rec": 1.67,
+   "env": 0.32,
+   "recM": 2433.78,
+   "envM": 467.1,
+   "pib": 146068
+  },
+  {
+   "x": 2004,
+   "rec": 1.6,
+   "env": 0.32,
+   "recM": 2442.16,
+   "envM": 485.6,
+   "pib": 152248
+  },
+  {
+   "x": 2005,
+   "rec": 1.44,
+   "env": 0.35,
+   "recM": 2277.25,
+   "envM": 559.99,
+   "pib": 158553
+  },
+  {
+   "x": 2006,
+   "rec": 1.46,
+   "env": 0.37,
+   "recM": 2420.27,
+   "envM": 609.77,
+   "pib": 166260
+  },
+  {
+   "x": 2007,
+   "rec": 1.48,
+   "env": 0.32,
+   "recM": 2588.42,
+   "envM": 570,
+   "pib": 175483
+  },
+  {
+   "x": 2008,
+   "rec": 1.39,
+   "env": 0.32,
+   "recM": 2484.64,
+   "envM": 579.95,
+   "pib": 179103
+  },
+  {
+   "x": 2009,
+   "rec": 1.3,
+   "env": 0.32,
+   "recM": 2281.83,
+   "envM": 559.19,
+   "pib": 175416
+  },
+  {
+   "x": 2010,
+   "rec": 1.35,
+   "env": 0.32,
+   "recM": 2425.83,
+   "envM": 567.34,
+   "pib": 179860
+  },
+  {
+   "x": 2011,
+   "rec": 1.38,
+   "env": 0.33,
+   "recM": 2430.45,
+   "envM": 585.63,
+   "pib": 176318
+  },
+  {
+   "x": 2012,
+   "rec": 1.63,
+   "env": 0.31,
+   "recM": 2749.43,
+   "envM": 525.48,
+   "pib": 168539
+  },
+  {
+   "x": 2013,
+   "rec": 1.77,
+   "env": 0.33,
+   "recM": 3015.75,
+   "envM": 555.95,
+   "pib": 170676
+  },
+  {
+   "x": 2014,
+   "rec": 1.77,
+   "env": 0.31,
+   "recM": 3060.71,
+   "envM": 534.81,
+   "pib": 173187
+  },
+  {
+   "x": 2015,
+   "rec": 1.85,
+   "env": 0.29,
+   "recM": 3315.62,
+   "envM": 522.61,
+   "pib": 179393
+  },
+  {
+   "x": 2016,
+   "rec": 1.79,
+   "env": 0.29,
+   "recM": 3343.2,
+   "envM": 533.33,
+   "pib": 186381
+  },
+  {
+   "x": 2017,
+   "rec": 1.8,
+   "env": 0.27,
+   "recM": 3527.62,
+   "envM": 530.01,
+   "pib": 195509
+  },
+  {
+   "x": 2018,
+   "rec": 1.74,
+   "env": 0.26,
+   "recM": 3559.78,
+   "envM": 543.18,
+   "pib": 204998
+  },
+  {
+   "x": 2019,
+   "rec": 1.68,
+   "env": 0.25,
+   "recM": 3609.26,
+   "envM": 529.27,
+   "pib": 214490
+  },
+  {
+   "x": 2020,
+   "rec": 1.87,
+   "env": 0.31,
+   "recM": 3767.8,
+   "envM": 626.29,
+   "pib": 201033
+  },
+  {
+   "x": 2021,
+   "rec": 1.79,
+   "env": 0.26,
+   "recM": 3884.77,
+   "envM": 563.64,
+   "pib": 216494
+  },
+  {
+   "x": 2022,
+   "rec": 1.62,
+   "env": 0.27,
+   "recM": 3959.79,
+   "envM": 647.97,
+   "pib": 243957
+  },
+  {
+   "x": 2023,
+   "rec": 1.52,
+   "env": 0.31,
+   "recM": 4119.76,
+   "envM": 828.92,
+   "pib": 270353
+  },
+  {
+   "x": 2024,
+   "rec": 1.48,
+   "env": 0.3,
+   "recM": 4295.71,
+   "envM": 872.61,
+   "pib": 289784
+  },
+  {
+   "x": 2025,
+   "rec": 1.43,
+   "env": 0.3,
+   "recM": 4387.68,
+   "envM": 915.62,
+   "pib": 306765
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 1975,
+   "max": 2025,
+   "ticks": [
+    1975,
+    1980,
+    1985,
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "tableLabel": "Ano"
+  },
+  "y": {
+   "label": "% do PIB",
+   "suffix": "%",
+   "decimals": 1,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 10,
+   "linTicks": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "scaleToggle": false,
+  "dots": false,
+  "labelMargin": [
+   80,
+   120
+  ],
+  "series": [
+   {
+    "key": "rec",
+    "label": "Recebidas",
+    "short": "Receb.",
+    "color": "--accent-2",
+    "width": 2.6
+   },
+   {
+    "key": "env",
+    "label": "Enviadas",
+    "short": "Envia.",
+    "color": "--ink",
+    "width": 2
+   }
+  ],
+  "annotations": [
+   {
+    "x": 1979,
+    "key": "rec",
+    "text": "1979: 9,2% do PIB",
+    "short": "9,2%",
+    "dx": 8,
+    "dy": -6,
+    "anchor": "start",
+    "strong": true
+   }
+  ],
+  "howToRead": "As duas linhas medem remessas em percentagem do PIB de Portugal: a azul, o dinheiro que os emigrantes portugueses enviaram para Portugal; a preta, o que os imigrantes que vivem em Portugal enviaram para fora (série desde 1993). Os valores em milhões de euros estão na tabela e no CSV."
+ },
+ "summary": {
+  "peakYear": 1979,
+  "peakPct": 9.2,
+  "peakM": 599.43,
+  "firstEnv": 1993,
+  "rec75": 104.62,
+  "rec79": 599.43,
+  "rec93": 3352.64,
+  "rec08": 2484.64,
+  "rec24": 4295.71,
+  "rec25": 4387.68,
+  "recMaxY": 2025,
+  "recPct25": 1.43,
+  "recPct75": 4.2,
+  "recPct93": 4.4,
+  "recPct00": 2.7,
+  "recPct13": 1.8,
+  "env93": 323.11,
+  "env96": 155.88,
+  "env07": 570,
+  "env21": 563.64,
+  "env25": 915.62,
+  "envMaxY": 2025,
+  "envPct25": 0.3,
+  "ratio25": 20.9,
+  "ratio21": 14.5,
+  "envChg2125": 62.4,
+  "pib25": 306765,
+  "pib79": 6496,
+  "nMonths9_26": 9,
+  "rec9_25": 3269.1,
+  "rec9_26": 3257.4,
+  "env9_25": 686,
+  "env9_26": 729.2,
+  "lastM": "2026-09-30",
+  "updated": "2026-12-02T19:00:00Z",
+  "env9chg": 6.3,
+  "rec9chg": -0.4
+ }
+}

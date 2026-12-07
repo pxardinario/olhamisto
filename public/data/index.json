@@ -1,8 +1,100 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-04T12:50:43.343Z",
- "latest": "2026-12-04",
+ "updated": "2026-12-07T07:37:01.547Z",
+ "latest": "2026-12-07",
  "editions": [
+  {
+   "date": "2026-12-07",
+   "number": 25,
+   "lead": "gas-armazenado-ue-setembro-2026",
+   "opening": "Quatro histórias para segunda-feira: o gás com que a UE entra no inverno, as carteiras perdidas que voltam mais quando levam dinheiro, as remessas que já pesaram quase um décimo da economia portuguesa e os filhos que as gerações de 1950 e 1970 tiveram de facto.",
+   "pieces": [
+    {
+     "id": "gas-armazenado-ue-setembro-2026",
+     "title": "No fim de setembro, a UE tinha 14% menos gás armazenado do que há um ano. A Alemanha, 26% menos",
+     "kind": "atualidade",
+     "theme": "energia",
+     "themeLabel": "Energia",
+     "vizType": "linha",
+     "vizLabel": "Linha · stock no fim de cada mês · UE · 2015–2026 · cursor",
+     "interactive": true,
+     "question": "Com quanto gás armazenado entra a UE no inverno de 2026–2027?",
+     "finding": "No fim de setembro de 2026, os países da UE tinham 77,1 mil milhões de m³ de gás natural armazenado, contra 89,9 um ano antes (−14,2%) e 104,5 em 2023. É o valor de setembro mais baixo desde que há agregado da UE, em 2014 (sem dados de 2019 a fevereiro de 2021), e fica abaixo do máximo anual de todos os anos anteriores com dados.",
+     "period": "Janeiro de 2015 a setembro de 2026 (sem agregado da UE de janeiro de 2019 a fevereiro de 2021)",
+     "dataset": "gas-armazenado-ue-2015-2026",
+     "sourceNames": [
+      "Eurostat — Gas products stock levels, monthly data (nrg_stk_gasm), stock no fim do mês no território nacional, milhões de m³, atualizado a 04-12-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "carteiras-perdidas-honestidade-40-paises",
+     "title": "Em 38 de 40 países, as carteiras perdidas com dinheiro foram mais devolvidas do que as vazias. Em Portugal, 45% contra 40%",
+     "kind": "descoberta",
+     "theme": "comportamento",
+     "themeLabel": "Comportamento",
+     "vizType": "halteres",
+     "vizLabel": "Halteres · 40 países · sem dinheiro → com dinheiro · ordenação alternável",
+     "interactive": true,
+     "question": "Uma carteira perdida com dinheiro tem menos hipóteses de voltar ao dono, como faria supor o interesse próprio?",
+     "finding": "Nas 16 104 carteiras das duas condições principais, entregues como perdidas em 40 países, o dono foi contactado em 39,9% dos casos quando a carteira não tinha dinheiro e em 51,0% quando tinha. Só no México e no Peru se devolveram menos carteiras com dinheiro. Em Portugal, 40,0% sem dinheiro e 45,0% com dinheiro; na Dinamarca, 68,0% e 82,0%; na China, 7,0% e 21,5%.",
+     "period": "Trabalho de campo entre 2013 e 2016",
+     "dataset": "carteiras-perdidas-40-paises",
+     "sourceNames": [
+      "Cohn et al. (2019) — Cohn, A., Maréchal, M. A., Tannenbaum, D. e Zünd, C. L., «Civic honesty around the globe», Science, 365(6448), 70–73",
+      "Cohn et al. — dados de replicação no Harvard Dataverse (doi:10.7910/DVN/YKBODN), CC0 1.0",
+      "Yang, Z. et al. (2023), «Unraveling controversies over civic honesty measurement: An extended field replication in China», PNAS, 120(29), e2213824120",
+      "GitHub, bonjwow/lost-wallet — cópia secundária do ficheiro «behavioral data» do Dataverse"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "remessas-emigrantes-imigrantes-1975-2025",
+     "title": "Em 1979, as remessas dos emigrantes valiam 9,2% do PIB português. Em 2025, 1,4%, apesar do recorde nominal de 4,4 mil milhões",
+     "kind": "descoberta",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "linha",
+     "vizLabel": "Linhas · % do PIB · 1975–2025 · cursor",
+     "interactive": true,
+     "question": "Quanto pesa hoje o dinheiro que os emigrantes mandam para Portugal, e quanto mandam para fora os imigrantes que cá vivem?",
+     "finding": "Em 2025, os emigrantes enviaram para Portugal 4 388 milhões de euros, o valor mais alto em euros correntes da série do Banco de Portugal, que começa em 1975, mas só 1,43% do PIB; em 1979, 599 milhões valiam 9,2% do PIB. No sentido contrário, os imigrantes residentes em Portugal enviaram 916 milhões em 2025, mais 73% do que em 2019, antes da pandemia: 21 euros por cada 100 recebidos.",
+     "period": "1975–2025 (enviadas desde 1993); dados mensais até setembro de 2026",
+     "dataset": "remessas-migrantes-portugal-1975-2025",
+     "sourceNames": [
+      "Banco de Portugal, BPstat — Remessas de emigrantes recebidas, anual (série 12513885) e Remessas de migrantes enviadas, anual (série 12514852), balança de pagamentos, milhões de euros, atualizado a 02-12-2026",
+      "Banco de Portugal, BPstat — séries mensais 12511630 (recebidas) e 12512597 (enviadas)",
+      "Banco Mundial — PIB de Portugal a preços correntes, em euros (NY.GDP.MKTP.CN), CC BY 4.0"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "fecundidade-geracoes-europa",
+     "title": "Das mulheres nascidas em 1950 às nascidas em 1970, Espanha perdeu 0,68 filhos por mulher. A Suécia, 0,01",
+     "kind": "descoberta",
+     "theme": "sociedade",
+     "themeLabel": "Sociedade",
+     "vizType": "halteres",
+     "vizLabel": "Halteres · 22 países · gerações de 1950 → 1970 · ordenação alternável",
+     "interactive": true,
+     "question": "Quando a fecundidade caiu na Europa, as mulheres passaram a ter menos filhos ou só os tiveram mais tarde?",
+     "finding": "As espanholas nascidas em 1970 tiveram, ao longo da vida, 1,48 filhos em média; as nascidas em 1950 tinham tido 2,15. No Japão, em Itália e em Portugal, a descida entre as duas gerações foi de 0,40 a 0,50 filhos; na Suécia, de 0,01. Na Chéquia, o índice sintético anual desceu até 1,14 em 1999, mas as mulheres nascidas em 1970 acabaram por ter 1,88 filhos.",
+     "period": "Gerações de 1950 e de 1970; índice sintético anual de 1985 a 2014",
+     "dataset": "fecundidade-geracoes-1950-1970",
+     "sourceNames": [
+      "Human Fertility Database — Max Planck Institute for Demographic Research e Vienna Institute of Demography, indicadores de geração e de período, descarregados pela OWID a 22-10-2026, CC BY 4.0",
+      "Our World in Data — Human Fertility Database (catálogo de dados, tabelas garden/hmd/2026-10-22/hfd/cohort e /period; cópia secundária)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "mercado-dos-limoes",
+    "title": "O mercado dos limões",
+    "axis": "economia",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-04",
    "number": 24,

@@ -1,0 +1,200 @@
+{
+ "config": {
+  "aLabel": "Geração de 1950",
+  "bLabel": "Geração de 1970",
+  "cLabel": "Mínimo anual 1985–2014",
+  "unit": "",
+  "decimals": 2,
+  "domain": [
+   1,
+   2.8
+  ],
+  "ref": 2.1,
+  "refLabel": "Substituição: 2,1",
+  "itemLabel": "país",
+  "labelWidth": 170,
+  "labelWidthNarrow": 96,
+  "sorts": [
+   [
+    "b",
+    "Geração de 1970"
+   ],
+   [
+    "delta",
+    "Variação desde 1950"
+   ]
+  ],
+  "howToRead": "Cada linha é um país: filhos por mulher que as mulheres nascidas em 1950 (ponto cinzento) e em 1970 (ponto azul) tiveram ao longo da vida. O círculo vazio é o valor mais baixo do índice sintético anual entre 1985 e 2014, os anos em que a geração de 1970 tinha entre 15 e 44 anos. Portugal está a terracota; a linha tracejada marca 2,1 filhos."
+ },
+ "summary": {
+  "countries": 22,
+  "spainDrop": -0.68,
+  "swedenDrop": -0.01,
+  "ptA": 2.093,
+  "ptB": 1.692,
+  "ptMin": 1.213,
+  "ptMinYear": 2013,
+  "czB": 1.881,
+  "czMin": 1.139,
+  "czMinYear": 1999
+ },
+ "rows": [
+  {
+   "label": "Islândia",
+   "a": 2.696,
+   "b": 2.286,
+   "c": 1.933,
+   "note": "Mínimo anual em 1985"
+  },
+  {
+   "label": "Estados Unidos",
+   "short": "EUA",
+   "a": 2.022,
+   "b": 2.137,
+   "c": 1.835,
+   "note": "Mínimo anual em 1985"
+  },
+  {
+   "label": "França",
+   "a": 2.117,
+   "b": 2.005,
+   "c": 1.661,
+   "note": "Mínimo anual em 1993"
+  },
+  {
+   "label": "Suécia",
+   "a": 2.009,
+   "b": 1.999,
+   "c": 1.512,
+   "note": "Mínimo anual em 1999"
+  },
+  {
+   "label": "Dinamarca",
+   "a": 1.904,
+   "b": 1.971,
+   "c": 1.447,
+   "note": "Mínimo anual em 1985"
+  },
+  {
+   "label": "Inglaterra e País de Gales",
+   "short": "Ingl. e P. Gales",
+   "a": 2.049,
+   "b": 1.912,
+   "c": 1.635,
+   "note": "Mínimo anual em 2001"
+  },
+  {
+   "label": "Finlândia",
+   "a": 1.847,
+   "b": 1.887,
+   "c": 1.586,
+   "note": "Mínimo anual em 1987"
+  },
+  {
+   "label": "Chéquia",
+   "a": 2.108,
+   "b": 1.881,
+   "c": 1.139,
+   "note": "Mínimo anual em 1999"
+  },
+  {
+   "label": "Estónia",
+   "a": 1.964,
+   "b": 1.867,
+   "c": 1.272,
+   "note": "Mínimo anual em 1998"
+  },
+  {
+   "label": "Hungria",
+   "a": 1.955,
+   "b": 1.867,
+   "c": 1.25,
+   "note": "Mínimo anual em 2010"
+  },
+  {
+   "label": "Bélgica",
+   "a": 1.867,
+   "b": 1.824,
+   "c": 1.5,
+   "note": "Mínimo anual em 1985"
+  },
+  {
+   "label": "Canadá",
+   "a": 1.927,
+   "b": 1.784,
+   "c": 1.511,
+   "note": "Mínimo anual em 2000"
+  },
+  {
+   "label": "Países Baixos",
+   "a": 1.9,
+   "b": 1.758,
+   "c": 1.512,
+   "note": "Mínimo anual em 1985"
+  },
+  {
+   "label": "Escócia",
+   "a": 2.058,
+   "b": 1.749,
+   "c": 1.471,
+   "note": "Mínimo anual em 2002"
+  },
+  {
+   "label": "Lituânia",
+   "a": 2.01,
+   "b": 1.742,
+   "c": 1.234,
+   "note": "Mínimo anual em 2002"
+  },
+  {
+   "label": "Portugal",
+   "a": 2.093,
+   "b": 1.692,
+   "c": 1.213,
+   "highlight": true,
+   "note": "Mínimo anual em 2013"
+  },
+  {
+   "label": "Bulgária",
+   "a": 2.066,
+   "b": 1.682,
+   "c": 1.122,
+   "note": "Mínimo anual em 1997"
+  },
+  {
+   "label": "Suíça",
+   "a": 1.796,
+   "b": 1.646,
+   "c": 1.384,
+   "note": "Mínimo anual em 2001"
+  },
+  {
+   "label": "Áustria",
+   "a": 1.863,
+   "b": 1.624,
+   "c": 1.331,
+   "note": "Mínimo anual em 2001"
+  },
+  {
+   "label": "Itália",
+   "a": 1.92,
+   "b": 1.487,
+   "c": 1.193,
+   "note": "Mínimo anual em 1995"
+  },
+  {
+   "label": "Espanha",
+   "a": 2.151,
+   "b": 1.476,
+   "c": 1.124,
+   "note": "Mínimo anual em 1998"
+  },
+  {
+   "label": "Japão",
+   "a": 1.971,
+   "b": 1.47,
+   "c": 1.256,
+   "note": "Mínimo anual em 2005"
+  }
+ ]
+}
