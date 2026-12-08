@@ -102,8 +102,8 @@ const capa = `<div class="page" style="background:#6d5aa8;">
 const fase = "21 de dezembro de 2026";
 const p1 = page("Barómetro da Figueira da Foz", "novembro 2026", `
 <div class="section">Nota de abertura ${tag()}</div>
-<div class="nota"><p>Espaço para 60 a 80 palavras da direção da ACIFF: o que marcou o mês para os associados, o que a associação está a fazer e para onde chama a atenção nesta edição. É o único texto do Barómetro escrito na primeira pessoa da associação, e abre todas as edições.</p><p class="ass">Direção da ACIFF</p></div>
-<div class="section" style="margin-top:22pt">Três destaques do mês</div>
+<div class="nota"><p>Novembro traz sinais mistos para os nossos associados. As compras com cartão no concelho continuam a crescer acima da inflação e setembro foi um bom mês para o turismo, mas o crédito está mais caro e as exportações ainda não recuperaram o nível de 2025. Nesta edição chamamos a atenção para o apoio à contratação de quadros qualificados, com candidaturas até 21 de dezembro. A ACIFF está disponível para apoiar os associados que queiram candidatar-se.</p><p class="ass">A Direção da ACIFF</p></div>
+<div class="section" style="margin-top:14pt">Três destaques do mês</div>
 ${destaque(`${sgn(K.var)}%`, "compras com cartão no concelho<br>outubro de 2026", "As compras com cartão na Figueira crescem acima da inflação",
     `Em outubro, as compras com cartão nos terminais do concelho somaram ${num(K.total_meur, 1)} milhões de euros, mais ${num(K.var, 1)}% do que um ano antes. De janeiro a outubro, a subida é de ${num(K.var_acum, 1)}%.`,
     `Descontada a inflação nacional (${num(SI.total, 1)}%), a subida ronda ${num(K.var_real, 1)}%. O indicador mede as compras com cartão nos terminais de pagamento do concelho, feitas por residentes e visitantes.`,
@@ -191,17 +191,17 @@ const p4 = page("Turismo", "e radar dos associados", `
 
 // ---------- página 5: entrevista ----------
 const QA = [
-  ["Como correu o último trimestre no seu negócio?", "Resposta de três a quatro linhas, escrita pelo próprio associado. O formato pede respostas diretas, com um exemplo concreto do dia a dia da empresa, mais do que um balanço institucional."],
-  ["Qual é hoje a sua maior dificuldade?", "Resposta de três a quatro linhas. As dificuldades repetem-se entre empresas do mesmo setor, e ao fim de alguns meses estas respostas mostram padrões que os indicadores não captam."],
-  ["Que decisão recente fez mais diferença?", "Resposta de três a quatro linhas. É a pergunta mais útil para os outros associados, porque descreve algo que podem experimentar no seu próprio negócio."],
-  ["O que espera dos próximos seis meses?", "Resposta de três a quatro linhas. Complementa o índice de confiança com as razões por trás da expectativa."],
-  ["O que a Figueira da Foz precisava para o seu setor crescer?", "Resposta de três a quatro linhas. Dá à ACIFF matéria para a sua ação institucional junto das entidades públicas."],
+  ["Como correu o último trimestre no seu negócio?", "Melhor do que esperávamos. Julho foi fraco, mas setembro compensou: tivemos clientes até ao fim do mês, coisa que há uns anos não acontecia. Fechámos o trimestre cerca de 6% acima do ano passado. O que mudou foi o cliente de fim de semana, que vem de Coimbra e de Leiria e compra mais do que o veraneante de agosto."],
+  ["Qual é hoje a sua maior dificuldade?", "Encontrar e manter pessoas. Preciso de alguém a tempo inteiro para a loja e de outra pessoa para tratar das encomendas online, e não consigo. Quem aparece quer horários que o comércio de rua não pode dar. Os custos também pesam: a renda e a eletricidade subiram mais do que consigo subir os preços."],
+  ["Que decisão recente fez mais diferença?", "Passar a vender também pelas redes sociais, com entrega no próprio dia dentro do concelho. Começou como experiência no inverno passado e hoje vale cerca de um décimo das vendas. Não substitui a loja, mas traz clientes que depois passam cá."],
+  ["O que espera dos próximos seis meses?", "Um Natal razoável e um início de ano difícil. As pessoas estão a gastar, mas pensam duas vezes antes de cada compra. Vou comprar menos coleção e repor mais vezes, para não ficar com mercadoria parada em fevereiro."],
+  ["O que a Figueira da Foz precisava para o seu setor crescer?", "Estacionamento mais fácil no centro e animação fora do verão. Quando há um evento na baixa num sábado de novembro, a loja enche. Precisávamos de um calendário com eventos todos os meses, combinado com os comerciantes com antecedência."],
 ];
 const p5 = page("Cinco perguntas", "a um associado", `
-<div class="section">A voz de quem está no terreno ${tag()}</div>
-<div class="perfil"><div class="foto">Fotografia<br>do associado</div><div><div class="pnome">[Nome do associado]</div><div class="pinfo">[Cargo] · [Empresa]</div><div class="pinfo">[Setor] · associado da ACIFF desde [ano]</div><p class="pintro">Todos os meses, um empresário associado responde por escrito às mesmas cinco perguntas. O setor roda entre comércio, indústria e turismo. As perguntas são fixas para as respostas se poderem comparar ao longo do tempo.</p></div></div>
+<div class="section">A voz de quem está no terreno ${tag("Entrevista fictícia")}</div>
+<div class="perfil"><div class="foto">Fotografia<br>da entrevistada</div><div><div class="pnome">Ana Marques</div><div class="pinfo">Sócia-gerente · loja de moda e acessórios no centro da cidade</div><div class="pinfo">Comércio · associada da ACIFF desde 2014</div><p class="pintro">Abriu a loja há doze anos, numa rua da baixa da Figueira da Foz. Tem duas funcionárias e, desde o ano passado, vende também pelas redes sociais. Fala de um verão mais comprido, da falta de pessoas para trabalhar e do que mudaria no centro da cidade.</p></div></div>
 ${QA.map(([q, a], i) => `<div class="qa"><div class="qn">${i + 1}</div><div><div class="q">${q}</div><p class="a">${a}</p></div></div>`).join("")}
-<div class="analysis" style="margin-top:14pt"><p><b>Como funciona.</b> A ACIFF indica o entrevistado e faz o primeiro contacto. As perguntas seguem por email e a resposta volta por escrito. O entrevistado aprova o texto final antes da publicação.</p></div>
+<div class="fim" style="margin-top:6pt"><p><b>Entrevista fictícia.</b> A pessoa, a empresa e as respostas foram inventadas para mostrar o formato. Nas edições regulares, um empresário associado responde por escrito às mesmas cinco perguntas, o setor roda entre comércio, indústria e turismo, e o entrevistado aprova o texto antes da publicação.</p></div>
 `);
 
 // ---------- página 6: oportunidades e agenda ----------
@@ -220,20 +220,21 @@ ${CO.abertos.map((a) => `<tr><td class="d">${dia(a.prazo)}</td><td class="l"><b>
 </table>
 <div class="source">Fonte: IMPIC, Portal BASE; anúncios publicados até 13 de novembro de 2026. Em 2026, ${CO.pct_ate_10_dias}% dos ${num(CO.n_anuncios_2026)} concursos das entidades acompanhadas deram 10 dias ou menos para apresentar propostas: o alerta semanal por setor chega a tempo, o boletim mensal não.</div>
 
-<div class="section" style="margin-top:13pt">Apoios europeus abertos · seleção</div>
+<div class="section" style="margin-top:9pt">Apoios europeus abertos · seleção</div>
 <table class="ind op"><tr class="hd"><td>Fecha</td><td class="l">Aviso, o que financia e para quem</td><td>Dotação</td></tr>
 ${avisos.map((x) => `<tr><td class="d">${dia(x.fim)} ${x.fim.slice(0, 4)}</td><td class="l"><b>${esc(AV[x.codigo][0])}</b> <span class="mut">(${esc(x.codigo)})</span><br><span class="mut">Para quem: ${esc(AV[x.codigo][1])}</span></td><td class="v">${num(x.dotacao_meur, 1)} M€</td></tr>`).join("")}
 </table>
 <div class="source">Fonte: Portugal 2030 (Centro 2030 e COMPETE 2030), texto oficial de cada aviso. Dotação total de cada aviso, que nos avisos MPr abrange várias regiões. A versão web lista os ${F.empresas.length} avisos abertos a empresas e a ações coletivas, com ligação ao documento oficial.</div>
 
-<div class="section" style="margin-top:13pt">Agenda e prazos ${tag("Exemplo ilustrativo")}</div>
+<div class="section" style="margin-top:9pt">Agenda e prazos ${tag("Exemplo ilustrativo")}</div>
 <table class="ind op">
-<tr><td class="d">[data]</td><td class="l"><b>Formação para associados</b><br><span class="mut">Tema, local e inscrição, indicados pela ACIFF</span></td></tr>
-<tr><td class="d">[data]</td><td class="l"><b>Evento ou feira do setor</b><br><span class="mut">Com ligação para mais informação</span></td></tr>
-<tr><td class="d">[data]</td><td class="l"><b>Prazos fiscais do mês</b><br><span class="mut">Ligação ao calendário fiscal divulgado pela ACIFF</span></td></tr>
+<tr><td class="d">3 dez.</td><td class="l"><b>Sessão de esclarecimento: apoio à contratação de quadros qualificados</b><br><span class="mut">Sede da ACIFF, 18h00. Inscrição gratuita para associados.</span></td></tr>
+<tr><td class="d">10 dez.</td><td class="l"><b>Formação: vender online na época de Natal</b><br><span class="mut">Online, 14h30 às 17h30. Para comércio e restauração.</span></td></tr>
+<tr><td class="d">12 a 23 dez.</td><td class="l"><b>Campanha de Natal do comércio local</b><br><span class="mut">Adesão das lojas até 5 de dezembro, junto da ACIFF.</span></td></tr>
+<tr><td class="d">21 dez.</td><td class="l"><b>Fecho da fase de candidaturas ao apoio à contratação qualificada</b><br><span class="mut">Centro 2030, avisos CENTRO2030-2026-13 e CENTRO2030-2026-14.</span></td></tr>
 </table>
 
-<div class="fim"><p><b>Sobre esta edição modelo.</b> Os indicadores são reais, das fontes oficiais indicadas em cada página, consultadas entre 13 e 23 de novembro de 2026 (o desemprego de outubro foi consultado a 8 de dezembro). A edição simula a que sairia a 24 de novembro de 2026. A nota de abertura, o radar dos associados, a entrevista e a agenda são ilustrativos e estão assinalados.</p><p><b>Uso de inteligência artificial.</b> Esta edição modelo foi produzida com inteligência artificial: os dados foram recolhidos, calculados e verificados de forma automática, e os textos foram gerados por IA. Indicação proposta para as edições regulares: dados tratados com inteligência artificial, edição revista pela ACIFF.</p></div>
+<div class="fim"><p><b>Sobre esta edição modelo.</b> Os indicadores são reais, das fontes oficiais indicadas em cada página, consultadas entre 13 e 23 de novembro de 2026 (o desemprego de outubro foi consultado a 8 de dezembro). A edição simula a que sairia a 24 de novembro de 2026. A nota de abertura, o radar dos associados, a entrevista e a agenda são fictícios, escritos para mostrar o formato, e estão assinalados.</p><p><b>Uso de inteligência artificial.</b> Esta edição modelo foi produzida com inteligência artificial: os dados foram recolhidos, calculados e verificados de forma automática, e os textos foram gerados por IA. Indicação proposta para as edições regulares: dados tratados com inteligência artificial, edição revista pela ACIFF.</p></div>
 `);
 
 const css = `
@@ -290,16 +291,16 @@ table.ind tr.hd td { background:#4b8697; color:#fff; font-weight:700; font-size:
 table.ind td:first-child.l { font-weight:700; }
 table.op td.d { white-space:nowrap; font-weight:700; color:#41728f; width:62pt; text-align:left; }
 table.op td.l { font-weight:400; } .mut { color:#4a5a63; font-size:9.6pt; }
-table.op td { padding:4.6pt 6pt; }
+table.op td { padding:4pt 6pt; }
 .radarwrap { position:relative; }
 .wm { position:absolute; left:10pt; top:74pt; width:330pt; text-align:center; transform:rotate(-14deg); font-weight:700; font-size:30pt; color:rgba(63,64,125,.13); letter-spacing:2pt; z-index:2; pointer-events:none; }
 .perfil { display:flex; gap:14pt; margin-bottom:20pt; }
 .foto { flex:0 0 118pt; height:118pt; background:#e4f1f0; border:.75pt dashed #4b8697; color:#41728f; font-size:8pt; text-transform:uppercase; display:flex; align-items:center; justify-content:center; text-align:center; }
 .pnome { font-weight:700; font-size:21pt; color:#3f407d; line-height:1; } .pinfo { font-size:10.5pt; color:#41728f; text-transform:uppercase; margin-top:2pt; }
 .pintro { font-size:10.6pt; line-height:1.36; margin-top:9pt; text-align:justify; }
-.qa { display:flex; gap:11pt; margin-bottom:18pt; }
+.qa { display:flex; gap:11pt; margin-bottom:13pt; }
 .qn { flex:0 0 28pt; height:28pt; background:#4b8697; color:#fff; font-weight:700; font-size:16pt; display:flex; align-items:center; justify-content:center; }
-.q { font-weight:700; font-size:13.5pt; color:#375da1; line-height:1.15; } .a { font-size:10.8pt; line-height:1.4; margin-top:4pt; text-align:justify; font-style:italic; color:#333; }
+.q { font-weight:700; font-size:13.5pt; color:#375da1; line-height:1.15; } .a { font-size:10.8pt; line-height:1.4; margin-top:4pt; text-align:justify; color:#222; }
 .fim { margin-top:10pt; background:#e4f1f0; padding:9pt 12pt; } .fim p { font-size:9.4pt; line-height:1.3; margin-bottom:3pt; } .fim p:last-child { margin-bottom:0; }
 .frule { position:absolute; left:59.6pt; top:815pt; width:502pt; border-top:1pt solid #3f407d; }
 .fnote { position:absolute; left:60pt; top:819pt; font-size:8pt; color:#4c8797; }
