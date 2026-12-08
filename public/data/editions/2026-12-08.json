@@ -24,7 +24,7 @@
    "interactive": true,
    "title": "Em maio, só 6% do petróleo bruto importado pela UE veio do Golfo Pérsico, o mínimo desde 2009. Os EUA compensaram",
    "question": "Com o estreito de Ormuz quase parado, de onde passou a vir o petróleo bruto que a UE importa?",
-   "finding": "Em maio de 2026, os países do Golfo Pérsico venderam à UE 2,32 milhões de toneladas de petróleo bruto, 6,0% do total importado, a quota mais baixa desde 2009 (12,4% em 2025). De março a agosto, as importações do Iraque caíram 49,6% face ao mesmo período de 2025 e as dos EUA subiram 28,7%; o total importado quase não mudou (+0,6%). Em maio, os EUA venderam 7,54 milhões de toneladas, o máximo mensal desde 2009.",
+   "finding": "Em maio de 2026, os países do Golfo Pérsico venderam à UE 2,32 milhões de toneladas de petróleo bruto, 6,0% do total importado, a quota mais baixa desde 2009 (12,4% em 2025). Os EUA venderam 7,54 milhões de toneladas, 19,5% do total, ambos máximos mensais desde 2009. De março a agosto, o Iraque vendeu menos 49,6% do que em 2025; o total importado quase não mudou (+0,6%).",
    "context": "Desde março, o conflito no Médio Oriente e a quase paralisação do estreito de Ormuz, a saída marítima do Golfo Pérsico, encareceram a energia, como esta revista mostrou com o Brent e a inflação. A 3 de dezembro, o Eurostat atualizou as importações mensais de petróleo bruto da UE por país de origem, agora até agosto. Mostram como os fornecedores mudaram durante a crise.",
    "interpretation": "A UE não ficou sem petróleo bruto: trocou de fornecedores. A Arábia Saudita manteve as vendas de março a agosto (+0,8%), ao contrário do Iraque; como o país de origem não indica a rota, estes dados não dizem por onde esse petróleo saiu. Os EUA e a Noruega ocuparam o espaço. Em agosto, a quota do Golfo já tinha voltado a 12,3%.",
    "chart": {
@@ -32,8 +32,8 @@
     "dataset": "crude-golfo-ue-2019-2026"
    },
    "period": "janeiro de 2019 – agosto de 2026",
-   "unit": "milhões de toneladas por mês",
-   "chartTitle": "Petróleo bruto importado pela UE, por país de origem (milhões de toneladas por mês)",
+   "unit": "% do petróleo bruto importado no mês",
+   "chartTitle": "Quota de cada país de origem no petróleo bruto importado pela UE (% do total importado no mês)",
    "sources": [
     {
      "name": "Eurostat — Importações de petróleo e produtos petrolíferos, dados mensais (nrg_ti_oilm), petróleo bruto (O4100_TOT), UE27, atualizado a 03-12-2026",
@@ -42,14 +42,14 @@
     }
    ],
    "method": [
-    "Importações mensais de petróleo bruto (código SIEC O4100_TOT) da UE a 27, em milhares de toneladas, convertidas em milhões de toneladas (Mt). «Golfo Pérsico» soma Arábia Saudita, Iraque, Kuwait, Emirados Árabes Unidos, Catar, Irão, Omã e Barém; em 2025, Kuwait, Catar, Irão e Barém tiveram zero, pelo que o grupo é, na prática, Arábia Saudita, Iraque, Emirados e, em 2026, Omã e (em agosto) o Catar. A quota é a importação do Golfo dividida pelo total de todas as origens.",
+    "Importações mensais de petróleo bruto (código SIEC O4100_TOT) da UE a 27, em milhares de toneladas, convertidas em milhões de toneladas (Mt). O gráfico mostra a quota de cada origem no total importado em cada mês; os valores em toneladas estão no texto e nos dados brutos. «Golfo Pérsico» soma Arábia Saudita, Iraque, Kuwait, Emirados Árabes Unidos, Catar, Irão, Omã e Barém; em 2025, Kuwait, Catar, Irão e Barém tiveram zero, pelo que o grupo é, na prática, Arábia Saudita, Iraque, Emirados e, em 2026, Omã e (em agosto) o Catar. Cada quota é a importação dessa origem dividida pelo total de todas as origens no mesmo mês.",
     "A série mensal do Eurostat tem total desde janeiro de 2009 (o pedido começou em 2008); «mínimo desde 2009» e «máximo desde 2009» referem-se a todos os meses de janeiro de 2009 a agosto de 2026. O gráfico mostra só desde 2019. Comparação de março a agosto de 2026 com o mesmo período de 2025. O país de origem é o declarado nas estatísticas de energia e não indica a rota do navio nem o porto de embarque. Brutos em raw/crude-golfo-ue/."
    ],
    "verification": {
     "status": "verificada",
     "by": "verificador independente (agente H, subagente separado)",
     "date": "2026-12-08",
-    "note": "Valores, quotas e variações de março a agosto recalculados a partir do extrato do Eurostat (nrg_ti_oilm, 03-12-2026) e conferidos com a API; os 92 meses do gráfico coincidem."
+    "note": "Valores e variações de março a agosto conferidos com a API do Eurostat (nrg_ti_oilm, 03-12-2026). Na correção de 08-12, as quotas mensais do Golfo Pérsico, dos EUA e do Iraque foram recalculadas de forma independente, com o total de todas as origens como denominador: os 92 meses coincidem, e 19,5% (EUA, maio de 2026) e 6,0% (Golfo) são o máximo e o mínimo mensais desde 2009."
    }
   },
   {

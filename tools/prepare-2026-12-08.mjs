@@ -89,7 +89,7 @@ const mt = (x) => Math.round(x / 10) / 100; // milhares de toneladas → milhõe
   assert(Object.keys(J.d.status || {}).length === 0, "sem marcas (confidencial, provisório) no extrato");
   const share = (t) => (sum(GULF.map((p) => g(p, t) || 0)) / g("TOTAL", t)) * 100;
   const all = valid.map((t) => ({ t, sh: share(t), us: g("US", t), iq: g("IQ", t) }));
-  const rows = valid.filter((t) => t >= "2019-01").map((t) => { const [y, m] = t.split("-").map(Number); return { x: r3(y + (m - 1) / 12), label: `${MES[m - 1]} ${y}`, gulf: mt(sum(GULF.map((p) => g(p, t) || 0))), us: mt(g("US", t) ), iq: mt(g("IQ", t) ), sa: mt(g("SA", t) ), tot: mt(g("TOTAL", t) ), share: r1(share(t)) }; });
+  const rows = valid.filter((t) => t >= "2019-01").map((t) => { const [y, m] = t.split("-").map(Number); return { x: r3(y + (m - 1) / 12), label: `${MES[m - 1]} ${y}`, gulf: mt(sum(GULF.map((p) => g(p, t) || 0))), us: mt(g("US", t) ), iq: mt(g("IQ", t) ), sa: mt(g("SA", t) ), tot: mt(g("TOTAL", t) ), share: r1(share(t)), usSh: r1((g("US", t) / g("TOTAL", t)) * 100), iqSh: r1((g("IQ", t) / g("TOTAL", t)) * 100) }; });
   const avg = (keys, p) => sum(keys.map((t) => g(p, t))) / keys.length;
   const M25 = ["2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08"], M26 = M25.map((t) => t.replace("2025", "2026"));
   const Y25 = months.filter((t) => t.startsWith("2025-"));
@@ -103,6 +103,7 @@ const mt = (x) => Math.round(x / 10) / 100; // milhares de toneladas → milhõe
     gulfMarAug25: mt(gs(M25) ), gulfMarAug26: mt(gs(M26) ), totMarAug25: mt(sum(M25.map((t) => g("TOTAL", t)))), totMarAug26: mt(sum(M26.map((t) => g("TOTAL", t)))),
     saMarAug25: mt(sum(M25.map((t) => g("SA", t)))), saMarAug26: mt(sum(M26.map((t) => g("SA", t)))), iqMarAug25: mt(sum(M25.map((t) => g("IQ", t)))), iqMarAug26: mt(sum(M26.map((t) => g("IQ", t)))),
     usMarAug25: mt(sum(M25.map((t) => g("US", t)))), usMarAug26: mt(sum(M26.map((t) => g("US", t)))), noMarAug25: mt(sum(M25.map((t) => g("NO", t)))), noMarAug26: mt(sum(M26.map((t) => g("NO", t)))),
+    usSh2605: r1((g("US", "2026-05") / g("TOTAL", "2026-05")) * 100), usShMax: all.reduce((a, b) => (((b.us ?? -1) / g("TOTAL", b.t)) > ((a.us ?? -1) / g("TOTAL", a.t)) ? b : a)).t, usSh2025: r1((sum(Y25.map((t) => g("US", t))) / sum(Y25.map((t) => g("TOTAL", t)))) * 100),
     kwAeQaIr2025: sum(Y25.map((t) => (g("KW", t) || 0) + (g("QA", t) || 0) + (g("IR", t) || 0) + (g("BH", t) || 0))),
   };
   s.gulfChg = r1((s.gulfMarAug26 / s.gulfMarAug25 - 1) * 100); s.totChg = r1((s.totMarAug26 / s.totMarAug25 - 1) * 100); s.iqChg = r1((s.iqMarAug26 / s.iqMarAug25 - 1) * 100); s.saChg = r1((s.saMarAug26 / s.saMarAug25 - 1) * 100); s.usChg = r1((s.usMarAug26 / s.usMarAug25 - 1) * 100);
@@ -112,16 +113,16 @@ const mt = (x) => Math.round(x / 10) / 100; // milhares de toneladas → milhõe
     rows,
     config: {
       x: { min: 2019, max: 2027.2, ticks: [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], tableLabel: "Mês" },
-      y: { label: "Milhões de toneladas por mês", suffix: " Mt", decimals: 2, logDefault: false, linMin: 0, linMax: 10, linTicks: [0, 2, 4, 6, 8, 10] },
+      y: { label: "% do petróleo bruto importado no mês", suffix: "%", decimals: 1, logDefault: false, linMin: 0, linMax: 25, linTicks: [0, 5, 10, 15, 20, 25] },
       scaleToggle: false, dots: false, gaps: true, labelMargin: [70, 110],
       series: [
-        { key: "us", label: "EUA", short: "EUA", color: "--ink", width: 1.8 },
-        { key: "gulf", label: "Golfo Pérsico", short: "Golfo", color: "--accent-2", width: 2.6 },
-        { key: "iq", label: "Iraque", short: "Iraque", color: "--accent-2", width: 1.4, dash: true },
+        { key: "usSh", label: "EUA", short: "EUA", color: "--ink", width: 1.8 },
+        { key: "share", label: "Golfo Pérsico", short: "Golfo", color: "--accent-2", width: 2.6 },
+        { key: "iqSh", label: "Iraque", short: "Iraque", color: "--accent-2", width: 1.4, dash: true },
       ],
       shade: [{ from: 2026.167, to: 2026.667, exact: true, label: "Desde março de 2026", short: "Desde mar.", top: true }],
-      annotations: [{ x: 2026.333, key: "gulf", text: "mai. 2026: 2,32 Mt (6,0% do total)", short: "6,0% do total", dx: -8, dy: 16, anchor: "end" }],
-      howToRead: "Cada linha mostra quantos milhões de toneladas de petróleo bruto a UE importou por mês de cada origem. «Golfo Pérsico» soma Arábia Saudita, Iraque, Kuwait, Emirados Árabes Unidos, Catar, Irão, Omã e Barém; a linha tracejada é só o Iraque, que já está incluído no Golfo. A faixa cinzenta marca os meses desde março de 2026.",
+      annotations: [{ x: 2026.333, key: "share", text: "mai. 2026: 6,0%", short: "6,0%", dx: -8, dy: 16, anchor: "end" }],
+      howToRead: "Cada linha mostra que parte do petróleo bruto importado pela UE em cada mês veio de cada origem (em % do total importado). «Golfo Pérsico» soma Arábia Saudita, Iraque, Kuwait, Emirados Árabes Unidos, Catar, Irão, Omã e Barém; a linha tracejada é só o Iraque, que já está incluído no Golfo. A faixa cinzenta marca os meses desde março de 2026.",
     },
     summary: s,
   }, rawFiles("crude-golfo-ue"));
@@ -244,6 +245,7 @@ const mt = (x) => Math.round(x / 10) / 100; // milhares de toneladas → milhõe
   assert(C.usMax === "2026-05" && C.us2605 === 7.54 && C.iqMin === "2026-06", "EUA: 7,54 Mt em maio de 2026, máximo desde 2009; Iraque no mínimo em junho de 2026");
   const gm = mt(2324), chk = Math.round(((C.gulfMarAug26 / C.gulfMarAug25) - 1) * 1000) / 10;
   assert(gm === 2.32 && C.iqChg === -49.6 && C.usChg === 28.7 && C.totChg === 0.6 && C.saChg === 0.8 && chk === C.gulfChg, "Golfo 2,32 Mt em maio; mar.–ago.: Iraque −49,6%, EUA +28,7%, total +0,6%, Arábia Saudita +0,8%");
+  assert(C.usSh2605 === 19.5 && C.usShMax === "2026-05" && C.usSh2025 === 13.2, "EUA: 19,5% do petróleo bruto importado em maio de 2026 (máximo desde 2009), 13,2% em 2025");
   assert(C.noMarAug26 > C.noMarAug25, "Noruega: mais petróleo de março a agosto de 2026 do que em 2025");
   assert(D.tot25 === 1.81 && D.flag25 === "p" && D.tot15 === 1.25 && D.maxTotYear === "2025" && D.bes15 === 0.58 && D.bes25 === 1.15 && D.hes15 === 0.57 && D.hes25 === 0.51, "I&D: 1,81% (2025, p, máximo), 1,25% (2015); empresas 0,58 → 1,15; ensino superior 0,57 → 0,51");
   assert(Math.round(D.mioBes15) === 1037 && Math.round(D.mioBes25) === 3560 && D.besShare15 === 46.4 && D.besShare25 === 63.8 && D.eu25 === 2.23 && D.euFlag25 === "e", "Empresas: 1 037 → 3 560 milhões de euros; 46,4% → 63,8% do total; UE 2,23% (estimativa)");

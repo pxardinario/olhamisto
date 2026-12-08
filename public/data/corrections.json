@@ -6,6 +6,13 @@
    "piece": "populacao-portugal-1960-2025",
    "title": "Portugal nunca teve tanta gente. Em 2018 tinha menos do que em 2000",
    "change": "A peça usava a série do Banco Mundial, que não incorpora a revisão da população feita pelo INE a 22 de junho de 2026 (11 424 031 residentes no fim de 2025; mais 824 914 pessoas entre 2021 e 2025). Os valores de 2021 a 2025 ficavam subestimados. A descoberta foi reescrita, retirou-se a afirmação de que só 1975 e 1976 cresceram mais do que 2023, acrescentou-se a fonte do INE e a verificação passou a parcial."
+  },
+  {
+   "date": "2026-12-08",
+   "edition": "2026-12-08",
+   "piece": "crude-golfo-importacoes-ue-2026",
+   "title": "Em maio, só 6% do petróleo bruto importado pela UE veio do Golfo Pérsico, o mínimo desde 2009. Os EUA compensaram",
+   "change": "O gráfico mostrava as importações em milhões de toneladas, enquanto o título falava em percentagem. Passou a mostrar a quota de cada origem (Golfo Pérsico, EUA e Iraque) no total de petróleo bruto importado pela UE em cada mês, com o título do gráfico ajustado. Nenhum número mudou; acrescentou-se à descoberta a quota dos EUA em maio de 2026 (19,5%)."
   }
  ]
 }

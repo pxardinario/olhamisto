@@ -1,6 +1,6 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-08T07:31:46.890Z",
+ "updated": "2026-12-08T12:34:31.454Z",
  "latest": "2026-12-08",
  "editions": [
   {
@@ -19,7 +19,7 @@
      "vizLabel": "Linhas · Mensal · 2019–2026",
      "interactive": true,
      "question": "Com o estreito de Ormuz quase parado, de onde passou a vir o petróleo bruto que a UE importa?",
-     "finding": "Em maio de 2026, os países do Golfo Pérsico venderam à UE 2,32 milhões de toneladas de petróleo bruto, 6,0% do total importado, a quota mais baixa desde 2009 (12,4% em 2025). De março a agosto, as importações do Iraque caíram 49,6% face ao mesmo período de 2025 e as dos EUA subiram 28,7%; o total importado quase não mudou (+0,6%). Em maio, os EUA venderam 7,54 milhões de toneladas, o máximo mensal desde 2009.",
+     "finding": "Em maio de 2026, os países do Golfo Pérsico venderam à UE 2,32 milhões de toneladas de petróleo bruto, 6,0% do total importado, a quota mais baixa desde 2009 (12,4% em 2025). Os EUA venderam 7,54 milhões de toneladas, 19,5% do total, ambos máximos mensais desde 2009. De março a agosto, o Iraque vendeu menos 49,6% do que em 2025; o total importado quase não mudou (+0,6%).",
      "period": "janeiro de 2019 – agosto de 2026",
      "dataset": "crude-golfo-ue-2019-2026",
      "sourceNames": [
