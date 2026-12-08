@@ -1,6 +1,6 @@
 {
  "edicao": "2026-11-24",
- "gerado": "2026-12-08T19:48:43.142Z",
+ "gerado": "2026-12-08T19:58:35.988Z",
  "cartoes": {
   "periodo": "2026-10",
   "total": 42818400,
@@ -151,7 +151,7 @@
   "var_online": 9.9,
   "var_acum": 10.7,
   "peso_online": 10.6,
-  "var_real": 5.5,
+  "var_real": 5.4,
   "total_meur": 42.8,
   "online_meur": 4.5
  },
@@ -310,7 +310,8 @@
   "imp_var_acum": -3.5,
   "exp_meur": 48.8,
   "exp_acum_meur": 402.4,
-  "imp_acum_meur": 261.1
+  "imp_acum_meur": 261.1,
+  "exp_set_2025_meur": 37.3
  },
  "empresas": {
   "periodo": "2026-09",
@@ -1666,7 +1667,7 @@
     "codigo": "MPr-2026-11",
     "nome": "SIID – I&D Empresarial - Operações Individuais e em Copromoção",
     "fim": "2026-12-30",
-    "dotacao_meur": 4.6,
+    "dotacao_meur": 13,
     "coletiva": false,
     "url": "https://centro2030.pt/wp-json/avisos/download?container=siag-prod-container&path=avisos%2F2026%2F10%2F4a8f9fae-6c8e-40e2-96c8-b45d7471bec4%2Ffeba4eef-01a1-4fd7-94cc-45267a050ca0&filename=MPR-2026-11_SIID+ID_Final_30_10_2026.pdf",
     "so_aicep": false,

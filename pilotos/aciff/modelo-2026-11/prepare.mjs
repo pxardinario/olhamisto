@@ -45,7 +45,7 @@ cartoes.var = pct(cartoes.total, cartoes.total_ano_anterior);
 cartoes.var_online = pct(cartoes.online, cartoes.online_ano_anterior);
 cartoes.var_acum = pct(cartoes.acum, cartoes.acum_ano_anterior);
 cartoes.peso_online = r1((cartoes.online / cartoes.total) * 100);
-cartoes.var_real = r1(((1 + cartoes.var / 100) / (1 + ipc / 100) - 1) * 100); // descontada a inflação homóloga
+cartoes.var_real = r1(((cartoes.total / cartoes.total_ano_anterior) / (1 + ipc / 100) - 1) * 100); // descontada a inflação homóloga nacional
 cartoes.total_meur = r1(cartoes.total / 1e6);
 cartoes.online_meur = r1(cartoes.online / 1e6);
 assert.equal(cartoes.total, 42818400);
@@ -54,7 +54,7 @@ assert.equal(cartoes.var_acum, 10.7);
 assert.equal(cartoes.var_online, 9.9);
 assert.equal(cartoes.peso_online, 10.6);
 assert.equal(ipc, 3.8);
-assert.equal(cartoes.var_real, 5.5);
+assert.equal(cartoes.var_real, 5.4);
 
 const estrangeiros = {
   periodo: "2026-10", valor: get(lev, "2026-10"), ano_anterior: get(lev, "2025-10"),
@@ -86,6 +86,12 @@ assert.equal(externo.imp_var_acum, -3.5);
 assert.equal(externo.exp_acum_meur, 402.4);
 assert.equal(externo.imp_acum_meur, 261.1);
 assert.equal(externo.exp_meur, 48.8);
+// setembro de 2025 foi o mês mais fraco desse ano
+const m2025 = exp.filter((r) => r.periodo.startsWith("2025-"));
+assert.equal(m2025.length, 12);
+assert.equal(m2025.reduce((a, r) => (r.valor < a.valor ? r : a)).periodo, "2025-09");
+externo.exp_set_2025_meur = r1(get(exp, "2025-09") / 1e6);
+assert.equal(externo.exp_set_2025_meur, 37.3);
 
 // ---------- Empresas (INE 0012244 e 0012245) ----------
 const con = ine("constituicoes.json"), dis = ine("dissolucoes.json");

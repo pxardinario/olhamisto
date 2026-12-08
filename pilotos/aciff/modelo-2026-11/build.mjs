@@ -18,7 +18,7 @@ const MINUS = "−";
 function num(x, dec = 0) {
   const neg = x < 0;
   const [i, d] = Math.abs(x).toFixed(dec).split(".");
-  return (neg ? MINUS : "") + i.replace(/\B(?=(\d{3})+(?!\d))/g, " ") + (d ? "," + d : "");
+  return (neg ? MINUS : "") + i.replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") + (d ? "," + d : "");
 }
 const sgn = (x, dec = 1) => (x > 0 ? "+" : "") + num(x, dec);
 const MES = ["jan.", "fev.", "mar.", "abr.", "mai.", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
@@ -106,11 +106,11 @@ const p1 = page("Barómetro da Figueira da Foz", "novembro 2026", `
 <div class="section" style="margin-top:22pt">Três destaques do mês</div>
 ${destaque(`${sgn(K.var)}%`, "compras com cartão no concelho<br>outubro de 2026", "As compras com cartão na Figueira crescem acima da inflação",
     `Em outubro, as compras com cartão nos terminais do concelho somaram ${num(K.total_meur, 1)} milhões de euros, mais ${num(K.var, 1)}% do que um ano antes. De janeiro a outubro, a subida é de ${num(K.var_acum, 1)}%.`,
-    `Descontada a inflação (${num(SI.total, 1)}%), o crescimento ronda ${num(K.var_real, 1)}%. O indicador mede a despesa feita no concelho, por residentes e visitantes.`,
-    `Comparar com a evolução das próprias vendas: quem cresce menos de ${num(K.var, 1)}% está a crescer abaixo do mercado local.`)}
+    `Descontada a inflação nacional (${num(SI.total, 1)}%), a subida ronda ${num(K.var_real, 1)}%. O indicador mede as compras com cartão nos terminais de pagamento do concelho, feitas por residentes e visitantes.`,
+    `Comparar com a evolução das próprias vendas: quem cresce menos de ${num(K.var, 1)}% está a crescer abaixo das compras com cartão no concelho.`)}
 ${destaque(`${sgn(X.exp_var_acum)}%`, "exportações do concelho<br>janeiro a setembro de 2026", "As exportações sobem em setembro, mas o ano continua abaixo de 2025",
     `As empresas do concelho exportaram ${num(X.exp_meur, 1)} milhões de euros em setembro, mais ${num(X.exp_var, 1)}% do que um ano antes. De janeiro a setembro somam ${num(X.exp_acum_meur, 1)} milhões, menos ${num(-X.exp_var_acum, 1)}%.`,
-    `Os valores mensais oscilam muito, por isso o acumulado do ano é a medida mais fiável, e continua negativo. As importações também recuam (${sgn(X.imp_var_acum)}%).`,
+    `Setembro de 2025 tinha sido o mês mais fraco desse ano (${num(X.exp_set_2025_meur, 1)} milhões), o que amplia a subida. Os valores mensais oscilam muito, por isso o acumulado é a medida mais fiável, e continua negativo. As importações também recuam (${sgn(X.imp_var_acum)}%).`,
     "Fornecedores da indústria exportadora: acompanhar os próximos meses antes de assumir que a subida de setembro se mantém.")}
 ${destaque("21 dez.", "fecho da fase de candidaturas<br>apoio à contratação qualificada", "Apoio europeu para PME que contratem licenciados, mestres ou doutorados",
     `O Centro 2030 apoia a contratação de recursos humanos altamente qualificados por micro, pequenas e médias empresas. A fase atual de candidaturas fecha a ${fase}, e o aviso fica aberto até 26 de fevereiro de 2027.`,
@@ -124,12 +124,12 @@ const p2 = page("Painel de indicadores", "comuns aos três setores", `
 <div class="tiles">
 ${tile("Compras com cartão no concelho<br>outubro 2026", `${num(K.total_meur, 1)} M€`, [["Var. homóloga", `${sgn(K.var)}%`], ["Acumulado do ano", `${sgn(K.var_acum)}%`]], K.serie)}
 ${tile("Desemprego registado no concelho<br>outubro 2026", num(U.valor), [["Var. homóloga", `${sgn(U.var)}%`], ["IEFP Centro", `${sgn(U.var_centro)}%`]], U.serie)}
-${tile("Empresas constituídas no concelho<br>janeiro a setembro 2026", num(EM.constituidas), [["Jan. a set. 2025", num(EM.constituidas_ant)], ["Dissolvidas 2026", num(EM.dissolvidas)]], EM.serie)}
+${tile("Empresas e outras entidades constituídas<br>concelho · janeiro a setembro 2026", num(EM.constituidas), [["Jan. a set. 2025", num(EM.constituidas_ant)], ["Dissolvidas jan. a set.", num(EM.dissolvidas)]], EM.serie)}
 ${tile("Juro dos novos empréstimos até 1 M€<br>setembro 2026 · Portugal", `${num(C.valor, 2)}%`, [["Setembro 2025", `${num(C.ano_anterior, 2)}%`], ["Subidas seguidas", `${C.subidas_consecutivas} meses`]], C.serie)}
 ${tile("Inflação<br>outubro 2026 · Portugal", `${num(SI.total, 1)}%`, [["Outubro 2025", `${num(SI.total_ano_anterior, 1)}%`], ["Restauração", `${num(SI.restauracao, 1)}%`]], SI.serie_total)}
 ${tile("Confiança dos consumidores<br>outubro 2026 · Portugal", num(SC.consumidores, 1), [["Setembro 2026", num(SC.consumidores_mes_anterior, 1)], ["Mínimo desde", "abr. 2026"]], SC.serie_cons)}
 </div>
-<div class="source">Fontes: INE/SIBS, IEFP, INE, Banco de Portugal. Linhas: evolução mensal até ao mês indicado. Variações face ao mesmo mês do ano anterior.</div>
+<div class="source">Fontes: INE/SIBS, IEFP, INE (dados da Direção-Geral da Política de Justiça), Banco de Portugal. Linhas: evolução mensal dos últimos dois a três anos até ao mês indicado, com a escala ajustada a cada série. Variações face ao mesmo mês do ano anterior.</div>
 <div class="section" style="margin-top:18pt">Gráfico do mês</div>
 <div class="chartfull"><div class="ctitle">Consumo de eletricidade em média e alta tensão na Figueira da Foz (GWh por mês)</div>${barsMAT()}</div>
 <div class="source">Fonte: E-REDES, energia ativa faturada (muito alta, alta e média tensão), janeiro de 2024 a julho de 2026; um mês pode ainda ser corrigido.</div>
@@ -148,7 +148,7 @@ ${row(["Preços dos produtos alimentares e bebidas não alcoólicas", "Portugal"
 ${row(["Volume de vendas no comércio a retalho", "Portugal", "set. 2026", "", `${sgn(SR.total)}%`])}
 </table>
 <div class="source">Fontes: INE/SIBS (compras em terminais de pagamento automático), INE (índice de preços no consumidor e índice de volume de negócios no comércio).</div>
-<div class="analysis"><p>As compras com cartão no concelho somaram <b>${num(K.total_meur, 1)} milhões de euros</b> em outubro, mais <b>${num(K.var, 1)}%</b> do que um ano antes. Descontada a inflação, a subida ronda ${num(K.var_real, 1)}%. As compras classificadas como online pesam ${num(K.peso_online, 1)}% do total.</p><p>No país, o volume de vendas do comércio a retalho recuou ${num(-SR.total, 1)}% em setembro e a confiança dos consumidores caiu em outubro para ${num(SC.consumidores, 1)}, o valor mais baixo desde ${mesAno(SC.consumidores_minimo_desde)}. A despesa local cresce, mas o consumidor nacional entra na época de Natal mais cauteloso.</p><p>Os preços dos serviços de restauração sobem ${num(SI.restauracao, 1)}%, acima da inflação total desde ${mesAno(SI.restauracao_acima_desde)}. Os produtos alimentares sobem ${num(SI.alimentares, 1)}%.</p></div>
+<div class="analysis"><p>As compras com cartão no concelho somaram <b>${num(K.total_meur, 1)} milhões de euros</b> em outubro, mais <b>${num(K.var, 1)}%</b> do que um ano antes. Descontada a inflação nacional, a subida ronda ${num(K.var_real, 1)}%. As compras classificadas como online pesam ${num(K.peso_online, 1)}% do total.</p><p>No país, o volume de vendas do comércio a retalho recuou ${num(-SR.total, 1)}% em setembro e a confiança dos consumidores caiu em outubro para ${num(SC.consumidores, 1)}, o valor mais baixo desde ${mesAno(SC.consumidores_minimo_desde)}. As compras com cartão no concelho crescem, enquanto a confiança dos consumidores no país recua.</p><p>Os preços dos serviços de restauração sobem ${num(SI.restauracao, 1)}%, acima da inflação total desde ${mesAno(SI.restauracao_acima_desde)}. Os produtos alimentares sobem ${num(SI.alimentares, 1)}%.</p></div>
 
 <div class="section" style="margin-top:30pt">Indústria</div>
 <table class="ind">${th}
@@ -158,13 +158,19 @@ ${row(["Importações de bens, acumulado", "Concelho", "jan. a set. 2026", `${nu
 ${row(["Eletricidade em média e alta tensão", "Concelho", "jul. 2026", `${num(E.mat, 1)} GWh`, `${sgn(E.var_mat)}%`])}
 ${row(["Juro dos novos empréstimos até 1 M€ às empresas", "Portugal", "set. 2026", `${num(C.valor, 2)}%`, `+${num(C.var_pp, 2)} p.p.`])}
 </table>
-<div class="source">Fontes: INE (comércio internacional de bens por município), E-REDES, Banco de Portugal. A confiança da indústria transformadora (INE) entra nas edições regulares.</div>
+<div class="source">Fontes: INE (comércio internacional de bens por município), E-REDES, Banco de Portugal. Os dados de comércio internacional de 2026 são preliminares. A confiança da indústria transformadora (INE) entra nas edições regulares.</div>
 <div class="analysis"><p>As exportações do concelho somaram <b>${num(X.exp_meur, 1)} milhões de euros</b> em setembro, mais ${num(X.exp_var, 1)}% do que um ano antes. No acumulado de janeiro a setembro, porém, estão em <b>${num(X.exp_acum_meur, 1)} milhões</b>, ${num(-X.exp_var_acum, 1)}% abaixo de 2025. As importações acumuladas recuam ${num(-X.imp_var_acum, 1)}%.</p><p>O consumo de eletricidade em média e alta tensão caiu ${num(-E.var_mat, 1)}% em julho, concentrado na freguesia de Lavos (ver o gráfico do mês). O crédito novo às empresas encarece há ${C.subidas_consecutivas} meses seguidos: a taxa média dos empréstimos até 1 milhão de euros está em ${num(C.valor, 2)}%, contra ${num(C.ano_anterior, 2)}% um ano antes.</p></div>
 `);
 
 // ---------- página 4: turismo e radar ----------
-const RAD = { grupos: [{ nome: "Comércio", a: 6, c: -2 }, { nome: "Indústria", a: 12, c: 8 }, { nome: "Turismo", a: 24, c: 10 }], atividade: 14, confianca: 6, n: 47 };
-RAD.indice = (RAD.atividade + RAD.confianca) / 2;
+// Dados fictícios, mas coerentes: cada saldo resulta de contagens de respostas (positivas, negativas, total).
+const RG = [["Comércio", 21, [8, 6], [6, 7]], ["Indústria", 11, [5, 3], [4, 3]], ["Turismo", 15, [7, 3], [5, 3]]];
+const saldo = (pos, neg, n) => ((pos - neg) / n) * 100;
+const RAD = { grupos: RG.map(([nome, n, a, c]) => ({ nome, n, a: Math.round(saldo(a[0], a[1], n)), c: Math.round(saldo(c[0], c[1], n)) })) };
+RAD.n = RG.reduce((s, g) => s + g[1], 0);
+const tot = (k) => saldo(RG.reduce((s, g) => s + g[k][0], 0), RG.reduce((s, g) => s + g[k][1], 0), RAD.n);
+RAD.atividade = Math.round(tot(2)); RAD.confianca = Math.round(tot(3)); RAD.indice = Math.round((tot(2) + tot(3)) / 2);
+assert.equal(RAD.n, 47);
 const p4 = page("Turismo", "e radar dos associados", `
 <div class="section">Turismo</div>
 <div class="tiles t3">
@@ -178,7 +184,7 @@ const p4 = page("Turismo", "e radar dos associados", `
 <div class="section" style="margin-top:26pt">Radar de atividade e confiança dos associados ${tag("Dados ilustrativos")}</div>
 <div class="radarwrap"><div class="wm">DADOS ILUSTRATIVOS</div>
 <div class="midrow"><div class="chartcol"><div class="chart"><div class="ctitle">Saldo de respostas por setor (pontos)</div>${barsRadar(RAD.grupos)}<div class="legend"><span class="lg"><span class="sw" style="background:#4472c4"></span>Radar de atividade</span><span class="lg"><span class="sw" style="background:#70ad47"></span>Confiança</span></div></div></div>
-<div class="rail">${card("Índice dos associados<br>novembro 2026", sgn(RAD.indice, 0))}${sub([["Atividade", sgn(RAD.atividade, 0)], ["Confiança", sgn(RAD.confianca, 0)]])}${card("Respostas recebidas", String(RAD.n))}${sub([["Comércio", "21"], ["Indústria", "11"], ["Turismo", "15"]])}</div></div>
+<div class="rail">${card("Índice dos associados<br>novembro 2026", sgn(RAD.indice, 0))}${sub([["Atividade", sgn(RAD.atividade, 0)], ["Confiança", sgn(RAD.confianca, 0)]])}${card("Respostas recebidas", String(RAD.n))}${sub(RAD.grupos.map((g) => [g.nome, String(g.n)]))}</div></div>
 </div>
 <div class="analysis"><p><b>Como se lê.</b> Cada associado responde a duas perguntas com um clique, de forma anónima. <b>Radar de atividade:</b> «A sua atividade no último mês, face ao mesmo mês do ano passado, foi maior, igual ou menor?» <b>Confiança:</b> «Para os próximos três meses, face aos mesmos meses do ano passado, espera uma atividade melhor, igual ou pior?»</p><p>O saldo é a percentagem de respostas positivas menos a de negativas, e o índice é a média dos dois saldos. A metodologia inspira-se no programa europeu de inquéritos de conjuntura. Os valores desta página são fictícios e servem só para mostrar o formato.</p></div>
 `);
@@ -204,7 +210,7 @@ const AV = {
   "CENTRO2030-2026-13": ["Contratação de licenciados, mestres e doutorados", "PME em territórios de baixa densidade. Fase atual até 21 dez."],
   "MPr-2026-11": ["Projetos de investigação e desenvolvimento para criar ou melhorar produtos, processos ou serviços", "PME e empresas de pequena-média capitalização."],
   "MPr-2026-8": ["Investimento produtivo inovador", "Só PME do plano de investimentos da rede de fornecedores da The Navigator Company."],
-  "COMPETE2030-2026-15": ["Projetos coletivos para acelerar a descarbonização das empresas", "Associações empresariais e entidades de I&D. A ACIFF é elegível pelo tipo de entidade."],
+  "COMPETE2030-2026-15": ["Projetos coletivos para acelerar a descarbonização das empresas", "Associações empresariais, como a ACIFF, e entidades de I&D."],
 };
 const avisos = Object.keys(AV).map((c) => { const x = F.empresas.find((e) => e.codigo === c); assert.ok(x, c); return x; }).sort((a, b) => a.fim.localeCompare(b.fim));
 const p6 = page("Oportunidades", "e agenda", `
@@ -214,20 +220,20 @@ ${CO.abertos.map((a) => `<tr><td class="d">${dia(a.prazo)}</td><td class="l"><b>
 </table>
 <div class="source">Fonte: IMPIC, Portal BASE; anúncios publicados até 13 de novembro de 2026. Em 2026, ${CO.pct_ate_10_dias}% dos ${num(CO.n_anuncios_2026)} concursos das entidades acompanhadas deram 10 dias ou menos para apresentar propostas: o alerta semanal por setor chega a tempo, o boletim mensal não.</div>
 
-<div class="section" style="margin-top:20pt">Apoios europeus abertos · seleção</div>
+<div class="section" style="margin-top:13pt">Apoios europeus abertos · seleção</div>
 <table class="ind op"><tr class="hd"><td>Fecha</td><td class="l">Aviso, o que financia e para quem</td><td>Dotação</td></tr>
 ${avisos.map((x) => `<tr><td class="d">${dia(x.fim)} ${x.fim.slice(0, 4)}</td><td class="l"><b>${esc(AV[x.codigo][0])}</b> <span class="mut">(${esc(x.codigo)})</span><br><span class="mut">Para quem: ${esc(AV[x.codigo][1])}</span></td><td class="v">${num(x.dotacao_meur, 1)} M€</td></tr>`).join("")}
 </table>
-<div class="source">Fonte: Portugal 2030 (Centro 2030 e COMPETE 2030), texto oficial de cada aviso. Dotação total do aviso. A versão web lista os ${F.empresas.length} avisos abertos, com ligação ao documento oficial.</div>
+<div class="source">Fonte: Portugal 2030 (Centro 2030 e COMPETE 2030), texto oficial de cada aviso. Dotação total de cada aviso, que nos avisos MPr abrange várias regiões. A versão web lista os ${F.empresas.length} avisos abertos a empresas e a ações coletivas, com ligação ao documento oficial.</div>
 
-<div class="section" style="margin-top:20pt">Agenda e prazos ${tag("Exemplo ilustrativo")}</div>
+<div class="section" style="margin-top:13pt">Agenda e prazos ${tag("Exemplo ilustrativo")}</div>
 <table class="ind op">
 <tr><td class="d">[data]</td><td class="l"><b>Formação para associados</b><br><span class="mut">Tema, local e inscrição, indicados pela ACIFF</span></td></tr>
 <tr><td class="d">[data]</td><td class="l"><b>Evento ou feira do setor</b><br><span class="mut">Com ligação para mais informação</span></td></tr>
 <tr><td class="d">[data]</td><td class="l"><b>Prazos fiscais do mês</b><br><span class="mut">Ligação ao calendário fiscal divulgado pela ACIFF</span></td></tr>
 </table>
 
-<div class="fim"><p><b>Sobre esta edição modelo.</b> Os indicadores são reais, das fontes oficiais indicadas em cada página, consultadas até 8 de dezembro de 2026, e correspondem aos dados disponíveis a 24 de novembro de 2026. A nota de abertura, o radar dos associados, a entrevista e a agenda são ilustrativos e estão assinalados.</p><p><b>Indicação proposta para as edições regulares:</b> dados tratados com inteligência artificial, edição revista pela ACIFF.</p></div>
+<div class="fim"><p><b>Sobre esta edição modelo.</b> Os indicadores são reais, das fontes oficiais indicadas em cada página, consultadas entre 13 e 23 de novembro de 2026 (o desemprego de outubro foi consultado a 8 de dezembro). A edição simula a que sairia a 24 de novembro de 2026. A nota de abertura, o radar dos associados, a entrevista e a agenda são ilustrativos e estão assinalados.</p><p><b>Uso de inteligência artificial.</b> Esta edição modelo foi produzida com inteligência artificial: os dados foram recolhidos, calculados e verificados de forma automática, e os textos foram gerados por IA. Indicação proposta para as edições regulares: dados tratados com inteligência artificial, edição revista pela ACIFF.</p></div>
 `);
 
 const css = `
@@ -284,6 +290,7 @@ table.ind tr.hd td { background:#4b8697; color:#fff; font-weight:700; font-size:
 table.ind td:first-child.l { font-weight:700; }
 table.op td.d { white-space:nowrap; font-weight:700; color:#41728f; width:62pt; text-align:left; }
 table.op td.l { font-weight:400; } .mut { color:#4a5a63; font-size:9.6pt; }
+table.op td { padding:4.6pt 6pt; }
 .radarwrap { position:relative; }
 .wm { position:absolute; left:10pt; top:74pt; width:330pt; text-align:center; transform:rotate(-14deg); font-weight:700; font-size:30pt; color:rgba(63,64,125,.13); letter-spacing:2pt; z-index:2; pointer-events:none; }
 .perfil { display:flex; gap:14pt; margin-bottom:20pt; }
@@ -293,7 +300,7 @@ table.op td.l { font-weight:400; } .mut { color:#4a5a63; font-size:9.6pt; }
 .qa { display:flex; gap:11pt; margin-bottom:18pt; }
 .qn { flex:0 0 28pt; height:28pt; background:#4b8697; color:#fff; font-weight:700; font-size:16pt; display:flex; align-items:center; justify-content:center; }
 .q { font-weight:700; font-size:13.5pt; color:#375da1; line-height:1.15; } .a { font-size:10.8pt; line-height:1.4; margin-top:4pt; text-align:justify; font-style:italic; color:#333; }
-.fim { margin-top:16pt; background:#e4f1f0; padding:9pt 12pt; } .fim p { font-size:9.4pt; line-height:1.3; margin-bottom:3pt; } .fim p:last-child { margin-bottom:0; }
+.fim { margin-top:10pt; background:#e4f1f0; padding:9pt 12pt; } .fim p { font-size:9.4pt; line-height:1.3; margin-bottom:3pt; } .fim p:last-child { margin-bottom:0; }
 .frule { position:absolute; left:59.6pt; top:815pt; width:502pt; border-top:1pt solid #3f407d; }
 .fnote { position:absolute; left:60pt; top:819pt; font-size:8pt; color:#4c8797; }
 .flogo { position:absolute; right:33.9pt; top:821pt; width:37.5pt; height:auto; }

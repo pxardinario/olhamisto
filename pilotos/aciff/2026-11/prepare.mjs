@@ -330,6 +330,11 @@ for (const f of empresas) {
   f.url = urls[f.codigo];
   f.so_aicep = f.codigo === "COMPETE2030-2026-13";
   f.associacoes = f.codigo === "COMPETE2030-2026-15";
+  // A lista de avisos só traz a parcela das operações individuais; o texto do aviso tem as duas.
+  if (f.codigo === "MPr-2026-11") {
+    assert.match(pdfTxt(f.codigo), /FEDER - Dotação Global 4\.600\.000 € 8\.400\.000 €/);
+    f.dotacao_meur = 13;
+  }
 }
 
 const data = { edicao: EDICAO, gerado: new Date().toISOString(), turismo, desemprego, eletricidade, credito, concursos, fundos: { empresas }, setor };
