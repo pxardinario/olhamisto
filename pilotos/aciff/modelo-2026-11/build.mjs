@@ -76,6 +76,7 @@ const card = (lbl, val) => `<div class="card"><div class="cardtxt"><div class="c
 const sub = (cells) => `<div class="subrow">${cells.map(([l, v]) => `<div class="subc"><div class="sublbl">${l}</div><div class="subval">${v}</div></div>`).join("")}</div>`;
 const tile = (lbl, val, cells, serie) => `<div class="tile">${card(lbl, val)}${sub(cells)}<div class="sparkbox">${spark(serie)}</div></div>`;
 const destaque = (big, lbl, h, a, p, q) => `<div class="dq"><div class="dqnum"><div class="dqbig">${big}</div><div class="dqlbl">${lbl}</div></div><div class="dqtxt"><h3>${h}</h3><p><b>O que aconteceu.</b> ${a}</p><p><b>Porque importa.</b> ${p}</p><p class="act"><b>O que fazer.</b> ${q}</p></div></div>`;
+const IDX = '<span class="idx">índice</span>';
 const row = (cells, cls = "") => `<tr class="${cls}">${cells.map((c, i) => `<td class="${i ? "v" : "l"}">${c}</td>`).join("")}</tr>`;
 
 // ---------- capa ----------
@@ -143,11 +144,11 @@ const p3 = page("Setores", "comércio e restauração · indústria", `
 <table class="ind">${th}
 ${row(["Compras com cartão, total", "Concelho", "out. 2026", `${num(K.total_meur, 1)} M€`, `${sgn(K.var)}%`])}
 ${row(["Compras com cartão classificadas como online", "Concelho", "out. 2026", `${num(K.online_meur, 1)} M€`, `${sgn(K.var_online)}%`])}
-${row(["Preços dos serviços de restauração", "Portugal", "out. 2026", "", `${sgn(SI.restauracao)}%`])}
-${row(["Preços dos produtos alimentares e bebidas não alcoólicas", "Portugal", "out. 2026", "", `${sgn(SI.alimentares)}%`])}
-${row(["Volume de vendas no comércio a retalho", "Portugal", "set. 2026", "", `${sgn(SR.total)}%`])}
+${row(["Preços dos serviços de restauração", "Portugal", "out. 2026", IDX, `${sgn(SI.restauracao)}%`])}
+${row(["Preços dos produtos alimentares e bebidas não alcoólicas", "Portugal", "out. 2026", IDX, `${sgn(SI.alimentares)}%`])}
+${row(["Volume de vendas no comércio a retalho", "Portugal", "set. 2026", IDX, `${sgn(SR.total)}%`])}
 </table>
-<div class="source">Fontes: INE/SIBS (compras em terminais de pagamento automático), INE (índice de preços no consumidor e índice de volume de negócios no comércio).</div>
+<div class="source">Os preços e o volume de vendas são índices: lê-se a variação face ao mesmo mês do ano anterior, e não um valor em euros. Fontes: INE/SIBS (compras em terminais de pagamento automático), INE (índice de preços no consumidor e índice de volume de negócios no comércio).</div>
 <div class="analysis"><p>As compras com cartão no concelho somaram <b>${num(K.total_meur, 1)} milhões de euros</b> em outubro, mais <b>${num(K.var, 1)}%</b> do que um ano antes. Descontada a inflação nacional, a subida ronda ${num(K.var_real, 1)}%. As compras classificadas como online pesam ${num(K.peso_online, 1)}% do total.</p><p>No país, o volume de vendas do comércio a retalho recuou ${num(-SR.total, 1)}% em setembro e a confiança dos consumidores caiu em outubro para ${num(SC.consumidores, 1)}, o valor mais baixo desde ${mesAno(SC.consumidores_minimo_desde)}. As compras com cartão no concelho crescem, enquanto a confiança dos consumidores no país recua.</p><p>Os preços dos serviços de restauração sobem ${num(SI.restauracao, 1)}%, acima da inflação total desde ${mesAno(SI.restauracao_acima_desde)}. Os produtos alimentares sobem ${num(SI.alimentares, 1)}%.</p></div>
 
 <div class="section" style="margin-top:30pt">Indústria</div>
@@ -292,6 +293,7 @@ table.ind td:first-child.l { font-weight:700; }
 table.op td.d { white-space:nowrap; font-weight:700; color:#41728f; width:62pt; text-align:left; }
 table.op td.l { font-weight:400; } .mut { color:#4a5a63; font-size:9.6pt; }
 table.op td { padding:4pt 6pt; }
+.idx { font-weight:400; font-style:italic; color:#4a5a63; }
 .radarwrap { position:relative; }
 .wm { position:absolute; left:10pt; top:74pt; width:330pt; text-align:center; transform:rotate(-14deg); font-weight:700; font-size:30pt; color:rgba(63,64,125,.13); letter-spacing:2pt; z-index:2; pointer-events:none; }
 .perfil { display:flex; gap:14pt; margin-bottom:20pt; }
