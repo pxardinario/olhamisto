@@ -1,8 +1,117 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-07T07:37:01.547Z",
- "latest": "2026-12-07",
+ "updated": "2026-12-08T07:31:46.890Z",
+ "latest": "2026-12-08",
  "editions": [
+  {
+   "date": "2026-12-08",
+   "number": 26,
+   "lead": "crude-golfo-importacoes-ue-2026",
+   "opening": "Cinco histórias para terça-feira: o petróleo que a UE deixou de comprar no Golfo, o desenvolvimento humano que quase parou, a investigação que as empresas portuguesas passaram a liderar, os contratos a prazo que viram efetivos e as cerejeiras de Quioto, que nunca floriram tão cedo.",
+   "pieces": [
+    {
+     "id": "crude-golfo-importacoes-ue-2026",
+     "title": "Em maio, só 6% do petróleo bruto importado pela UE veio do Golfo Pérsico, o mínimo desde 2009. Os EUA compensaram",
+     "kind": "atualidade",
+     "theme": "geopolitica",
+     "themeLabel": "Geopolítica",
+     "vizType": "linha",
+     "vizLabel": "Linhas · Mensal · 2019–2026",
+     "interactive": true,
+     "question": "Com o estreito de Ormuz quase parado, de onde passou a vir o petróleo bruto que a UE importa?",
+     "finding": "Em maio de 2026, os países do Golfo Pérsico venderam à UE 2,32 milhões de toneladas de petróleo bruto, 6,0% do total importado, a quota mais baixa desde 2009 (12,4% em 2025). De março a agosto, as importações do Iraque caíram 49,6% face ao mesmo período de 2025 e as dos EUA subiram 28,7%; o total importado quase não mudou (+0,6%). Em maio, os EUA venderam 7,54 milhões de toneladas, o máximo mensal desde 2009.",
+     "period": "janeiro de 2019 – agosto de 2026",
+     "dataset": "crude-golfo-ue-2019-2026",
+     "sourceNames": [
+      "Eurostat — Importações de petróleo e produtos petrolíferos, dados mensais (nrg_ti_oilm), petróleo bruto (O4100_TOT), UE27, atualizado a 03-12-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "idh-mundo-2025",
+     "title": "O Índice de Desenvolvimento Humano mundial subiu 0,001 em 2025. Fora da pandemia, é o menor avanço desde 1990, segundo o PNUD",
+     "kind": "atualidade",
+     "theme": "sociedade",
+     "themeLabel": "Sociedade",
+     "vizType": "colunas",
+     "vizLabel": "Colunas · Variação anual · 1991–2025",
+     "interactive": true,
+     "question": "O mundo continua a melhorar em saúde, educação e rendimento ao ritmo de antes da pandemia?",
+     "finding": "No relatório publicado pelo PNUD a 1 de dezembro, o IDH mundial passou de 0,763 em 2024 para 0,764 em 2025. De 1990 a 2019 subiu, em média, 4,7 milésimas por ano, e nunca menos de 2; depois da descida de 2020 e da recuperação de 2022, os avanços encolheram para 6, 3 e 1 milésimas em 2023, 2024 e 2025. Portugal (0,892) também subiu só uma milésima.",
+     "period": "1991–2025",
+     "dataset": "idh-mundo-variacao-1990-2025",
+     "sourceNames": [
+      "PNUD — Human Development Report 2026, índices compostos, série completa (HDR26_Composite_indices_complete_time_series.csv), publicado a 01-12-2026, CC BY 3.0 IGO",
+      "Our World in Data — catálogo de dados, cópia do relatório do PNUD (garden/un/2026-12-07/undp_hdr/undp_hdr_sex, secundária)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "id-portugal-setores-2025",
+     "title": "As empresas já fazem quase dois terços da investigação em Portugal. Em 2015, faziam menos de metade",
+     "kind": "atualidade",
+     "theme": "ciencia",
+     "themeLabel": "Ciência",
+     "vizType": "colunas",
+     "vizLabel": "Colunas empilhadas e linha · 1995–2025",
+     "interactive": true,
+     "question": "Quem faz a investigação e desenvolvimento em Portugal, e quanto pesa na economia?",
+     "finding": "A despesa em I&D chegou a 1,81% do PIB em 2025 (provisório), o valor mais alto desde 1995, contra 1,25% em 2015. Quase todo o aumento veio das empresas: de 0,58% para 1,15% do PIB, ou de 1 037 para 3 560 milhões de euros, e de 46,4% para 63,8% do total. O ensino superior desceu de 0,57% para 0,51% do PIB. A UE gasta 2,23% (estimativa).",
+     "period": "1995–2025 (2025 provisório)",
+     "dataset": "id-portugal-setores-1995-2025",
+     "sourceNames": [
+      "Eurostat — Despesa interna bruta em I&D por setor de execução (rd_e_gerdtot), atualizado a 07-12-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "contratos-prazo-permanente-ue-2025",
+     "title": "Em Portugal, em média, 44% de quem tinha contrato a prazo passou a efetivo no ano seguinte. Em 2015, eram 26%",
+     "kind": "descoberta",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "halteres",
+     "vizLabel": "Halteres · 18 países · 2015 ⇄ 2025",
+     "interactive": true,
+     "question": "Em Portugal, um contrato a prazo é uma porta de entrada para o emprego permanente ou uma sala de espera?",
+     "finding": "Na média de 2023 a 2025, 44,1% dos trabalhadores portugueses com contrato a prazo tinham um contrato permanente um ano depois, contra 26,2% na média de 2013 a 2015; o valor subiu em todos os anos desde então. A média da UE é 34,7%. Mas em 2025 também 12,1% dos que estavam a prazo em Portugal passaram ao desemprego, contra 7,3% na UE.",
+     "period": "2013–2015 e 2023–2025 (médias de três anos)",
+     "dataset": "contratos-prazo-permanente-ue-2015-2025",
+     "sourceNames": [
+      "Eurostat — Transições de contrato a prazo para contrato permanente, média de três anos (ilc_lvhl36), EU-SILC, atualizado a 07-12-2026",
+      "Eurostat — Transições no mercado de trabalho por tipo de contrato (ilc_lvhl32), EU-SILC, atualizado a 07-12-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "cerejeiras-quioto-812-2026",
+     "title": "Em 2023, as cerejeiras de Quioto floriram mais cedo do que em qualquer ano registado desde 812",
+     "kind": "descoberta",
+     "theme": "ambiente",
+     "themeLabel": "Ambiente",
+     "vizType": "linha",
+     "vizLabel": "Pontos e média móvel · 812–2026",
+     "interactive": true,
+     "question": "O que diz um registo com 1 200 anos sobre a primavera de hoje?",
+     "finding": "Em 2023, a plena floração chegou ao dia 84 do ano (25 de março), a data mais precoce entre os 838 anos com registo desde 812; 2021 (dia 85) é a segunda. A média dos 30 anos anteriores desceu para o dia 94,2 em 2026, a mais baixa da série: até 1850 andou sempre entre os dias 99,5 e 110, e em 1950 estava no dia 103,3.",
+     "period": "812–2026",
+     "dataset": "cerejeiras-quioto-812-2026",
+     "sourceNames": [
+      "Aono, Y. e Kazui, K. (2008), «Phenological data series of cherry tree flowering in Kyoto, Japan, and its application to reconstruction of springtime temperatures since the 9th century», International Journal of Climatology, 28, 905–914",
+      "Aono, Y. e Saito, S. (2010), «Clarifying springtime temperature reconstructions of the medieval period by gap-filling the cherry blossom phenological data series at Kyoto, Japan», International Journal of Biometeorology, 54, 211–219",
+      "Katata, G. (2026), série de datas de floração em Quioto, Canon Institute for Global Studies",
+      "Our World in Data — catálogo de dados, cópia da série (garden/biodiversity/2026-04-16/cherry_blossom, CC BY 4.0, secundária)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "mito-escalao-irs",
+    "title": "O mito do escalão do IRS",
+    "axis": "portugal",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-07",
    "number": 25,

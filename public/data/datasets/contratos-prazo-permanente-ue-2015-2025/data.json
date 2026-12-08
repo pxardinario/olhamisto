@@ -1,0 +1,177 @@
+{
+ "rows": [
+  {
+   "label": "Bélgica",
+   "short": "Bélgica",
+   "a": 35.6,
+   "b": 39.5
+  },
+  {
+   "label": "Chéquia",
+   "short": "Chéquia",
+   "a": 35.1,
+   "b": 47
+  },
+  {
+   "label": "Alemanha",
+   "short": "Alemanha",
+   "a": 29.1,
+   "b": 36.9
+  },
+  {
+   "label": "Grécia",
+   "short": "Grécia",
+   "a": 17.7,
+   "b": 22.8
+  },
+  {
+   "label": "Espanha",
+   "short": "Espanha",
+   "a": 12.2,
+   "b": 23.4
+  },
+  {
+   "label": "França",
+   "short": "França",
+   "a": 10,
+   "b": 28.2
+  },
+  {
+   "label": "Croácia",
+   "short": "Croácia",
+   "a": 29.4,
+   "b": 52.9
+  },
+  {
+   "label": "Itália",
+   "short": "Itália",
+   "a": 19.8,
+   "b": 21.3
+  },
+  {
+   "label": "Chipre",
+   "short": "Chipre",
+   "a": 21.7,
+   "b": 38.9
+  },
+  {
+   "label": "Hungria",
+   "short": "Hungria",
+   "a": 38.5,
+   "b": 58.3
+  },
+  {
+   "label": "Países Baixos",
+   "short": "P. Baixos",
+   "a": 22.5,
+   "b": 41.3
+  },
+  {
+   "label": "Áustria",
+   "short": "Áustria",
+   "a": 45.9,
+   "b": 41.2
+  },
+  {
+   "label": "Polónia",
+   "short": "Polónia",
+   "a": 18.8,
+   "b": 50.7
+  },
+  {
+   "label": "Portugal",
+   "short": "Portugal",
+   "a": 26.2,
+   "b": 44.1,
+   "highlight": true
+  },
+  {
+   "label": "Eslovénia",
+   "short": "Eslovénia",
+   "a": 41.2,
+   "b": 52.6
+  },
+  {
+   "label": "Eslováquia",
+   "short": "Eslováq.",
+   "a": 35.7,
+   "b": 45.5
+  },
+  {
+   "label": "Finlândia",
+   "short": "Finlândia",
+   "a": 28.8,
+   "b": 33.5
+  },
+  {
+   "label": "Suécia",
+   "short": "Suécia",
+   "a": 38.4,
+   "b": 44
+  },
+  {
+   "label": "UE",
+   "short": "UE",
+   "a": 21.8,
+   "b": 34.7
+  }
+ ],
+ "config": {
+  "aLabel": "2015",
+  "bLabel": "2025",
+  "unit": "%",
+  "decimals": 1,
+  "domain": [
+   0,
+   70
+  ],
+  "itemLabel": "país",
+  "labelWidth": 120,
+  "labelWidthNarrow": 84,
+  "sorts": [
+   [
+    "b",
+    "Valor em 2025"
+   ],
+   [
+    "delta",
+    "Subida desde 2015"
+   ]
+  ],
+  "howToRead": "Cada linha é um país da UE: das pessoas que num ano tinham um contrato de trabalho a prazo, a percentagem que no ano seguinte tinha um contrato permanente (média de três anos). O ponto cinzento é 2015 (média de 2013 a 2015), o ponto azul 2025 (média de 2023 a 2025). Portugal está a terracota."
+ },
+ "summary": {
+  "updated": "2026-12-07T23:00:00+0100",
+  "pt15": 26.2,
+  "pt25": 44.1,
+  "pt19": 33.6,
+  "eu15": 21.8,
+  "eu15flag": "e",
+  "eu25": 34.7,
+  "es25": 23.4,
+  "es15": 12.2,
+  "it25": 21.3,
+  "fr25": 28.2,
+  "n": 18,
+  "excluded": "BG,DK,EE,IE,LV,LT,LU,MT,RO",
+  "rankPT": 7,
+  "top": "HU:58.3,HR:52.9,SI:52.6,PL:50.7,CZ:47",
+  "bottom": "ES:23.4,EL:22.8,IT:21.3",
+  "ptPerm25": 45,
+  "ptPerm24": 48.7,
+  "ptPerm23": 38.7,
+  "ptTemp25": 37.1,
+  "ptUne25": 12.1,
+  "ptInac25": 2.5,
+  "ptNsal25": 3.3,
+  "euPerm25": 33.5,
+  "euTemp25": 50.7,
+  "euUne25": 7.3,
+  "euInac25": 6.7,
+  "ptRiseYears": 10,
+  "ptpp": 17.9,
+  "eupp": 12.9,
+  "ptAvgCheck": 44.1,
+  "ptSum25": 100
+ }
+}

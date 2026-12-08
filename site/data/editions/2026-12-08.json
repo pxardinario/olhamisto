@@ -1,0 +1,295 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-08",
+ "number": 26,
+ "status": "publicada",
+ "opening": "Cinco histórias para terça-feira: o petróleo que a UE deixou de comprar no Golfo, o desenvolvimento humano que quase parou, a investigação que as empresas portuguesas passaram a liderar, os contratos a prazo que viram efetivos e as cerejeiras de Quioto, que nunca floriram tão cedo.",
+ "lead": "crude-golfo-importacoes-ue-2026",
+ "generatedAt": "2026-12-08T08:30:00+00:00",
+ "limitations": [
+  "Mistura da edição: 3 peças de atualidade (petróleo bruto do Golfo, Eurostat de 3 de dezembro; IDH, relatório do PNUD de 1 de dezembro; I&D, Eurostat de 7 de dezembro) e 2 de descoberta. Comparações oficiais «Portugal e a Europa»: duas (I&D, cujo gráfico é de Portugal com a linha da UE; contratos a prazo). Fonte não oficial: série histórica das cerejeiras de Quioto (Aono, Katata). Sem Portugal como ângulo principal: petróleo, IDH e cerejeiras. Tipos de gráfico: duas linhas, duas colunas e halteres.",
+  "Candidatas rejeitadas ou adiadas: pobreza persistente e dinâmica da pobreza (Eurostat ilc_li21/ilc_li51; série portuguesa ruidosa e possível quebra em 2024 pelo uso de dados administrativos de pensões); trabalho infantil em Portugal 1940–2001 (Goulart e Bedi; licença por confirmar e valor anómalo em 1950); El Niño de 2026 (NOAA inacessível); «Many Analysts» (api.osf.io recusado; descartada); passageiros aéreos de 2026 (série mensal curta); TOP500 (só o supercomputador mais rápido; tema de computação já tratado a 23-11).",
+  "Acesso: a API do INE e o grapher da OWID falharam (net-check). hdr.undp.org, www.undp.org, cigs.canon, www.cpc.ncep.noaa.gov, api.osf.io e www.gov.pt foram recusados pelo proxy; o WebFetch não chegou ao Portal das Finanças, portugal.gov.pt nem ao Diário da República. Os dados do PNUD e das cerejeiras vieram das cópias do catálogo da OWID, e os factos da Chave do Dia foram confirmados por excertos de resultados de pesquisa.",
+  "Verificação independente: as cinco peças e a Chave do Dia ficaram verificadas, depois de correções obrigatórias (contratos: denominador da frase sobre quem continua a prazo; I&D: notas sobre marcas «e»; Chave: parágrafo demasiado longo) e de ajustes sugeridos."
+ ],
+ "pieces": [
+  {
+   "id": "crude-golfo-importacoes-ue-2026",
+   "slug": "petroleo-bruto-importacoes-ue-golfo-persico-ormuz-2019-2026",
+   "kind": "atualidade",
+   "theme": "geopolitica",
+   "themeLabel": "Geopolítica",
+   "vizType": "linha",
+   "vizLabel": "Linhas · Mensal · 2019–2026",
+   "interactive": true,
+   "title": "Em maio, só 6% do petróleo bruto importado pela UE veio do Golfo Pérsico, o mínimo desde 2009. Os EUA compensaram",
+   "question": "Com o estreito de Ormuz quase parado, de onde passou a vir o petróleo bruto que a UE importa?",
+   "finding": "Em maio de 2026, os países do Golfo Pérsico venderam à UE 2,32 milhões de toneladas de petróleo bruto, 6,0% do total importado, a quota mais baixa desde 2009 (12,4% em 2025). De março a agosto, as importações do Iraque caíram 49,6% face ao mesmo período de 2025 e as dos EUA subiram 28,7%; o total importado quase não mudou (+0,6%). Em maio, os EUA venderam 7,54 milhões de toneladas, o máximo mensal desde 2009.",
+   "context": "Desde março, o conflito no Médio Oriente e a quase paralisação do estreito de Ormuz, a saída marítima do Golfo Pérsico, encareceram a energia, como esta revista mostrou com o Brent e a inflação. A 3 de dezembro, o Eurostat atualizou as importações mensais de petróleo bruto da UE por país de origem, agora até agosto. Mostram como os fornecedores mudaram durante a crise.",
+   "interpretation": "A UE não ficou sem petróleo bruto: trocou de fornecedores. A Arábia Saudita manteve as vendas de março a agosto (+0,8%), ao contrário do Iraque; como o país de origem não indica a rota, estes dados não dizem por onde esse petróleo saiu. Os EUA e a Noruega ocuparam o espaço. Em agosto, a quota do Golfo já tinha voltado a 12,3%.",
+   "chart": {
+    "type": "lines",
+    "dataset": "crude-golfo-ue-2019-2026"
+   },
+   "period": "janeiro de 2019 – agosto de 2026",
+   "unit": "milhões de toneladas por mês",
+   "chartTitle": "Petróleo bruto importado pela UE, por país de origem (milhões de toneladas por mês)",
+   "sources": [
+    {
+     "name": "Eurostat — Importações de petróleo e produtos petrolíferos, dados mensais (nrg_ti_oilm), petróleo bruto (O4100_TOT), UE27, atualizado a 03-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_oilm/default/table?lang=en",
+     "accessed": "2026-12-08"
+    }
+   ],
+   "method": [
+    "Importações mensais de petróleo bruto (código SIEC O4100_TOT) da UE a 27, em milhares de toneladas, convertidas em milhões de toneladas (Mt). «Golfo Pérsico» soma Arábia Saudita, Iraque, Kuwait, Emirados Árabes Unidos, Catar, Irão, Omã e Barém; em 2025, Kuwait, Catar, Irão e Barém tiveram zero, pelo que o grupo é, na prática, Arábia Saudita, Iraque, Emirados e, em 2026, Omã e (em agosto) o Catar. A quota é a importação do Golfo dividida pelo total de todas as origens.",
+    "A série mensal do Eurostat tem total desde janeiro de 2009 (o pedido começou em 2008); «mínimo desde 2009» e «máximo desde 2009» referem-se a todos os meses de janeiro de 2009 a agosto de 2026. O gráfico mostra só desde 2019. Comparação de março a agosto de 2026 com o mesmo período de 2025. O país de origem é o declarado nas estatísticas de energia e não indica a rota do navio nem o porto de embarque. Brutos em raw/crude-golfo-ue/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-08",
+    "note": "Valores, quotas e variações de março a agosto recalculados a partir do extrato do Eurostat (nrg_ti_oilm, 03-12-2026) e conferidos com a API; os 92 meses do gráfico coincidem."
+   }
+  },
+  {
+   "id": "idh-mundo-2025",
+   "slug": "indice-desenvolvimento-humano-mundo-variacao-anual-1990-2025",
+   "kind": "atualidade",
+   "theme": "sociedade",
+   "themeLabel": "Sociedade",
+   "vizType": "colunas",
+   "vizLabel": "Colunas · Variação anual · 1991–2025",
+   "interactive": true,
+   "title": "O Índice de Desenvolvimento Humano mundial subiu 0,001 em 2025. Fora da pandemia, é o menor avanço desde 1990, segundo o PNUD",
+   "question": "O mundo continua a melhorar em saúde, educação e rendimento ao ritmo de antes da pandemia?",
+   "finding": "No relatório publicado pelo PNUD a 1 de dezembro, o IDH mundial passou de 0,763 em 2024 para 0,764 em 2025. De 1990 a 2019 subiu, em média, 4,7 milésimas por ano, e nunca menos de 2; depois da descida de 2020 e da recuperação de 2022, os avanços encolheram para 6, 3 e 1 milésimas em 2023, 2024 e 2025. Portugal (0,892) também subiu só uma milésima.",
+   "context": "O Índice de Desenvolvimento Humano, do Programa das Nações Unidas para o Desenvolvimento (PNUD), resume numa escala de 0 a 1 três dimensões: esperança de vida, escolaridade e rendimento por habitante. O relatório de 2026 saiu a 1 de dezembro e recalcula toda a série, de 1990 a 2025, com os dados mais recentes. O gráfico mostra quanto o valor mundial mudou de um ano para o outro.",
+   "interpretation": "Um índice que sobe devagar não está a cair, e uma milésima pode mudar com revisões futuras. Mas o padrão é claro: depois da pandemia, o mundo não voltou ao ritmo de quatro a cinco milésimas por ano. O abrandamento é geral: em 2025, os países de desenvolvimento humano muito elevado e os de desenvolvimento baixo subiram duas milésimas cada um.",
+   "chart": {
+    "type": "columns",
+    "dataset": "idh-mundo-variacao-1990-2025"
+   },
+   "period": "1991–2025",
+   "unit": "milésimas do índice (escala de 0 a 1)",
+   "chartTitle": "Variação anual do Índice de Desenvolvimento Humano mundial (milésimas do índice)",
+   "sources": [
+    {
+     "name": "PNUD — Human Development Report 2026, índices compostos, série completa (HDR26_Composite_indices_complete_time_series.csv), publicado a 01-12-2026, CC BY 3.0 IGO",
+     "url": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Composite_indices_complete_time_series.csv",
+     "accessed": "2026-12-08"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, cópia do relatório do PNUD (garden/un/2026-12-07/undp_hdr/undp_hdr_sex, secundária)",
+     "url": "https://catalog.ourworldindata.org/garden/un/2026-12-07/undp_hdr/undp_hdr_sex.feather",
+     "accessed": "2026-12-08"
+    }
+   ],
+   "method": [
+    "Variação anual do IDH do agregado «World» do PNUD, calculada como a diferença entre valores consecutivos publicados com três casas decimais e expressa em milésimas (0,001 = 1 milésima). Como os valores estão arredondados, cada variação tem uma incerteza de cerca de uma milésima. Os anos da pandemia (2020 e 2021) estão a cinzento.",
+    "Cada relatório do PNUD recalcula a série inteira com dados revistos: estes valores não são comparáveis com os publicados em relatórios anteriores. hdr.undp.org não está acessível neste ambiente; usou-se a cópia do catálogo da Our World in Data, recolhida a 07-12-2026, sem alterar valores. Média de 1990 a 2019: (0,744 − 0,607) / 29. Brutos em raw/idh-mundo-2025/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-08",
+    "note": "Série mundial de 1990 a 2025, variações, médias, Portugal e grupos de desenvolvimento recalculados a partir da cópia OWID do relatório do PNUD de 01-12-2026; data de publicação confirmada. Título atribuído ao PNUD, porque a diferença para 1991 cabe no arredondamento."
+   }
+  },
+  {
+   "id": "id-portugal-setores-2025",
+   "slug": "investigacao-desenvolvimento-portugal-empresas-ensino-superior-1995-2025",
+   "kind": "atualidade",
+   "theme": "ciencia",
+   "themeLabel": "Ciência",
+   "vizType": "colunas",
+   "vizLabel": "Colunas empilhadas e linha · 1995–2025",
+   "interactive": true,
+   "title": "As empresas já fazem quase dois terços da investigação em Portugal. Em 2015, faziam menos de metade",
+   "question": "Quem faz a investigação e desenvolvimento em Portugal, e quanto pesa na economia?",
+   "finding": "A despesa em I&D chegou a 1,81% do PIB em 2025 (provisório), o valor mais alto desde 1995, contra 1,25% em 2015. Quase todo o aumento veio das empresas: de 0,58% para 1,15% do PIB, ou de 1 037 para 3 560 milhões de euros, e de 46,4% para 63,8% do total. O ensino superior desceu de 0,57% para 0,51% do PIB. A UE gasta 2,23% (estimativa).",
+   "context": "A despesa em investigação e desenvolvimento (I&D) mede o que empresas, universidades, Estado e instituições sem fins lucrativos gastam a criar conhecimento novo: salários de investigadores, equipamento, materiais e projetos. Em Portugal, os dados vêm de um inquérito anual às entidades que fazem investigação. O Eurostat publicou a 7 de dezembro os valores de 2025, ainda provisórios para Portugal.",
+   "interpretation": "Foram as empresas que aproximaram Portugal da média europeia: a distância baixou de 0,85 pontos do PIB em 2015 para 0,42 em 2025. O ensino superior gasta hoje mais euros do que em 2015, mas menos em proporção da economia. Os números dizem quem executa a investigação, não quem a paga, e o valor de 2025 ainda pode ser revisto.",
+   "chart": {
+    "type": "columns",
+    "dataset": "id-portugal-setores-1995-2025"
+   },
+   "period": "1995–2025 (2025 provisório)",
+   "unit": "% do PIB",
+   "chartTitle": "Despesa em I&D em Portugal por setor que a executa, e total da UE (% do PIB)",
+   "sources": [
+    {
+     "name": "Eurostat — Despesa interna bruta em I&D por setor de execução (rd_e_gerdtot), atualizado a 07-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en",
+     "accessed": "2026-12-08"
+    }
+   ],
+   "method": [
+    "Despesa interna bruta em I&D por setor de execução (empresas, ensino superior, Estado e instituições privadas sem fins lucrativos), em % do PIB e em milhões de euros a preços correntes. Os setores somam o total, com diferenças de arredondamento até 0,03 pontos. A parte das empresas é calculada em euros. A linha é o total da UE a 27 (estimativas do Eurostat, marca «e», exceto em 2015 e 2017).",
+    "Portugal: 2025 provisório («p»); quebras de série em 1995, 2008 (alargamento do inquérito) e 2013 (sobretudo nas instituições sem fins lucrativos e no ensino superior); em 1996, 2000, 2002, 2004 e 2006, os valores são estimativas («e»; em 1998, só os do ensino superior e do Estado), porque o inquérito português era bienal. Os dados portugueses vêm do inquérito ao potencial científico e tecnológico nacional (IPCTN), da DGEEC. Brutos em raw/id-portugal-2025/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-08",
+    "note": "Percentagens do PIB, milhões de euros e partes por setor recalculados a partir de rd_e_gerdtot (07-12-2026) e conferidos com a API; corrigidas as notas sobre as marcas «e»."
+   }
+  },
+  {
+   "id": "contratos-prazo-permanente-ue-2025",
+   "slug": "contratos-a-prazo-passagem-contrato-permanente-ue-2015-2025",
+   "kind": "descoberta",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "halteres",
+   "vizLabel": "Halteres · 18 países · 2015 ⇄ 2025",
+   "interactive": true,
+   "title": "Em Portugal, em média, 44% de quem tinha contrato a prazo passou a efetivo no ano seguinte. Em 2015, eram 26%",
+   "question": "Em Portugal, um contrato a prazo é uma porta de entrada para o emprego permanente ou uma sala de espera?",
+   "finding": "Na média de 2023 a 2025, 44,1% dos trabalhadores portugueses com contrato a prazo tinham um contrato permanente um ano depois, contra 26,2% na média de 2013 a 2015; o valor subiu em todos os anos desde então. A média da UE é 34,7%. Mas em 2025 também 12,1% dos que estavam a prazo em Portugal passaram ao desemprego, contra 7,3% na UE.",
+   "context": "Um contrato a prazo pode ser o primeiro degrau para um emprego estável ou o começo de uma sucessão de vínculos precários. O inquérito europeu às condições de vida (EU-SILC) acompanha as mesmas pessoas de um ano para o outro, o que permite ao Eurostat medir quantas passam de um contrato a prazo a um contrato permanente. Os dados de 2025 saíram a 7 de dezembro.",
+   "interpretation": "Portugal ficou em 7.º lugar entre os 18 países com dados fiáveis, longe de Espanha (23,4%) e Itália (21,3%). A melhoria tem outra face: dos que estavam a prazo, menos continuam a prazo um ano depois do que na média europeia (37,1% contra 50,7%), e mais caem no desemprego. Os dados não dizem porquê: lei, economia e composição do emprego misturam-se.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "contratos-prazo-permanente-ue-2015-2025"
+   },
+   "period": "2013–2015 e 2023–2025 (médias de três anos)",
+   "unit": "%",
+   "chartTitle": "Trabalhadores com contrato a prazo que passaram a contrato permanente no ano seguinte, por país da UE (%, média de três anos)",
+   "sources": [
+    {
+     "name": "Eurostat — Transições de contrato a prazo para contrato permanente, média de três anos (ilc_lvhl36), EU-SILC, atualizado a 07-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvhl36/default/table?lang=en",
+     "accessed": "2026-12-08"
+    },
+    {
+     "name": "Eurostat — Transições no mercado de trabalho por tipo de contrato (ilc_lvhl32), EU-SILC, atualizado a 07-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvhl32/default/table?lang=en",
+     "accessed": "2026-12-08"
+    }
+   ],
+   "method": [
+    "Percentagem das pessoas que num ano eram trabalhadores por conta de outrem com contrato a prazo e que no ano seguinte tinham um contrato permanente, segundo a componente longitudinal do EU-SILC; o indicador é a média dos três últimos anos (o valor de 2025 é a média de 2023, 2024 e 2025). Para Portugal, a média das transições anuais publicadas em ilc_lvhl32 (38,7%, 48,7% e 45,0%) dá 44,1%, igual ao indicador.",
+    "Ficam de fora os países com valores de fiabilidade reduzida (marca «u») em 2015 ou 2025 (Bulgária, Dinamarca, Estónia, Irlanda, Letónia, Lituânia, Malta, Roménia) e o Luxemburgo, sem 2025. O valor da UE em 2015 é uma estimativa («e»). As saídas para desemprego e a permanência a prazo vêm de ilc_lvhl32 (só 2025). Brutos em raw/contratos-prazo-ue/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-08",
+    "note": "Indicador de três anos e transições anuais recalculados a partir de ilc_lvhl36 e ilc_lvhl32 (07-12-2026) e conferidos com a API; corrigido o denominador da frase sobre quem continua a prazo."
+   }
+  },
+  {
+   "id": "cerejeiras-quioto-812-2026",
+   "slug": "cerejeiras-quioto-data-floracao-812-2026",
+   "kind": "descoberta",
+   "theme": "ambiente",
+   "themeLabel": "Ambiente",
+   "vizType": "linha",
+   "vizLabel": "Pontos e média móvel · 812–2026",
+   "interactive": true,
+   "title": "Em 2023, as cerejeiras de Quioto floriram mais cedo do que em qualquer ano registado desde 812",
+   "question": "O que diz um registo com 1 200 anos sobre a primavera de hoje?",
+   "finding": "Em 2023, a plena floração chegou ao dia 84 do ano (25 de março), a data mais precoce entre os 838 anos com registo desde 812; 2021 (dia 85) é a segunda. A média dos 30 anos anteriores desceu para o dia 94,2 em 2026, a mais baixa da série: até 1850 andou sempre entre os dias 99,5 e 110, e em 1950 estava no dia 103,3.",
+   "context": "No Japão, a floração das cerejeiras foi anotada durante séculos em diários da corte, crónicas e poemas. O climatologista Yasuyuki Aono reuniu estas fontes numa série de datas de plena floração em Quioto que começa no ano 812; desde 2026, Genki Katata continua a recolha. Como a data acompanha a temperatura do início da primavera, a série serviu para reconstruir as temperaturas de março desde o século IX.",
+   "interpretation": "Durante mais de mil anos, a média oscilou cerca de dez dias sem tendência clara; desde 1950, adiantou-se nove dias. A Our World in Data, que publica a série, atribui a antecipação ao aquecimento do clima. Os registos antigos são irregulares: antes de 1400 há 249 anos com data. A média de 30 anos é mais robusta do que qualquer ano isolado.",
+   "chart": {
+    "type": "lines",
+    "dataset": "cerejeiras-quioto-812-2026"
+   },
+   "period": "812–2026",
+   "unit": "dia do ano",
+   "chartTitle": "Data da plena floração das cerejeiras em Quioto, Japão (dia do ano)",
+   "sources": [
+    {
+     "name": "Aono, Y. e Kazui, K. (2008), «Phenological data series of cherry tree flowering in Kyoto, Japan, and its application to reconstruction of springtime temperatures since the 9th century», International Journal of Climatology, 28, 905–914",
+     "url": "https://doi.org/10.1002/joc.1594",
+     "accessed": "2026-12-08"
+    },
+    {
+     "name": "Aono, Y. e Saito, S. (2010), «Clarifying springtime temperature reconstructions of the medieval period by gap-filling the cherry blossom phenological data series at Kyoto, Japan», International Journal of Biometeorology, 54, 211–219",
+     "url": "https://doi.org/10.1007/s00484-009-0272-x",
+     "accessed": "2026-12-08"
+    },
+    {
+     "name": "Katata, G. (2026), série de datas de floração em Quioto, Canon Institute for Global Studies",
+     "url": "https://cigs.canon/katata_date/260420sakura_katata.html",
+     "accessed": "2026-12-08"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, cópia da série (garden/biodiversity/2026-04-16/cherry_blossom, CC BY 4.0, secundária)",
+     "url": "https://catalog.ourworldindata.org/garden/biodiversity/2026-04-16/cherry_blossom/cherry_blossom.feather",
+     "accessed": "2026-12-08"
+    }
+   ],
+   "method": [
+    "Dia do ano (1 = 1 de janeiro) da plena floração da cerejeira Prunus jamasakura em Quioto. A média de 30 anos é a da Our World in Data: média dos anos com registo nos 30 anos até ao ano indicado, inclusive, calculada só quando há pelo menos dez registos. Em anos bissextos, o mesmo dia do ano cai um dia mais cedo no calendário; 2023 não foi bissexto (dia 84 = 25 de março).",
+    "Há 838 anos com data entre 812 e 2026; antes de 1880 faltam muitos anos (249 registos antes de 1400) e depois de 1880 faltam 4. As datas antigas vêm de documentos históricos e podem ter erros de datação. O eixo vertical começa no dia 80, para mostrar as variações. Os sítios dos autores não estão acessíveis neste ambiente; usou-se a cópia da OWID, sem alterar valores. Brutos em raw/cerejeiras-quioto/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-08",
+    "note": "Datas, mínimos, contagens e média de 30 anos recalculados a partir da cópia OWID; referências e DOI confirmados por pesquisa web; retirada uma afirmação causal sem fonte."
+   }
+  }
+ ],
+ "chave": {
+  "id": "mito-escalao-irs",
+  "axis": "portugal",
+  "axisLabel": "Portugal em foco",
+  "certainty": "Mito popular (desmontado)",
+  "title": "O mito do escalão do IRS",
+  "concept": "Subir de escalão no IRS não faz ninguém ganhar menos. A taxa mais alta só se aplica à parte do rendimento que ultrapassa o limite do escalão; o resto continua a pagar as taxas de antes.",
+  "lesson": [
+   "É uma frase que se ouve em muitas empresas portuguesas: «não quero o aumento, porque passo de escalão e acabo a receber menos». A ideia parte de uma imagem errada do imposto, em que todo o rendimento passaria a pagar a taxa do escalão novo, desde o primeiro euro. Se fosse assim, um euro a mais de salário poderia, de facto, custar centenas de euros em imposto.",
+   "O Código do IRS diz outra coisa. O artigo 68.º divide o rendimento coletável em duas partes: até ao limite do maior escalão em que cabe, aplica-se a taxa média desse escalão; ao excedente, a taxa normal do escalão seguinte. É como uma escada de degraus cada vez mais altos: subir mais um degrau não muda a altura dos que ficaram para trás.",
+   "O mito tem uma origem real: até junho de 2023, a retenção na fonte aplicava uma só taxa a todo o salário do mês, e um pequeno aumento podia baixar o líquido mensal, recuperado no acerto anual; desde julho, usa uma taxa marginal e uma parcela a abater. Fora do IRS há limiares a sério: no abono de família, o 5.º escalão de rendimento não dá direito à prestação."
+  ],
+  "diagram": {
+   "title": "O degrau só se paga a partir do degrau",
+   "svg": "<svg viewBox=\"0 0 340 262\" role=\"img\" aria-label=\"Esquema ilustrativo do imposto por escalões. Em cima, como o mito imagina: ao passar o limite do escalão, todo o rendimento, desde o primeiro euro, paga a taxa mais alta, numa única barra destacada. Em baixo, como o artigo 68.º do Código do IRS funciona: a barra divide-se em duas partes; a parte até ao limite do escalão continua a pagar a taxa mais baixa, e só a parte acima do limite, o excedente, paga a taxa mais alta. Nota final: subir de escalão nunca reduz o rendimento depois de impostos.\"><text x=\"10\" y=\"16\" font-size=\"11\" fill=\"var(--key-ink-2)\">Rendimento coletável de um ano, do primeiro</text><text x=\"10\" y=\"30\" font-size=\"11\" fill=\"var(--key-ink-2)\">ao último euro (esquema ilustrativo)</text><text x=\"10\" y=\"56\" font-size=\"11\" fill=\"var(--key-ink)\">Como o mito imagina</text><rect x=\"10\" y=\"64\" width=\"320\" height=\"26\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\"/><text x=\"170\" y=\"81\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">todo o rendimento à taxa mais alta</text><line x1=\"226\" y1=\"58\" x2=\"226\" y2=\"96\" stroke=\"var(--key-ink-2)\" stroke-dasharray=\"3 3\"/><text x=\"10\" y=\"124\" font-size=\"11\" fill=\"var(--key-ink)\">Como o IRS funciona (artigo 68.º)</text><rect x=\"10\" y=\"132\" width=\"216\" height=\"26\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"118\" y=\"149\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">até ao limite: taxa mais baixa</text><rect x=\"226\" y=\"132\" width=\"104\" height=\"26\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\"/><text x=\"278\" y=\"149\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">excedente</text><line x1=\"226\" y1=\"126\" x2=\"226\" y2=\"170\" stroke=\"var(--key-ink-2)\" stroke-dasharray=\"3 3\"/><text x=\"226\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">limite do escalão</text><text x=\"278\" y=\"172\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">taxa mais alta</text><line x1=\"10\" y1=\"200\" x2=\"330\" y2=\"200\" stroke=\"var(--key-rule)\"/><text x=\"10\" y=\"222\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">Um euro acima do limite paga a taxa mais alta;</text><text x=\"10\" y=\"237\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">os euros abaixo do limite não mudam de taxa.</text><text x=\"10\" y=\"252\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">Por isso, subir de escalão não reduz o líquido anual.</text></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais: as larguras não correspondem a escalões nem a taxas em vigor. Com vários escalões, a parte até ao limite paga a taxa média dos escalões de baixo (artigo 68.º, n.º 2, do Código do IRS)."
+  },
+  "aside": "O IRS nasceu com o Decreto-Lei n.º 442-A/88, de 30 de novembro de 1988, e entrou em vigor a 1 de janeiro de 1989. Substituiu vários impostos parcelares sobre o rendimento, entre eles o imposto profissional e o imposto complementar.",
+  "application": "O conceito aparece nas negociações salariais, quando alguém recusa um aumento ou horas extraordinárias com medo de mudar de escalão; nas discussões sobre atualizar os escalões à inflação; e nas comparações de «taxas de IRS» que confundem a taxa marginal (a que se paga sobre o último euro) com a taxa média (o peso do imposto em todo o rendimento).",
+  "motto": "O escalão novo só cobra sobre o que passa do degrau.",
+  "sources": [
+   {
+    "name": "Código do IRS, artigo 68.º (taxas gerais), Portal das Finanças",
+    "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68.aspx",
+    "accessed": "2026-12-08"
+   },
+   {
+    "name": "Governo da República Portuguesa (XXIII Governo), «Com o novo modelo de retenções na fonte haverá mais rendimento disponível», junho de 2023",
+    "url": "https://portugal.gov.pt/gc23/comunicacao/noticias/novas-retencoes-na-fonte-aumentam-rendimento-liquido",
+    "accessed": "2026-12-08"
+   },
+   {
+    "name": "Autoridade Tributária e Aduaneira, Ofício-circulado n.º 20258/2023 (novo modelo de retenção na fonte)",
+    "url": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/instrucoes_administrativas/Documents/Oficio_circulado_20258_2023.pdf",
+    "accessed": "2026-12-08"
+   },
+   {
+    "name": "Gov.pt, Guia prático do abono de família para crianças e jovens (escalões de rendimento de referência)",
+    "url": "https://www.gov.pt/pt/guias/apoio-a-familia/abono-de-familia",
+    "accessed": "2026-12-08"
+   },
+   {
+    "name": "Decreto-Lei n.º 442-A/88, de 30 de novembro (aprova o Código do IRS), Diário da República",
+    "url": "https://diariodarepublica.pt/redirect/LinkAntigo.aspx?referencia=19883345",
+    "accessed": "2026-12-08"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: a ideia de que subir de escalão reduz o rendimento anual depois de IRS é desmentida pela regra de cálculo do artigo 68.º, n.º 2, do Código do IRS, que só aplica a taxa do escalão superior ao excedente. A ressalva é real e está no texto: a retenção mensal anterior a julho de 2023 e os limiares de prestações sociais.",
+   "O esquema é ilustrativo e não usa os escalões nem as taxas em vigor, que mudaram várias vezes desde 2023. Os sítios do Portal das Finanças, do Governo, do Diário da República e do gov.pt não estão acessíveis neste ambiente; o conteúdo citado foi confirmado por excertos de resultados de pesquisa."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-08",
+   "note": "Art. 68.º, n.º 2, do CIRS, modelo de retenção desde 1-7-2023, regra do 5.º escalão do abono e DL 442-A/88 (vigência a 1-1-1989; abolição do imposto profissional e do complementar) confirmados por excertos de pesquisa; esquema e regras de forma conferidos; parágrafo 3 encurtado para 69 palavras."
+  }
+ }
+}

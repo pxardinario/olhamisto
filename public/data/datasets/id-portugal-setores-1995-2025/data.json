@@ -1,0 +1,400 @@
+{
+ "rows": [
+  {
+   "cat": "1995",
+   "bes": 0.11,
+   "hes": 0.19,
+   "gov": 0.14,
+   "pnp": 0.08,
+   "tot": 0.52,
+   "eu": 1.73,
+   "besShareTxt": "20,9"
+  },
+  {
+   "cat": "1996",
+   "bes": 0.12,
+   "hes": 0.21,
+   "gov": 0.14,
+   "pnp": 0.08,
+   "tot": 0.55,
+   "eu": 1.72,
+   "besShareTxt": "21,8"
+  },
+  {
+   "cat": "1997",
+   "bes": 0.13,
+   "hes": 0.23,
+   "gov": 0.14,
+   "pnp": 0.07,
+   "tot": 0.56,
+   "eu": 1.72,
+   "besShareTxt": "22,5"
+  },
+  {
+   "cat": "1998",
+   "bes": 0.14,
+   "hes": 0.24,
+   "gov": 0.16,
+   "pnp": 0.07,
+   "tot": 0.62,
+   "eu": 1.73,
+   "besShareTxt": "22,6"
+  },
+  {
+   "cat": "1999",
+   "bes": 0.15,
+   "hes": 0.26,
+   "gov": 0.19,
+   "pnp": 0.07,
+   "tot": 0.68,
+   "eu": 1.78,
+   "besShareTxt": "22,7"
+  },
+  {
+   "cat": "2000",
+   "bes": 0.2,
+   "hes": 0.27,
+   "gov": 0.17,
+   "pnp": 0.08,
+   "tot": 0.72,
+   "eu": 1.81,
+   "besShareTxt": "27,8"
+  },
+  {
+   "cat": "2001",
+   "bes": 0.24,
+   "hes": 0.28,
+   "gov": 0.16,
+   "pnp": 0.08,
+   "tot": 0.76,
+   "eu": 1.82,
+   "besShareTxt": "31,8"
+  },
+  {
+   "cat": "2002",
+   "bes": 0.23,
+   "hes": 0.27,
+   "gov": 0.14,
+   "pnp": 0.08,
+   "tot": 0.72,
+   "eu": 1.83,
+   "besShareTxt": "32,5"
+  },
+  {
+   "cat": "2003",
+   "bes": 0.23,
+   "hes": 0.27,
+   "gov": 0.12,
+   "pnp": 0.08,
+   "tot": 0.7,
+   "eu": 1.82,
+   "besShareTxt": "33,2"
+  },
+  {
+   "cat": "2004",
+   "bes": 0.26,
+   "hes": 0.27,
+   "gov": 0.11,
+   "pnp": 0.08,
+   "tot": 0.73,
+   "eu": 1.79,
+   "besShareTxt": "36"
+  },
+  {
+   "cat": "2005",
+   "bes": 0.29,
+   "hes": 0.27,
+   "gov": 0.11,
+   "pnp": 0.09,
+   "tot": 0.76,
+   "eu": 1.78,
+   "besShareTxt": "38,5"
+  },
+  {
+   "cat": "2006",
+   "bes": 0.44,
+   "hes": 0.3,
+   "gov": 0.11,
+   "pnp": 0.1,
+   "tot": 0.95,
+   "eu": 1.8,
+   "besShareTxt": "46,4"
+  },
+  {
+   "cat": "2007",
+   "bes": 0.58,
+   "hes": 0.33,
+   "gov": 0.11,
+   "pnp": 0.11,
+   "tot": 1.12,
+   "eu": 1.79,
+   "besShareTxt": "51,2"
+  },
+  {
+   "cat": "2008",
+   "bes": 0.72,
+   "hes": 0.5,
+   "gov": 0.11,
+   "pnp": 0.12,
+   "tot": 1.44,
+   "eu": 1.87,
+   "besShareTxt": "50,1"
+  },
+  {
+   "cat": "2009",
+   "bes": 0.75,
+   "hes": 0.58,
+   "gov": 0.12,
+   "pnp": 0.14,
+   "tot": 1.58,
+   "eu": 1.96,
+   "besShareTxt": "47,3"
+  },
+  {
+   "cat": "2010",
+   "bes": 0.7,
+   "hes": 0.57,
+   "gov": 0.11,
+   "pnp": 0.15,
+   "tot": 1.53,
+   "eu": 1.96,
+   "besShareTxt": "45,9"
+  },
+  {
+   "cat": "2011",
+   "bes": 0.69,
+   "hes": 0.53,
+   "gov": 0.11,
+   "pnp": 0.13,
+   "tot": 1.46,
+   "eu": 2,
+   "besShareTxt": "47,4"
+  },
+  {
+   "cat": "2012",
+   "bes": 0.68,
+   "hes": 0.5,
+   "gov": 0.07,
+   "pnp": 0.12,
+   "tot": 1.38,
+   "eu": 2.06,
+   "besShareTxt": "49,7"
+  },
+  {
+   "cat": "2013",
+   "bes": 0.63,
+   "hes": 0.59,
+   "gov": 0.09,
+   "pnp": 0.02,
+   "tot": 1.32,
+   "eu": 2.08,
+   "besShareTxt": "47,5"
+  },
+  {
+   "cat": "2014",
+   "bes": 0.6,
+   "hes": 0.59,
+   "gov": 0.08,
+   "pnp": 0.02,
+   "tot": 1.29,
+   "eu": 2.09,
+   "besShareTxt": "46,4"
+  },
+  {
+   "cat": "2015",
+   "bes": 0.58,
+   "hes": 0.57,
+   "gov": 0.08,
+   "pnp": 0.02,
+   "tot": 1.25,
+   "eu": 2.1,
+   "besShareTxt": "46,4"
+  },
+  {
+   "cat": "2016",
+   "bes": 0.62,
+   "hes": 0.57,
+   "gov": 0.07,
+   "pnp": 0.02,
+   "tot": 1.28,
+   "eu": 2.1,
+   "besShareTxt": "48,4"
+  },
+  {
+   "cat": "2017",
+   "bes": 0.67,
+   "hes": 0.56,
+   "gov": 0.07,
+   "pnp": 0.02,
+   "tot": 1.32,
+   "eu": 2.14,
+   "besShareTxt": "50,4"
+  },
+  {
+   "cat": "2018",
+   "bes": 0.69,
+   "hes": 0.56,
+   "gov": 0.07,
+   "pnp": 0.02,
+   "tot": 1.35,
+   "eu": 2.17,
+   "besShareTxt": "51,4"
+  },
+  {
+   "cat": "2019",
+   "bes": 0.73,
+   "hes": 0.56,
+   "gov": 0.07,
+   "pnp": 0.03,
+   "tot": 1.39,
+   "eu": 2.2,
+   "besShareTxt": "52,5"
+  },
+  {
+   "cat": "2020",
+   "bes": 0.92,
+   "hes": 0.58,
+   "gov": 0.08,
+   "pnp": 0.03,
+   "tot": 1.61,
+   "eu": 2.28,
+   "besShareTxt": "57"
+  },
+  {
+   "cat": "2021",
+   "bes": 0.99,
+   "hes": 0.56,
+   "gov": 0.08,
+   "pnp": 0.04,
+   "tot": 1.67,
+   "eu": 2.23,
+   "besShareTxt": "59,7"
+  },
+  {
+   "cat": "2022",
+   "bes": 1.05,
+   "hes": 0.53,
+   "gov": 0.07,
+   "pnp": 0.04,
+   "tot": 1.69,
+   "eu": 2.22,
+   "besShareTxt": "62,2"
+  },
+  {
+   "cat": "2023",
+   "bes": 1.05,
+   "hes": 0.51,
+   "gov": 0.08,
+   "pnp": 0.04,
+   "tot": 1.68,
+   "eu": 2.25,
+   "besShareTxt": "62,6"
+  },
+  {
+   "cat": "2024",
+   "bes": 1.09,
+   "hes": 0.51,
+   "gov": 0.09,
+   "pnp": 0.05,
+   "tot": 1.72,
+   "eu": 2.25,
+   "besShareTxt": "63"
+  },
+  {
+   "cat": "2025",
+   "bes": 1.15,
+   "hes": 0.51,
+   "gov": 0.1,
+   "pnp": 0.05,
+   "tot": 1.81,
+   "eu": 2.23,
+   "besShareTxt": "63,8"
+  }
+ ],
+ "views": [
+  {
+   "id": "pib",
+   "label": "% do PIB",
+   "yLabel": "Despesa em I&D em Portugal por setor que a executa (% do PIB)",
+   "unit": "%",
+   "decimals": 2,
+   "marginLeft": [
+    34,
+    42
+   ],
+   "yMax": 2.4,
+   "series": [
+    {
+     "key": "pnp",
+     "label": "Instituições privadas sem fins lucrativos",
+     "color": "--accent-3"
+    },
+    {
+     "key": "gov",
+     "label": "Estado",
+     "color": "--muted"
+    },
+    {
+     "key": "hes",
+     "label": "Ensino superior",
+     "color": "--ink-3"
+    },
+    {
+     "key": "bes",
+     "label": "Empresas",
+     "color": "--accent-2"
+    }
+   ],
+   "line": {
+    "key": "eu",
+    "label": "UE, total (% do PIB)"
+   },
+   "tipExtra": [
+    {
+     "key": "tot",
+     "label": "Total em Portugal",
+     "suffix": "%"
+    },
+    {
+     "key": "besShareTxt",
+     "label": "Parte das empresas",
+     "suffix": "%"
+    }
+   ],
+   "labelEvery": 5,
+   "labelEveryNarrow": 10
+  }
+ ],
+ "summary": {
+  "updated": "2026-12-07T23:00:00+0100",
+  "flag25": "p",
+  "tot25": 1.81,
+  "tot15": 1.25,
+  "tot09": 1.58,
+  "tot05": 0.76,
+  "tot24": 1.72,
+  "bes25": 1.15,
+  "bes15": 0.58,
+  "bes05": 0.29,
+  "hes25": 0.51,
+  "hes15": 0.57,
+  "hes09": 0.58,
+  "eu25": 2.23,
+  "euBes25": 1.47,
+  "euFlag25": "e",
+  "mioTot25": 5584.095,
+  "mioBes25": 3560.024,
+  "mioBes15": 1036.532,
+  "mioHes25": 1576.324,
+  "mioHes15": 1017.603,
+  "besShare25": 63.8,
+  "besShare15": 46.4,
+  "besShare05": 38.5,
+  "maxTotYear": "2025",
+  "breaks": "1995,2008,2013",
+  "estYears": "1996,2000,2002,2004,2006",
+  "besX": 3.4,
+  "hesX": 1.5,
+  "besFell": "2010,2011,2012,2013,2014,2015"
+ }
+}

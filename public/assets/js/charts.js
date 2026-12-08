@@ -508,14 +508,14 @@ function columns(host, data) {
 }
 
 /* lines: séries temporais com escala log ⇄ linear, cursor, rótulos diretos.
-   data.rows[{x, key...}], data.config{x{min,max,ticks,tableLabel}, y{label,suffix,decimals,logDefault,logMin,logMax,linMin,linMax}; rows podem ter label (texto do cursor/tabela, p. ex. meses), series[{key,label,color,width,dash (linha tracejada)}], y.logTicks/y.linTicks (marcas explícitas), scaleToggle, dots, gaps (anos sem valor ficam em branco, sem ligar os pontos), annotations[], shade[{from,to,label,short,exact,labelOnly,top}], refLine{value,label,short,at}} */
+   data.rows[{x, key...}], data.config{x{min,max,ticks,tableLabel}, y{label,suffix,decimals,logDefault,logMin,logMax,linMin,linMax}; rows podem ter label (texto do cursor/tabela, p. ex. meses), series[{key,label,color,width,dash (linha tracejada),dotsOnly (só pontos, sem linha)}], y.logTicks/y.linTicks (marcas explícitas), scaleToggle, dots, gaps (anos sem valor ficam em branco, sem ligar os pontos), annotations[], shade[{from,to,label,short,exact,labelOnly,top}], refLine{value,label,short,at}} */
 function lines(host, data) {
   const C = data.config, rows = data.rows;
   let log = !!C.y.logDefault;
   const tip = tooltip(host.chart);
   if (C.scaleToggle) segmented(host.controls, [["log", "Escala logarítmica"], ["lin", "Escala linear"]], log ? "log" : "lin", (v) => { log = v === "log"; r.redraw(); }, "Escala do eixo vertical");
   if (C.howToRead) { const p = document.createElement("p"); p.className = "how-to-read"; p.textContent = C.howToRead; host.legend.appendChild(p); }
-  if (C.series.length > 1) legend(host.legend, C.series.filter((s, i, a) => a.findIndex((q) => q.color === s.color) === i || s.color !== "--muted").map((s) => ({ color: css(s.color), label: s.color === "--muted" ? "Outros países" : s.label, line: true, dash: !!s.dash })));
+  if (C.series.length > 1) legend(host.legend, C.series.filter((s, i, a) => a.findIndex((q) => q.color === s.color) === i || s.color !== "--muted").map((s) => (s.dotsOnly ? { color: css(s.color), label: s.label, shape: "dot" } : { color: css(s.color), label: s.color === "--muted" ? "Outros países" : s.label, line: true, dash: !!s.dash })));
   const d = C.y.decimals ?? 1;
   const r = responsive(host.chart, (W) => {
     const narrow = W < 560;
@@ -543,6 +543,8 @@ function lines(host, data) {
     halo(svg.append("text").attr("class", "ann-muted").attr("x", m.l - (narrow ? 36 : 44)).attr("y", 14).text((narrow ? C.y.label.replace(/ \(.*\)$/, "") : C.y.label) + (log ? " — escala log." : "")));
     const order = [...C.series].sort((a, b) => (a.color === "--muted" ? -1 : 0) - (b.color === "--muted" ? -1 : 0));
     for (const s of order) {
+      // dotsOnly: série só com pontos, sem linha (p. ex. observações anuais irregulares por baixo de uma média móvel)
+      if (s.dotsOnly) { svg.append("g").selectAll("circle").data(rows.filter((q) => q[s.key] != null)).join("circle").attr("cx", (q) => x(q.x)).attr("cy", (q) => y(q[s.key])).attr("r", narrow ? 1.7 : 2.1).attr("fill", css(s.color)).attr("opacity", 0.55).style("pointer-events", "none"); continue; }
       svg.append("path").datum(C.gaps ? rows : rows.filter((q) => q[s.key] != null)).attr("fill", "none").attr("stroke", css(s.color)).attr("stroke-width", s.width || 1.6).attr("stroke-dasharray", s.dash ? "6 4" : null).attr("opacity", s.color === "--muted" ? 0.8 : 1)
         .attr("stroke-linejoin", "round").attr("d", d3.line().defined((q) => q[s.key] != null).x((q) => x(q.x)).y((q) => y(q[s.key])));
       if (C.dots && s.color !== "--muted") svg.append("g").selectAll("circle").data(rows.filter((q) => q[s.key] != null)).join("circle").attr("cx", (q) => x(q.x)).attr("cy", (q) => y(q[s.key])).attr("r", 2.6).attr("fill", css(s.color)).style("pointer-events", "none");
