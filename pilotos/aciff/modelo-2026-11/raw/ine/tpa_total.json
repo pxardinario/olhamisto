@@ -1,0 +1,671 @@
+[ {
+  "IndicadorCod" : "0012848",
+  "IndicadorDsg" : "Compras através de Terminais de Pagamento Automático (€) por Localização geográfica (NUTS - 2024) e Forma de compra; Mensal - SIBS, Estatísticas das operações da Rede Multibanco",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0012848&lingua=PT",
+  "DataExtracao" : "2026-11-23T18:19:59.435Z",
+  "DataUltimoAtualizacao" : "2026-11-16",
+  "UltimoPref" : "Outubro de 2026",
+  "Dados" : {
+    "Janeiro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "19 565 999",
+      "valor" : "19565999"
+    } ],
+    "Fevereiro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "19 421 715",
+      "valor" : "19421715"
+    } ],
+    "Março de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "16 933 083",
+      "valor" : "16933083"
+    } ],
+    "Abril de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "13 164 417",
+      "valor" : "13164417"
+    } ],
+    "Maio de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "17 499 972",
+      "valor" : "17499972"
+    } ],
+    "Junho de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "20 983 790",
+      "valor" : "20983790"
+    } ],
+    "Julho de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "27 446 220",
+      "valor" : "27446220"
+    } ],
+    "Agosto de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "32 079 967",
+      "valor" : "32079967"
+    } ],
+    "Setembro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 589 760",
+      "valor" : "22589760"
+    } ],
+    "Outubro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "21 172 790",
+      "valor" : "21172790"
+    } ],
+    "Novembro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "18 575 114",
+      "valor" : "18575114"
+    } ],
+    "Dezembro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "24 308 310",
+      "valor" : "24308310"
+    } ],
+    "Janeiro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "16 913 046",
+      "valor" : "16913046"
+    } ],
+    "Fevereiro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "14 515 549",
+      "valor" : "14515549"
+    } ],
+    "Março de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "18 060 248",
+      "valor" : "18060248"
+    } ],
+    "Abril de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "19 149 106",
+      "valor" : "19149106"
+    } ],
+    "Maio de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "22 852 044",
+      "valor" : "22852044"
+    } ],
+    "Junho de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "23 918 487",
+      "valor" : "23918487"
+    } ],
+    "Julho de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "28 942 323",
+      "valor" : "28942323"
+    } ],
+    "Agosto de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "35 246 716",
+      "valor" : "35246716"
+    } ],
+    "Setembro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "24 192 005",
+      "valor" : "24192005"
+    } ],
+    "Outubro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "23 961 931",
+      "valor" : "23961931"
+    } ],
+    "Novembro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "23 477 760",
+      "valor" : "23477760"
+    } ],
+    "Dezembro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "28 577 027",
+      "valor" : "28577027"
+    } ],
+    "Janeiro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "21 488 336",
+      "valor" : "21488336"
+    } ],
+    "Fevereiro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "21 415 773",
+      "valor" : "21415773"
+    } ],
+    "Março de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "24 267 171",
+      "valor" : "24267171"
+    } ],
+    "Abril de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "25 749 777",
+      "valor" : "25749777"
+    } ],
+    "Maio de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "26 689 699",
+      "valor" : "26689699"
+    } ],
+    "Junho de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "27 738 986",
+      "valor" : "27738986"
+    } ],
+    "Julho de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "36 726 659",
+      "valor" : "36726659"
+    } ],
+    "Agosto de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "42 856 206",
+      "valor" : "42856206"
+    } ],
+    "Setembro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "27 955 224",
+      "valor" : "27955224"
+    } ],
+    "Outubro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "27 027 522",
+      "valor" : "27027522"
+    } ],
+    "Novembro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "26 476 779",
+      "valor" : "26476779"
+    } ],
+    "Dezembro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "33 449 944",
+      "valor" : "33449944"
+    } ],
+    "Janeiro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "26 410 006",
+      "valor" : "26410006"
+    } ],
+    "Fevereiro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "26 033 917",
+      "valor" : "26033917"
+    } ],
+    "Março de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "27 111 255",
+      "valor" : "27111255"
+    } ],
+    "Abril de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "29 045 764",
+      "valor" : "29045764"
+    } ],
+    "Maio de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "29 440 511",
+      "valor" : "29440511"
+    } ],
+    "Junho de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "30 686 304",
+      "valor" : "30686304"
+    } ],
+    "Julho de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 260 697",
+      "valor" : "40260697"
+    } ],
+    "Agosto de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "46 662 898",
+      "valor" : "46662898"
+    } ],
+    "Setembro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "31 857 083",
+      "valor" : "31857083"
+    } ],
+    "Outubro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "29 867 808",
+      "valor" : "29867808"
+    } ],
+    "Novembro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "28 965 891",
+      "valor" : "28965891"
+    } ],
+    "Dezembro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "37 028 223",
+      "valor" : "37028223"
+    } ],
+    "Janeiro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "28 000 784",
+      "valor" : "28000784"
+    } ],
+    "Fevereiro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "27 707 221",
+      "valor" : "27707221"
+    } ],
+    "Março de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "31 351 236",
+      "valor" : "31351236"
+    } ],
+    "Abril de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "31 041 501",
+      "valor" : "31041501"
+    } ],
+    "Maio de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "33 039 972",
+      "valor" : "33039972"
+    } ],
+    "Junho de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "33 167 655",
+      "valor" : "33167655"
+    } ],
+    "Julho de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "42 069 400",
+      "valor" : "42069400"
+    } ],
+    "Agosto de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "49 786 034",
+      "valor" : "49786034"
+    } ],
+    "Setembro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "33 426 957",
+      "valor" : "33426957"
+    } ],
+    "Outubro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "32 911 248",
+      "valor" : "32911248"
+    } ],
+    "Novembro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "33 285 865",
+      "valor" : "33285865"
+    } ],
+    "Dezembro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 580 641",
+      "valor" : "40580641"
+    } ],
+    "Janeiro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "31 052 413",
+      "valor" : "31052413"
+    } ],
+    "Fevereiro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "28 300 124",
+      "valor" : "28300124"
+    } ],
+    "Março de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "32 350 732",
+      "valor" : "32350732"
+    } ],
+    "Abril de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "35 239 100",
+      "valor" : "35239100"
+    } ],
+    "Maio de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "37 488 487",
+      "valor" : "37488487"
+    } ],
+    "Junho de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 170 900",
+      "valor" : "39170900"
+    } ],
+    "Julho de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "47 820 353",
+      "valor" : "47820353"
+    } ],
+    "Agosto de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "55 397 650",
+      "valor" : "55397650"
+    } ],
+    "Setembro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 227 794",
+      "valor" : "39227794"
+    } ],
+    "Outubro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 121 250",
+      "valor" : "39121250"
+    } ],
+    "Novembro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "38 162 249",
+      "valor" : "38162249"
+    } ],
+    "Dezembro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "45 760 660",
+      "valor" : "45760660"
+    } ],
+    "Janeiro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "35 218 153",
+      "valor" : "35218153"
+    } ],
+    "Fevereiro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "32 994 801",
+      "valor" : "32994801"
+    } ],
+    "Março de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "38 199 100",
+      "valor" : "38199100"
+    } ],
+    "Abril de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "39 574 849",
+      "valor" : "39574849"
+    } ],
+    "Maio de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "40 576 424",
+      "valor" : "40576424"
+    } ],
+    "Junho de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "41 435 869",
+      "valor" : "41435869"
+    } ],
+    "Julho de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "53 519 120",
+      "valor" : "53519120"
+    } ],
+    "Agosto de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "58 532 917",
+      "valor" : "58532917"
+    } ],
+    "Setembro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "43 466 981",
+      "valor" : "43466981"
+    } ],
+    "Outubro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Total",
+      "ind_string" : "42 818 400",
+      "valor" : "42818400"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

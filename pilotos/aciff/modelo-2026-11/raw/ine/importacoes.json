@@ -1,0 +1,597 @@
+[ {
+  "IndicadorCod" : "0012086",
+  "IndicadorDsg" : "Importações (€) de bens por Localização geográfica (NUTS - 2024), Tipo de comércio internacional e Tipo de bens (Nomenclatura combinada - NC2); Mensal - INE, Estatísticas do comércio internacional de bens",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0012086&lingua=PT",
+  "DataExtracao" : "2026-11-23T18:26:35.843Z",
+  "DataUltimoAtualizacao" : "2026-11-09",
+  "UltimoPref" : "Setembro de 2026",
+  "Dados" : {
+    "Janeiro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "45 954 463",
+      "valor" : "45954463"
+    } ],
+    "Fevereiro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "31 214 829",
+      "valor" : "31214829"
+    } ],
+    "Março de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "29 545 478",
+      "valor" : "29545478"
+    } ],
+    "Abril de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "27 294 253",
+      "valor" : "27294253"
+    } ],
+    "Maio de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "34 853 951",
+      "valor" : "34853951"
+    } ],
+    "Junho de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "35 536 152",
+      "valor" : "35536152"
+    } ],
+    "Julho de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "35 334 737",
+      "valor" : "35334737"
+    } ],
+    "Agosto de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "29 566 510",
+      "valor" : "29566510"
+    } ],
+    "Setembro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "27 106 666",
+      "valor" : "27106666"
+    } ],
+    "Outubro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "40 709 077",
+      "valor" : "40709077"
+    } ],
+    "Novembro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "34 016 664",
+      "valor" : "34016664"
+    } ],
+    "Dezembro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_note" : "Os dados regionais relativos ao ano 2022 foram alvo de duas atualizações - a 18/09/2024 e a 31/12/2025 -, mantendo-se inalterados os valores totais a nível nacional em ambas as situações.",
+      "ind_string" : "41 131 829",
+      "valor" : "41131829"
+    } ],
+    "Janeiro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "40 887 946",
+      "valor" : "40887946"
+    } ],
+    "Fevereiro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "32 655 162",
+      "valor" : "32655162"
+    } ],
+    "Março de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "43 079 382",
+      "valor" : "43079382"
+    } ],
+    "Abril de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "36 752 464",
+      "valor" : "36752464"
+    } ],
+    "Maio de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "43 042 514",
+      "valor" : "43042514"
+    } ],
+    "Junho de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "25 694 173",
+      "valor" : "25694173"
+    } ],
+    "Julho de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "27 569 075",
+      "valor" : "27569075"
+    } ],
+    "Agosto de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "22 266 365",
+      "valor" : "22266365"
+    } ],
+    "Setembro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "28 142 638",
+      "valor" : "28142638"
+    } ],
+    "Outubro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "23 367 794",
+      "valor" : "23367794"
+    } ],
+    "Novembro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "27 502 568",
+      "valor" : "27502568"
+    } ],
+    "Dezembro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "29 141 360",
+      "valor" : "29141360"
+    } ],
+    "Janeiro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "44 045 240",
+      "valor" : "44045240"
+    } ],
+    "Fevereiro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "31 745 295",
+      "valor" : "31745295"
+    } ],
+    "Março de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "25 849 104",
+      "valor" : "25849104"
+    } ],
+    "Abril de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "34 736 405",
+      "valor" : "34736405"
+    } ],
+    "Maio de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "28 770 166",
+      "valor" : "28770166"
+    } ],
+    "Junho de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "27 214 296",
+      "valor" : "27214296"
+    } ],
+    "Julho de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "33 458 961",
+      "valor" : "33458961"
+    } ],
+    "Agosto de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "26 590 500",
+      "valor" : "26590500"
+    } ],
+    "Setembro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "25 937 511",
+      "valor" : "25937511"
+    } ],
+    "Outubro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "34 694 751",
+      "valor" : "34694751"
+    } ],
+    "Novembro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "34 746 839",
+      "valor" : "34746839"
+    } ],
+    "Dezembro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "30 568 312",
+      "valor" : "30568312"
+    } ],
+    "Janeiro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "36 730 866",
+      "valor" : "36730866"
+    } ],
+    "Fevereiro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "35 033 769",
+      "valor" : "35033769"
+    } ],
+    "Março de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "25 863 502",
+      "valor" : "25863502"
+    } ],
+    "Abril de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "28 814 496",
+      "valor" : "28814496"
+    } ],
+    "Maio de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "36 472 977",
+      "valor" : "36472977"
+    } ],
+    "Junho de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "30 401 361",
+      "valor" : "30401361"
+    } ],
+    "Julho de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "26 418 378",
+      "valor" : "26418378"
+    } ],
+    "Agosto de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "22 726 886",
+      "valor" : "22726886"
+    } ],
+    "Setembro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "28 041 111",
+      "valor" : "28041111"
+    } ],
+    "Outubro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "30 851 947",
+      "valor" : "30851947"
+    } ],
+    "Novembro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "18 802 499",
+      "valor" : "18802499"
+    } ],
+    "Dezembro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "18 184 268",
+      "valor" : "18184268"
+    } ],
+    "Janeiro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "29 887 115",
+      "valor" : "29887115"
+    } ],
+    "Fevereiro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "28 080 101",
+      "valor" : "28080101"
+    } ],
+    "Março de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "27 923 726",
+      "valor" : "27923726"
+    } ],
+    "Abril de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "26 965 692",
+      "valor" : "26965692"
+    } ],
+    "Maio de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "27 212 894",
+      "valor" : "27212894"
+    } ],
+    "Junho de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "31 949 250",
+      "valor" : "31949250"
+    } ],
+    "Julho de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "34 319 743",
+      "valor" : "34319743"
+    } ],
+    "Agosto de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "30 960 762",
+      "valor" : "30960762"
+    } ],
+    "Setembro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "T",
+      "dim_3_t" : "Comércio internacional",
+      "dim_4" : "T",
+      "dim_4_t" : "Total",
+      "ind_string" : "23 814 479",
+      "valor" : "23814479"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

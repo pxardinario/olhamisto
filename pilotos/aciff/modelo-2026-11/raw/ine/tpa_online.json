@@ -1,0 +1,671 @@
+[ {
+  "IndicadorCod" : "0012848",
+  "IndicadorDsg" : "Compras através de Terminais de Pagamento Automático (€) por Localização geográfica (NUTS - 2024) e Forma de compra; Mensal - SIBS, Estatísticas das operações da Rede Multibanco",
+  "MetaInfUrl" : "https://www.ine.pt/bddXplorer/htdocs/minfo.jsp?var_cd=0012848&lingua=PT",
+  "DataExtracao" : "2026-11-23T18:20:09.903Z",
+  "DataUltimoAtualizacao" : "2026-11-16",
+  "UltimoPref" : "Outubro de 2026",
+  "Dados" : {
+    "Janeiro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "96 572",
+      "valor" : "96572"
+    } ],
+    "Fevereiro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "120 481",
+      "valor" : "120481"
+    } ],
+    "Março de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "32 602",
+      "valor" : "32602"
+    } ],
+    "Abril de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "6 184",
+      "valor" : "6184"
+    } ],
+    "Maio de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "17 378",
+      "valor" : "17378"
+    } ],
+    "Junho de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "50 740",
+      "valor" : "50740"
+    } ],
+    "Julho de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "98 482",
+      "valor" : "98482"
+    } ],
+    "Agosto de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "194 817",
+      "valor" : "194817"
+    } ],
+    "Setembro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "118 208",
+      "valor" : "118208"
+    } ],
+    "Outubro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "58 887",
+      "valor" : "58887"
+    } ],
+    "Novembro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "12 091",
+      "valor" : "12091"
+    } ],
+    "Dezembro de 2020" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "14 033",
+      "valor" : "14033"
+    } ],
+    "Janeiro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "15 342",
+      "valor" : "15342"
+    } ],
+    "Fevereiro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "8 377",
+      "valor" : "8377"
+    } ],
+    "Março de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "21 963",
+      "valor" : "21963"
+    } ],
+    "Abril de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "29 134",
+      "valor" : "29134"
+    } ],
+    "Maio de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "70 749",
+      "valor" : "70749"
+    } ],
+    "Junho de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "242 537",
+      "valor" : "242537"
+    } ],
+    "Julho de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "329 912",
+      "valor" : "329912"
+    } ],
+    "Agosto de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "589 069",
+      "valor" : "589069"
+    } ],
+    "Setembro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "239 239",
+      "valor" : "239239"
+    } ],
+    "Outubro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "152 099",
+      "valor" : "152099"
+    } ],
+    "Novembro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "84 749",
+      "valor" : "84749"
+    } ],
+    "Dezembro de 2021" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "82 760",
+      "valor" : "82760"
+    } ],
+    "Janeiro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "64 869",
+      "valor" : "64869"
+    } ],
+    "Fevereiro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "123 965",
+      "valor" : "123965"
+    } ],
+    "Março de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "118 091",
+      "valor" : "118091"
+    } ],
+    "Abril de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "202 914",
+      "valor" : "202914"
+    } ],
+    "Maio de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "228 245",
+      "valor" : "228245"
+    } ],
+    "Junho de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "328 828",
+      "valor" : "328828"
+    } ],
+    "Julho de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "633 079",
+      "valor" : "633079"
+    } ],
+    "Agosto de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "742 836",
+      "valor" : "742836"
+    } ],
+    "Setembro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "282 175",
+      "valor" : "282175"
+    } ],
+    "Outubro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "158 545",
+      "valor" : "158545"
+    } ],
+    "Novembro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "95 840",
+      "valor" : "95840"
+    } ],
+    "Dezembro de 2022" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "183 032",
+      "valor" : "183032"
+    } ],
+    "Janeiro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "183 096",
+      "valor" : "183096"
+    } ],
+    "Fevereiro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "134 888",
+      "valor" : "134888"
+    } ],
+    "Março de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "151 463",
+      "valor" : "151463"
+    } ],
+    "Abril de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "321 245",
+      "valor" : "321245"
+    } ],
+    "Maio de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "287 665",
+      "valor" : "287665"
+    } ],
+    "Junho de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "83 659",
+      "valor" : "83659"
+    } ],
+    "Julho de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "128 042",
+      "valor" : "128042"
+    } ],
+    "Agosto de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "115 103",
+      "valor" : "115103"
+    } ],
+    "Setembro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "63 822",
+      "valor" : "63822"
+    } ],
+    "Outubro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "42 387",
+      "valor" : "42387"
+    } ],
+    "Novembro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "13 815",
+      "valor" : "13815"
+    } ],
+    "Dezembro de 2023" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "26 783",
+      "valor" : "26783"
+    } ],
+    "Janeiro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "12 897",
+      "valor" : "12897"
+    } ],
+    "Fevereiro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "18 075",
+      "valor" : "18075"
+    } ],
+    "Março de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "87 823",
+      "valor" : "87823"
+    } ],
+    "Abril de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "106 721",
+      "valor" : "106721"
+    } ],
+    "Maio de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "158 750",
+      "valor" : "158750"
+    } ],
+    "Junho de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "156 450",
+      "valor" : "156450"
+    } ],
+    "Julho de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "357 118",
+      "valor" : "357118"
+    } ],
+    "Agosto de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "640 344",
+      "valor" : "640344"
+    } ],
+    "Setembro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "295 626",
+      "valor" : "295626"
+    } ],
+    "Outubro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "282 780",
+      "valor" : "282780"
+    } ],
+    "Novembro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "200 947",
+      "valor" : "200947"
+    } ],
+    "Dezembro de 2024" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "190 164",
+      "valor" : "190164"
+    } ],
+    "Janeiro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "73 430",
+      "valor" : "73430"
+    } ],
+    "Fevereiro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "94 967",
+      "valor" : "94967"
+    } ],
+    "Março de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "509 973",
+      "valor" : "509973"
+    } ],
+    "Abril de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "2 844 555",
+      "valor" : "2844555"
+    } ],
+    "Maio de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "3 164 906",
+      "valor" : "3164906"
+    } ],
+    "Junho de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "3 500 310",
+      "valor" : "3500310"
+    } ],
+    "Julho de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "4 143 611",
+      "valor" : "4143611"
+    } ],
+    "Agosto de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "4 444 736",
+      "valor" : "4444736"
+    } ],
+    "Setembro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "4 294 564",
+      "valor" : "4294564"
+    } ],
+    "Outubro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "4 138 204",
+      "valor" : "4138204"
+    } ],
+    "Novembro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "4 318 386",
+      "valor" : "4318386"
+    } ],
+    "Dezembro de 2025" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "4 491 358",
+      "valor" : "4491358"
+    } ],
+    "Janeiro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "3 585 356",
+      "valor" : "3585356"
+    } ],
+    "Fevereiro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "3 127 063",
+      "valor" : "3127063"
+    } ],
+    "Março de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "3 163 188",
+      "valor" : "3163188"
+    } ],
+    "Abril de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "3 748 585",
+      "valor" : "3748585"
+    } ],
+    "Maio de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "3 359 393",
+      "valor" : "3359393"
+    } ],
+    "Junho de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "3 819 271",
+      "valor" : "3819271"
+    } ],
+    "Julho de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "4 866 034",
+      "valor" : "4866034"
+    } ],
+    "Agosto de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "4 651 270",
+      "valor" : "4651270"
+    } ],
+    "Setembro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "4 169 471",
+      "valor" : "4169471"
+    } ],
+    "Outubro de 2026" : [ {
+      "geocod" : "1920605",
+      "geodsg" : "Figueira da Foz",
+      "dim_3" : "2",
+      "dim_3_t" : "Compras online",
+      "ind_string" : "4 549 158",
+      "valor" : "4549158"
+    } ]
+  },
+  "Sucesso" : {
+    "Verdadeiro" : [ {
+      "Msg" : "OK"
+    } ]
+  }
+} ]

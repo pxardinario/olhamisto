@@ -1,0 +1,304 @@
+// Gera a edição modelo do Barómetro ACIFF (HTML A4 paginado) com o sistema de design do Boletim Turístico.
+// Uso: node pilotos/aciff/modelo-2026-11/build.mjs [pasta dos recursos da skill boletim-turismo-aciff]
+// Os recursos (tipos de letra, logótipo, fotografia e ondas da capa) não estão no repositório:
+// passam-se por argumento ou pela variável ACIFF_ASSETS. A saída fica em saida/ (fora do git).
+import fs from "node:fs";
+import path from "node:path";
+import assert from "node:assert/strict";
+
+const DIR = path.dirname(new URL(import.meta.url).pathname);
+const A = path.resolve(process.argv[2] || process.env.ACIFF_ASSETS || "");
+assert.ok(fs.existsSync(path.join(A, "aciff.svg")), "Indicar a pasta assets da skill boletim-turismo-aciff");
+const D = JSON.parse(fs.readFileSync(path.join(DIR, "data.json"), "utf8"));
+const { cartoes: K, estrangeiros: LE, externo: X, empresas: EM, desemprego: U, turismo: T, eletricidade: E, credito: C, setor: S, concursos: CO, fundos: F } = D;
+const SI = S.ipc, SR = S.retalho, SC = S.confianca;
+
+// ---------- formatação (norma do Boletim Turístico: espaço nos milhares, vírgula decimal) ----------
+const MINUS = "−";
+function num(x, dec = 0) {
+  const neg = x < 0;
+  const [i, d] = Math.abs(x).toFixed(dec).split(".");
+  return (neg ? MINUS : "") + i.replace(/\B(?=(\d{3})+(?!\d))/g, " ") + (d ? "," + d : "");
+}
+const sgn = (x, dec = 1) => (x > 0 ? "+" : "") + num(x, dec);
+const MES = ["jan.", "fev.", "mar.", "abr.", "mai.", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
+const MESL = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+const mesAno = (p) => `${MESL[+p.slice(5, 7) - 1]} de ${p.slice(0, 4)}`;
+const dia = (iso) => `${+iso.slice(8, 10)} ${MES[+iso.slice(5, 7) - 1]}`;
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const eur = (v) => (v == null ? "sem preço base" : `${num(Math.round(v / 1000))} mil €`);
+const f = (name) => "file://" + path.join(A, name);
+
+// ---------- gráficos ----------
+function spark(serie, w = 150, h = 34) {
+  const v = serie.map((r) => r.valor), lo = Math.min(...v), hi = Math.max(...v), p = 4;
+  const x = (i) => p + (i * (w - 2 * p)) / (v.length - 1), y = (val) => h - p - ((val - lo) / (hi - lo || 1)) * (h - 2 * p);
+  const pts = v.map((val, i) => `${x(i).toFixed(1)},${y(val).toFixed(1)}`);
+  return `<svg viewBox="0 0 ${w} ${h}" class="spark"><path d="M${x(0)},${h - p} L${pts.join(" L")} L${x(v.length - 1)},${h - p} Z" fill="#e4f1f0"/><polyline points="${pts.join(" ")}" fill="none" stroke="#4b8697" stroke-width="1.4"/><circle cx="${x(v.length - 1).toFixed(1)}" cy="${y(v.at(-1)).toFixed(1)}" r="2.6" fill="#3f407d"/></svg>`;
+}
+function barsMAT() {
+  const s = E.serie_mat, W = 500, H = 178, L = 30, R = 8, Tp = 14, B = 22, max = 100;
+  const bw = (W - L - R) / s.length, y = (v) => Tp + (1 - v / max) * (H - Tp - B);
+  let g = "";
+  for (const t of [0, 25, 50, 75, 100]) g += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="#d9d9d9" stroke-width=".6"/><text x="${L - 5}" y="${y(t) + 3}" class="ax" text-anchor="end">${t}</text>`;
+  s.forEach((r, i) => {
+    const last = i === s.length - 1;
+    g += `<rect x="${(L + i * bw + bw * 0.16).toFixed(1)}" y="${y(r.valor).toFixed(1)}" width="${(bw * 0.68).toFixed(1)}" height="${(y(0) - y(r.valor)).toFixed(1)}" fill="${last ? "#ffc000" : "#4472c4"}"/>`;
+    if (r.periodo.endsWith("-01")) g += `<text x="${(L + i * bw).toFixed(1)}" y="${H - 7}" class="ax">${r.periodo.slice(0, 4)}</text>`;
+    if (last) g += `<text x="${(L + i * bw + bw / 2).toFixed(1)}" y="${y(r.valor) - 4}" class="ax" text-anchor="end" style="font-weight:700;fill:#404040">${num(r.valor, 1)}</text>`;
+  });
+  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;display:block">${g}</svg>`;
+}
+// barras agrupadas para o radar (dados ilustrativos)
+function barsRadar(groups) {
+  const W = 330, H = 185, L = 28, R = 6, Tp = 12, B = 22, lo = -10, hi = 30;
+  const y = (v) => Tp + (1 - (v - lo) / (hi - lo)) * (H - Tp - B), gw = (W - L - R) / groups.length;
+  let g = "";
+  for (const t of [-10, 0, 10, 20, 30]) g += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="${t === 0 ? "#808080" : "#d9d9d9"}" stroke-width="${t === 0 ? 0.9 : 0.6}"/><text x="${L - 5}" y="${y(t) + 3}" class="ax" text-anchor="end">${sgn(t, 0)}</text>`;
+  groups.forEach((gr, i) => {
+    const cx = L + i * gw + gw / 2;
+    [[gr.a, "#4472c4", -17], [gr.c, "#70ad47", 3]].forEach(([v, col, dx]) => {
+      const top = Math.min(y(v), y(0)), hgt = Math.abs(y(v) - y(0));
+      g += `<rect x="${cx + dx}" y="${top}" width="14" height="${hgt}" fill="${col}"/><text x="${cx + dx + 7}" y="${v >= 0 ? top - 3 : top + hgt + 8}" class="ax" text-anchor="middle" style="fill:#404040">${sgn(v, 0)}</text>`;
+    });
+    g += `<text x="${cx}" y="${H - 6}" class="ax" text-anchor="middle">${gr.nome}</text>`;
+  });
+  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;display:block">${g}</svg>`;
+}
+
+// ---------- blocos ----------
+const band = (l1, l2) => `<div class="band"><h1>${l1}<br>${l2}</h1></div>`;
+let pageNo = 0;
+const footer = () => `<div class="frule"></div><div class="fnote">Barómetro da ACIFF · edição modelo · novembro de 2026 · ${++pageNo}</div><img class="flogo" src="${f("aciff.svg")}">`;
+const page = (l1, l2, inner) => `<div class="page">${band(l1, l2)}<div class="content">${inner}</div>${footer()}</div>`;
+const tag = (t = "Texto ilustrativo") => `<span class="tag">${t}</span>`;
+const card = (lbl, val) => `<div class="card"><div class="cardtxt"><div class="cardlbl">${lbl}</div><div class="cardval">${val}</div></div></div>`;
+const sub = (cells) => `<div class="subrow">${cells.map(([l, v]) => `<div class="subc"><div class="sublbl">${l}</div><div class="subval">${v}</div></div>`).join("")}</div>`;
+const tile = (lbl, val, cells, serie) => `<div class="tile">${card(lbl, val)}${sub(cells)}<div class="sparkbox">${spark(serie)}</div></div>`;
+const destaque = (big, lbl, h, a, p, q) => `<div class="dq"><div class="dqnum"><div class="dqbig">${big}</div><div class="dqlbl">${lbl}</div></div><div class="dqtxt"><h3>${h}</h3><p><b>O que aconteceu.</b> ${a}</p><p><b>Porque importa.</b> ${p}</p><p class="act"><b>O que fazer.</b> ${q}</p></div></div>`;
+const row = (cells, cls = "") => `<tr class="${cls}">${cells.map((c, i) => `<td class="${i ? "v" : "l"}">${c}</td>`).join("")}</tr>`;
+
+// ---------- capa ----------
+const TXT = "position:absolute;left:63.8pt;font-family:'Barlow Condensed',sans-serif;color:#fff;text-shadow:0 1pt 4pt rgba(40,20,90,.45);";
+const capa = `<div class="page" style="background:#6d5aa8;">
+<img src="${f("capa-foto.jpg")}" style="position:absolute;left:-487pt;top:0;width:1263.5pt;height:842.6pt;">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(168,140,214,.62) 0%, rgba(120,88,190,.50) 45%, rgba(96,84,186,.55) 70%, rgba(214,208,236,.80) 100%);"></div>
+<svg viewBox="0 0 595.5 842.25" style="position:absolute;left:0;top:0;width:595.5pt;height:842.25pt;">
+<path d="M0,70 C120,10 300,20 420,90 C500,135 560,150 595.5,120 L595.5,0 L0,0 Z" fill="rgba(255,255,255,.22)"/>
+<path d="M0,150 C150,60 330,90 430,170 C500,215 560,190 595.5,150 L595.5,0 L0,0 Z" fill="rgba(255,255,255,.14)"/>
+<path d="M0,560 C130,640 300,650 420,590 C500,550 560,560 595.5,600 L595.5,842.25 L0,842.25 Z" fill="rgba(210,200,240,.34)"/>
+<path d="M0,640 C120,720 290,730 420,670 C500,632 560,640 595.5,676 L595.5,842.25 L0,842.25 Z" fill="rgba(236,232,247,.62)"/>
+<path d="M0,720 C140,770 300,770 430,730 C510,706 565,712 595.5,730 L595.5,842.25 L0,842.25 Z" fill="rgba(245,243,251,.86)"/>
+</svg>
+<p style="${TXT}top:369.3pt;font-weight:700;font-size:32pt;line-height:1.05;text-transform:uppercase;">Barómetro económico<br>da Figueira da Foz</p>
+<p style="${TXT}top:446.2pt;font-weight:200;font-size:19pt;text-transform:uppercase;letter-spacing:.5pt;">Edição modelo</p>
+<div style="position:absolute;left:0;top:482pt;width:340pt;height:2pt;background:#fff;"></div><div style="position:absolute;left:334pt;top:477.5pt;width:11pt;height:11pt;border-radius:6pt;border:2pt solid #fff;background:#8a72c4;"></div>
+<p style="${TXT}top:492pt;font-weight:400;font-size:15pt;">novembro 2026</p>
+<p style="${TXT}left:59.5pt;top:548pt;font-weight:700;font-size:21pt;text-transform:uppercase;color:#d9f1f4;">Comércio · Indústria · Turismo</p>
+<img style="position:absolute;left:239pt;top:772pt;width:116pt;height:auto;" src="${f("aciff.svg")}">
+</div>`;
+
+// ---------- página 1: abertura e destaques ----------
+const fase = "21 de dezembro de 2026";
+const p1 = page("Barómetro da Figueira da Foz", "novembro 2026", `
+<div class="section">Nota de abertura ${tag()}</div>
+<div class="nota"><p>Espaço para 60 a 80 palavras da direção da ACIFF: o que marcou o mês para os associados, o que a associação está a fazer e para onde chama a atenção nesta edição. É o único texto do Barómetro escrito na primeira pessoa da associação, e abre todas as edições.</p><p class="ass">Direção da ACIFF</p></div>
+<div class="section" style="margin-top:22pt">Três destaques do mês</div>
+${destaque(`${sgn(K.var)}%`, "compras com cartão no concelho<br>outubro de 2026", "As compras com cartão na Figueira crescem acima da inflação",
+    `Em outubro, as compras com cartão nos terminais do concelho somaram ${num(K.total_meur, 1)} milhões de euros, mais ${num(K.var, 1)}% do que um ano antes. De janeiro a outubro, a subida é de ${num(K.var_acum, 1)}%.`,
+    `Descontada a inflação (${num(SI.total, 1)}%), o crescimento ronda ${num(K.var_real, 1)}%. O indicador mede a despesa feita no concelho, por residentes e visitantes.`,
+    `Comparar com a evolução das próprias vendas: quem cresce menos de ${num(K.var, 1)}% está a crescer abaixo do mercado local.`)}
+${destaque(`${sgn(X.exp_var_acum)}%`, "exportações do concelho<br>janeiro a setembro de 2026", "As exportações sobem em setembro, mas o ano continua abaixo de 2025",
+    `As empresas do concelho exportaram ${num(X.exp_meur, 1)} milhões de euros em setembro, mais ${num(X.exp_var, 1)}% do que um ano antes. De janeiro a setembro somam ${num(X.exp_acum_meur, 1)} milhões, menos ${num(-X.exp_var_acum, 1)}%.`,
+    `Os valores mensais oscilam muito, por isso o acumulado do ano é a medida mais fiável, e continua negativo. As importações também recuam (${sgn(X.imp_var_acum)}%).`,
+    "Fornecedores da indústria exportadora: acompanhar os próximos meses antes de assumir que a subida de setembro se mantém.")}
+${destaque("21 dez.", "fecho da fase de candidaturas<br>apoio à contratação qualificada", "Apoio europeu para PME que contratem licenciados, mestres ou doutorados",
+    `O Centro 2030 apoia a contratação de recursos humanos altamente qualificados por micro, pequenas e médias empresas. A fase atual de candidaturas fecha a ${fase}, e o aviso fica aberto até 26 de fevereiro de 2027.`,
+    "É um apoio dirigido a PME, com 10 milhões de euros nos dois avisos: um para territórios de baixa densidade e outro para os restantes.",
+    "Empresas que planeiam contratar quadros qualificados: confirmar em qual dos dois avisos o concelho se enquadra e ler as condições no texto oficial (página de Oportunidades).")}
+`);
+
+// ---------- página 2: painel e gráfico do mês ----------
+const p2 = page("Painel de indicadores", "comuns aos três setores", `
+<div class="section">Seis sinais da economia local e nacional</div>
+<div class="tiles">
+${tile("Compras com cartão no concelho<br>outubro 2026", `${num(K.total_meur, 1)} M€`, [["Var. homóloga", `${sgn(K.var)}%`], ["Acumulado do ano", `${sgn(K.var_acum)}%`]], K.serie)}
+${tile("Desemprego registado no concelho<br>outubro 2026", num(U.valor), [["Var. homóloga", `${sgn(U.var)}%`], ["IEFP Centro", `${sgn(U.var_centro)}%`]], U.serie)}
+${tile("Empresas constituídas no concelho<br>janeiro a setembro 2026", num(EM.constituidas), [["Jan. a set. 2025", num(EM.constituidas_ant)], ["Dissolvidas 2026", num(EM.dissolvidas)]], EM.serie)}
+${tile("Juro dos novos empréstimos até 1 M€<br>setembro 2026 · Portugal", `${num(C.valor, 2)}%`, [["Setembro 2025", `${num(C.ano_anterior, 2)}%`], ["Subidas seguidas", `${C.subidas_consecutivas} meses`]], C.serie)}
+${tile("Inflação<br>outubro 2026 · Portugal", `${num(SI.total, 1)}%`, [["Outubro 2025", `${num(SI.total_ano_anterior, 1)}%`], ["Restauração", `${num(SI.restauracao, 1)}%`]], SI.serie_total)}
+${tile("Confiança dos consumidores<br>outubro 2026 · Portugal", num(SC.consumidores, 1), [["Setembro 2026", num(SC.consumidores_mes_anterior, 1)], ["Mínimo desde", "abr. 2026"]], SC.serie_cons)}
+</div>
+<div class="source">Fontes: INE/SIBS, IEFP, INE, Banco de Portugal. Linhas: evolução mensal até ao mês indicado. Variações face ao mesmo mês do ano anterior.</div>
+<div class="section" style="margin-top:18pt">Gráfico do mês</div>
+<div class="chartfull"><div class="ctitle">Consumo de eletricidade em média e alta tensão na Figueira da Foz (GWh por mês)</div>${barsMAT()}</div>
+<div class="source">Fonte: E-REDES, energia ativa faturada (muito alta, alta e média tensão), janeiro de 2024 a julho de 2026; um mês pode ainda ser corrigido.</div>
+<div class="analysis"><p>Em julho de 2026, o consumo faturado em média e alta tensão no concelho foi de <b>${num(E.mat, 1)} GWh</b>, contra ${num(E.mat_ano_anterior, 1)} GWh um ano antes (<b>${sgn(E.var_mat)}%</b>). A quebra vem toda da freguesia de Lavos: ${num(E.lavos_ano_anterior, 1)} GWh em julho de 2025, ${num(E.lavos, 1)} GWh em julho de 2026. No país, o mesmo consumo variou ${sgn(E.var_pais_mat)}%.</p><p>A queda pode refletir uma paragem de produção, autoprodução de energia ou um acerto de faturação. Os dados públicos não distinguem estas hipóteses.</p></div>
+`);
+
+// ---------- página 3: comércio e indústria ----------
+const th = `<tr class="hd"><td class="l">Indicador</td><td>Âmbito</td><td>Período</td><td>Valor</td><td>Var. homóloga</td></tr>`;
+const p3 = page("Setores", "comércio e restauração · indústria", `
+<div class="section">Comércio e restauração</div>
+<table class="ind">${th}
+${row(["Compras com cartão, total", "Concelho", "out. 2026", `${num(K.total_meur, 1)} M€`, `${sgn(K.var)}%`])}
+${row(["Compras com cartão classificadas como online", "Concelho", "out. 2026", `${num(K.online_meur, 1)} M€`, `${sgn(K.var_online)}%`])}
+${row(["Preços dos serviços de restauração", "Portugal", "out. 2026", "", `${sgn(SI.restauracao)}%`])}
+${row(["Preços dos produtos alimentares e bebidas não alcoólicas", "Portugal", "out. 2026", "", `${sgn(SI.alimentares)}%`])}
+${row(["Volume de vendas no comércio a retalho", "Portugal", "set. 2026", "", `${sgn(SR.total)}%`])}
+</table>
+<div class="source">Fontes: INE/SIBS (compras em terminais de pagamento automático), INE (índice de preços no consumidor e índice de volume de negócios no comércio).</div>
+<div class="analysis"><p>As compras com cartão no concelho somaram <b>${num(K.total_meur, 1)} milhões de euros</b> em outubro, mais <b>${num(K.var, 1)}%</b> do que um ano antes. Descontada a inflação, a subida ronda ${num(K.var_real, 1)}%. As compras classificadas como online pesam ${num(K.peso_online, 1)}% do total.</p><p>No país, o volume de vendas do comércio a retalho recuou ${num(-SR.total, 1)}% em setembro e a confiança dos consumidores caiu em outubro para ${num(SC.consumidores, 1)}, o valor mais baixo desde ${mesAno(SC.consumidores_minimo_desde)}. A despesa local cresce, mas o consumidor nacional entra na época de Natal mais cauteloso.</p><p>Os preços dos serviços de restauração sobem ${num(SI.restauracao, 1)}%, acima da inflação total desde ${mesAno(SI.restauracao_acima_desde)}. Os produtos alimentares sobem ${num(SI.alimentares, 1)}%.</p></div>
+
+<div class="section" style="margin-top:30pt">Indústria</div>
+<table class="ind">${th}
+${row(["Exportações de bens", "Concelho", "set. 2026", `${num(X.exp_meur, 1)} M€`, `${sgn(X.exp_var)}%`])}
+${row(["Exportações de bens, acumulado", "Concelho", "jan. a set. 2026", `${num(X.exp_acum_meur, 1)} M€`, `${sgn(X.exp_var_acum)}%`])}
+${row(["Importações de bens, acumulado", "Concelho", "jan. a set. 2026", `${num(X.imp_acum_meur, 1)} M€`, `${sgn(X.imp_var_acum)}%`])}
+${row(["Eletricidade em média e alta tensão", "Concelho", "jul. 2026", `${num(E.mat, 1)} GWh`, `${sgn(E.var_mat)}%`])}
+${row(["Juro dos novos empréstimos até 1 M€ às empresas", "Portugal", "set. 2026", `${num(C.valor, 2)}%`, `+${num(C.var_pp, 2)} p.p.`])}
+</table>
+<div class="source">Fontes: INE (comércio internacional de bens por município), E-REDES, Banco de Portugal. A confiança da indústria transformadora (INE) entra nas edições regulares.</div>
+<div class="analysis"><p>As exportações do concelho somaram <b>${num(X.exp_meur, 1)} milhões de euros</b> em setembro, mais ${num(X.exp_var, 1)}% do que um ano antes. No acumulado de janeiro a setembro, porém, estão em <b>${num(X.exp_acum_meur, 1)} milhões</b>, ${num(-X.exp_var_acum, 1)}% abaixo de 2025. As importações acumuladas recuam ${num(-X.imp_var_acum, 1)}%.</p><p>O consumo de eletricidade em média e alta tensão caiu ${num(-E.var_mat, 1)}% em julho, concentrado na freguesia de Lavos (ver o gráfico do mês). O crédito novo às empresas encarece há ${C.subidas_consecutivas} meses seguidos: a taxa média dos empréstimos até 1 milhão de euros está em ${num(C.valor, 2)}%, contra ${num(C.ano_anterior, 2)}% um ano antes.</p></div>
+`);
+
+// ---------- página 4: turismo e radar ----------
+const RAD = { grupos: [{ nome: "Comércio", a: 6, c: -2 }, { nome: "Indústria", a: 12, c: 8 }, { nome: "Turismo", a: 24, c: 10 }], atividade: 14, confianca: 6, n: 47 };
+RAD.indice = (RAD.atividade + RAD.confianca) / 2;
+const p4 = page("Turismo", "e radar dos associados", `
+<div class="section">Turismo</div>
+<div class="tiles t3">
+<div class="tile">${card("Dormidas no concelho<br>setembro 2026", num(T.dormidas))}${sub([["Var. homóloga", `${sgn(T.var_dormidas)}%`], ["Portugal", `${sgn(T.var_portugal)}%`]])}</div>
+<div class="tile">${card("Estada média<br>setembro 2026", `${num(T.estada, 2)} <span class="unit">noites</span>`)}${sub([["Setembro 2025", num(T.estada_ano_anterior, 2)], ["Hóspedes", `${sgn(T.var_hospedes)}%`]])}</div>
+<div class="tile">${card("Levantamentos com cartões estrangeiros<br>outubro 2026", `${num(LE.valor / 1e6, 1)} M€`)}${sub([["Var. homóloga", `${sgn(LE.var)}%`], ["Acumulado do ano", `${sgn(LE.var_acum)}%`]])}</div>
+</div>
+<div class="source">Fontes: INE (dormidas e hóspedes, setembro preliminar), INE/SIBS (levantamentos em caixas Multibanco).</div>
+<div class="analysis"><p>Em setembro, a Figueira da Foz registou <b>${num(T.dormidas)} dormidas</b>, mais <b>${num(T.var_dormidas, 1)}%</b> do que um ano antes, com mais hóspedes (${sgn(T.var_hospedes)}%) e estadias mais longas. Em Portugal, a subida foi de ${num(T.var_portugal, 1)}%. Já os levantamentos com cartões estrangeiros recuaram ${num(-LE.var, 1)}% em outubro e ${num(-LE.var_acum, 1)}% no acumulado do ano.</p><p>A análise completa do trimestre, com a comparação regional e o radar competitivo, está no Boletim Turístico do 3.º trimestre de 2026.</p></div>
+
+<div class="section" style="margin-top:26pt">Radar de atividade e confiança dos associados ${tag("Dados ilustrativos")}</div>
+<div class="radarwrap"><div class="wm">DADOS ILUSTRATIVOS</div>
+<div class="midrow"><div class="chartcol"><div class="chart"><div class="ctitle">Saldo de respostas por setor (pontos)</div>${barsRadar(RAD.grupos)}<div class="legend"><span class="lg"><span class="sw" style="background:#4472c4"></span>Radar de atividade</span><span class="lg"><span class="sw" style="background:#70ad47"></span>Confiança</span></div></div></div>
+<div class="rail">${card("Índice dos associados<br>novembro 2026", sgn(RAD.indice, 0))}${sub([["Atividade", sgn(RAD.atividade, 0)], ["Confiança", sgn(RAD.confianca, 0)]])}${card("Respostas recebidas", String(RAD.n))}${sub([["Comércio", "21"], ["Indústria", "11"], ["Turismo", "15"]])}</div></div>
+</div>
+<div class="analysis"><p><b>Como se lê.</b> Cada associado responde a duas perguntas com um clique, de forma anónima. <b>Radar de atividade:</b> «A sua atividade no último mês, face ao mesmo mês do ano passado, foi maior, igual ou menor?» <b>Confiança:</b> «Para os próximos três meses, face aos mesmos meses do ano passado, espera uma atividade melhor, igual ou pior?»</p><p>O saldo é a percentagem de respostas positivas menos a de negativas, e o índice é a média dos dois saldos. A metodologia inspira-se no programa europeu de inquéritos de conjuntura. Os valores desta página são fictícios e servem só para mostrar o formato.</p></div>
+`);
+
+// ---------- página 5: entrevista ----------
+const QA = [
+  ["Como correu o último trimestre no seu negócio?", "Resposta de três a quatro linhas, escrita pelo próprio associado. O formato pede respostas diretas, com um exemplo concreto do dia a dia da empresa, mais do que um balanço institucional."],
+  ["Qual é hoje a sua maior dificuldade?", "Resposta de três a quatro linhas. As dificuldades repetem-se entre empresas do mesmo setor, e ao fim de alguns meses estas respostas mostram padrões que os indicadores não captam."],
+  ["Que decisão recente fez mais diferença?", "Resposta de três a quatro linhas. É a pergunta mais útil para os outros associados, porque descreve algo que podem experimentar no seu próprio negócio."],
+  ["O que espera dos próximos seis meses?", "Resposta de três a quatro linhas. Complementa o índice de confiança com as razões por trás da expectativa."],
+  ["O que a Figueira da Foz precisava para o seu setor crescer?", "Resposta de três a quatro linhas. Dá à ACIFF matéria para a sua ação institucional junto das entidades públicas."],
+];
+const p5 = page("Cinco perguntas", "a um associado", `
+<div class="section">A voz de quem está no terreno ${tag()}</div>
+<div class="perfil"><div class="foto">Fotografia<br>do associado</div><div><div class="pnome">[Nome do associado]</div><div class="pinfo">[Cargo] · [Empresa]</div><div class="pinfo">[Setor] · associado da ACIFF desde [ano]</div><p class="pintro">Todos os meses, um empresário associado responde por escrito às mesmas cinco perguntas. O setor roda entre comércio, indústria e turismo. As perguntas são fixas para as respostas se poderem comparar ao longo do tempo.</p></div></div>
+${QA.map(([q, a], i) => `<div class="qa"><div class="qn">${i + 1}</div><div><div class="q">${q}</div><p class="a">${a}</p></div></div>`).join("")}
+<div class="analysis" style="margin-top:14pt"><p><b>Como funciona.</b> A ACIFF indica o entrevistado e faz o primeiro contacto. As perguntas seguem por email e a resposta volta por escrito. O entrevistado aprova o texto final antes da publicação.</p></div>
+`);
+
+// ---------- página 6: oportunidades e agenda ----------
+const AV = {
+  "CENTRO2030-2026-14": ["Contratação de licenciados, mestres e doutorados", "PME em territórios não classificados como de baixa densidade. Fase atual até 21 dez."],
+  "CENTRO2030-2026-13": ["Contratação de licenciados, mestres e doutorados", "PME em territórios de baixa densidade. Fase atual até 21 dez."],
+  "MPr-2026-11": ["Projetos de investigação e desenvolvimento para criar ou melhorar produtos, processos ou serviços", "PME e empresas de pequena-média capitalização."],
+  "MPr-2026-8": ["Investimento produtivo inovador", "Só PME do plano de investimentos da rede de fornecedores da The Navigator Company."],
+  "COMPETE2030-2026-15": ["Projetos coletivos para acelerar a descarbonização das empresas", "Associações empresariais e entidades de I&D. A ACIFF é elegível pelo tipo de entidade."],
+};
+const avisos = Object.keys(AV).map((c) => { const x = F.empresas.find((e) => e.codigo === c); assert.ok(x, c); return x; }).sort((a, b) => a.fim.localeCompare(b.fim));
+const p6 = page("Oportunidades", "e agenda", `
+<div class="section">Concursos públicos da região com propostas abertas</div>
+<table class="ind op"><tr class="hd"><td>Prazo</td><td class="l">Objeto e entidade</td><td>Preço base</td></tr>
+${CO.abertos.map((a) => `<tr><td class="d">${dia(a.prazo)}</td><td class="l"><b>${esc(a.objeto)}</b><br><span class="mut">${esc(a.entidade)}</span></td><td class="v">${eur(a.preco_base)}</td></tr>`).join("")}
+</table>
+<div class="source">Fonte: IMPIC, Portal BASE; anúncios publicados até 13 de novembro de 2026. Em 2026, ${CO.pct_ate_10_dias}% dos ${num(CO.n_anuncios_2026)} concursos das entidades acompanhadas deram 10 dias ou menos para apresentar propostas: o alerta semanal por setor chega a tempo, o boletim mensal não.</div>
+
+<div class="section" style="margin-top:20pt">Apoios europeus abertos · seleção</div>
+<table class="ind op"><tr class="hd"><td>Fecha</td><td class="l">Aviso, o que financia e para quem</td><td>Dotação</td></tr>
+${avisos.map((x) => `<tr><td class="d">${dia(x.fim)} ${x.fim.slice(0, 4)}</td><td class="l"><b>${esc(AV[x.codigo][0])}</b> <span class="mut">(${esc(x.codigo)})</span><br><span class="mut">Para quem: ${esc(AV[x.codigo][1])}</span></td><td class="v">${num(x.dotacao_meur, 1)} M€</td></tr>`).join("")}
+</table>
+<div class="source">Fonte: Portugal 2030 (Centro 2030 e COMPETE 2030), texto oficial de cada aviso. Dotação total do aviso. A versão web lista os ${F.empresas.length} avisos abertos, com ligação ao documento oficial.</div>
+
+<div class="section" style="margin-top:20pt">Agenda e prazos ${tag("Exemplo ilustrativo")}</div>
+<table class="ind op">
+<tr><td class="d">[data]</td><td class="l"><b>Formação para associados</b><br><span class="mut">Tema, local e inscrição, indicados pela ACIFF</span></td></tr>
+<tr><td class="d">[data]</td><td class="l"><b>Evento ou feira do setor</b><br><span class="mut">Com ligação para mais informação</span></td></tr>
+<tr><td class="d">[data]</td><td class="l"><b>Prazos fiscais do mês</b><br><span class="mut">Ligação ao calendário fiscal divulgado pela ACIFF</span></td></tr>
+</table>
+
+<div class="fim"><p><b>Sobre esta edição modelo.</b> Os indicadores são reais, das fontes oficiais indicadas em cada página, consultadas até 8 de dezembro de 2026, e correspondem aos dados disponíveis a 24 de novembro de 2026. A nota de abertura, o radar dos associados, a entrevista e a agenda são ilustrativos e estão assinalados.</p><p><b>Indicação proposta para as edições regulares:</b> dados tratados com inteligência artificial, edição revista pela ACIFF.</p></div>
+`);
+
+const css = `
+@font-face { font-family:'Barlow Condensed'; font-weight:200; src:url('${f("fonts/barlow-200.woff")}'); }
+@font-face { font-family:'Barlow Condensed'; font-weight:400; src:url('${f("fonts/barlow-400.woff")}'); }
+@font-face { font-family:'Barlow Condensed'; font-weight:700; src:url('${f("fonts/barlow-700.woff")}'); }
+@page { size: 595.5pt 842.25pt; margin: 0; }
+* { box-sizing: border-box; margin:0; padding:0; }
+body { font-family:'Barlow Condensed', sans-serif; color:#000; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.page { position:relative; width:595.5pt; height:842.25pt; overflow:hidden; page-break-after:always; }
+.page:last-child { page-break-after:auto; }
+.band { position:absolute; left:0; top:21pt; width:595.5pt; height:69pt; background:#4b8697; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.band h1 { color:#fff; font-weight:700; font-size:24.7pt; line-height:1.02; text-align:center; text-transform:uppercase; letter-spacing:.3pt; }
+.content { position:absolute; left:59.6pt; top:106pt; width:502pt; }
+.section { color:#375da1; font-weight:700; font-size:14pt; text-transform:uppercase; margin-bottom:8pt; }
+.tag { display:inline-block; vertical-align:2.5pt; margin-left:6pt; background:#ffc000; color:#3a2c00; font-size:7.6pt; font-weight:700; letter-spacing:.4pt; padding:1.5pt 5pt; border-radius:2pt; }
+.source { font-size:8.8pt; color:#000; margin-top:6pt; line-height:1.28; }
+.card { background:#4b8697; display:flex; align-items:center; padding:7pt 6pt; min-height:48pt; margin-bottom:3pt; }
+.cardtxt { flex:1; text-align:center; }
+.cardlbl { color:#fff; font-weight:400; font-size:7.8pt; line-height:1.12; text-transform:uppercase; }
+.cardval { color:#fff; font-weight:700; font-size:19pt; line-height:1; margin-top:3pt; }
+.unit { font-weight:400; font-size:7.5pt; }
+.subrow { display:flex; gap:3pt; margin-bottom:4pt; }
+.subc { flex:1; background:#e4f1f0; padding:4pt 1pt; text-align:center; }
+.sublbl { color:#41728f; font-size:6.6pt; font-weight:400; text-transform:uppercase; line-height:1.05; }
+.subval { color:#41728f; font-size:12pt; font-weight:700; line-height:1.15; }
+.tiles { display:grid; grid-template-columns:repeat(3, 1fr); gap:10pt 10pt; }
+.sparkbox { border:.75pt solid #c9d3d8; padding:2pt 4pt; }
+.spark { width:100%; height:28pt; display:block; }
+.analysis { width:502pt; border:1pt solid #3f407d; border-radius:6pt; padding:10pt 13pt; margin-top:12pt; }
+.analysis p { font-size:10.6pt; line-height:1.36; margin-bottom:6pt; text-align:justify; }
+.analysis p:last-child { margin-bottom:0; }
+.nota { background:#e4f1f0; border-left:3pt solid #4b8697; padding:11pt 14pt; }
+.nota p { font-size:11pt; line-height:1.38; font-style:italic; color:#22313a; }
+.nota .ass { font-style:normal; font-weight:700; color:#41728f; margin-top:4pt; font-size:8.6pt; text-transform:uppercase; }
+.dq { display:flex; gap:10pt; margin-bottom:12pt; }
+.dqnum { flex:0 0 112pt; background:#4b8697; color:#fff; text-align:center; padding:10pt 6pt; display:flex; flex-direction:column; justify-content:center; }
+.dqbig { font-weight:700; font-size:29pt; line-height:1; }
+.dqlbl { font-size:8pt; text-transform:uppercase; line-height:1.18; margin-top:6pt; }
+.dqtxt { flex:1; border:1pt solid #3f407d; border-radius:6pt; padding:10pt 12pt; }
+.dqtxt h3 { font-size:13.5pt; font-weight:700; color:#375da1; line-height:1.12; margin-bottom:6pt; }
+.dqtxt p { font-size:10.4pt; line-height:1.34; margin-bottom:4pt; text-align:justify; }
+.dqtxt .act { background:#e4f1f0; padding:5pt 7pt; margin:6pt -3pt 0; }
+.chartfull, .chart { border:.75pt solid #444; padding:6pt 8pt 5pt; }
+.ctitle { text-align:center; color:#595959; font-size:11.5pt; margin-bottom:6pt; }
+.ax { font-family:'Barlow Condensed',sans-serif; font-size:7.5px; fill:#595959; }
+.midrow { display:flex; justify-content:space-between; align-items:flex-start; }
+.chartcol { width:350pt; } .rail { width:140pt; }
+.legend { margin-top:5pt; text-align:center; } .lg { font-size:8.5pt; color:#595959; margin:0 6pt; } .sw { display:inline-block; width:7pt; height:7pt; margin-right:3pt; vertical-align:middle; }
+table.ind { border-collapse:collapse; width:502pt; font-size:10.4pt; }
+table.ind td { padding:6pt 6pt; border-bottom:.5pt solid #c9d3d8; text-align:center; vertical-align:top; }
+table.ind td.l { text-align:left; } table.ind td.v { text-align:right; font-weight:700; white-space:nowrap; }
+table.ind tr.hd td { background:#4b8697; color:#fff; font-weight:700; font-size:8.4pt; text-transform:uppercase; border-bottom:0; }
+table.ind td:first-child.l { font-weight:700; }
+table.op td.d { white-space:nowrap; font-weight:700; color:#41728f; width:62pt; text-align:left; }
+table.op td.l { font-weight:400; } .mut { color:#4a5a63; font-size:9.6pt; }
+.radarwrap { position:relative; }
+.wm { position:absolute; left:10pt; top:74pt; width:330pt; text-align:center; transform:rotate(-14deg); font-weight:700; font-size:30pt; color:rgba(63,64,125,.13); letter-spacing:2pt; z-index:2; pointer-events:none; }
+.perfil { display:flex; gap:14pt; margin-bottom:20pt; }
+.foto { flex:0 0 118pt; height:118pt; background:#e4f1f0; border:.75pt dashed #4b8697; color:#41728f; font-size:8pt; text-transform:uppercase; display:flex; align-items:center; justify-content:center; text-align:center; }
+.pnome { font-weight:700; font-size:21pt; color:#3f407d; line-height:1; } .pinfo { font-size:10.5pt; color:#41728f; text-transform:uppercase; margin-top:2pt; }
+.pintro { font-size:10.6pt; line-height:1.36; margin-top:9pt; text-align:justify; }
+.qa { display:flex; gap:11pt; margin-bottom:18pt; }
+.qn { flex:0 0 28pt; height:28pt; background:#4b8697; color:#fff; font-weight:700; font-size:16pt; display:flex; align-items:center; justify-content:center; }
+.q { font-weight:700; font-size:13.5pt; color:#375da1; line-height:1.15; } .a { font-size:10.8pt; line-height:1.4; margin-top:4pt; text-align:justify; font-style:italic; color:#333; }
+.fim { margin-top:16pt; background:#e4f1f0; padding:9pt 12pt; } .fim p { font-size:9.4pt; line-height:1.3; margin-bottom:3pt; } .fim p:last-child { margin-bottom:0; }
+.frule { position:absolute; left:59.6pt; top:815pt; width:502pt; border-top:1pt solid #3f407d; }
+.fnote { position:absolute; left:60pt; top:819pt; font-size:8pt; color:#4c8797; }
+.flogo { position:absolute; right:33.9pt; top:821pt; width:37.5pt; height:auto; }
+`;
+const html = `<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><title>Barómetro ACIFF — edição modelo</title><style>${css}</style></head><body>${capa}${p1}${p2}${p3}${p4}${p5}${p6}</body></html>`;
+fs.mkdirSync(path.join(DIR, "saida"), { recursive: true });
+fs.writeFileSync(path.join(DIR, "saida", "barometro-modelo.html"), html);
+console.log("OK — saida/barometro-modelo.html", (html.length / 1024).toFixed(0), "KB");

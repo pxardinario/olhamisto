@@ -3,3 +3,4 @@ node_modules/
 .wrangler/
 *.log
 .cache/
+pilotos/aciff/modelo-2026-11/saida/
