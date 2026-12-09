@@ -49,17 +49,36 @@ function barsMAT() {
   });
   return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;display:block">${g}</svg>`;
 }
+function barsDormidas() {
+  const anos = ["2024", "2025", "2026"], cor = ["#4472c4", "#ed7d31", "#70ad47"];
+  const W = 500, H = 175, L = 34, R = 6, Tp = 12, B = 20, max = 70000;
+  assert.ok(Math.max(...T.serie.map((r) => r.valor)) < max);
+  const y = (v) => Tp + (1 - v / max) * (H - Tp - B), gw = (W - L - R) / 12, bw = gw / 4.2;
+  let g = "";
+  for (const t of [0, 10000, 20000, 30000, 40000, 50000, 60000, 70000]) g += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="#d9d9d9" stroke-width=".6"/><text x="${L - 4}" y="${y(t) + 3}" class="ax" text-anchor="end">${num(t / 1000)} mil</text>`;
+  for (let m = 1; m <= 12; m++) {
+    anos.forEach((a, k) => {
+      const r = T.serie.find((s) => s.periodo === `${a}-${String(m).padStart(2, "0")}`);
+      if (!r) return;
+      const x = L + (m - 1) * gw + gw * 0.12 + k * bw;
+      g += `<rect x="${x.toFixed(1)}" y="${y(r.valor).toFixed(1)}" width="${(bw * 0.9).toFixed(1)}" height="${(y(0) - y(r.valor)).toFixed(1)}" fill="${cor[k]}"/>`;
+    });
+    g += `<text x="${(L + (m - 0.5) * gw).toFixed(1)}" y="${H - 6}" class="ax" text-anchor="middle">${MES[m - 1].replace(".", "")}</text>`;
+  }
+  const leg = anos.map((a, k) => `<span class="lg"><span class="sw" style="background:${cor[k]}"></span>${a}</span>`).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;display:block">${g}</svg><div class="legend">${leg}</div>`;
+}
 // barras agrupadas para o radar (dados ilustrativos)
 function barsRadar(groups) {
-  const W = 330, H = 185, L = 28, R = 6, Tp = 12, B = 22, lo = -10, hi = 30;
+  const W = 500, H = 200, L = 28, R = 6, Tp = 12, B = 22, lo = -10, hi = 30;
   const y = (v) => Tp + (1 - (v - lo) / (hi - lo)) * (H - Tp - B), gw = (W - L - R) / groups.length;
   let g = "";
   for (const t of [-10, 0, 10, 20, 30]) g += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="${t === 0 ? "#808080" : "#d9d9d9"}" stroke-width="${t === 0 ? 0.9 : 0.6}"/><text x="${L - 5}" y="${y(t) + 3}" class="ax" text-anchor="end">${sgn(t, 0)}</text>`;
   groups.forEach((gr, i) => {
     const cx = L + i * gw + gw / 2;
-    [[gr.a, "#4472c4", -17], [gr.c, "#70ad47", 3]].forEach(([v, col, dx]) => {
+    [[gr.a, "#4472c4", -26], [gr.c, "#70ad47", 4]].forEach(([v, col, dx]) => {
       const top = Math.min(y(v), y(0)), hgt = Math.abs(y(v) - y(0));
-      g += `<rect x="${cx + dx}" y="${top}" width="14" height="${hgt}" fill="${col}"/><text x="${cx + dx + 7}" y="${v >= 0 ? top - 3 : top + hgt + 8}" class="ax" text-anchor="middle" style="fill:#404040">${sgn(v, 0)}</text>`;
+      g += `<rect x="${cx + dx}" y="${top}" width="22" height="${hgt}" fill="${col}"/><text x="${cx + dx + 11}" y="${v >= 0 ? top - 3 : top + hgt + 8}" class="ax" text-anchor="middle" style="fill:#404040">${sgn(v, 0)}</text>`;
     });
     g += `<text x="${cx}" y="${H - 6}" class="ax" text-anchor="middle">${gr.nome}</text>`;
   });
@@ -80,20 +99,21 @@ const IDX = '<span class="idx">índice</span>';
 const row = (cells, cls = "") => `<tr class="${cls}">${cells.map((c, i) => `<td class="${i ? "v" : "l"}">${c}</td>`).join("")}</tr>`;
 
 // ---------- capa ----------
-const TXT = "position:absolute;left:63.8pt;font-family:'Barlow Condensed',sans-serif;color:#fff;text-shadow:0 1pt 4pt rgba(40,20,90,.45);";
-const capa = `<div class="page" style="background:#6d5aa8;">
-<img src="${f("capa-foto.jpg")}" style="position:absolute;left:-487pt;top:0;width:1263.5pt;height:842.6pt;">
-<div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(168,140,214,.62) 0%, rgba(120,88,190,.50) 45%, rgba(96,84,186,.55) 70%, rgba(214,208,236,.80) 100%);"></div>
+const TXT = "position:absolute;left:63.8pt;font-family:'Barlow Condensed',sans-serif;color:#fff;text-shadow:0 1pt 5pt rgba(10,25,45,.65);";
+const CAPA = "file://" + path.join(DIR, "saida", "capa-figueira.jpg"); // fotografia do Pedro Silva (fora do git)
+const capa = `<div class="page" style="background:#1f3a5a;">
+<img src="${CAPA}" style="position:absolute;left:-470pt;top:0;width:1406pt;height:842.25pt;">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(40,70,110,.30) 0%, rgba(30,60,95,.18) 35%, rgba(25,55,85,.45) 62%, rgba(200,222,230,.70) 100%);"></div>
 <svg viewBox="0 0 595.5 842.25" style="position:absolute;left:0;top:0;width:595.5pt;height:842.25pt;">
 <path d="M0,70 C120,10 300,20 420,90 C500,135 560,150 595.5,120 L595.5,0 L0,0 Z" fill="rgba(255,255,255,.22)"/>
 <path d="M0,150 C150,60 330,90 430,170 C500,215 560,190 595.5,150 L595.5,0 L0,0 Z" fill="rgba(255,255,255,.14)"/>
-<path d="M0,560 C130,640 300,650 420,590 C500,550 560,560 595.5,600 L595.5,842.25 L0,842.25 Z" fill="rgba(210,200,240,.34)"/>
-<path d="M0,640 C120,720 290,730 420,670 C500,632 560,640 595.5,676 L595.5,842.25 L0,842.25 Z" fill="rgba(236,232,247,.62)"/>
-<path d="M0,720 C140,770 300,770 430,730 C510,706 565,712 595.5,730 L595.5,842.25 L0,842.25 Z" fill="rgba(245,243,251,.86)"/>
+<path d="M0,560 C130,640 300,650 420,590 C500,550 560,560 595.5,600 L595.5,842.25 L0,842.25 Z" fill="rgba(190,220,228,.30)"/>
+<path d="M0,640 C120,720 290,730 420,670 C500,632 560,640 595.5,676 L595.5,842.25 L0,842.25 Z" fill="rgba(228,241,240,.62)"/>
+<path d="M0,720 C140,770 300,770 430,730 C510,706 565,712 595.5,730 L595.5,842.25 L0,842.25 Z" fill="rgba(243,248,248,.88)"/>
 </svg>
 <p style="${TXT}top:369.3pt;font-weight:700;font-size:32pt;line-height:1.05;text-transform:uppercase;">Barómetro económico<br>da Figueira da Foz</p>
 <p style="${TXT}top:446.2pt;font-weight:200;font-size:19pt;text-transform:uppercase;letter-spacing:.5pt;">Edição modelo</p>
-<div style="position:absolute;left:0;top:482pt;width:340pt;height:2pt;background:#fff;"></div><div style="position:absolute;left:334pt;top:477.5pt;width:11pt;height:11pt;border-radius:6pt;border:2pt solid #fff;background:#8a72c4;"></div>
+<div style="position:absolute;left:0;top:482pt;width:340pt;height:2pt;background:#fff;"></div><div style="position:absolute;left:334pt;top:477.5pt;width:11pt;height:11pt;border-radius:6pt;border:2pt solid #fff;background:#4b8697;"></div>
 <p style="${TXT}top:492pt;font-weight:400;font-size:15pt;">novembro 2026</p>
 <p style="${TXT}left:59.5pt;top:548pt;font-weight:700;font-size:21pt;text-transform:uppercase;color:#d9f1f4;">Comércio · Indústria · Turismo</p>
 <img style="position:absolute;left:239pt;top:772pt;width:116pt;height:auto;" src="${f("aciff.svg")}">
@@ -172,22 +192,39 @@ RAD.n = RG.reduce((s, g) => s + g[1], 0);
 const tot = (k) => saldo(RG.reduce((s, g) => s + g[k][0], 0), RG.reduce((s, g) => s + g[k][1], 0), RAD.n);
 RAD.atividade = Math.round(tot(2)); RAD.confianca = Math.round(tot(3)); RAD.indice = Math.round((tot(2) + tot(3)) / 2);
 assert.equal(RAD.n, 47);
-const p4 = page("Turismo", "e radar dos associados", `
-<div class="section">Turismo</div>
+const p4 = page("Turismo", "setembro 2026", `
+<div class="section">Turismo na Figueira da Foz</div>
 <div class="tiles t3">
 <div class="tile">${card("Dormidas no concelho<br>setembro 2026", num(T.dormidas))}${sub([["Var. homóloga", `${sgn(T.var_dormidas)}%`], ["Portugal", `${sgn(T.var_portugal)}%`]])}</div>
 <div class="tile">${card("Estada média<br>setembro 2026", `${num(T.estada, 2)} <span class="unit">noites</span>`)}${sub([["Setembro 2025", num(T.estada_ano_anterior, 2)], ["Hóspedes", `${sgn(T.var_hospedes)}%`]])}</div>
 <div class="tile">${card("Levantamentos com cartões estrangeiros<br>outubro 2026", `${num(LE.valor / 1e6, 1)} M€`)}${sub([["Var. homóloga", `${sgn(LE.var)}%`], ["Acumulado do ano", `${sgn(LE.var_acum)}%`]])}</div>
 </div>
-<div class="source">Fontes: INE (dormidas e hóspedes, setembro preliminar), INE/SIBS (levantamentos em caixas Multibanco).</div>
-<div class="analysis"><p>Em setembro, a Figueira da Foz registou <b>${num(T.dormidas)} dormidas</b>, mais <b>${num(T.var_dormidas, 1)}%</b> do que um ano antes, com mais hóspedes (${sgn(T.var_hospedes)}%) e estadias mais longas. Em Portugal, a subida foi de ${num(T.var_portugal, 1)}%. Já os levantamentos com cartões estrangeiros recuaram ${num(-LE.var, 1)}% em outubro e ${num(-LE.var_acum, 1)}% no acumulado do ano.</p><p>A análise completa do trimestre, com a comparação regional e o radar competitivo, está no Boletim Turístico do 3.º trimestre de 2026.</p></div>
+<div class="section" style="margin-top:16pt">Dormidas por mês, 2024 a 2026</div>
+<div class="chartfull"><div class="ctitle">Dormidas nos estabelecimentos de alojamento turístico da Figueira da Foz</div>${barsDormidas()}</div>
+<div class="section" style="margin-top:16pt">A Figueira e os concelhos comparáveis</div>
+<div class="sublbl" style="margin-bottom:3pt;font-size:7.4pt">Variação das dormidas, setembro 2026 face a setembro 2025</div>
+<div class="subrow cmp">${[...T.pares.map((p) => [p.nome, `${sgn(p.var_mes)}%`, p.nome === "Figueira da Foz"]), ["Portugal", `${sgn(T.var_portugal)}%`, false]].map(([n, v, ff]) => `<div class="subc${ff ? " ffc" : ""}"><div class="sublbl">${n}</div><div class="subval">${v}</div></div>`).join("")}</div>
+<div class="source">Fontes: INE, Inquérito à permanência de hóspedes (setembro de 2026 preliminar; janeiro a agosto provisório); INE/SIBS, levantamentos em caixas Multibanco.</div>
+<div class="analysis"><p>Em setembro, a Figueira da Foz registou <b>${num(T.dormidas)} dormidas</b>, mais <b>${num(T.var_dormidas, 1)}%</b> do que um ano antes: a maior subida entre os sete concelhos comparados. Cresceram os hóspedes (${sgn(T.var_hospedes)}%) e a estada média (${num(T.estada, 2)} noites, contra ${num(T.estada_ano_anterior, 2)}). Em Portugal, a subida foi de ${num(T.var_portugal, 1)}%. De janeiro a setembro, o concelho está ${sgn(T.var_ytd)}% face a 2025.</p><p>Os levantamentos com cartões estrangeiros recuaram ${num(-LE.var, 1)}% em outubro e ${num(-LE.var_acum, 1)}% no acumulado do ano. A análise completa do trimestre está no Boletim Turístico do 3.º trimestre de 2026.</p></div>
+`);
 
-<div class="section" style="margin-top:26pt">Radar de atividade e confiança dos associados ${tag("Dados ilustrativos")}</div>
+const botoes = (op) => `<div class="btns">${op.map((o) => `<span class="btn">${o}</span>`).join("")}</div>`;
+const p5r = page("Radar dos associados", "novembro 2026", `
+<div class="section">Radar de atividade e confiança ${tag("Dados ilustrativos")}</div>
 <div class="radarwrap"><div class="wm">DADOS ILUSTRATIVOS</div>
-<div class="midrow"><div class="chartcol"><div class="chart"><div class="ctitle">Saldo de respostas por setor (pontos)</div>${barsRadar(RAD.grupos)}<div class="legend"><span class="lg"><span class="sw" style="background:#4472c4"></span>Radar de atividade</span><span class="lg"><span class="sw" style="background:#70ad47"></span>Confiança</span></div></div></div>
-<div class="rail">${card("Índice dos associados<br>novembro 2026", sgn(RAD.indice, 0))}${sub([["Atividade", sgn(RAD.atividade, 0)], ["Confiança", sgn(RAD.confianca, 0)]])}${card("Respostas recebidas", String(RAD.n))}${sub(RAD.grupos.map((g) => [g.nome, String(g.n)]))}</div></div>
+<div class="chartfull"><div class="ctitle">Saldo de respostas por setor (pontos)</div>${barsRadar(RAD.grupos)}<div class="legend"><span class="lg"><span class="sw" style="background:#4472c4"></span>Radar de atividade</span><span class="lg"><span class="sw" style="background:#70ad47"></span>Confiança</span></div></div>
 </div>
-<div class="analysis"><p><b>Como se lê.</b> Cada associado responde a duas perguntas com um clique, de forma anónima. <b>Radar de atividade:</b> «A sua atividade no último mês, face ao mesmo mês do ano passado, foi maior, igual ou menor?» <b>Confiança:</b> «Para os próximos três meses, face aos mesmos meses do ano passado, espera uma atividade melhor, igual ou pior?»</p><p>O saldo é a percentagem de respostas positivas menos a de negativas, e o índice é a média dos dois saldos. A metodologia inspira-se no programa europeu de inquéritos de conjuntura. Os valores desta página são fictícios e servem só para mostrar o formato.</p></div>
+<div class="tiles" style="margin-top:12pt">
+<div class="tile">${card("Índice dos associados<br>novembro 2026", sgn(RAD.indice, 0))}${sub([["Atividade", sgn(RAD.atividade, 0)], ["Confiança", sgn(RAD.confianca, 0)]])}</div>
+<div class="tile">${card("Respostas recebidas<br>novembro 2026", String(RAD.n))}${sub(RAD.grupos.map((g) => [g.nome, String(g.n)]))}</div>
+<div class="tile">${card("Setor com maior confiança<br>novembro 2026", RAD.grupos.reduce((a, g) => (g.c > a.c ? g : a)).nome)}${sub([["Saldo", sgn(Math.max(...RAD.grupos.map((g) => g.c)), 0)], ["Respostas", String(RAD.grupos.reduce((a, g) => (g.c > a.c ? g : a)).n)]])}</div>
+</div>
+<div class="section" style="margin-top:16pt">Como responde o associado</div>
+<div class="mail"><div class="mailhd">Barómetro ACIFF · duas perguntas, um clique cada</div>
+<p class="mq">1. A sua atividade no último mês, face ao mesmo mês do ano passado, foi…</p>${botoes(["Maior", "Igual", "Menor", "Não sei"])}
+<p class="mq">2. Para os próximos três meses, face aos mesmos meses do ano passado, espera uma atividade…</p>${botoes(["Melhor", "Igual", "Pior", "Não sei"])}
+<p class="mft">As respostas são anónimas. Só se regista o setor da empresa.</p></div>
+<div class="analysis"><p><b>Como se lê.</b> O saldo de cada pergunta é a percentagem de respostas positivas menos a de negativas. O índice é a média dos dois saldos. A metodologia inspira-se no programa europeu de inquéritos de conjuntura, que o INE aplica em Portugal.</p><p>O índice só se publica com pelo menos 30 respostas, e um setor só aparece em separado com pelo menos 10. Os valores desta página são fictícios e servem só para mostrar o formato.</p></div>
 `);
 
 // ---------- página 5: entrevista ----------
@@ -303,12 +340,18 @@ table.op td { padding:4pt 6pt; }
 .qa { display:flex; gap:11pt; margin-bottom:13pt; }
 .qn { flex:0 0 28pt; height:28pt; background:#4b8697; color:#fff; font-weight:700; font-size:16pt; display:flex; align-items:center; justify-content:center; }
 .q { font-weight:700; font-size:13.5pt; color:#375da1; line-height:1.15; } .a { font-size:10.8pt; line-height:1.4; margin-top:4pt; text-align:justify; color:#222; }
+.subrow.cmp .subc { padding:6pt 1pt; } .subc.ffc { background:#4b8697; } .subc.ffc .sublbl, .subc.ffc .subval { color:#fff; }
+.mail { border:1pt solid #c9d3d8; background:#fff; padding:10pt 14pt; }
+.mailhd { font-weight:700; color:#fff; background:#4b8697; margin:-10pt -14pt 8pt; padding:6pt 14pt; font-size:10pt; text-transform:uppercase; letter-spacing:.3pt; }
+.mq { font-size:10.6pt; font-weight:700; color:#375da1; margin:6pt 0 4pt; }
+.btns { display:flex; gap:8pt; margin-bottom:4pt; } .btn { border:1pt solid #4b8697; color:#41728f; font-weight:700; font-size:10pt; padding:3pt 14pt; border-radius:3pt; }
+.mft { font-size:8.8pt; color:#4a5a63; margin-top:6pt; }
 .fim { margin-top:10pt; background:#e4f1f0; padding:9pt 12pt; } .fim p { font-size:9.4pt; line-height:1.3; margin-bottom:3pt; } .fim p:last-child { margin-bottom:0; }
 .frule { position:absolute; left:59.6pt; top:815pt; width:502pt; border-top:1pt solid #3f407d; }
 .fnote { position:absolute; left:60pt; top:819pt; font-size:8pt; color:#4c8797; }
 .flogo { position:absolute; right:33.9pt; top:821pt; width:37.5pt; height:auto; }
 `;
-const html = `<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><title>Barómetro ACIFF — edição modelo</title><style>${css}</style></head><body>${capa}${p1}${p2}${p3}${p4}${p5}${p6}</body></html>`;
+const html = `<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><title>Barómetro ACIFF — edição modelo</title><style>${css}</style></head><body>${capa}${p1}${p2}${p3}${p4}${p5r}${p5}${p6}</body></html>`;
 fs.mkdirSync(path.join(DIR, "saida"), { recursive: true });
 fs.writeFileSync(path.join(DIR, "saida", "barometro-modelo.html"), html);
 console.log("OK — saida/barometro-modelo.html", (html.length / 1024).toFixed(0), "KB");
