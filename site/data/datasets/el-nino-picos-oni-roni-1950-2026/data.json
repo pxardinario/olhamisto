@@ -1,0 +1,244 @@
+{
+ "rows": [
+  {
+   "cat": "1951–52",
+   "oni": 1.03,
+   "roni": 1.04,
+   "ep": "MJJ 1951 – DJF 1952"
+  },
+  {
+   "cat": "1953",
+   "oni": 0.78,
+   "roni": 0.94,
+   "ep": "JFM 1953 – NDJ 1953"
+  },
+  {
+   "cat": "1957–58",
+   "oni": 1.69,
+   "roni": 1.89,
+   "ep": "MAM 1957 – MJJ 1958"
+  },
+  {
+   "cat": "1963–64",
+   "oni": 1.19,
+   "roni": 1.11,
+   "ep": "MJJ 1963 – JFM 1964"
+  },
+  {
+   "cat": "1965–66",
+   "oni": 1.82,
+   "roni": 1.99,
+   "ep": "AMJ 1965 – FMA 1966"
+  },
+  {
+   "cat": "1968–69",
+   "oni": 0.98,
+   "roni": 1.07,
+   "ep": "SON 1968 – MJJ 1969"
+  },
+  {
+   "cat": "1969–70",
+   "oni": 0.81,
+   "roni": 0.81,
+   "ep": "ASO 1969 – DJF 1970"
+  },
+  {
+   "cat": "1972–73",
+   "oni": 1.84,
+   "roni": 1.97,
+   "ep": "AMJ 1972 – FMA 1973"
+  },
+  {
+   "cat": "1976–77",
+   "oni": 0.84,
+   "roni": 1.08,
+   "ep": "ASO 1976 – JFM 1977"
+  },
+  {
+   "cat": "1977–78",
+   "oni": 0.84,
+   "roni": 1.1,
+   "ep": "ASO 1977 – JFM 1978"
+  },
+  {
+   "cat": "1979–80",
+   "oni": 0.64,
+   "roni": 0.65,
+   "ep": "SON 1979 – JFM 1980"
+  },
+  {
+   "cat": "1982–83",
+   "oni": 2.14,
+   "roni": 2.4,
+   "ep": "AMJ 1982 – MJJ 1983"
+  },
+  {
+   "cat": "1986–88",
+   "oni": 1.49,
+   "roni": 1.46,
+   "ep": "JAS 1986 – DJF 1988"
+  },
+  {
+   "cat": "1991–92",
+   "oni": 1.54,
+   "roni": 2.12,
+   "ep": "AMJ 1991 – MJJ 1992"
+  },
+  {
+   "cat": "1994–95",
+   "oni": 0.97,
+   "roni": 1.28,
+   "ep": "ASO 1994 – FMA 1995"
+  },
+  {
+   "cat": "1997–98",
+   "oni": 2.37,
+   "roni": 2.28,
+   "ep": "AMJ 1997 – MAM 1998"
+  },
+  {
+   "cat": "2002–03",
+   "oni": 1.19,
+   "roni": 1.33,
+   "ep": "MJJ 2002 – JFM 2003"
+  },
+  {
+   "cat": "2004–05",
+   "oni": 0.71,
+   "roni": 0.71,
+   "ep": "JAS 2004 – JFM 2005"
+  },
+  {
+   "cat": "2006–07",
+   "oni": 0.88,
+   "roni": 0.91,
+   "ep": "ASO 2006 – DJF 2007"
+  },
+  {
+   "cat": "2009–10",
+   "oni": 1.5,
+   "roni": 1.5,
+   "ep": "JJA 2009 – FMA 2010"
+  },
+  {
+   "cat": "2014–16",
+   "oni": 2.59,
+   "roni": 2.25,
+   "ep": "SON 2014 – AMJ 2016"
+  },
+  {
+   "cat": "2018–19",
+   "oni": 1.05,
+   "roni": 0.82,
+   "ep": "ASO 2018 – MJJ 2019"
+  },
+  {
+   "cat": "2019–20",
+   "oni": 0.75,
+   "roni": 0.29,
+   "ep": "SON 2019 – FMA 2020"
+  },
+  {
+   "cat": "2023–24",
+   "oni": 1.99,
+   "roni": 1.42,
+   "ep": "AMJ 2023 – MAM 2024"
+  },
+  {
+   "cat": "2026",
+   "oni": 2.73,
+   "roni": 2.15,
+   "ep": "MAM 2026 – SON 2026 (em curso)",
+   "alt": true
+  }
+ ],
+ "views": [
+  {
+   "id": "oni",
+   "label": "Índice clássico (ONI)",
+   "yLabel": "Pico do El Niño: anomalia da temperatura do mar na região Niño 3.4 (°C)",
+   "unit": " °C",
+   "decimals": 2,
+   "marginLeft": [
+    34,
+    44
+   ],
+   "valueLabels": false,
+   "labelEvery": 3,
+   "labelEveryNarrow": 4,
+   "tipExtra": [
+    {
+     "key": "ep",
+     "label": "Episódio",
+     "suffix": ""
+    }
+   ],
+   "yMax": 3,
+   "series": [
+    {
+     "key": "oni",
+     "label": "Pico do índice clássico (ONI)",
+     "color": "--accent-2",
+     "altColor": "--accent-3",
+     "altLabel": "2026 (episódio em curso)"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2026",
+     "text": "2026: 2,73 °C, o maior pico",
+     "short": "2026: 2,73"
+    }
+   ]
+  },
+  {
+   "id": "roni",
+   "label": "Índice relativo (RONI, oficial)",
+   "yLabel": "Pico do El Niño: anomalia relativa (Niño 3.4 menos a média dos trópicos) (°C)",
+   "unit": " °C",
+   "decimals": 2,
+   "marginLeft": [
+    34,
+    44
+   ],
+   "valueLabels": false,
+   "labelEvery": 3,
+   "labelEveryNarrow": 4,
+   "tipExtra": [
+    {
+     "key": "ep",
+     "label": "Episódio",
+     "suffix": ""
+    }
+   ],
+   "yMax": 3,
+   "series": [
+    {
+     "key": "roni",
+     "label": "Pico do índice relativo (RONI)",
+     "color": "--accent-2",
+     "altColor": "--accent-3",
+     "altLabel": "2026 (episódio em curso)"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2026",
+     "text": "2026: 2,15 °C, 4.º maior pico até agora",
+     "short": "2026: 2,15"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "n": 25,
+  "last": "2026",
+  "oni26": 2.73,
+  "roni26": 2.15,
+  "oniTop": "2026:2.73,2014–16:2.59,1997–98:2.37,1982–83:2.14",
+  "roniTop": "1982–83:2.4,1997–98:2.28,2014–16:2.25,2026:2.15,1991–92:2.12",
+  "rankR26": 4,
+  "oni2023": 1.99,
+  "roni2023": 1.42
+ }
+}

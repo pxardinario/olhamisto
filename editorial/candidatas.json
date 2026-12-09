@@ -84,10 +84,10 @@
    "ideia": "29 equipas de investigadores, os mesmos dados (cartões vermelhos e cor da pele dos futebolistas), respostas diferentes: Silberzahn et al. (2018), «Many Analysts, One Data Set»",
    "fonte": "Silberzahn et al. (2018), Advances in Methods and Practices in Psychological Science; dados no OSF (osf.io/gvm2z)",
    "licenca": "CC0 1.0 (projeto OSF gvm2z, confirmado pela API a 2026-12-08)",
-   "estado": "pronta",
-   "bloqueio": "2026-11-13: osf.io responde, mas os ficheiros estão em files.osf.io e api.osf.io, que o proxy recusa (403). Procurar uma cópia no GitHub dos resultados por equipa (tabela do artigo) ou pedir ao Pedro para autorizar files.osf.io. 2026-12-04: o Pedro desbloqueou files.osf.io; o domínio responde pela linha de comandos. Tentar de novo (confirmar a licença). 2026-12-07: api.osf.io voltou a ser recusado pelo proxy (403), e sem a API não se listam os ficheiros do projeto. Pedir ao Pedro para autorizar api.osf.io. 2026-12-08: api.osf.io continua recusado pelo proxy (403). Terceira tentativa falhada: descartada até o Pedro autorizar api.osf.io. 2026-12-08 (tarde): o Pedro desbloqueou api.osf.io; a API responde e lista os subprojetos (47tnc «Dataset», c9mkx «Results: Data»). Licença CC0. Pronta para produzir.",
+   "estado": "bloqueada",
+   "bloqueio": "2026-11-13: osf.io responde, mas os ficheiros estão em files.osf.io e api.osf.io, que o proxy recusa (403). Procurar uma cópia no GitHub dos resultados por equipa (tabela do artigo) ou pedir ao Pedro para autorizar files.osf.io. 2026-12-04: o Pedro desbloqueou files.osf.io; o domínio responde pela linha de comandos. Tentar de novo (confirmar a licença). 2026-12-07: api.osf.io voltou a ser recusado pelo proxy (403), e sem a API não se listam os ficheiros do projeto. Pedir ao Pedro para autorizar api.osf.io. 2026-12-08: api.osf.io continua recusado pelo proxy (403). Terceira tentativa falhada: descartada até o Pedro autorizar api.osf.io. 2026-12-08 (tarde): o Pedro desbloqueou api.osf.io; a API responde e lista os subprojetos (47tnc «Dataset», c9mkx «Results: Data»). Licença CC0. Pronta para produzir. 2026-12-09: a API lista os ficheiros (subprojeto c9mkx, p. ex. «Crowdsourcing Effects in OR.csv»), mas a descarga (osf.io/download/… e files.osf.io) redireciona para o armazenamento do OSF em idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com, recusado pelo proxy (403). Pedir ao Pedro para autorizar esse domínio; não se encontrou cópia no GitHub.",
    "registada": "2026-11-13",
-   "tentativas": 3
+   "tentativas": 4
   },
   {
    "id": "emprego-publico-2019-2026",
@@ -464,14 +464,14 @@
    "tentativas": 1
   },
   {
-   "id": "el-nino-2026",
-   "tema": "ciencia",
-   "ideia": "O El Niño de 2026, o mais forte desde 1950 segundo a OMM: índice ONI desde 1950",
-   "fonte": "NOAA CPC, Oceanic Niño Index (domínio público)",
-   "licenca": "Domínio público (governo dos EUA)",
-   "estado": "pronta",
-   "bloqueio": "2026-12-08: www.cpc.ncep.noaa.gov recusado pelo proxy; não há ENSO no catálogo da OWID. Pedir ao Pedro para autorizar www.cpc.ncep.noaa.gov ou procurar cópia no GitHub. 2026-12-08 (tarde): o Pedro desbloqueou www.cpc.ncep.noaa.gov; oni.ascii.txt descarrega-se e o ONI de set.–nov. de 2026 é 2,73, acima do máximo anterior da série (2,59, nov.–jan. de 2015/16). Pronta para produzir.",
-   "registada": "2026-12-08",
+   "id": "pensoes-genero-ue-2025",
+   "tema": "sociedade",
+   "ideia": "Disparidade das pensões entre homens e mulheres (65–79 anos) na UE, EU-SILC 2025",
+   "fonte": "Eurostat ilc_pnp13 (atualizado a 08-12-2026; também ilc_pnp14, cobertura)",
+   "licenca": "Eurostat: reutilização com atribuição",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-09: dados acessíveis; Portugal 22,6% contra 24,2% na UE em 2025 (27,1% em 2019), a meio da tabela, e a série portuguesa é ruidosa (27,7% em 2023, 23,8% em 2024). Usar só com um ângulo novo (p. ex. cobertura por pensão, ilc_pnp14, ou idades).",
+   "registada": "2026-12-09",
    "tentativas": 1
   }
  ]

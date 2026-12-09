@@ -1,0 +1,114 @@
+{
+  "short_name": "cve_records",
+  "title": "CVE List",
+  "description": "The Common Vulnerabilities and Exposures (CVE) list is the catalog of publicly disclosed cybersecurity vulnerabilities kept by the CVE Program. Each record has a unique identifier (a CVE ID, such as CVE-2024-3094), a short description of the flaw, and at least one public reference.\n\nRecords are created by CVE Numbering Authorities (CNAs): software companies, security firms, research groups, and other organizations that the CVE Program authorizes to assign IDs. A record is \u201cpublished\u201d once its details are made public. It is \u201crejected\u201d if it should no longer be used, for example because it duplicates another record, was assigned by mistake, or turned out not to be a real vulnerability. Rejected IDs stay on the list.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "cybersecurity",
+    "short_name": "cve_records",
+    "title": "CVE List",
+    "description": "The Common Vulnerabilities and Exposures (CVE) list is the catalog of publicly disclosed cybersecurity vulnerabilities kept by the CVE Program. Each record has a unique identifier (a CVE ID, such as CVE-2024-3094), a short description of the flaw, and at least one public reference.\n\nRecords are created by CVE Numbering Authorities (CNAs): software companies, security firms, research groups, and other organizations that the CVE Program authorizes to assign IDs. A record is \u201cpublished\u201d once its details are made public. It is \u201crejected\u201d if it should no longer be used, for example because it duplicates another record, was assigned by mistake, or turned out not to be a real vulnerability. Rejected IDs stay on the list.",
+    "is_public": true,
+    "version": "2026-12-08",
+    "update_period_days": 30,
+    "non_redistributable": false,
+    "dataset_page": false,
+    "owners": [
+      "Edouard Mathieu"
+    ],
+    "source_checksum": "63a98d1d8f26f4bca06a9b7b631ed912"
+  },
+  "primary_key": [
+    "country",
+    "date"
+  ],
+  "dimensions": [
+    {
+      "name": "country",
+      "slug": "country"
+    },
+    {
+      "name": "date",
+      "slug": "date"
+    }
+  ],
+  "fields": {
+    "country": {},
+    "date": {
+      "origins": [
+        {
+          "producer": "CVE Program",
+          "title": "CVE List",
+          "description": "The Common Vulnerabilities and Exposures (CVE) list is the catalog of publicly disclosed cybersecurity vulnerabilities kept by the CVE Program. Each record has a unique identifier (a CVE ID, such as CVE-2024-3094), a short description of the flaw, and at least one public reference.\n\nRecords are created by CVE Numbering Authorities (CNAs): software companies, security firms, research groups, and other organizations that the CVE Program authorizes to assign IDs. A record is \u201cpublished\u201d once its details are made public. It is \u201crejected\u201d if it should no longer be used, for example because it duplicates another record, was assigned by mistake, or turned out not to be a real vulnerability. Rejected IDs stay on the list.",
+          "citation_full": "CVE Program. CVE List (cvelistV5). Copyright The MITRE Corporation. https://github.com/CVEProject/cvelistV5",
+          "attribution_short": "CVE Program",
+          "url_main": "https://www.cve.org/Downloads",
+          "date_accessed": "2026-12-08",
+          "date_published": "2026-12-08",
+          "license": {
+            "name": "CVE Terms of Use",
+            "url": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        }
+      ]
+    },
+    "published_cves": {
+      "title": "Number of newly published vulnerabilities in the CVE list",
+      "description_short": "Number of security flaws in software, hardware, and online services made public each month in the Common Vulnerabilities and Exposures list, the main public catalog of known flaws.",
+      "description_key": "The Common Vulnerabilities and Exposures (CVE) list is the most widely used catalog of publicly known security flaws in software, hardware, and online services. Each flaw gets a unique ID so that companies, researchers, and security tools can all refer to the same problem.\n\nIDs are assigned by hundreds of organizations that the CVE Program authorizes to do so, including software companies, security firms, and research groups.\n\nA flaw is counted in the month its record was published, usually within a few days of its details being made public.\n\nThe number of published flaws depends on how many flaws people look for and report, and on how many organizations take part, not only on how insecure software is.",
+      "origins": [
+        {
+          "producer": "CVE Program",
+          "title": "CVE List",
+          "description": "The Common Vulnerabilities and Exposures (CVE) list is the catalog of publicly disclosed cybersecurity vulnerabilities kept by the CVE Program. Each record has a unique identifier (a CVE ID, such as CVE-2024-3094), a short description of the flaw, and at least one public reference.\n\nRecords are created by CVE Numbering Authorities (CNAs): software companies, security firms, research groups, and other organizations that the CVE Program authorizes to assign IDs. A record is \u201cpublished\u201d once its details are made public. It is \u201crejected\u201d if it should no longer be used, for example because it duplicates another record, was assigned by mistake, or turned out not to be a real vulnerability. Rejected IDs stay on the list.",
+          "citation_full": "CVE Program. CVE List (cvelistV5). Copyright The MITRE Corporation. https://github.com/CVEProject/cvelistV5",
+          "attribution_short": "CVE Program",
+          "url_main": "https://www.cve.org/Downloads",
+          "date_accessed": "2026-12-08",
+          "date_published": "2026-12-08",
+          "license": {
+            "name": "CVE Terms of Use",
+            "url": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        }
+      ],
+      "unit": "vulnerabilities",
+      "short_unit": "",
+      "display": {
+        "name": "Published vulnerabilities",
+        "numDecimalPlaces": 0,
+        "tolerance": 0,
+        "timeInterval": "month",
+        "color": "#6d3e91"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "grapher_config": {
+          "title": "Cybersecurity flaws added to the Common Vulnerabilities and Exposures list",
+          "subtitle": "Number of security flaws in software, hardware, and online services made public each month in the Common Vulnerabilities and Exposures list, the main public catalog of known flaws.",
+          "chartTypes": [
+            "StackedBar"
+          ],
+          "hasMapTab": false,
+          "hideAnnotationFieldsInTitle": {
+            "entity": true,
+            "time": true
+          },
+          "addCountryMode": "disabled",
+          "selectedEntityNames": [
+            "World"
+          ],
+          "selectedEntityColors": {
+            "World": "#6d3e91"
+          }
+        },
+        "title_public": "Number of newly published vulnerabilities in the CVE list",
+        "attribution_short": "CVE Program",
+        "topic_tags": [
+          "Technological Change"
+        ]
+      },
+      "description_processing": "We counted the records in the CVE list by the month they were published, using the publication date in each record (in Coordinated Universal Time). We left out rejected records, for example duplicates, IDs assigned by mistake, or flaws that turned out not to be real. We only show months that had ended when we accessed the data."
+    }
+  }
+}

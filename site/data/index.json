@@ -1,8 +1,104 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-08T12:34:31.454Z",
- "latest": "2026-12-08",
+ "updated": "2026-12-09T07:28:50.717Z",
+ "latest": "2026-12-09",
  "editions": [
+  {
+   "date": "2026-12-09",
+   "number": 27,
+   "lead": "el-nino-picos-oni-roni-1950-2026",
+   "opening": "Quatro histórias para quarta-feira: o El Niño que bate recordes num índice e não no outro, a avalanche de falhas informáticas descobertas em 2026, os arsenais nucleares que voltaram a crescer e o rendimento de quem tem 65 ou mais anos em Portugal e Espanha.",
+   "pieces": [
+    {
+     "id": "el-nino-picos-oni-roni-1950-2026",
+     "title": "Pelo índice clássico, o El Niño de 2026 já é o mais forte desde 1950. Pelo índice oficial da NOAA, ainda é o quarto",
+     "kind": "atualidade",
+     "theme": "ciencia",
+     "themeLabel": "Ciência",
+     "vizType": "colunas",
+     "vizLabel": "Colunas com duas vistas · 25 episódios, 1951–2026",
+     "interactive": true,
+     "question": "O El Niño de 2026 é mesmo o mais forte desde que há medições regulares?",
+     "finding": "Entre setembro e novembro de 2026, o índice clássico (ONI) chegou a 2,73 °C, acima do pico de 2014–16 (2,59). O índice relativo (RONI), que a NOAA passou a usar oficialmente e que desconta o aquecimento de toda a faixa tropical, ficou em 2,15 °C, abaixo de 1982–83 (2,40), 1997–98 (2,28) e 2014–16 (2,25). O episódio ainda não chegou ao pico.",
+     "period": "1950–2026 (até setembro–novembro de 2026)",
+     "dataset": "el-nino-picos-oni-roni-1950-2026",
+     "sourceNames": [
+      "NOAA Climate Prediction Center, Oceanic Niño Index (ONI, ERSST v6), ficheiro oni.ascii.txt",
+      "NOAA Climate Prediction Center, Relative Oceanic Niño Index (RONI), ficheiro RONI.ascii.txt",
+      "NOAA Climate Prediction Center, «Cold & Warm Episodes by Season (ERSSTv6)» (definição do ONI e nota sobre o RONI como índice oficial)",
+      "Organização Meteorológica Mundial, «Record-breaking El Niño set to continue until at least March 2027» (3 de dezembro de 2026)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "vulnerabilidades-cve-kev-2024-2026",
+     "title": "Até novembro, 2026 teve duas vezes e meia as vulnerabilidades informáticas do mesmo período de 2025. As confirmadas em ataques subiram 45%",
+     "kind": "atualidade",
+     "theme": "tecnologia",
+     "themeLabel": "Tecnologia",
+     "vizType": "colunas",
+     "vizLabel": "Colunas mensais com duas vistas · jan. 2024–nov. 2026",
+     "interactive": true,
+     "question": "A avalanche de falhas de segurança descobertas em 2026 traduziu-se em mais ataques?",
+     "finding": "De janeiro a novembro de 2026, a lista CVE publicou 107 077 vulnerabilidades, contra 42 657 no mesmo período de 2025 (2,51 vezes). Novembro teve 17 241, o máximo de sempre e 4,3 vezes a média mensal de 2025. No catálogo da agência norte-americana CISA, as falhas confirmadas como usadas em ataques passaram de 225 para 326 (+44,9%).",
+     "period": "janeiro de 2024 – novembro de 2026",
+     "dataset": "vulnerabilidades-cve-kev-2024-2026",
+     "sourceNames": [
+      "Programa CVE (MITRE), lista CVE (cvelistV5), contagem mensal de registos publicados",
+      "CISA (Agência de Cibersegurança e Segurança de Infraestruturas dos EUA), catálogo Known Exploited Vulnerabilities (CC0 1.0)",
+      "Our World in Data — catálogo de dados, cópia das contagens mensais (garden/cybersecurity/2026-12-08: cve_records e known_exploited_vulnerabilities, secundária)",
+      "Help Net Security, «AI vulnerability discovery is pushing 2026 CVEs toward 66,000» (15 de junho de 2026) (contexto, secundária)",
+      "Trend Micro, «Making sense of the vulnpocalypse» (2026) (contexto, secundária)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "ogivas-nucleares-arsenais-1945-2026",
+     "title": "Os arsenais nucleares voltaram a crescer. Desde 2017, a China passou de 270 para 620 ogivas",
+     "kind": "descoberta",
+     "theme": "geopolitica",
+     "themeLabel": "Geopolítica",
+     "vizType": "linha",
+     "vizLabel": "Linhas, escala log ⇄ linear · 1945–2026",
+     "interactive": true,
+     "question": "Depois de décadas de desarmamento, o número de armas nucleares está outra vez a subir?",
+     "finding": "Os arsenais militares dos nove países com armas nucleares somam 9 745 ogivas na estimativa de 2026, mais 473 do que em 2017, o valor mais baixo desde 1958. A China explica 350 dessa subida: passou de 270 para 620 ogivas. Ainda assim, o total é 84,9% inferior ao máximo de 1986 (64 452), e os EUA e a Rússia continuam a ter 83,1% das ogivas.",
+     "period": "1945–2026",
+     "dataset": "ogivas-nucleares-arsenais-1945-2026",
+     "sourceNames": [
+      "Federation of American Scientists (H. M. Kristensen, M. Korda, R. S. Norris, E. Johns e M. Knight), «Status of World Nuclear Forces» — estimativas dos arsenais de ogivas nucleares (CC BY 4.0)",
+      "Our World in Data — catálogo de dados, cópia das estimativas (garden/war/2026-05-13/nuclear_weapons_inventories, secundária)",
+      "Federation of American Scientists, «The Aftermath: The Expiration of New START and What It Means For Us All» (2026)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "rendimento-mais-velhos-portugal-espanha-1995-2025",
+     "title": "Em Espanha, quem tem 65 ou mais anos já tem mais rendimento do que os mais novos. Em Portugal, a distância caiu de 29% para 9%",
+     "kind": "descoberta",
+     "theme": "sociedade",
+     "themeLabel": "Sociedade",
+     "vizType": "linha",
+     "vizLabel": "Linhas com pontos · 1995–2025",
+     "interactive": true,
+     "question": "Os mais velhos vivem com menos dinheiro do que o resto da população?",
+     "finding": "Em 1995, o rendimento mediano dos portugueses com 65 ou mais anos era 0,71 do dos menores de 65; em 2025 foi 0,91, igual ao da UE. Em Espanha, o rácio desceu até 0,75 em 2006, chegou a 1,00 em 2013 e foi de 1,06 em 2025. Na UE, só o Luxemburgo (1,12), Espanha e Itália (1,00) têm os mais velhos ao nível dos mais novos ou acima.",
+     "period": "1995–2025 (anos do inquérito)",
+     "dataset": "rendimento-mais-velhos-portugal-espanha-1995-2025",
+     "sourceNames": [
+      "Eurostat, Relative median income ratio (65+) — EU-SILC and ECHP surveys (ilc_pnp2), atualizado a 8-12-2026",
+      "Eurostat, metadados do EU-SILC (ilc_sieusilc): uso de dados administrativos do IRS sobre pensões em Portugal desde 2024"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "lei-de-goodhart",
+    "title": "A lei de Goodhart",
+    "axis": "pensamento",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-08",
    "number": 26,

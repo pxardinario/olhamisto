@@ -1,0 +1,296 @@
+{
+ "rows": [
+  {
+   "x": 1995,
+   "pt": 0.71,
+   "es": 0.95,
+   "eu": null
+  },
+  {
+   "x": 1996,
+   "pt": 0.73,
+   "es": 0.96,
+   "eu": null
+  },
+  {
+   "x": 1997,
+   "pt": 0.73,
+   "es": 0.96,
+   "eu": null
+  },
+  {
+   "x": 1998,
+   "pt": 0.72,
+   "es": 0.94,
+   "eu": null
+  },
+  {
+   "x": 1999,
+   "pt": 0.76,
+   "es": 0.91,
+   "eu": null
+  },
+  {
+   "x": 2000,
+   "pt": 0.77,
+   "es": 0.85,
+   "eu": null
+  },
+  {
+   "x": 2001,
+   "pt": 0.78,
+   "es": 0.86,
+   "eu": null
+  },
+  {
+   "x": 2002,
+   "pt": null,
+   "es": null,
+   "eu": null
+  },
+  {
+   "x": 2003,
+   "pt": null,
+   "es": null,
+   "eu": null
+  },
+  {
+   "x": 2004,
+   "pt": 0.76,
+   "es": 0.78,
+   "eu": null
+  },
+  {
+   "x": 2005,
+   "pt": 0.77,
+   "es": 0.77,
+   "eu": null
+  },
+  {
+   "x": 2006,
+   "pt": 0.79,
+   "es": 0.75,
+   "eu": null
+  },
+  {
+   "x": 2007,
+   "pt": 0.8,
+   "es": 0.79,
+   "eu": null
+  },
+  {
+   "x": 2008,
+   "pt": 0.83,
+   "es": 0.83,
+   "eu": null
+  },
+  {
+   "x": 2009,
+   "pt": 0.85,
+   "es": 0.87,
+   "eu": null
+  },
+  {
+   "x": 2010,
+   "pt": 0.82,
+   "es": 0.88,
+   "eu": null
+  },
+  {
+   "x": 2011,
+   "pt": 0.87,
+   "es": 0.91,
+   "eu": null
+  },
+  {
+   "x": 2012,
+   "pt": 0.92,
+   "es": 0.96,
+   "eu": null
+  },
+  {
+   "x": 2013,
+   "pt": 0.94,
+   "es": 1,
+   "eu": null
+  },
+  {
+   "x": 2014,
+   "pt": 0.94,
+   "es": 1.03,
+   "eu": null
+  },
+  {
+   "x": 2015,
+   "pt": 0.92,
+   "es": 1.01,
+   "eu": 0.94
+  },
+  {
+   "x": 2016,
+   "pt": 0.91,
+   "es": 1.01,
+   "eu": 0.93
+  },
+  {
+   "x": 2017,
+   "pt": 0.92,
+   "es": 0.98,
+   "eu": 0.92
+  },
+  {
+   "x": 2018,
+   "pt": 0.9,
+   "es": 0.95,
+   "eu": null
+  },
+  {
+   "x": 2019,
+   "pt": 0.92,
+   "es": 1,
+   "eu": 0.91
+  },
+  {
+   "x": 2020,
+   "pt": 0.91,
+   "es": 1,
+   "eu": 0.9
+  },
+  {
+   "x": 2021,
+   "pt": 0.93,
+   "es": 1.03,
+   "eu": 0.91
+  },
+  {
+   "x": 2022,
+   "pt": 0.96,
+   "es": 1.01,
+   "eu": 0.89
+  },
+  {
+   "x": 2023,
+   "pt": 0.94,
+   "es": 1.02,
+   "eu": 0.9
+  },
+  {
+   "x": 2024,
+   "pt": 0.87,
+   "es": 1.05,
+   "eu": 0.9
+  },
+  {
+   "x": 2025,
+   "pt": 0.91,
+   "es": 1.06,
+   "eu": 0.91
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 1995,
+   "max": 2025,
+   "ticks": [
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "tableLabel": "Ano do inquérito"
+  },
+  "y": {
+   "label": "Rendimento mediano dos 65+ face aos menores de 65 (rácio)",
+   "suffix": "",
+   "decimals": 2,
+   "logDefault": false,
+   "linMin": 0.6,
+   "linMax": 1.1,
+   "linTicks": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1,
+    1.1
+   ]
+  },
+  "scaleToggle": false,
+  "dots": true,
+  "gaps": true,
+  "labelMargin": [
+   64,
+   96
+  ],
+  "refLine": {
+   "value": 1,
+   "label": "1,00 = mesmo rendimento mediano",
+   "short": "1,00 = igual",
+   "at": 2000
+  },
+  "series": [
+   {
+    "key": "pt",
+    "label": "Portugal",
+    "short": "PT",
+    "color": "--accent",
+    "width": 2.6
+   },
+   {
+    "key": "es",
+    "label": "Espanha",
+    "short": "ES",
+    "color": "--accent-2",
+    "width": 2
+   },
+   {
+    "key": "eu",
+    "label": "UE",
+    "short": "UE",
+    "color": "--ink-3",
+    "width": 1.6,
+    "dash": true
+   }
+  ],
+  "shade": [
+   {
+    "from": 2002,
+    "to": 2003,
+    "label": "Mudança de inquérito",
+    "short": "Inquérito novo",
+    "top": true
+   }
+  ],
+  "howToRead": "Cada ponto divide o rendimento disponível mediano (por adulto equivalente) das pessoas com 65 ou mais anos pelo das pessoas com menos de 65. Acima de 1,00, os mais velhos têm rendimento mediano maior do que os mais novos. Até 2001, os dados vêm do Painel Europeu de Agregados Domésticos; desde 2004, do EU-SILC: há uma quebra de série. Não há dados de 2002 nem de 2003. O eixo começa em 0,6."
+ },
+ "summary": {
+  "pt95": 0.71,
+  "pt25": 0.91,
+  "pt22": 0.96,
+  "pt23": 0.94,
+  "pt24": 0.87,
+  "pt13": 0.94,
+  "es95": 0.95,
+  "es06": 0.75,
+  "es25": 1.06,
+  "eu25": 0.91,
+  "eu15": 0.94,
+  "esMin": 0.75,
+  "ptMax": 0.96,
+  "ptMaxYear": 2022,
+  "esFirst1": 2013,
+  "n25": 27,
+  "ptRank25": 7,
+  "above1": "LU,ES,IT",
+  "top25": "LU:1.12,ES:1.06,IT:1",
+  "bottom25": "EE:0.65,LT:0.62,LV:0.61",
+  "flagPT04": "b",
+  "flagES08": "b",
+  "flagES04": "b",
+  "missPT": "2002,2003",
+  "updated": "2026-12-08T23:00:00+0100"
+ }
+}

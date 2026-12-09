@@ -1,0 +1,109 @@
+{
+  "short_name": "nuclear_weapons_inventories",
+  "title": "Estimated Global Nuclear Warhead Inventories",
+  "description": "This dataset provides information on the number of stockpiled nuclear warheads by the nuclear powers.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "war",
+    "short_name": "nuclear_weapons_inventories",
+    "title": "Estimated Global Nuclear Warhead Inventories",
+    "description": "This dataset provides information on the number of stockpiled nuclear warheads by the nuclear powers.",
+    "is_public": true,
+    "version": "2026-05-13",
+    "update_period_days": 365,
+    "non_redistributable": false,
+    "jsonld": false,
+    "owners": [
+      "Bastian Herre",
+      "Pablo Rosado"
+    ],
+    "source_checksum": "a65df6e0effb35ba9364b251d7aae909"
+  },
+  "primary_key": [
+    "country",
+    "year"
+  ],
+  "dimensions": [
+    {
+      "name": "country",
+      "slug": "country"
+    },
+    {
+      "name": "year",
+      "slug": "year"
+    }
+  ],
+  "fields": {
+    "country": {
+      "origins": [
+        {
+          "producer": "Federation of American Scientists",
+          "title": "Estimated Global Nuclear Warhead Inventories",
+          "description": "This dataset provides information on the number of stockpiled nuclear warheads by the nuclear powers.",
+          "citation_full": "Hans M. Kristensen, Matt Korda, Robert S. Norris, Eliana Johns, and Mackenzie Knight, Federation of American Scientists \u2013 Estimated Global Nuclear Warhead Inventories.",
+          "attribution_short": "FAS",
+          "url_main": "https://fas.org/initiative/status-world-nuclear-forces/",
+          "date_accessed": "2026-05-13",
+          "date_published": "2026-03-30",
+          "license": {
+            "name": "CC BY 4.0"
+          }
+        }
+      ]
+    },
+    "year": {
+      "origins": [
+        {
+          "producer": "Federation of American Scientists",
+          "title": "Estimated Global Nuclear Warhead Inventories",
+          "description": "This dataset provides information on the number of stockpiled nuclear warheads by the nuclear powers.",
+          "citation_full": "Hans M. Kristensen, Matt Korda, Robert S. Norris, Eliana Johns, and Mackenzie Knight, Federation of American Scientists \u2013 Estimated Global Nuclear Warhead Inventories.",
+          "attribution_short": "FAS",
+          "url_main": "https://fas.org/initiative/status-world-nuclear-forces/",
+          "date_accessed": "2026-05-13",
+          "date_published": "2026-03-30",
+          "license": {
+            "name": "CC BY 4.0"
+          }
+        }
+      ]
+    },
+    "number_of_warheads": {
+      "title": "Number of nuclear warheads",
+      "description_short": "Estimated number of nuclear warheads in the stockpiles of nuclear powers.",
+      "description_key": [
+        "Stockpiles include warheads assigned to military forces, but exclude retired warheads queued for dismantlement.",
+        "Retired warheads are only included in the global total.",
+        "The exact number of countries' warheads is secret, and the estimates are based on publicly available information, historical records, and occasional leaks.",
+        "Warheads vary substantially in their destructing power."
+      ],
+      "origins": [
+        {
+          "producer": "Federation of American Scientists",
+          "title": "Estimated Global Nuclear Warhead Inventories",
+          "description": "This dataset provides information on the number of stockpiled nuclear warheads by the nuclear powers.",
+          "citation_full": "Hans M. Kristensen, Matt Korda, Robert S. Norris, Eliana Johns, and Mackenzie Knight, Federation of American Scientists \u2013 Estimated Global Nuclear Warhead Inventories.",
+          "attribution_short": "FAS",
+          "url_main": "https://fas.org/initiative/status-world-nuclear-forces/",
+          "date_accessed": "2026-05-13",
+          "date_published": "2026-03-30",
+          "license": {
+            "name": "CC BY 4.0"
+          }
+        }
+      ],
+      "unit": "warheads",
+      "short_unit": "",
+      "display": {
+        "numDecimalPlaces": 0
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Nuclear Weapons",
+          "War & Peace"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-09",
+ "number": 27,
+ "status": "publicada",
+ "opening": "Quatro histórias para quarta-feira: o El Niño que bate recordes num índice e não no outro, a avalanche de falhas informáticas descobertas em 2026, os arsenais nucleares que voltaram a crescer e o rendimento de quem tem 65 ou mais anos em Portugal e Espanha.",
+ "lead": "el-nino-picos-oni-roni-1950-2026",
+ "generatedAt": "2026-12-09T08:30:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco: a quinta prevista, «Many Analysts» (29 equipas, os mesmos dados sobre cartões vermelhos), ficou outra vez por fazer. A API do OSF já lista os ficheiros, mas a descarga redireciona para o armazenamento do OSF em idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com, que o proxy recusa (403). Não se encontrou cópia aberta dos resultados por equipa.",
+  "Mistura da edição: 2 peças de atualidade (El Niño, NOAA e OMM de 3 de dezembro; vulnerabilidades CVE e KEV até novembro) e 2 de descoberta. Comparações oficiais «Portugal e a Europa»: uma (rendimento dos mais velhos). Fontes não oficiais: lista CVE e estimativas da Federation of American Scientists. Sem Portugal como ângulo principal: El Niño, vulnerabilidades e ogivas. Tipos de gráfico: duas colunas e duas linhas.",
+  "Candidatas rejeitadas ou adiadas: disparidade das pensões entre homens e mulheres (Eurostat ilc_pnp13, atualizado a 8-12; Portugal a meio da tabela, 22,6% contra 24,2% na UE, sem história forte); crianças com menos de 3 anos na creche (Eurostat educ_uoe_enra25; Portugal só com 2017–2018); pessoas sem-abrigo (OCDE, via OWID; definições incompatíveis entre países e licença da OCDE por confirmar); TOP500 e pacotes npm maliciosos (tecnologia já representada); turismo de outubro (tema tratado a 2 de dezembro).",
+  "Acesso: a API do INE (ligação reiniciada) e o grapher da OWID (403) falharam no net-check. Os dados da FAS e das vulnerabilidades vieram do catálogo da OWID; os do El Niño e do Eurostat, das fontes oficiais. A NOAA publica dois índices do El Niño e passou a usar oficialmente o relativo (RONI): a peça mostra os dois.",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas depois de correções obrigatórias (El Niño: episódios contados com o arredondamento da NOAA, 25 em vez de 23; rendimento: anos em falta de Espanha e da UE; Chave: data de publicação do texto de Goodhart e sobreposição no esquema) e de ajustes sugeridos (título das vulnerabilidades, «mínimo desde 1958»). Não foi possível abrir diretamente wmo.int e fas.org; confirmados por pesquisa."
+ ],
+ "pieces": [
+  {
+   "id": "el-nino-picos-oni-roni-1950-2026",
+   "slug": "el-nino-2026-indice-classico-relativo",
+   "kind": "atualidade",
+   "theme": "ciencia",
+   "themeLabel": "Ciência",
+   "vizType": "colunas",
+   "vizLabel": "Colunas com duas vistas · 25 episódios, 1951–2026",
+   "interactive": true,
+   "title": "Pelo índice clássico, o El Niño de 2026 já é o mais forte desde 1950. Pelo índice oficial da NOAA, ainda é o quarto",
+   "question": "O El Niño de 2026 é mesmo o mais forte desde que há medições regulares?",
+   "finding": "Entre setembro e novembro de 2026, o índice clássico (ONI) chegou a 2,73 °C, acima do pico de 2014–16 (2,59). O índice relativo (RONI), que a NOAA passou a usar oficialmente e que desconta o aquecimento de toda a faixa tropical, ficou em 2,15 °C, abaixo de 1982–83 (2,40), 1997–98 (2,28) e 2014–16 (2,25). O episódio ainda não chegou ao pico.",
+   "context": "O El Niño é o aquecimento periódico das águas do Pacífico equatorial que desarruma chuvas e temperaturas em boa parte do mundo. A 3 de dezembro, a Organização Meteorológica Mundial classificou o episódio de 2026 como «muito forte», o grau mais alto da sua escala, e previu que dure pelo menos até março de 2027. Mede-se pela anomalia da temperatura do mar na região Niño 3.4.",
+   "interpretation": "Os dois índices divergem porque o oceano inteiro aqueceu. O clássico compara a temperatura com uma média de 30 anos; o relativo subtrai-lhe a anomalia média dos trópicos, o que, segundo a NOAA, descreve melhor a resposta da atmosfera. A diferença já pesou em 2023: 1,99 °C num índice e 1,42 °C no outro. Os valores dos últimos meses ainda podem ser revistos.",
+   "chart": {
+    "type": "columns",
+    "dataset": "el-nino-picos-oni-roni-1950-2026"
+   },
+   "period": "1950–2026 (até setembro–novembro de 2026)",
+   "unit": "°C",
+   "chartTitle": "Pico de cada episódio de El Niño no Pacífico equatorial, região Niño 3.4 (anomalia da temperatura do mar, °C)",
+   "sources": [
+    {
+     "name": "NOAA Climate Prediction Center, Oceanic Niño Index (ONI, ERSST v6), ficheiro oni.ascii.txt",
+     "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+     "accessed": "2026-12-09"
+    },
+    {
+     "name": "NOAA Climate Prediction Center, Relative Oceanic Niño Index (RONI), ficheiro RONI.ascii.txt",
+     "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+     "accessed": "2026-12-09"
+    },
+    {
+     "name": "NOAA Climate Prediction Center, «Cold & Warm Episodes by Season (ERSSTv6)» (definição do ONI e nota sobre o RONI como índice oficial)",
+     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/oni/v6/",
+     "accessed": "2026-12-09"
+    },
+    {
+     "name": "Organização Meteorológica Mundial, «Record-breaking El Niño set to continue until at least March 2027» (3 de dezembro de 2026)",
+     "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
+     "accessed": "2026-12-09"
+    }
+   ],
+   "method": [
+    "Cada coluna é o valor máximo atingido num episódio de El Niño, definido como na tabela da NOAA: pelo menos cinco médias trimestrais sobrepostas seguidas com o ONI, arredondado às décimas, igual ou acima de +0,5 °C. Há 25 episódios entre 1951 e 2026. Na vista do RONI, mostra-se o máximo do índice relativo nas mesmas estações de cada episódio do ONI. O rótulo é o ano de início (e o de fim, quando diferente). Na vista do RONI, um episódio pode ter pico abaixo de +0,5 °C (2019–20: 0,29), porque os episódios são os do ONI.",
+    "O ONI é a média de três meses das anomalias da temperatura da superfície do mar (ERSST v6) na região Niño 3.4 (5° N–5° S, 120°–170° O), face a períodos de base de 30 anos centrados e atualizados de cinco em cinco anos. O RONI subtrai a essa anomalia a média da faixa tropical; a NOAA usa-o como índice oficial de monitorização. O episódio de 2026 está em curso (último valor: setembro–novembro) e os valores recentes podem ser revistos até dois meses depois. Brutos em raw/el-nino-oni/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-09",
+    "note": "Valores ONI/RONI conferidos com os ficheiros da NOAA (iguais aos atuais); episódios recontados com o arredondamento da tabela oficial da NOAA (25); comunicado da OMM de 3/12 confirmado por resumos de imprensa (wmo.int inacessível)."
+   }
+  },
+  {
+   "id": "vulnerabilidades-cve-kev-2024-2026",
+   "slug": "vulnerabilidades-informaticas-publicadas-exploradas-2026",
+   "kind": "atualidade",
+   "theme": "tecnologia",
+   "themeLabel": "Tecnologia",
+   "vizType": "colunas",
+   "vizLabel": "Colunas mensais com duas vistas · jan. 2024–nov. 2026",
+   "interactive": true,
+   "title": "Até novembro, 2026 teve duas vezes e meia as vulnerabilidades informáticas do mesmo período de 2025. As confirmadas em ataques subiram 45%",
+   "question": "A avalanche de falhas de segurança descobertas em 2026 traduziu-se em mais ataques?",
+   "finding": "De janeiro a novembro de 2026, a lista CVE publicou 107 077 vulnerabilidades, contra 42 657 no mesmo período de 2025 (2,51 vezes). Novembro teve 17 241, o máximo de sempre e 4,3 vezes a média mensal de 2025. No catálogo da agência norte-americana CISA, as falhas confirmadas como usadas em ataques passaram de 225 para 326 (+44,9%).",
+   "context": "A lista CVE (Common Vulnerabilities and Exposures) é o registo público de falhas de segurança em programas, equipamentos e serviços em linha, mantido por um programa financiado pelo governo dos EUA. Em 2026, ferramentas de inteligência artificial passaram a encontrar falhas em grande escala, segundo a imprensa especializada. À parte, a CISA, agência de cibersegurança dos EUA, mantém o catálogo KEV, das falhas que se sabe terem sido exploradas.",
+   "interpretation": "Mais falhas publicadas não quer dizer programas mais inseguros: quer dizer mais falhas encontradas e catalogadas. Para quem defende sistemas, contam sobretudo as exploradas, e essas cresceram muito menos. Em 2026, o catálogo de ataques recebeu o equivalente a 0,3% das vulnerabilidades publicadas, contra 0,5% em 2025. O critério da CISA é exigente e deixa de fora ataques que ninguém documentou.",
+   "chart": {
+    "type": "columns",
+    "dataset": "vulnerabilidades-cve-kev-2024-2026"
+   },
+   "period": "janeiro de 2024 – novembro de 2026",
+   "unit": "número de vulnerabilidades",
+   "chartTitle": "Vulnerabilidades informáticas publicadas e usadas em ataques, por mês, em todo o mundo (número)",
+   "sources": [
+    {
+     "name": "Programa CVE (MITRE), lista CVE (cvelistV5), contagem mensal de registos publicados",
+     "url": "https://www.cve.org/Downloads",
+     "accessed": "2026-12-09"
+    },
+    {
+     "name": "CISA (Agência de Cibersegurança e Segurança de Infraestruturas dos EUA), catálogo Known Exploited Vulnerabilities (CC0 1.0)",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+     "accessed": "2026-12-09"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, cópia das contagens mensais (garden/cybersecurity/2026-12-08: cve_records e known_exploited_vulnerabilities, secundária)",
+     "url": "https://catalog.ourworldindata.org/garden/cybersecurity/2026-12-08/cve_records/cve_records.feather",
+     "accessed": "2026-12-09"
+    },
+    {
+     "name": "Help Net Security, «AI vulnerability discovery is pushing 2026 CVEs toward 66,000» (15 de junho de 2026) (contexto, secundária)",
+     "url": "https://www.helpnetsecurity.com/2026/06/15/first-2026-cve-forecast/",
+     "accessed": "2026-12-09"
+    },
+    {
+     "name": "Trend Micro, «Making sense of the vulnpocalypse» (2026) (contexto, secundária)",
+     "url": "https://www.trendmicro.com/en_us/research/26/g/making-sense-of-the-vulnpocalypse.html",
+     "accessed": "2026-12-09"
+    }
+   ],
+   "method": [
+    "CVE: registos contados pelo mês de publicação (hora UTC), sem os registos rejeitados (duplicados, atribuídos por engano ou falhas que afinal não existiam), tal como na cópia da Our World in Data; só meses completos. KEV: falhas contadas pelo mês em que a CISA as acrescentou ao catálogo; a série começa em janeiro de 2023, depois de a CISA ter carregado o atraso inicial.",
+    "As duas contagens não seguem as mesmas falhas: muitas entradas no KEV são vulnerabilidades publicadas em anos anteriores. Por isso, a proporção KEV/CVE de cada ano é só uma ordem de grandeza. Os termos de uso do programa CVE permitem reproduzir e redistribuir a lista. Brutos em raw/vulnerabilidades-cve/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-09",
+    "note": "Contagens CVE e KEV recalculadas a partir do catálogo da OWID; totais, rácio 2,51, +44,9% e máximo de novembro conferidos; título ajustado ao mesmo período de 2025; termos CVE e CC0 do KEV segundo os metadados."
+   }
+  },
+  {
+   "id": "ogivas-nucleares-arsenais-1945-2026",
+   "slug": "ogivas-nucleares-arsenais-china-1945-2026",
+   "kind": "descoberta",
+   "theme": "geopolitica",
+   "themeLabel": "Geopolítica",
+   "vizType": "linha",
+   "vizLabel": "Linhas, escala log ⇄ linear · 1945–2026",
+   "interactive": true,
+   "title": "Os arsenais nucleares voltaram a crescer. Desde 2017, a China passou de 270 para 620 ogivas",
+   "question": "Depois de décadas de desarmamento, o número de armas nucleares está outra vez a subir?",
+   "finding": "Os arsenais militares dos nove países com armas nucleares somam 9 745 ogivas na estimativa de 2026, mais 473 do que em 2017, o valor mais baixo desde 1958. A China explica 350 dessa subida: passou de 270 para 620 ogivas. Ainda assim, o total é 84,9% inferior ao máximo de 1986 (64 452), e os EUA e a Rússia continuam a ter 83,1% das ogivas.",
+   "context": "Nenhum país publica com exatidão quantas ogivas nucleares tem. A Federation of American Scientists, organização independente norte-americana, estima-o há décadas a partir de documentos oficiais, orçamentos, imagens de satélite e fugas de informação. A 5 de fevereiro de 2026 expirou o tratado New START, o último que limitava os arsenais estratégicos dos EUA e da Rússia; pela primeira vez desde 1972, não há limites acordados.",
+   "interpretation": "Na escala linear, a história é a do desarmamento: os EUA e a Rússia desmantelaram dezenas de milhares de ogivas desde 1986. Na logarítmica vê-se outra: os arsenais pequenos crescem. Desde 2017, a Índia passou de 130 para 190 ogivas, o Paquistão de 140 para 170 e a Coreia do Norte de 5 para 60. As estimativas para a China e a Coreia do Norte são as mais incertas.",
+   "chart": {
+    "type": "lines",
+    "dataset": "ogivas-nucleares-arsenais-1945-2026"
+   },
+   "period": "1945–2026",
+   "unit": "ogivas",
+   "chartTitle": "Ogivas nucleares nos arsenais militares dos países com armas nucleares (número)",
+   "sources": [
+    {
+     "name": "Federation of American Scientists (H. M. Kristensen, M. Korda, R. S. Norris, E. Johns e M. Knight), «Status of World Nuclear Forces» — estimativas dos arsenais de ogivas nucleares (CC BY 4.0)",
+     "url": "https://fas.org/initiative/status-world-nuclear-forces/",
+     "accessed": "2026-12-09"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, cópia das estimativas (garden/war/2026-05-13/nuclear_weapons_inventories, secundária)",
+     "url": "https://catalog.ourworldindata.org/garden/war/2026-05-13/nuclear_weapons_inventories/nuclear_weapons_inventories.feather",
+     "accessed": "2026-12-09"
+    },
+    {
+     "name": "Federation of American Scientists, «The Aftermath: The Expiration of New START and What It Means For Us All» (2026)",
+     "url": "https://fas.org/publication/the-expiration-of-new-start/",
+     "accessed": "2026-12-09"
+    }
+   ],
+   "method": [
+    "Ogivas atribuídas às forças militares (stockpiles), estimadas pela FAS; excluem as ogivas retiradas à espera de desmantelamento, que a Our World in Data só soma no agregado mundial (12 187 em 2026). O total do gráfico é a soma dos dez países da série (a África do Sul teve ogivas só nos anos 1980). Rússia inclui a URSS. «Outros seis»: França, Reino Unido, Índia, Paquistão, Israel e Coreia do Norte.",
+    "As estimativas são aproximações (muitas arredondadas à dezena) e são revistas quando surge informação nova. Na escala logarítmica, os anos com zero ogivas ficam em branco. Brutos em raw/ogivas-nucleares/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-09",
+    "note": "82 anos recalculados a partir da cópia da OWID das estimativas da FAS, sem desvios; totais, variações, 84,9% e 83,1% conferidos; «mínimo» precisado (desde 1958); fas.org inacessível."
+   }
+  },
+  {
+   "id": "rendimento-mais-velhos-portugal-espanha-1995-2025",
+   "slug": "rendimento-mediano-65-anos-portugal-espanha-1995-2025",
+   "kind": "descoberta",
+   "theme": "sociedade",
+   "themeLabel": "Sociedade",
+   "vizType": "linha",
+   "vizLabel": "Linhas com pontos · 1995–2025",
+   "interactive": true,
+   "title": "Em Espanha, quem tem 65 ou mais anos já tem mais rendimento do que os mais novos. Em Portugal, a distância caiu de 29% para 9%",
+   "question": "Os mais velhos vivem com menos dinheiro do que o resto da população?",
+   "finding": "Em 1995, o rendimento mediano dos portugueses com 65 ou mais anos era 0,71 do dos menores de 65; em 2025 foi 0,91, igual ao da UE. Em Espanha, o rácio desceu até 0,75 em 2006, chegou a 1,00 em 2013 e foi de 1,06 em 2025. Na UE, só o Luxemburgo (1,12), Espanha e Itália (1,00) têm os mais velhos ao nível dos mais novos ou acima.",
+   "context": "O Eurostat compara o rendimento disponível mediano de quem tem 65 ou mais anos com o de quem tem menos de 65, com dados do inquérito às condições de vida (EU-SILC), atualizados a 8 de dezembro. O rendimento soma pensões, salários e outras prestações, depois de impostos, e é ajustado à dimensão e composição do agregado familiar. Um rácio de 1,00 quer dizer que as duas medianas são iguais.",
+   "interpretation": "O rácio sobe quando as pensões crescem mais do que os outros rendimentos, mas também quando o rendimento dos mais novos cai. Em Espanha, a subida concentrou-se entre 2008 e 2014 (de 0,83 para 1,03), os anos da crise; em Portugal, entre 2010 e 2013 (de 0,82 para 0,94). A descida portuguesa de 2024 (0,87) coincide com uma mudança de fontes do inquérito.",
+   "chart": {
+    "type": "lines",
+    "dataset": "rendimento-mais-velhos-portugal-espanha-1995-2025"
+   },
+   "period": "1995–2025 (anos do inquérito)",
+   "unit": "rácio",
+   "chartTitle": "Rendimento mediano das pessoas com 65 ou mais anos face ao das menores de 65, Portugal, Espanha e UE (rácio)",
+   "sources": [
+    {
+     "name": "Eurostat, Relative median income ratio (65+) — EU-SILC and ECHP surveys (ilc_pnp2), atualizado a 8-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_pnp2/default/table?lang=en",
+     "accessed": "2026-12-09"
+    },
+    {
+     "name": "Eurostat, metadados do EU-SILC (ilc_sieusilc): uso de dados administrativos do IRS sobre pensões em Portugal desde 2024",
+     "url": "https://ec.europa.eu/eurostat/cache/metadata/en/ilc_sieusilc.htm",
+     "accessed": "2026-12-09"
+    }
+   ],
+   "method": [
+    "Rácio entre o rendimento disponível equivalente mediano das pessoas com 65 ou mais anos e o das pessoas com menos de 65 anos, ambos os sexos. O ano é o do inquérito; em Portugal e Espanha, o rendimento refere-se ao ano civil anterior. Até 2001, os dados vêm do Painel Europeu de Agregados Domésticos (ECHP); desde 2004, do EU-SILC, com quebra de série (marca «b» em 2004 nos dois países; em Espanha também em 2008). Não há valores de 2002 nem de 2003.",
+    "A média da UE a 27 só existe desde 2015 e não tem valor em 2018. A comparação de 1995 com 2025 atravessa a quebra de série entre os dois inquéritos. Segundo os metadados do EU-SILC, Portugal passou a usar em 2024 dados administrativos do IRS sobre as pensões de velhice do regime contributivo, o que pode afetar a comparação com os anos anteriores. O eixo vertical começa em 0,6. Brutos em raw/rendimento-65-mais/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-09",
+    "note": "Valores conferidos com a API do Eurostat (ilc_pnp2, 8/12/2026, idêntica ao bruto); nota sobre o IRS em 2024 confirmada nos metadados; corrigida a descrição dos anos em falta (Espanha 2003, UE 2018)."
+   }
+  }
+ ],
+ "chave": {
+  "id": "lei-de-goodhart",
+  "axis": "pensamento",
+  "axisLabel": "Pensamento crítico e modelos mentais",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "A lei de Goodhart",
+  "concept": "Quando um indicador passa a ser usado como alvo, com prémios ou castigos, as pessoas aprendem a mexer no número sem mexer naquilo que ele devia medir, e o indicador deixa de ser fiável.",
+  "lesson": [
+   "Em 1902, Hanói, então capital da Indochina francesa, enfrentava uma praga de ratos e o medo da peste. As autoridades coloniais passaram a pagar uma recompensa por cada rato morto e, para poupar trabalho aos funcionários, bastava entregar a cauda. Pouco depois apareceram ratos vivos sem cauda pelas ruas e, segundo o historiador Michael Vann, quintas de criação de ratos nos arredores.",
+   "O economista Charles Goodhart descreveu o mecanismo em 1975, a propósito da política monetária britânica: uma regularidade estatística tende a desfazer-se quando se faz pressão sobre ela para fins de controlo. Um termómetro serve enquanto ninguém o aquece com as mãos; se o salário depender da temperatura marcada, alguém o fará.",
+   "Não é uma lei no sentido da física, é uma tendência observada, e nem todos os indicadores se corrompem da mesma maneira: os que são difíceis de manipular ou se cruzam com outras medidas aguentam melhor. A história muito citada das cobras de Deli, que deu nome ao «efeito cobra», não tem fontes da época conhecidas e deve ser tratada como anedota."
+  ],
+  "diagram": {
+   "title": "Quando o número passa a ser o alvo",
+   "svg": "<svg viewBox=\"0 0 340 250\" role=\"img\" aria-label=\"Esquema ilustrativo da lei de Goodhart, em dois painéis. À esquerda, antes de o indicador ser um alvo: duas linhas sobem juntas, a do indicador e a da realidade que ele pretende medir. À direita, depois de o indicador passar a ser um alvo com prémios ou castigos: a linha do indicador continua a subir, mas a da realidade fica quase plana, e abre-se um intervalo entre as duas, assinalado como esforço posto no número e não na coisa.\"><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><text x=\"10\" y=\"16\" font-size=\"11\" fill=\"var(--key-ink-2)\">Esquema ilustrativo, não são dados reais</text><text x=\"10\" y=\"40\" font-size=\"11.5\" fill=\"var(--key-ink)\">Antes: o número mede</text><text x=\"178\" y=\"40\" font-size=\"11.5\" fill=\"var(--key-ink)\">Depois: o número é o alvo</text><line x1=\"10\" y1=\"180\" x2=\"160\" y2=\"180\" stroke=\"var(--key-rule)\"/><line x1=\"178\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"var(--key-rule)\"/><line x1=\"10\" y1=\"60\" x2=\"10\" y2=\"180\" stroke=\"var(--key-rule)\"/><line x1=\"178\" y1=\"60\" x2=\"178\" y2=\"180\" stroke=\"var(--key-rule)\"/><polyline points=\"16,166 56,146 96,124 136,104 156,94\" fill=\"none\" stroke=\"var(--key-acc)\" stroke-width=\"2.4\"/><polyline points=\"16,172 56,152 96,131 136,111 156,101\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><rect x=\"236\" y=\"74\" width=\"92\" height=\"88\" fill=\"rgba(200,144,42,.16)\"/><polyline points=\"184,166 224,148 264,118 304,88 326,72\" fill=\"none\" stroke=\"var(--key-acc)\" stroke-width=\"2.4\"/><polyline points=\"184,172 224,155 264,152 304,150 326,149\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><line x1=\"318\" y1=\"82\" x2=\"318\" y2=\"144\" stroke=\"var(--key-ink-2)\" marker-end=\"url(#chave-seta)\" marker-start=\"url(#chave-seta)\"/><text x=\"312\" y=\"130\" text-anchor=\"end\" font-size=\"10.5\" fill=\"var(--key-ink)\">esforço no</text><text x=\"312\" y=\"143\" text-anchor=\"end\" font-size=\"10.5\" fill=\"var(--key-ink)\">número</text><line x1=\"10\" y1=\"206\" x2=\"30\" y2=\"206\" stroke=\"var(--key-acc)\" stroke-width=\"2.4\"/><text x=\"36\" y=\"210\" font-size=\"10.5\" fill=\"var(--key-ink)\">indicador (o que se conta)</text><line x1=\"10\" y1=\"228\" x2=\"30\" y2=\"228\" stroke=\"var(--key-ink)\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><text x=\"36\" y=\"232\" font-size=\"10.5\" fill=\"var(--key-ink)\">realidade (o que se queria melhorar)</text><text x=\"160\" y=\"196\" text-anchor=\"end\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">tempo</text><text x=\"330\" y=\"196\" text-anchor=\"end\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">tempo</text></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais: as linhas mostram a ideia, não medições."
+  },
+  "aside": "A frase mais citada, «quando uma medida se torna um alvo, deixa de ser uma boa medida», não é de Goodhart. É a síntese que a antropóloga Marilyn Strathern publicou em 1997, num artigo sobre a avaliação das universidades britânicas; o texto original de Goodhart, apresentado em 1975 numa conferência do banco central australiano, foi republicado em livro em 1984.",
+  "application": "O conceito aparece nas listas de espera hospitalares que se cumprem adiando a inscrição dos doentes, nos rankings de escolas que favorecem quem afasta os alunos fracos dos exames, nas metas de vendas que inflacionam contratos de curta duração e nos indicadores de produtividade de software medidos em linhas de código. Também se discute nas metas de despesa em defesa fixadas em percentagem do PIB.",
+  "motto": "Um número aguenta medir; tem mais dificuldade em aguentar ser perseguido.",
+  "sources": [
+   {
+    "name": "Goodhart, C. A. E. (1984), «Problems of Monetary Management: The UK Experience», em Monetary Theory and Practice, Palgrave (reedição do texto apresentado em 1975 numa conferência do Reserve Bank of Australia)",
+    "url": "https://link.springer.com/chapter/10.1007/978-1-349-17295-5_4",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Strathern, M. (1997), «‘Improving ratings’: audit in the British University system», European Review, 5(3), 305–321",
+    "url": "https://www.cambridge.org/core/journals/european-review/article/improving-ratings-audit-in-the-british-university-system/FC2EE640C0C44E3DB87C29FB666E9AAB",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Vann, M. G. (2003), «Of Rats, Rice, and Race: The Great Hanoi Rat Massacre, an Episode in French Colonial History», French Colonial History, 4, 191–203",
+    "url": "https://doi.org/10.1353/fch.2003.0027",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "World History Connected, entrevista a Michael G. Vann sobre a caça aos ratos de Hanói (1902)",
+    "url": "https://worldhistoryconnected.press.uillinois.edu/15.2/vann_interview.html",
+    "accessed": "2026-12-09"
+   },
+   {
+    "name": "Campbell, D. T. (1979), «Assessing the impact of planned social change», Evaluation and Program Planning, 2(1), 67–90",
+    "url": "https://doi.org/10.1016/0149-7189(79)90048-X",
+    "accessed": "2026-12-09"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: o fenómeno é amplamente documentado em economia, gestão pública e avaliação (Goodhart em 1975; Campbell, que formulou uma ideia próxima para os indicadores sociais, nos anos 1970). A ressalva: é uma tendência, não uma regularidade com força de lei, e a sua intensidade depende de quão fácil é manipular o indicador.",
+   "O episódio de Hanói está documentado nos arquivos coloniais estudados por Michael Vann; o da recompensa pelas cobras em Deli, atribuído ao economista Horst Siebert (2001), não tem fontes primárias conhecidas. O esquema é ilustrativo."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-09",
+   "note": "Factos e fontes conferidos (Goodhart 1975/RBA, Strathern 1997, Campbell 1979, Vann sobre Hanói 1902, Siebert 2001); corrigida a data de publicação do texto de Goodhart e a sobreposição de texto no esquema; regras da rubrica cumpridas."
+  }
+ }
+}
