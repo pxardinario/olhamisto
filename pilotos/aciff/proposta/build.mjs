@@ -26,7 +26,7 @@ const capa = `<div class="page">
 <div class="cdate">Dezembro 2026</div>
 </div>`;
 
-const IDX = [["03", "Resumo"], ["04", "Estrutura da edição"], ["05", "Núcleo comum"], ["06", "Setores"], ["07", "Radar dos associados"], ["09", "Conteúdo editorial"], ["10", "Modelo de colaboração"], ["11", "Calendário"], ["12", "Riscos e questões em aberto"], ["13", "Proposta de investimento"]];
+const IDX = [["03", "Resumo"], ["04", "Estrutura da edição"], ["05", "Núcleo comum"], ["06", "Setores"], ["07", "Radar dos associados"], ["09", "Conteúdo editorial"], ["10", "Calendário"], ["11", "Riscos e questões em aberto"], ["12", "Proposta de investimento"]];
 const indice = `<div class="page">
 <div class="ibox"></div>
 <div class="ilist"><div class="ihead">Índice</div>${IDX.map(([p, t]) => `<div class="iitem"><span class="ip">${p}</span><span>${t}</span></div>`).join("")}</div>
@@ -36,7 +36,8 @@ const indice = `<div class="page">
 const p1 = page(`${head("Resumo", "1")}
 ${row("O que é", `<p>O Barómetro é um boletim mensal da ACIFF para os associados, enviado entre os dias 22 e 25 de cada mês. Junta numa só edição indicadores económicos da Figueira da Foz, a voz dos próprios associados e oportunidades com prazo.</p>`)}
 ${row("Três camadas", `<p><b>Núcleo comum:</b> uma nota da direção, três destaques do mês e um painel de seis indicadores que interessam a todos os setores.</p><p><b>Setores:</b> comércio e restauração, indústria e turismo, cada um com dois ou três indicadores e uma leitura curta.</p><p><b>Conteúdo editorial:</b> o radar de atividade e confiança dos associados, uma entrevista curta a um associado, oportunidades e agenda.</p>`)}
-${row("Formato", `<p>Lê-se em cerca de cinco minutos. Sai por email, com versão web e PDF, no design do Observatório de Turismo da ACIFF.</p>`)}
+${row("Formato", `<p>Lê-se em cerca de 10 minutos. Sai por email, com versão web e PDF, no design do Observatório de Turismo da ACIFF.</p>`)}
+${row("Responsabilidade", `<p>Pedro Silva assume a recolha dos dados e a fiabilidade dos números publicados. Cada número indica a sua fonte oficial e o período a que se refere.</p>`)}
 ${row("Ponto de partida", `<p>O modelo parte do boletim-piloto «Barómetro Figueira», de novembro de 2026, e da edição modelo que acompanha esta proposta.</p>`)}
 ${thumbs([1, 2, 3, 6], "Edição modelo do Barómetro, novembro de 2026: capa, abertura, painel de indicadores e entrevista. Indicadores reais; conteúdos editoriais ilustrativos.")}
 `);
@@ -46,14 +47,14 @@ const p2 = page(`${head("Estrutura<br>da edição", "2")}
 <p class="lead">Cada edição tem dez secções fixas, pela ordem em que o associado as lê.</p>
 ${table(["N.º", "Secção", "Conteúdo", "Quem produz"], [
   ["1", "Nota de abertura", "60 a 80 palavras da direção", "ACIFF"],
-  ["2", "Três destaques do mês", "O que aconteceu, porque importa, o que fazer", "Pipeline de IA, com edição"],
-  ["3", "Painel transversal", "Seis indicadores comuns aos três setores", "Pipeline de IA"],
-  ["4", "Comércio e restauração", "Dois ou três indicadores e uma leitura", "Pipeline de IA"],
-  ["5", "Indústria", "Dois ou três indicadores e uma leitura", "Pipeline de IA"],
-  ["6", "Turismo", "Versão curta, com remissão para o boletim trimestral", "Pipeline de IA"],
-  ["7", "Radar de atividade e confiança", "Saldos das respostas dos associados, por setor", "ACIFF recolhe, pipeline calcula"],
-  ["8", "Cinco perguntas a um associado", "Entrevista curta, por escrito", "Editor"],
-  ["9", "Oportunidades", "Concursos públicos e apoios europeus abertos", "Pipeline de IA"],
+  ["2", "Três destaques do mês", "O que aconteceu, porque importa, o que fazer", "Pedro Silva"],
+  ["3", "Painel transversal", "Seis indicadores comuns aos três setores", "Pedro Silva"],
+  ["4", "Comércio e restauração", "Dois ou três indicadores e uma leitura", "Pedro Silva"],
+  ["5", "Indústria", "Dois ou três indicadores e uma leitura", "Pedro Silva"],
+  ["6", "Turismo", "Versão curta, com remissão para o boletim trimestral", "Pedro Silva"],
+  ["7", "Radar de atividade e confiança", "Saldos das respostas dos associados, por setor", "ACIFF recolhe as respostas, Pedro Silva calcula"],
+  ["8", "Cinco perguntas a um associado", "Entrevista curta, por escrito", "Pedro Silva"],
+  ["9", "Oportunidades", "Concursos públicos e apoios europeus abertos", "Pedro Silva"],
   ["10", "Agenda e prazos", "Formações, eventos, candidaturas, calendário fiscal", "ACIFF"],
 ], "estr")}
 ${row("Peças ocasionais", `<p><b>Gráfico do mês:</b> um único gráfico, com título informativo e anotação, sobre o dado mais relevante da edição.</p><p><b>Caixa trimestral de habitação e construção:</b> avaliação bancária, fogos licenciados, preços de venda e rendas de novos contratos, nos meses em que o INE publica.</p>`)}
@@ -116,30 +117,17 @@ ${row("Cinco perguntas a um associado", `<p>Uma entrevista curta, por escrito, a
 <p class="small">A ACIFF indica o entrevistado e faz o primeiro contacto. As perguntas seguem por email e a resposta volta por escrito, sem agendamentos nem transcrições. O entrevistado aprova o texto final antes da publicação.</p>`, "or")}
 ${row("Oportunidades", `${ul(["<b>Concursos públicos:</b> os concursos das entidades da região com propostas ainda abertas, com prazo, objeto, preço base e ligação ao anúncio.", "<b>Apoios europeus:</b> os avisos abertos a empresas, com prazo, dotação, o que financiam, quem se pode candidatar e ligação ao aviso oficial."])}<p class="small">Em 2026, 48% dos concursos das entidades acompanhadas deram 10 dias ou menos para apresentar propostas. O boletim mensal chega tarde à maioria, por isso o alerta semanal de concursos, filtrado por setor, é proposto como serviço complementar.</p>`, "or")}
 ${row("Agenda e prazos", `<p>Formações, eventos, feiras, datas de candidaturas e ligação ao calendário fiscal. A ACIFF fornece o conteúdo.</p>`, "or")}
-${row("Segunda fase", ul(["<b>Explicador do mês:</b> um tema prático, escrito com um parceiro, como um contabilista, um advogado ou um banco. Pode ser patrocinado, o que ajuda a financiar o boletim.", "<b>Negócios entre associados:</b> quem procura e quem oferece.", "<b>Caso prático:</b> um associado que usou um apoio, e como o fez."]))}
-`);
-
-// ---------- 7. Colaboração ----------
-const p7 = page(`${head("Modelo de<br>colaboração", "7")}
-<p class="lead">O Barómetro junta três contributos, e a ACIFF aprova cada edição antes do envio.</p>
-${table(["Quem", "Responsabilidades"], [
-  ["Pipeline de IA", "Recolhe os dados das fontes oficiais, calcula e verifica cada número, redige as leituras, calcula os saldos do radar"],
-  ["Editor (Pedro Silva)", "Edita os textos, conduz a entrevista por escrito, monta a edição, faz o controlo final"],
-  ["ACIFF", "Escreve a nota de abertura, indica o entrevistado, envia as perguntas do radar aos associados, fornece a agenda, aprova a edição, envia aos associados"],
-], "colab")}
-${row("Verificação dos dados", `<p>Cada número publicado passa por duas verificações antes de chegar ao editor: uma conferência automática contra os dados de origem e um verificador independente, que recalcula os valores e revê as afirmações.</p><p>No boletim-piloto, este processo detetou e corrigiu erros antes da publicação. As correções feitas depois de publicar ficam registadas no rodapé de cada edição.</p>`)}
-${row("Indicação do uso de IA", `<p>Com edição humana e aprovação da ACIFF, a responsabilidade editorial passa a ser da associação. A indicação proposta é <b>«Dados tratados com IA, edição revista pela ACIFF»</b>. A formulação final deve ser confirmada face ao regulamento europeu da inteligência artificial.</p>`)}
 `);
 
 // ---------- 8. Calendário ----------
-const p8 = page(`${head("Calendário", "8")}
+const p8 = page(`${head("Calendário", "7")}
 <p class="lead">A edição sai entre os dias 22 e 25 de cada mês, depois de as fontes publicarem os dados.</p>
 ${table(["Dias", "Passo", "Quem"], [
   ["1 a 10", "Perguntas do radar abertas aos associados", "ACIFF"],
-  ["Até 12", "Entrevista recebida por escrito", "Editor e entrevistado"],
+  ["Até 12", "Entrevista recebida por escrito", "Pedro Silva e entrevistado"],
   ["Até 15", "Nota de abertura e agenda entregues", "ACIFF"],
-  ["18 a 21", "Recolha, cálculo e verificação dos dados", "Pipeline de IA"],
-  ["20 a 22", "Rascunho enviado à ACIFF", "Editor"],
+  ["18 a 21", "Recolha, cálculo e verificação dos dados", "Pedro Silva"],
+  ["20 a 22", "Rascunho enviado à ACIFF", "Pedro Silva"],
   ["22 a 25", "Aprovação e envio aos associados", "ACIFF"],
 ], "cal")}
 ${row("Quando sai cada indicador", `<p class="small">Datas das últimas publicações, observadas em outubro e novembro de 2026. São um padrão provável, a confirmar no calendário de divulgação de cada fonte.</p>
@@ -158,12 +146,12 @@ ${table(["Indicador", "Publicado a", "Mês que entra"], [
 `);
 
 // ---------- 9. Riscos e questões ----------
-const p9 = page(`${head("Riscos e<br>questões", "9")}
+const p9 = page(`${head("Riscos e<br>questões", "8")}
 ${row("Riscos", table(["Risco", "Resposta"], [
   ["Um entrevistado atrasa-se e bloqueia a edição", "Manter sempre duas entrevistas em carteira"],
   ["Poucas respostas ao radar nos primeiros meses", "A secção só aparece com o mínimo de respostas, e o painel sentinela garante uma base"],
   ["Uma fonte atrasa ou revê os dados", "A edição usa o último mês disponível, indica-o, e regista as revisões no rodapé"],
-  ["Demasiadas secções para o tempo disponível", "Arrancar com as dez secções fixas e deixar as restantes para a segunda fase"],
+  ["Demasiadas secções para o tempo disponível", "Arrancar com as dez secções fixas e acrescentar secções só depois de o formato estar estável"],
 ], "small"))}
 ${row("Condições", `<p>Duas condições dependem da ACIFF: entregar a nota de abertura e a agenda até ao dia 15, e aprovar o rascunho em dois dias úteis.</p>`)}
 ${row("Questões em aberto", `<ul class="check">${[
@@ -181,7 +169,7 @@ ${row("Questões em aberto", `<ul class="check">${[
 `);
 
 // ---------- 10. Investimento ----------
-const p10 = page(`${head("Proposta de<br>investimento", "10")}
+const p10 = page(`${head("Proposta de<br>investimento", "9")}
 <p class="lead">O valor cobre a produção mensal completa do Barómetro: dados, edição e paginação.</p>
 <div class="inv">
 ${ul([
@@ -195,7 +183,7 @@ ${ul([
   "<b>Correções:</b> registo público de qualquer correção feita depois de publicar.",
 ])}
 <div class="price">${PRECO} <span>(+ IVA, se aplicável)</span></div>
-<div class="extra"><div class="exh">Não incluído</div>${ul(["Envio aos associados, feito pela ACIFF a partir das suas listas.", "Alerta semanal de concursos por setor.", "Secções da segunda fase: explicador do mês, negócios entre associados e caso prático.", "Impressão em papel."])}<p class="small">Os serviços não incluídos podem ser orçamentados à parte, a pedido.</p></div>
+<div class="extra"><div class="exh">Não incluído</div>${ul(["Envio aos associados, feito pela ACIFF a partir das suas listas.", "Alerta semanal de concursos por setor.", "Impressão em papel."])}<p class="small">Os serviços não incluídos podem ser orçamentados à parte, a pedido.</p></div>
 </div>
 `);
 
@@ -208,7 +196,7 @@ body { font-family:'Outfit', 'Helvetica Neue', Arial, sans-serif; font-weight:30
 .pnum { position:absolute; right:22pt; bottom:16pt; font-size:10pt; font-weight:400; }
 .head { display:flex; align-items:flex-end; gap:16pt; margin-bottom:14pt; }
 .htitle { min-width:168pt; white-space:nowrap; font-family:'Anton', Impact, sans-serif; font-size:35pt; line-height:1.02; color:#4b8697; text-transform:uppercase; }
-.hnum { font-family:'Outfit', sans-serif; font-weight:500; font-size:92pt; line-height:.82; color:transparent; -webkit-text-stroke:1.8pt #1c1c1c; }
+.hnum { font-family:'Anton', Impact, sans-serif; font-size:76pt; line-height:.86; color:#1c1c1c; letter-spacing:2pt; }
 .lead { font-size:11pt; line-height:1.55; margin:0 0 14pt 4pt; max-width:540pt; }
 .row { display:flex; gap:20pt; margin-bottom:13pt; }
 .lbl { flex:0 0 168pt; text-align:right; font-family:'Poppins', sans-serif; font-weight:700; font-size:11pt; line-height:1.3; text-transform:uppercase; color:#1c1c1c; padding-top:1pt; }
@@ -257,7 +245,7 @@ table.cal { margin:0 0 16pt; font-size:10pt; } table.cal td:first-child { font-f
 `;
 const html = `<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><title>Barómetro ACIFF — proposta de modelo</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@300;400;500;600&family=Poppins:wght@600;700&display=swap">
-<style>${css}</style></head><body>${capa}${indice}${p1}${p2}${p3}${p4}${p5a}${p5b}${p6}${p7}${p8}${p9}${p10}</body></html>`;
+<style>${css}</style></head><body>${capa}${indice}${p1}${p2}${p3}${p4}${p5a}${p5b}${p6}${p8}${p9}${p10}</body></html>`;
 fs.mkdirSync(path.join(DIR, "saida"), { recursive: true });
 fs.writeFileSync(path.join(DIR, "saida", "proposta.html"), html);
 console.log("OK — saida/proposta.html");
