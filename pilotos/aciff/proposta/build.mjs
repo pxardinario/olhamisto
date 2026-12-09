@@ -98,7 +98,7 @@ ${table(["Leitura", "Pergunta", "Respostas"], [
 <p class="small">Uma terceira pergunta, sobre a intenção de contratar ou investir, pode entrar uma vez por trimestre. <b>Exemplo de cálculo, com dados ilustrativos:</b> se 40% respondem «maior» e 25% «menor», o saldo do radar de atividade é +15. Se o saldo da confiança for +5, o índice do mês é +10.</p>`)}
 ${row("Recolha", ul(["<b>Um clique, sem formulário:</b> a pergunta vai no corpo do email e cada resposta é uma ligação.", "<b>Respostas anónimas, classificadas por setor:</b> a ACIFF envia para listas separadas por setor, cada uma com as suas ligações. Sabe-se de que setor vem a resposta, mas não de quem.", "<b>Duplicados:</b> o anonimato impede o controlo de respostas repetidas. O ruído é pequeno e aceita-se em troca da confiança dos associados."]))}
 `);
-const p5b = page(`${head("Radar dos<br>associados", "5")}
+const p5b = page(`<div style="height:12pt"></div>
 ${row("Quem responde", `<p>Há duas formas de garantir respostas, que podem ser combinadas.</p>
 ${table(["Modelo", "Como funciona", "Vantagem", "Risco"], [
   ["Clique aberto", "Todos os associados recebem as perguntas", "Sem seleção prévia", "Poucas respostas nos primeiros meses"],
