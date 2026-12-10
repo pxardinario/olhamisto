@@ -1,0 +1,3 @@
+Fonte primária: National Center for Health Statistics (CDC), tabelas históricas de mortalidade 1900–1998 (HIST290, HIST290A) e CDC WONDER (causa básica de morte, desde 1999). Domínio público.
+Cópia usada (secundária): Our World in Data, catálogo de dados, garden/cdc/2026-11-12/us_causes_of_death_since_1900/broad_cause_groups (.feather convertido para CSV sem alterações; metadados em .meta.json).
+Descarregado a 2026-12-10.

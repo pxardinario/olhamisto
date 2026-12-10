@@ -1,0 +1,501 @@
+country,year,cause_group,deaths,share_of_deaths
+United States,1900,Accidents,14429,4.204046
+United States,1900,All other causes,157379,45.85408
+United States,1900,"Heart disease, cancer, stroke, and diabetes",63736,18.570175
+United States,1900,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",107673,31.371698
+United States,1901,Accidents,16958,5.10471
+United States,1901,All other causes,147172,44.301826
+United States,1901,"Heart disease, cancer, stroke, and diabetes",65745,19.79061
+United States,1901,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",102328,30.802853
+United States,1902,Accidents,14915,4.6808896
+United States,1902,All other causes,145675,45.71831
+United States,1902,"Heart disease, cancer, stroke, and diabetes",67380,21.146387
+United States,1902,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",90666,28.454412
+United States,1903,Accidents,17050,5.2093678
+United States,1903,All other causes,145563,44.474556
+United States,1903,"Heart disease, cancer, stroke, and diabetes",71128,21.732077
+United States,1903,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",93554,28.584
+United States,1904,Accidents,18228,5.2101583
+United States,1904,All other causes,150342,42.97266
+United States,1904,"Heart disease, cancer, stroke, and diabetes",76380,21.831902
+United States,1904,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",104905,29.98528
+United States,1905,Accidents,17701,5.1179223
+United States,1905,All other causes,149005,43.08209
+United States,1905,"Heart disease, cancer, stroke, and diabetes",77363,22.368105
+United States,1905,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",101794,29.431885
+United States,1906,Accidents,31894,6.006346
+United States,1906,All other causes,231845,43.66155
+United States,1906,"Heart disease, cancer, stroke, and diabetes",113335,21.34349
+United States,1906,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",153931,28.988615
+United States,1907,Accidents,32763,5.9542565
+United States,1907,All other causes,232103,42.181755
+United States,1907,"Heart disease, cancer, stroke, and diabetes",123255,22.400023
+United States,1907,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",162124,29.463966
+United States,1908,Accidents,32034,5.6472955
+United States,1908,All other causes,242260,42.708176
+United States,1908,"Heart disease, cancer, stroke, and diabetes",128577,22.666925
+United States,1908,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",164374,28.977602
+United States,1909,Accidents,35354,5.6112385
+United States,1909,All other causes,266208,42.251415
+United States,1909,"Heart disease, cancer, stroke, and diabetes",148874,23.628656
+United States,1909,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",179621,28.50869
+United States,1910,Accidents,39971,5.735905
+United States,1910,All other causes,290744,41.722248
+United States,1910,"Heart disease, cancer, stroke, and diabetes",164335,23.582348
+United States,1910,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",201806,28.959497
+United States,1911,Accidents,45104,6.0145245
+United States,1911,All other causes,313927,41.86151
+United States,1911,"Heart disease, cancer, stroke, and diabetes",181984,24.267187
+United States,1911,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",208903,27.85678
+United States,1912,Accidents,44336,5.9449883
+United States,1912,All other causes,314239,42.136124
+United States,1912,"Heart disease, cancer, stroke, and diabetes",187915,25.197412
+United States,1912,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",199281,26.721474
+United States,1913,Accidents,48718,6.0676866
+United States,1913,All other causes,340964,42.466084
+United States,1913,"Heart disease, cancer, stroke, and diabetes",197473,24.594692
+United States,1913,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",215754,26.871538
+United States,1914,Accidents,46755,5.765716
+United States,1914,All other causes,339944,41.921093
+United States,1914,"Heart disease, cancer, stroke, and diabetes",211342,26.062197
+United States,1914,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",212873,26.250996
+United States,1915,Accidents,45504,5.57989
+United States,1915,All other causes,330431,40.51882
+United States,1915,"Heart disease, cancer, stroke, and diabetes",220738,27.067812
+United States,1915,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",218827,26.833477
+United States,1916,Accidents,54627,5.9058065
+United States,1916,All other causes,376818,40.738358
+United States,1916,"Heart disease, cancer, stroke, and diabetes",240928,26.047087
+United States,1916,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",252598,27.308748
+United States,1917,Accidents,60394,6.1548715
+United States,1917,All other causes,396426,40.400555
+United States,1917,"Heart disease, cancer, stroke, and diabetes",255290,26.017107
+United States,1917,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",269129,27.427467
+United States,1918,Accidents,64346,4.4994717
+United States,1918,All other causes,439022,30.699142
+United States,1918,"Heart disease, cancer, stroke, and diabetes",286379,20.025396
+United States,1918,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",640332,44.77599
+United States,1919,Accidents,59171,5.518329
+United States,1919,All other causes,399667,37.273224
+United States,1919,"Heart disease, cancer, stroke, and diabetes",277600,25.889172
+United States,1919,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",335825,31.319275
+United States,1920,Accidents,60225,5.386514
+United States,1920,All other causes,432728,38.70312
+United States,1920,"Heart disease, cancer, stroke, and diabetes",303047,27.104475
+United States,1920,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",322070,28.80589
+United States,1921,Accidents,58609,5.8047504
+United States,1921,All other causes,428813,42.47048
+United States,1921,"Heart disease, cancer, stroke, and diabetes",305283,30.235828
+United States,1921,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",216968,21.488937
+United States,1922,Accidents,63388,5.8478603
+United States,1922,All other causes,438307,40.436016
+United States,1922,"Heart disease, cancer, stroke, and diabetes",335175,30.921572
+United States,1922,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",247082,22.794552
+United States,1923,Accidents,72072,6.138672
+United States,1923,All other causes,464735,39.583412
+United States,1923,"Heart disease, cancer, stroke, and diabetes",363789,30.985422
+United States,1923,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",273469,23.292492
+United States,1924,Accidents,73450,6.380986
+United States,1924,All other causes,465317,40.424526
+United States,1924,"Heart disease, cancer, stroke, and diabetes",377019,32.753616
+United States,1924,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",235290,20.440874
+United States,1925,Accidents,78230,6.563971
+United States,1925,All other causes,472722,39.66424
+United States,1925,"Heart disease, cancer, stroke, and diabetes",390861,32.79561
+United States,1925,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",249996,20.97618
+United States,1926,Accidents,80228,6.3811984
+United States,1926,All other causes,489220,38.911724
+United States,1926,"Heart disease, cancer, stroke, and diabetes",417735,33.22593
+United States,1926,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",270073,21.481146
+United States,1927,Accidents,82655,6.821819
+United States,1927,All other causes,481385,39.73046
+United States,1927,"Heart disease, cancer, stroke, and diabetes",424014,34.995422
+United States,1927,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",223573,18.452295
+United States,1928,Accidents,88838,6.522676
+United States,1928,All other causes,521263,38.272243
+United States,1928,"Heart disease, cancer, stroke, and diabetes",470938,34.577274
+United States,1928,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",280948,20.627804
+United States,1929,Accidents,92082,6.722506
+United States,1929,All other causes,514639,37.571556
+United States,1929,"Heart disease, cancer, stroke, and diabetes",480344,35.067825
+United States,1929,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",282692,20.638113
+United States,1930,Accidents,93505,7.045071
+United States,1930,All other causes,507681,38.25088
+United States,1930,"Heart disease, cancer, stroke, and diabetes",492029,37.07159
+United States,1930,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",234025,17.632456
+United States,1931,Accidents,91882,7.0285244
+United States,1931,All other causes,488268,37.350117
+United States,1931,"Heart disease, cancer, stroke, and diabetes",495763,37.923447
+United States,1931,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",231360,17.69791
+United States,1932,Accidents,84154,6.5070763
+United States,1932,All other causes,469838,36.329487
+United States,1932,"Heart disease, cancer, stroke, and diabetes",518259,40.073566
+United States,1932,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",221018,17.08987
+United States,1933,Accidents,90243,6.7239847
+United States,1933,All other causes,487977,36.35905
+United States,1933,"Heart disease, cancer, stroke, and diabetes",547229,40.773903
+United States,1933,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",216657,16.143063
+United States,1934,Accidents,100239,7.1758027
+United States,1934,All other causes,505141,36.161495
+United States,1934,"Heart disease, cancer, stroke, and diabetes",574262,41.109653
+United States,1934,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",217261,15.553048
+United States,1935,Accidents,99064,7.112824
+United States,1935,All other causes,485615,34.8673
+United States,1935,"Heart disease, cancer, stroke, and diabetes",587404,42.175777
+United States,1935,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",220669,15.844099
+United States,1936,Accidents,109379,7.39433
+United States,1936,All other causes,493251,33.345165
+United States,1936,"Heart disease, cancer, stroke, and diabetes",630931,42.65272
+United States,1936,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",245667,16.607784
+United States,1937,Accidents,104540,7.207533
+United States,1937,All other causes,476109,32.825436
+United States,1937,"Heart disease, cancer, stroke, and diabetes",633515,43.677826
+United States,1937,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",236263,16.289204
+United States,1938,Accidents,93199,6.7467504
+United States,1938,All other causes,459520,33.265022
+United States,1938,"Heart disease, cancer, stroke, and diabetes",641986,46.47388
+United States,1938,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",186686,13.514349
+United States,1939,Accidents,92075,6.6341376
+United States,1939,All other causes,457146,32.938034
+United States,1939,"Heart disease, cancer, stroke, and diabetes",662842,47.75873
+United States,1939,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",175834,12.669096
+United States,1940,Accidents,96885,6.836035
+United States,1940,All other causes,455564,32.14379
+United States,1940,"Heart disease, cancer, stroke, and diabetes",698294,49.270393
+United States,1940,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",166526,11.749781
+United States,1941,Accidents,101513,7.2631617
+United States,1941,All other causes,439395,31.438309
+United States,1941,"Heart disease, cancer, stroke, and diabetes",698530,49.97918
+United States,1941,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",158204,11.319351
+United States,1942,Accidents,95889,6.9224586
+United States,1942,All other causes,432364,31.213404
+United States,1942,"Heart disease, cancer, stroke, and diabetes",712938,51.46872
+United States,1942,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",143996,10.395419
+United States,1943,Accidents,99038,6.785544
+United States,1943,All other causes,443706,30.400316
+United States,1943,"Heart disease, cancer, stroke, and diabetes",756853,51.855442
+United States,1943,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",159947,10.958696
+United States,1944,Accidents,95237,6.747994
+United States,1944,All other causes,418036,29.619837
+United States,1944,"Heart disease, cancer, stroke, and diabetes",748431,53.029892
+United States,1944,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",149634,10.60228
+United States,1945,Accidents,95918,6.8428836
+United States,1945,All other causes,406938,29.031353
+United States,1945,"Heart disease, cancer, stroke, and diabetes",766096,54.654034
+United States,1945,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",132767,9.471727
+United States,1946,Accidents,98033,7.0243483
+United States,1946,All other causes,404647,28.99413
+United States,1946,"Heart disease, cancer, stroke, and diabetes",771612,55.288235
+United States,1946,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",121325,8.693288
+United States,1947,Accidents,99579,6.8895164
+United States,1947,All other causes,408877,28.288742
+United States,1947,"Heart disease, cancer, stroke, and diabetes",818945,56.659885
+United States,1947,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",117969,8.161855
+United States,1948,Accidents,98001,6.785189
+United States,1948,All other causes,398994,27.624716
+United States,1948,"Heart disease, cancer, stroke, and diabetes",838185,58.03251
+United States,1948,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",109157,7.5575852
+United States,1949,Accidents,90106,6.2417264
+United States,1949,All other causes,359856,24.92756
+United States,1949,"Heart disease, cancer, stroke, and diabetes",899935,62.339336
+United States,1949,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",93710,6.491379
+United States,1950,Accidents,91249,6.282402
+United States,1950,All other causes,342972,23.613277
+United States,1950,"Heart disease, cancer, stroke, and diabetes",929532,63.997345
+United States,1950,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",88701,6.1069746
+United States,1951,Accidents,95871,6.4685965
+United States,1951,All other causes,347715,23.460983
+United States,1951,"Heart disease, cancer, stroke, and diabetes",951445,64.19578
+United States,1951,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",87068,5.8746414
+United States,1952,Accidents,96172,6.4250107
+United States,1952,All other causes,349231,23.33125
+United States,1952,"Heart disease, cancer, stroke, and diabetes",971806,64.92393
+United States,1952,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",79629,5.319814
+United States,1953,Accidents,95032,6.262236
+United States,1953,All other causes,345744,22.783175
+United States,1953,"Heart disease, cancer, stroke, and diabetes",996473,65.663666
+United States,1953,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",80292,5.290928
+United States,1954,Accidents,90032,6.078762
+United States,1954,All other causes,336813,22.740871
+United States,1954,"Heart disease, cancer, stroke, and diabetes",988971,66.77314
+United States,1954,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",65275,4.407224
+United States,1955,Accidents,93443,6.112511
+United States,1955,All other causes,342008,22.372225
+United States,1955,"Heart disease, cancer, stroke, and diabetes",1026062,67.119156
+United States,1955,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",67204,4.396105
+United States,1956,Accidents,94780,6.0582585
+United States,1956,All other causes,345610,22.091103
+United States,1956,"Heart disease, cancer, stroke, and diabetes",1055414,67.46118
+United States,1956,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",68672,4.3894567
+United States,1957,Accidents,95307,5.835856
+United States,1957,All other causes,358049,21.924124
+United States,1957,"Heart disease, cancer, stroke, and diabetes",1097476,67.20086
+United States,1957,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",82296,5.039164
+United States,1958,Accidents,90604,5.4981956
+United States,1958,All other causes,369713,22.435593
+United States,1958,"Heart disease, cancer, stroke, and diabetes",1109931,67.35484
+United States,1958,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",77638,4.7113695
+United States,1959,Accidents,92080,5.557655
+United States,1959,All other causes,369934,22.328035
+United States,1959,"Heart disease, cancer, stroke, and diabetes",1120547,67.63264
+United States,1959,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",74253,4.4816737
+United States,1960,Accidents,93806,5.47938
+United States,1960,All other causes,379677,22.177628
+United States,1960,"Heart disease, cancer, stroke, and diabetes",1152898,67.34288
+United States,1960,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",85601,5.000111
+United States,1961,Accidents,92249,5.421558
+United States,1961,All other causes,376398,22.121254
+United States,1961,"Heart disease, cancer, stroke, and diabetes",1159942,68.17085
+United States,1961,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",72933,4.286339
+United States,1962,Accidents,97139,5.5295663
+United States,1962,All other causes,386642,22.009314
+United States,1962,"Heart disease, cancer, stroke, and diabetes",1195244,68.03839
+United States,1962,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",77695,4.422731
+United States,1963,Accidents,100669,5.550939
+United States,1963,All other causes,397739,21.931528
+United States,1963,"Heart disease, cancer, stroke, and diabetes",1226823,67.64764
+United States,1963,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",88318,4.869899
+United States,1964,Accidents,103843,5.775309
+United States,1964,All other causes,398350,22.154545
+United States,1964,"Heart disease, cancer, stroke, and diabetes",1219926,67.84713
+United States,1964,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",75932,4.223017
+United States,1965,Accidents,108004,5.9078755
+United States,1965,All other causes,398490,21.797613
+United States,1965,"Heart disease, cancer, stroke, and diabetes",1243906,68.04231
+United States,1965,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",77736,4.2522
+United States,1966,Accidents,113563,6.095218
+United States,1966,All other causes,400618,21.5022
+United States,1966,"Heart disease, cancer, stroke, and diabetes",1270176,68.173615
+United States,1966,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",78792,4.2289696
+United States,1967,Accidents,113169,6.1128716
+United States,1967,All other causes,397373,21.464272
+United States,1967,"Heart disease, cancer, stroke, and diabetes",1269484,68.57172
+United States,1967,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",71297,3.8511379
+United States,1968,Accidents,114864,5.9512496
+United States,1968,All other causes,419547,21.737263
+United States,1968,"Heart disease, cancer, stroke, and diabetes",1312947,68.02545
+United States,1968,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",82724,4.2860355
+United States,1969,Accidents,116385,6.0554423
+United States,1969,All other causes,420984,21.903547
+United States,1969,"Heart disease, cancer, stroke, and diabetes",1308077,68.05847
+United States,1969,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",76544,3.982539
+United States,1970,Accidents,114638,5.9675245
+United States,1970,All other causes,424108,22.077103
+United States,1970,"Heart disease, cancer, stroke, and diabetes",1311762,68.28427
+United States,1970,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",70523,3.6711016
+United States,1971,Accidents,113439,5.885164
+United States,1971,All other causes,421828,21.884245
+United States,1971,"Heart disease, cancer, stroke, and diabetes",1328114,68.90195
+United States,1971,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",64161,3.3286433
+United States,1972,Accidents,115448,5.8783755
+United States,1972,All other causes,425754,21.67852
+United States,1972,"Heart disease, cancer, stroke, and diabetes",1353500,68.91744
+United States,1972,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",69242,3.5256605
+United States,1973,Accidents,115821,5.8702903
+United States,1973,All other causes,427775,21.681417
+United States,1973,"Heart disease, cancer, stroke, and diabetes",1360651,68.963455
+United States,1973,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",68756,3.4848402
+United States,1974,Accidents,104622,5.408532
+United States,1974,All other causes,425825,22.013422
+United States,1974,"Heart disease, cancer, stroke, and diabetes",1343396,69.44811
+United States,1974,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",60545,3.1299305
+United States,1975,Accidents,103030,5.4430313
+United States,1975,All other causes,417666,22.065119
+United States,1975,"Heart disease, cancer, stroke, and diabetes",1311176,69.268875
+United States,1975,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",61007,3.222974
+United States,1976,Accidents,100761,5.2769923
+United States,1976,All other causes,417423,21.861017
+United States,1976,"Heart disease, cancer, stroke, and diabetes",1324321,69.356514
+United States,1976,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",66935,3.5054781
+United States,1977,Accidents,103202,5.4328365
+United States,1977,All other causes,419920,22.105742
+United States,1977,"Heart disease, cancer, stroke, and diabetes",1320459,69.51259
+United States,1977,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",56016,2.948836
+United States,1978,Accidents,105561,5.4757576
+United States,1978,All other causes,423148,21.949924
+United States,1978,"Heart disease, cancer, stroke, and diabetes",1335972,69.30077
+United States,1978,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",63107,3.2735445
+United States,1979,Accidents,105312,5.5026517
+United States,1979,All other causes,421884,22.043837
+United States,1979,"Heart disease, cancer, stroke, and diabetes",1339310,69.98021
+United States,1979,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",47335,2.4732985
+United States,1980,Accidents,105718,5.3128867
+United States,1980,All other causes,444492,22.338066
+United States,1980,"Heart disease, cancer, stroke, and diabetes",1382670,69.48646
+United States,1980,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",56961,2.8625906
+United States,1981,Accidents,100704,5.0912523
+United States,1981,All other causes,447114,22.604565
+United States,1981,"Heart disease, cancer, stroke, and diabetes",1374124,69.47104
+United States,1981,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",56039,2.8331416
+United States,1982,Accidents,94082,4.7641354
+United States,1982,All other causes,448013,22.686535
+United States,1982,"Heart disease, cancer, stroke, and diabetes",1381680,69.965675
+United States,1982,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",51022,2.583658
+United States,1983,Accidents,92488,4.5804257
+United States,1983,All other causes,463464,22.95284
+United States,1983,"Heart disease, cancer, stroke, and diabetes",1405262,69.594955
+United States,1983,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",57987,2.8717794
+United States,1984,Accidents,92911,4.55587
+United States,1984,All other causes,476784,23.378996
+United States,1984,"Heart disease, cancer, stroke, and diabetes",1408720,69.07627
+United States,1984,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",60954,2.9888656
+United States,1985,Accidents,93457,4.4792566
+United States,1985,All other causes,500564,23.991297
+United States,1985,"Heart disease, cancer, stroke, and diabetes",1422751,68.19036
+United States,1985,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",69668,3.3390849
+United States,1986,Accidents,95277,4.5254474
+United States,1986,All other causes,516450,24.530235
+United States,1986,"Heart disease, cancer, stroke, and diabetes",1421693,67.52728
+United States,1986,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",71941,3.4170387
+United States,1987,Accidents,95020,4.475061
+United States,1987,All other causes,531369,25.025349
+United States,1987,"Heart disease, cancer, stroke, and diabetes",1425647,67.14226
+United States,1987,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",71287,3.357332
+United States,1988,Accidents,97100,4.4787846
+United States,1988,All other causes,549922,25.365417
+United States,1988,"Heart disease, cancer, stroke, and diabetes",1441089,66.470924
+United States,1988,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",79888,3.6848726
+United States,1989,Accidents,95028,4.418949
+United States,1989,All other causes,554176,25.770042
+United States,1989,"Heart disease, cancer, stroke, and diabetes",1422403,66.14394
+United States,1989,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",78859,3.6670656
+United States,1990,Accidents,91983,4.2813396
+United States,1990,All other causes,557610,25.953903
+United States,1990,"Heart disease, cancer, stroke, and diabetes",1417132,65.96027
+United States,1990,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",81738,3.8044872
+United States,1991,Accidents,89347,4.118288
+United States,1991,All other causes,572178,26.373508
+United States,1991,"Heart disease, cancer, stroke, and diabetes",1427951,65.81881
+United States,1991,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",80042,3.689391
+United States,1992,Accidents,86777,3.988623
+United States,1992,All other causes,578763,26.602295
+United States,1992,"Heart disease, cancer, stroke, and diabetes",1432120,65.82604
+United States,1992,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",77953,3.5830362
+United States,1993,Accidents,90523,3.990341
+United States,1993,All other causes,615582,27.135447
+United States,1993,"Heart disease, cancer, stroke, and diabetes",1477366,65.12372
+United States,1993,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",85082,3.7504964
+United States,1994,Accidents,91437,4.012165
+United States,1994,All other causes,627143,27.518414
+United States,1994,"Heart disease, cancer, stroke, and diabetes",1476717,64.79688
+United States,1994,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",83697,3.6725414
+United States,1995,Accidents,93320,4.036102
+United States,1995,All other causes,640497,27.701576
+United States,1995,"Heart disease, cancer, stroke, and diabetes",1493263,64.58381
+United States,1995,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",85052,3.6785097
+United States,1996,Accidents,94948,4.101975
+United States,1996,All other causes,639386,27.622965
+United States,1996,"Heart disease, cancer, stroke, and diabetes",1494603,64.57033
+United States,1996,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",85753,3.7047293
+United States,1997,Accidents,95644,4.1328382
+United States,1997,All other causes,640985,27.69737
+United States,1997,"Heart disease, cancer, stroke, and diabetes",1488978,64.33969
+United States,1997,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",88638,3.8301044
+United States,1998,Accidents,97835,4.1858916
+United States,1998,All other causes,655789,28.058073
+United States,1998,"Heart disease, cancer, stroke, and diabetes",1489590,63.73243
+United States,1998,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",94042,4.0236073
+United States,1999,Accidents,97860,4.0921655
+United States,1999,All other causes,716976,29.981445
+United States,1999,"Heart disease, cancer, stroke, and diabetes",1510795,63.1762
+United States,1999,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",65768,2.7501893
+United States,2000,Accidents,97900,4.073479
+United States,2000,All other causes,737221,30.674711
+United States,2000,"Heart disease, cancer, stroke, and diabetes",1500813,62.446682
+United States,2000,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",67417,2.805125
+United States,2001,Accidents,101537,4.201951
+United States,2001,All other causes,761733,31.523138
+United States,2001,"Heart disease, cancer, stroke, and diabetes",1488820,61.612507
+United States,2001,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",64335,2.662404
+United States,2002,Accidents,106742,4.368608
+United States,2002,All other causes,777576,31.823694
+United States,2002,"Heart disease, cancer, stroke, and diabetes",1490139,60.986614
+United States,2002,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",68930,2.821084
+United States,2003,Accidents,109277,4.4634047
+United States,2003,All other causes,796148,32.51856
+United States,2003,"Heart disease, cancer, stroke, and diabetes",1473899,60.20121
+United States,2003,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",68964,2.8168254
+United States,2004,Accidents,112012,4.671809
+United States,2004,All other causes,791339,33.005257
+United States,2004,"Heart disease, cancer, stroke, and diabetes",1429586,59.625336
+United States,2004,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",64678,2.6975975
+United States,2005,Accidents,117809,4.8124256
+United States,2005,All other causes,830791,33.937305
+United States,2005,"Heart disease, cancer, stroke, and diabetes",1430101,58.418755
+United States,2005,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",69316,2.8315163
+United States,2006,Accidents,121599,5.0117793
+United States,2006,All other causes,839956,34.619316
+United States,2006,"Heart disease, cancer, stroke, and diabetes",1401092,57.74689
+United States,2006,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",63617,2.6220148
+United States,2007,Accidents,123706,5.103989
+United States,2007,All other causes,853701,35.222874
+United States,2007,"Heart disease, cancer, stroke, and diabetes",1386276,57.1964
+United States,2007,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",60029,2.4767382
+United States,2008,Accidents,121902,4.9313426
+United States,2008,All other causes,898339,36.34081
+United States,2008,"Heart disease, cancer, stroke, and diabetes",1386998,56.108696
+United States,2008,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",64745,2.6191514
+United States,2009,Accidents,118021,4.8425565
+United States,2009,All other causes,890082,36.521233
+United States,2009,"Heart disease, cancer, stroke, and diabetes",1364588,55.990837
+United States,2009,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",64472,2.645371
+United States,2010,Accidents,120859,4.896179
+United States,2010,All other causes,915655,37.094555
+United States,2010,"Heart disease, cancer, stroke, and diabetes",1370979,55.540413
+United States,2010,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",60942,2.4688518
+United States,2011,Accidents,126438,5.0264406
+United States,2011,All other causes,947581,37.67032
+United States,2011,"Heart disease, cancer, stroke, and diabetes",1376031,54.703
+United States,2011,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",65408,2.6002421
+United States,2012,Accidents,127792,5.0246944
+United States,2012,All other causes,968908,38.0968
+United States,2012,"Heart disease, cancer, stroke, and diabetes",1384812,54.449867
+United States,2012,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",61767,2.4286363
+United States,2013,Accidents,130557,5.0272374
+United States,2013,All other causes,997770,38.420204
+United States,2013,"Heart disease, cancer, stroke, and diabetes",1400542,53.92937
+United States,2013,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",68124,2.6231878
+United States,2014,Accidents,135928,5.1754136
+United States,2014,All other causes,1009358,38.430973
+United States,2014,"Heart disease, cancer, stroke, and diabetes",1415639,53.89999
+United States,2014,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",65493,2.4936244
+United States,2015,Accidents,146571,5.4032803
+United States,2015,All other causes,1048830,38.664692
+United States,2015,"Heart disease, cancer, stroke, and diabetes",1449630,53.440018
+United States,2015,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",67599,2.4920096
+United States,2016,Accidents,161374,5.880445
+United States,2016,All other causes,1065987,38.844414
+United States,2016,"Heart disease, cancer, stroke, and diabetes",1455498,53.038136
+United States,2016,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",61389,2.2370062
+United States,2017,Accidents,169936,6.0400147
+United States,2017,All other causes,1102062,39.170456
+United States,2017,"Heart disease, cancer, stroke, and diabetes",1476512,52.47949
+United States,2017,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",64993,2.3100383
+United States,2018,Accidents,167127,5.886401
+United States,2018,All other causes,1117101,39.345554
+United States,2018,"Heart disease, cancer, stroke, and diabetes",1487411,52.38829
+United States,2018,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",67566,2.3797507
+United States,2019,Accidents,173040,6.06129
+United States,2019,All other causes,1127901,39.508408
+United States,2019,"Heart disease, cancer, stroke, and diabetes",1496294,52.41257
+United States,2019,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",57603,2.0177326
+United States,2020,Accidents,200955,5.9388623
+United States,2020,All other causes,1560015,46.103428
+United States,2020,"Heart disease, cancer, stroke, and diabetes",1561764,46.155113
+United States,2020,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",60995,1.802597
+United States,2021,Accidents,224935,6.4930716
+United States,2021,All other causes,1622797,46.844364
+United States,2021,"Heart disease, cancer, stroke, and diabetes",1566944,45.232086
+United States,2021,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",49555,1.4304762
+United States,2022,Accidents,227039,6.9222226
+United States,2022,All other causes,1419968,43.293594
+United States,2022,"Heart disease, cancer, stroke, and diabetes",1577853,48.107372
+United States,2022,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",54997,1.6768109
+United States,2023,Accidents,222698,7.2048073
+United States,2023,All other causes,1263321,40.871426
+United States,2023,"Heart disease, cancer, stroke, and diabetes",1552162,50.216114
+United States,2023,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",52783,1.707655
+United States,2024,Accidents,197449,6.425983
+United States,2024,All other causes,1254666,40.83314
+United States,2024,"Heart disease, cancer, stroke, and diabetes",1564664,50.92203
+United States,2024,"Tuberculosis, pneumonia, influenza, and diarrheal diseases",55887,1.818844

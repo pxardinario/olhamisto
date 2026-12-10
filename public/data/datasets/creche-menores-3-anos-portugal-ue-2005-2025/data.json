@@ -1,0 +1,242 @@
+{
+ "rows": [
+  {
+   "x": 2005,
+   "pt": 29.9,
+   "es": 37.7,
+   "eu": 24.5
+  },
+  {
+   "x": 2006,
+   "pt": 33.3,
+   "es": 37.3,
+   "eu": 25.1
+  },
+  {
+   "x": 2007,
+   "pt": 27,
+   "es": 39.2,
+   "eu": 24.3
+  },
+  {
+   "x": 2008,
+   "pt": 30,
+   "es": 37.9,
+   "eu": 28.5
+  },
+  {
+   "x": 2009,
+   "pt": 31.6,
+   "es": 33,
+   "eu": 28.2
+  },
+  {
+   "x": 2010,
+   "pt": 31.4,
+   "es": 36.9,
+   "eu": 28.5
+  },
+  {
+   "x": 2011,
+   "pt": 30.2,
+   "es": 38.8,
+   "eu": 27.9
+  },
+  {
+   "x": 2012,
+   "pt": 28.8,
+   "es": 35.9,
+   "eu": 27.1
+  },
+  {
+   "x": 2013,
+   "pt": 35.8,
+   "es": 35.9,
+   "eu": 27
+  },
+  {
+   "x": 2014,
+   "pt": 41.7,
+   "es": 37,
+   "eu": 28.1
+  },
+  {
+   "x": 2015,
+   "pt": 43,
+   "es": 39.7,
+   "eu": 30
+  },
+  {
+   "x": 2016,
+   "pt": 44.4,
+   "es": 39.3,
+   "eu": 33.4
+  },
+  {
+   "x": 2017,
+   "pt": 42.5,
+   "es": 45.8,
+   "eu": 34.2
+  },
+  {
+   "x": 2018,
+   "pt": 46.9,
+   "es": 50.5,
+   "eu": 34.7
+  },
+  {
+   "x": 2019,
+   "pt": 48.5,
+   "es": 57.3,
+   "eu": 35
+  },
+  {
+   "x": 2020,
+   "pt": 43.5,
+   "es": 45.5,
+   "eu": 32.8
+  },
+  {
+   "x": 2021,
+   "pt": 43.3,
+   "es": 55.3,
+   "eu": 37.8
+  },
+  {
+   "x": 2022,
+   "pt": 47.2,
+   "es": 48.6,
+   "eu": 35.9
+  },
+  {
+   "x": 2023,
+   "pt": 55.5,
+   "es": 55.7,
+   "eu": 37.4
+  },
+  {
+   "x": 2024,
+   "pt": 59.4,
+   "es": 55,
+   "eu": 39.3
+  },
+  {
+   "x": 2025,
+   "pt": 57.9,
+   "es": 56.8,
+   "eu": 40.6
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 2005,
+   "max": 2025,
+   "ticks": [
+    2005,
+    2009,
+    2013,
+    2017,
+    2021,
+    2025
+   ],
+   "tableLabel": "Ano do inquérito"
+  },
+  "y": {
+   "label": "Crianças com menos de 3 anos em creche ou outros cuidados formais (%)",
+   "suffix": "%",
+   "decimals": 1,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 70,
+   "linTicks": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70
+   ]
+  },
+  "scaleToggle": false,
+  "dots": true,
+  "gaps": true,
+  "labelMargin": [
+   62,
+   96
+  ],
+  "refLine": {
+   "value": 45,
+   "label": "Meta da UE para 2030: 45%",
+   "short": "Meta UE: 45%",
+   "at": 2009
+  },
+  "shade": [
+   {
+    "from": 2022.67,
+    "to": 2025.5,
+    "exact": true,
+    "label": "Creches gratuitas (desde set. 2022)",
+    "short": "Gratuitas",
+    "top": true
+   }
+  ],
+  "series": [
+   {
+    "key": "pt",
+    "label": "Portugal",
+    "short": "PT",
+    "color": "--accent",
+    "width": 2.6
+   },
+   {
+    "key": "es",
+    "label": "Espanha",
+    "short": "ES",
+    "color": "--accent-2",
+    "width": 1.8
+   },
+   {
+    "key": "eu",
+    "label": "UE",
+    "short": "UE",
+    "color": "--ink-3",
+    "width": 1.6,
+    "dash": true
+   }
+  ]
+ },
+ "summary": {
+  "pt05": 29.9,
+  "pt19": 48.5,
+  "pt21": 43.3,
+  "pt22": 47.2,
+  "pt23": 55.5,
+  "pt24": 59.4,
+  "pt25": 57.9,
+  "eu22": 35.9,
+  "eu25": 40.6,
+  "es22": 48.6,
+  "es25": 56.8,
+  "es05": 37.7,
+  "eu05": 24.5,
+  "n25": 27,
+  "ptRank25": 6,
+  "above25": "DK:67.2,NL:66.5,SI:60.3,FR:59.7,SE:59.7",
+  "ptFT25": 54.5,
+  "ptFT22": 45.1,
+  "euFT25": 26.1,
+  "ftRank25": 3,
+  "ftTop": "DK:60.1,SI:55.9,PT:54.5",
+  "sumMinMax": "99.9-100.1",
+  "flagsPT": "",
+  "flagEU05": "e",
+  "updated": "2026-10-20T23:00:00+0200",
+  "chg": 10.7,
+  "euChg": 4.7,
+  "chgRank": 5,
+  "chgTop": "LT:20.9,CY:17.9,MT:12.8,LV:12.4",
+  "esChg": 8.2
+ }
+}

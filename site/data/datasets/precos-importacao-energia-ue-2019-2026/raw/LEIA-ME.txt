@@ -1,0 +1,2 @@
+Eurostat, sts_inpi_m (preços de importação na indústria, mensal), UE27, importações de fora da UE (PRC_IMP_NEU), sem ajustamento sazonal, índice 2021=100 (I21) e variação homóloga (PCH_SM), desde 2015-01. JSON-stat descarregado a 2026-12-10 sem alterações.
+https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpi_m?geo=EU27_2020&s_adj=NSA&indic_bt=PRC_IMP_NEU&cpa2_1=CPA_MIG_NRG_X_E&cpa2_1=CPA_B-D&cpa2_1=CPA_B_C_X_MIG_NRG&cpa2_1=CPA_B-E36&unit=I21&unit=PCH_SM&sinceTimePeriod=2015-01

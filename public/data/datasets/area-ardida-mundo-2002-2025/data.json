@@ -1,0 +1,383 @@
+{
+ "rows": [
+  {
+   "cat": "2002",
+   "forest": 25.3,
+   "sav": 184.2,
+   "grass": 213,
+   "crop": 41.1,
+   "af": 281.5,
+   "oc": 77.4,
+   "rest": 104.7,
+   "tot": 463.5
+  },
+  {
+   "cat": "2003",
+   "forest": 34.2,
+   "sav": 208.6,
+   "grass": 155.4,
+   "crop": 39.9,
+   "af": 305.3,
+   "oc": 32,
+   "rest": 100.7,
+   "tot": 438.1
+  },
+  {
+   "cat": "2004",
+   "forest": 36.6,
+   "sav": 189.2,
+   "grass": 194.9,
+   "crop": 40.1,
+   "af": 294.3,
+   "oc": 64.7,
+   "rest": 101.9,
+   "tot": 460.9
+  },
+  {
+   "cat": "2005",
+   "forest": 35.3,
+   "sav": 207.3,
+   "grass": 170,
+   "crop": 44.4,
+   "af": 328.3,
+   "oc": 28.2,
+   "rest": 100.5,
+   "tot": 457
+  },
+  {
+   "cat": "2006",
+   "forest": 31.4,
+   "sav": 176.6,
+   "grass": 183.8,
+   "crop": 39.1,
+   "af": 283.6,
+   "oc": 58,
+   "rest": 89.2,
+   "tot": 430.8
+  },
+  {
+   "cat": "2007",
+   "forest": 36.9,
+   "sav": 196.7,
+   "grass": 191.7,
+   "crop": 38.3,
+   "af": 300.1,
+   "oc": 51.7,
+   "rest": 111.7,
+   "tot": 463.5
+  },
+  {
+   "cat": "2008",
+   "forest": 31.1,
+   "sav": 190.6,
+   "grass": 159.8,
+   "crop": 42.2,
+   "af": 297.7,
+   "oc": 31.8,
+   "rest": 94.2,
+   "tot": 423.6
+  },
+  {
+   "cat": "2009",
+   "forest": 30.1,
+   "sav": 170.5,
+   "grass": 145.5,
+   "crop": 35.7,
+   "af": 268.2,
+   "oc": 41,
+   "rest": 72.5,
+   "tot": 381.7
+  },
+  {
+   "cat": "2010",
+   "forest": 40.8,
+   "sav": 185.7,
+   "grass": 156.3,
+   "crop": 33.3,
+   "af": 286.9,
+   "oc": 18.7,
+   "rest": 110.6,
+   "tot": 416.1
+  },
+  {
+   "cat": "2011",
+   "forest": 32.4,
+   "sav": 176.3,
+   "grass": 217.5,
+   "crop": 32.4,
+   "af": 296.7,
+   "oc": 88.1,
+   "rest": 73.9,
+   "tot": 458.7
+  },
+  {
+   "cat": "2012",
+   "forest": 35.9,
+   "sav": 181.4,
+   "grass": 206.6,
+   "crop": 30.5,
+   "af": 273.8,
+   "oc": 90.2,
+   "rest": 90.3,
+   "tot": 454.3
+  },
+  {
+   "cat": "2013",
+   "forest": 30.4,
+   "sav": 167.6,
+   "grass": 131.5,
+   "crop": 26.5,
+   "af": 267.4,
+   "oc": 28.6,
+   "rest": 59.9,
+   "tot": 355.9
+  },
+  {
+   "cat": "2014",
+   "forest": 31.1,
+   "sav": 171.4,
+   "grass": 147.5,
+   "crop": 31.3,
+   "af": 247.3,
+   "oc": 47.2,
+   "rest": 86.7,
+   "tot": 381.3
+  },
+  {
+   "cat": "2015",
+   "forest": 33.4,
+   "sav": 173.6,
+   "grass": 146.7,
+   "crop": 31.1,
+   "af": 256.7,
+   "oc": 43,
+   "rest": 85,
+   "tot": 384.7
+  },
+  {
+   "cat": "2016",
+   "forest": 32.9,
+   "sav": 174.4,
+   "grass": 127.8,
+   "crop": 30.5,
+   "af": 271.6,
+   "oc": 24.4,
+   "rest": 69.5,
+   "tot": 365.5
+  },
+  {
+   "cat": "2017",
+   "forest": 32.8,
+   "sav": 165.6,
+   "grass": 156.9,
+   "crop": 32,
+   "af": 246.7,
+   "oc": 49.4,
+   "rest": 91.3,
+   "tot": 387.4
+  },
+  {
+   "cat": "2018",
+   "forest": 28.4,
+   "sav": 157.8,
+   "grass": 143.5,
+   "crop": 24.2,
+   "af": 238.3,
+   "oc": 52.6,
+   "rest": 62.9,
+   "tot": 353.8
+  },
+  {
+   "cat": "2019",
+   "forest": 35.7,
+   "sav": 158.8,
+   "grass": 121.7,
+   "crop": 28.9,
+   "af": 221,
+   "oc": 36.3,
+   "rest": 87.7,
+   "tot": 345.1
+  },
+  {
+   "cat": "2020",
+   "forest": 33.9,
+   "sav": 168.1,
+   "grass": 119.4,
+   "crop": 28.3,
+   "af": 244.6,
+   "oc": 17,
+   "rest": 88.1,
+   "tot": 349.7
+  },
+  {
+   "cat": "2021",
+   "forest": 29.7,
+   "sav": 157.4,
+   "grass": 137.9,
+   "crop": 27.4,
+   "af": 248.3,
+   "oc": 26.7,
+   "rest": 77.4,
+   "tot": 352.5
+  },
+  {
+   "cat": "2022",
+   "forest": 24.3,
+   "sav": 155.1,
+   "grass": 123.6,
+   "crop": 27.6,
+   "af": 240.3,
+   "oc": 28.3,
+   "rest": 61.9,
+   "tot": 330.5
+  },
+  {
+   "cat": "2023",
+   "forest": 25.5,
+   "sav": 154.1,
+   "grass": 178.5,
+   "crop": 25.4,
+   "af": 234.6,
+   "oc": 72.8,
+   "rest": 76.1,
+   "tot": 383.5
+  },
+  {
+   "cat": "2024",
+   "forest": 35.3,
+   "sav": 165.2,
+   "grass": 138.9,
+   "crop": 26.3,
+   "af": 240.6,
+   "oc": 35.3,
+   "rest": 89.8,
+   "tot": 365.7
+  },
+  {
+   "cat": "2025",
+   "forest": 24.6,
+   "sav": 142.2,
+   "grass": 143.2,
+   "crop": 22.9,
+   "af": 225.5,
+   "oc": 50.6,
+   "rest": 56.8,
+   "tot": 332.9
+  }
+ ],
+ "views": [
+  {
+   "id": "terreno",
+   "label": "Por tipo de terreno",
+   "yLabel": "Área ardida no mundo por tipo de terreno (milhões de hectares)",
+   "unit": " Mha",
+   "decimals": 1,
+   "marginLeft": [
+    34,
+    44
+   ],
+   "valueLabels": false,
+   "labelEvery": 4,
+   "labelEveryNarrow": 6,
+   "series": [
+    {
+     "key": "forest",
+     "label": "Florestas",
+     "color": "--accent-2"
+    },
+    {
+     "key": "crop",
+     "label": "Terrenos agrícolas e outros",
+     "color": "--ink-3"
+    },
+    {
+     "key": "grass",
+     "label": "Matos e pastagens",
+     "color": "--accent-4"
+    },
+    {
+     "key": "sav",
+     "label": "Savanas",
+     "color": "--accent-3"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2025",
+     "text": "2025: 332,9",
+     "short": "332,9"
+    }
+   ]
+  },
+  {
+   "id": "regiao",
+   "label": "Por região",
+   "yLabel": "Área ardida no mundo por região (milhões de hectares)",
+   "unit": " Mha",
+   "decimals": 1,
+   "marginLeft": [
+    34,
+    44
+   ],
+   "valueLabels": false,
+   "labelEvery": 4,
+   "labelEveryNarrow": 6,
+   "series": [
+    {
+     "key": "rest",
+     "label": "Resto do mundo",
+     "color": "--ink-3"
+    },
+    {
+     "key": "oc",
+     "label": "Oceânia",
+     "color": "--accent-4"
+    },
+    {
+     "key": "af",
+     "label": "África",
+     "color": "--accent-3"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2025",
+     "text": "2025: 332,9",
+     "short": "332,9"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "w02": 463.5,
+  "w25": 332.9,
+  "chg": -28.2,
+  "minY": 2022,
+  "min": 330.5,
+  "rank25low": 2,
+  "f02": 25.3,
+  "f25": 24.6,
+  "fMax": 40.8,
+  "fMaxY": 2010,
+  "savGrassShare": 85.6,
+  "dropM": 130.6,
+  "savGrassDrop": 111.8,
+  "af02": 281.5,
+  "af25": 225.5,
+  "afShare25": 67.7,
+  "afDropShare": 42.8,
+  "eu02": 18.8,
+  "eu25": 7.6,
+  "sa02": 40.1,
+  "sa25": 19.3,
+  "avg0204": 454.2,
+  "avg2325": 360.7,
+  "pt25": 266907,
+  "ptRank25": 4,
+  "ptTop": "2017:523553,2003:473923,2005:332485,2025:266907",
+  "es25": 369964,
+  "tsumMax": 5.387143502117741e-8,
+  "csumMax": 7.920077091643538e-8,
+  "avgChg": -20.6
+ }
+}

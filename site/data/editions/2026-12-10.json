@@ -1,0 +1,262 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-10",
+ "number": 28,
+ "status": "publicada",
+ "opening": "Quatro histórias para quinta-feira: as crianças pequenas que passaram a ir para a creche, a energia importada que volta a encarecer a Europa, o planeta que arde menos do que parece e o século em que as infeções deixaram de matar nos EUA.",
+ "lead": "creche-menores-3-anos-portugal-ue-2005-2025",
+ "generatedAt": "2026-12-10T08:30:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. A API do INE voltou a falhar (ligação reiniciada, também mais tarde na mesma execução), o que deixou de fora as candidatas portuguesas que dependiam dela (dormidas por região, emigração, salários reais). Não houve uma quinta candidata com dados verificáveis e uma descoberta forte que não repetisse temas recentes.",
+  "Mistura da edição: 1 peça de atualidade (preços de importação de setembro, Eurostat de 4 de dezembro) e 3 de descoberta; a pesquisa de notícias não devolveu resultados de dezembro de 2026. Comparações oficiais «Portugal e a Europa»: uma (creches). Fontes não oficiais: GWIS (base de dados temática de satélite) e a série histórica de mortalidade dos EUA desde 1900. Sem Portugal como ângulo principal: energia importada, área ardida e causas de morte. Tipos de gráfico: duas linhas e duas colunas.",
+  "Candidatas rejeitadas ou adiadas: pobreza ancorada em 2008 (Eurostat ilc_li22b; queda de 11,3% para 7,4% num só ano em Portugal, provavelmente ligada à mudança para dados do IRS sobre pensões, sem marca de quebra); sobrelotação da habitação (ilc_lvho05a; salto de 9,4% para 12,9% em 2023 por explicar); passageiros aéreos (ttr00016 continua sem Portugal depois de maio de 2026); volume do comércio mundial desde 1800 (Federico e Tena-Junguito e OMC, via OWID; a parte da OMC tem «© World Trade Organization»); previsões do FMI (licença «© IMF»); leis sobre touradas (só 27 países, sem série); curva de rendimentos e câmbio do euro (sem história forte).",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas depois de correções obrigatórias (marcas «i» dos preços de importação; 46,8% das «outras causas» só em 2021; na Chave, sobreposição no esquema, simplificação sobre o Dreadnought e fonte para a corrida naval) e de sugestões aceites (descida da área ardida com médias de três anos, ressalva da revisão da CID em 1921). Não foi possível abrir pela linha de comandos o EUR-Lex, rmg.co.uk e api.crossref.org; confirmados por pesquisa.",
+  "Acesso: no net-check falharam a API do INE (ligação reiniciada) e o grapher da OWID (403). Os dados do GWIS e do NCHS vieram do catálogo da OWID (cópias identificadas como secundárias); os do Eurostat, da API oficial."
+ ],
+ "pieces": [
+  {
+   "id": "creche-menores-3-anos-portugal-ue-2005-2025",
+   "slug": "creche-gratuita-criancas-menos-3-anos-portugal-ue",
+   "kind": "descoberta",
+   "theme": "sociedade",
+   "themeLabel": "Sociedade",
+   "vizType": "linha",
+   "vizLabel": "Linhas com meta e período assinalado · 2005–2025",
+   "interactive": false,
+   "title": "Desde que as creches ficaram gratuitas, a percentagem de crianças com menos de 3 anos na creche subiu de 47% para 58%",
+   "question": "Com as creches gratuitas, em vigor desde setembro de 2022, há mais crianças pequenas na creche?",
+   "finding": "Em 2025, 57,9% das crianças com menos de 3 anos em Portugal frequentavam creche ou outros cuidados formais, contra 47,2% em 2022, o ano em que a gratuitidade começou. Portugal é o 6.º país da UE com maior percentagem (média da UE: 40,6%) e o 3.º em tempo inteiro: 54,5% das crianças passam lá 30 horas ou mais por semana.",
+   "context": "Desde 1 de setembro de 2022, as creches do setor social e solidário são gratuitas para as crianças nascidas a partir de setembro de 2021; a medida chegou depois às creches privadas, quando falta vaga na rede social, e às públicas. O Eurostat mede a frequência com o inquérito às condições de vida (EU-SILC), que pergunta às famílias quantas horas por semana cada criança passa em cuidados formais.",
+   "interpretation": "A subida coincide com a gratuitidade, mas os dados não provam que a medida seja a única causa: no mesmo período, a frequência subiu 8,2 pontos em Espanha e 4,7 na média da UE. Portugal distingue-se pelo horário: quase todas as crianças na creche estão lá a tempo inteiro. O inquérito assenta numa amostra, por isso diferenças de um ou dois pontos entre anos não são significativas.",
+   "chart": {
+    "type": "lines",
+    "dataset": "creche-menores-3-anos-portugal-ue-2005-2025"
+   },
+   "period": "2005–2025",
+   "unit": "%",
+   "chartTitle": "Crianças com menos de 3 anos em creche ou outros cuidados formais, Portugal, Espanha e UE (% das crianças dessa idade)",
+   "sources": [
+    {
+     "name": "Eurostat, ilc_caindformal — Crianças em cuidados formais por duração semanal (EU-SILC), menores de 3 anos",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_caindformal/default/table",
+     "accessed": "2026-12-10"
+    },
+    {
+     "name": "Instituto da Segurança Social, Portaria n.º 198/2022, de 27 de julho (gratuitidade das creches)",
+     "url": "https://www.seg-social.pt/documents/10152/18885199/Portaria+198_2022.pdf/2e59b5d6-458e-4387-93ac-ddccbee66aca",
+     "accessed": "2026-12-10"
+    },
+    {
+     "name": "Governo de Portugal, «Creches gratuitas para crianças nascidas a partir de setembro de 2021»",
+     "url": "https://www.gov.pt/noticias/creches-gratuitas-para-criancas-nascidas-a-partir-de-setembro-de-2021",
+     "accessed": "2026-12-10"
+    },
+    {
+     "name": "Conselho da UE, Recomendação de 8 de dezembro de 2022 sobre a educação e acolhimento na primeira infância (metas de Barcelona para 2030)",
+     "url": "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32022H1220(01)",
+     "accessed": "2026-12-10"
+    }
+   ],
+   "method": [
+    "Percentagem em cuidados formais = 100 menos a percentagem de crianças com zero horas semanais (categoria H0 do Eurostat); as três categorias (0 horas, 1 a 29 horas, 30 horas ou mais) somam 100% com erro de arredondamento de 0,1. Cuidados formais incluem creche, educação pré-escolar e amas registadas; não incluem avós nem amas informais.",
+    "O ano é o do inquérito (EU-SILC). O valor da UE de 2005 é uma estimativa do Eurostat (marca «e»). A meta de 45% para 2030 é a da Recomendação do Conselho de 2022. Comparação 2022–2025 sem prova de causalidade. Brutos em raw/creche-menores-3/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-10",
+    "note": "63 valores comparados com o Eurostat descarregado de novo (sem divergências); 100 − H0, ranking da UE27, tempo inteiro e variações recalculados; gratuitidade e meta de 45% confirmadas por pesquisa (o EUR-Lex não abriu pela linha de comandos)."
+   }
+  },
+  {
+   "id": "precos-importacao-energia-ue-2019-2026",
+   "slug": "precos-energia-importada-ue-setembro-2026",
+   "kind": "atualidade",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "colunas",
+   "vizLabel": "Colunas mensais com duas vistas · 2019–2026",
+   "interactive": true,
+   "title": "Em setembro, a energia que a UE importa custava mais 50% do que um ano antes. Desde outubro de 2022 não subia tanto",
+   "question": "Quanto encareceu a energia que a Europa compra fora da União, e como se compara com a crise de 2022?",
+   "finding": "Os preços da energia importada de fora da UE subiram 50,0% entre setembro de 2025 e setembro de 2026, a maior variação homóloga desde outubro de 2022 (61,2%). Desde fevereiro, o índice subiu 48,6%, mas continua 28,8% abaixo do máximo de agosto de 2022. Nos restantes produtos industriais importados, a subida passou de -0,9% em fevereiro para 4,5% em setembro.",
+   "context": "O Eurostat publica todos os meses índices de preços das importações industriais, que medem quanto pagam as empresas da UE pelos produtos comprados a fornecedores de fora da União. A energia inclui petróleo bruto, gás natural, carvão, produtos petrolíferos e eletricidade. Os dados de setembro saíram a 4 de dezembro. Em fevereiro de 2026, a energia importada ainda estava 17,8% mais barata do que um ano antes.",
+   "interpretation": "Os preços de importação chegam primeiro às empresas e só depois, com atraso, às faturas e às prateleiras; por isso antecipam parte da inflação dos meses seguintes. A subida atual é menor do que a de 2022, quando a energia importada chegou a custar mais 143,7% do que um ano antes, em abril. Mas já contagia o resto: os outros produtos industriais importados aceleraram em todos os meses desde fevereiro.",
+   "chart": {
+    "type": "columns",
+    "dataset": "precos-importacao-energia-ue-2019-2026"
+   },
+   "period": "janeiro de 2019 – setembro de 2026",
+   "unit": "%",
+   "chartTitle": "Preços das importações industriais de fora da UE: variação face ao mesmo mês do ano anterior (%)",
+   "sources": [
+    {
+     "name": "Eurostat, sts_inpi_m — Preços de importação na indústria, dados mensais (importações de fora da UE, UE27)",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpi_m/default/table",
+     "accessed": "2026-12-10"
+    }
+   ],
+   "method": [
+    "Variação homóloga (unidade PCH_SM) dos índices de preços de importação de fora da UE (PRC_IMP_NEU), sem ajustamento sazonal. Energia = agrupamento principal de produtos «energia, exceto secção E» (CPA_MIG_NRG_X_E); restante indústria = indústrias extrativas e transformadoras exceto energia (CPA_B_C_X_MIG_NRG). Nível do índice com base 2021 = 100 (I21): 159,6 em setembro de 2026, 107,4 em fevereiro e 224,2 em agosto de 2022.",
+    "Os meses mais recentes são provisórios e podem ser revistos. As variações homólogas da restante indústria até dezembro de 2023 têm marcas de metadados do Eurostat («i»). Brutos em raw/precos-importacao-energia/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-10",
+    "note": "279 valores comparados com o Eurostat (sem divergências); +50,0%, «desde outubro de 2022», índice e aceleração mensal recalculados; corrigida a nota sobre as marcas «i» e acrescentada a eletricidade à definição."
+   }
+  },
+  {
+   "id": "area-ardida-mundo-2002-2025",
+   "slug": "area-ardida-mundo-savanas-florestas-2002-2025",
+   "kind": "descoberta",
+   "theme": "ambiente",
+   "themeLabel": "Ambiente",
+   "vizType": "colunas",
+   "vizLabel": "Colunas empilhadas com duas vistas · 2002–2025",
+   "interactive": true,
+   "title": "O mundo arde menos: desde 2002, a área ardida caiu 28%. Quase toda a descida foi em savanas e pastagens",
+   "question": "Os incêndios estão a aumentar no mundo, como sugerem as imagens de cada verão?",
+   "finding": "Os satélites detetaram 332,9 milhões de hectares ardidos em 2025, menos 28,2% do que em 2002 (463,5 milhões) e o segundo valor mais baixo da série, depois de 2022. Savanas, matos e pastagens explicam 85,6% da descida. A área de floresta ardida não desceu: 24,6 milhões de hectares em 2025, contra 25,3 milhões em 2002, com um máximo de 40,8 milhões em 2010.",
+   "context": "O Sistema Global de Informação sobre Incêndios (GWIS), da Comissão Europeia, estima a área ardida em todo o mundo a partir das imagens dos sensores MODIS, a bordo de satélites da NASA que cobrem a Terra quase diariamente. Cada área queimada é classificada pelo tipo de terreno. A maior parte do fogo no planeta não é em florestas: em 2025, 67,7% da área ardida ficou em África.",
+   "interpretation": "Um estudo publicado na Science em 2017, sobre 1998–2015, atribuiu a descida sobretudo à expansão e intensificação agrícola em savanas e pastagens, onde as queimadas rareiam. A tendência global não se vê em Portugal: os 266 907 hectares de 2025 são o quarto valor mais alto da série, depois de 2017, 2003 e 2005. Menos área ardida no total não significa menos incêndios florestais graves.",
+   "chart": {
+    "type": "columns",
+    "dataset": "area-ardida-mundo-2002-2025"
+   },
+   "period": "2002–2025",
+   "unit": "milhões de hectares",
+   "chartTitle": "Área ardida no mundo detetada por satélite (milhões de hectares)",
+   "sources": [
+    {
+     "name": "Global Wildfire Information System (GWIS, Comissão Europeia/JRC e Copernicus) — área ardida anual por tipo de coberto do solo, dados MODIS (CC BY 4.0)",
+     "url": "https://gwis.jrc.ec.europa.eu/apps/country.profile/downloads",
+     "accessed": "2026-12-10"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, cópia da área ardida anual do GWIS (garden/climate/2026-11-11/yearly_burned_area, secundária)",
+     "url": "https://catalog.ourworldindata.org/garden/climate/2026-11-11/yearly_burned_area/yearly_burned_area.feather",
+     "accessed": "2026-12-10"
+    },
+    {
+     "name": "N. Andela et al. (2017), «A human-driven decline in global burned area», Science 356 (6345): 1356–1362",
+     "url": "https://doi.org/10.1126/science.aal4108",
+     "accessed": "2026-12-10"
+    }
+   ],
+   "method": [
+    "Área ardida detetada pelo produto MODIS de área queimada (resolução de cerca de 500 m a 1 km), convertida em milhões de hectares com uma casa decimal. «Terrenos agrícolas e outros» junta as classes «croplands» e «other». Os tipos de terreno somam o total mundial; as seis regiões também (diferença inferior a 0,001%). «Resto do mundo» = total menos África e Oceânia. 2002 é o máximo da série (empatado com 2007) e 2025 o segundo mínimo: com médias de três anos (2002–2004: 454,2; 2023–2025: 360,7), a descida é de 20,6%.",
+    "O MODIS não deteta bem incêndios pequenos nem áreas tapadas por nuvens ou copas, por isso subestima a área ardida; os valores para Portugal diferem dos do ICNF, que usa outros métodos. Brutos em raw/area-ardida-mundo/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-10",
+    "note": "192 valores comparados com o catálogo da OWID (sem divergências); −28,2%, 85,6%, ranking de Portugal recalculados; licença CC BY 4.0 confirmada; acrescentada ao método a descida com médias de três anos (20,6%), por 2002 ser o máximo da série."
+   }
+  },
+  {
+   "id": "causas-morte-eua-1900-2024",
+   "slug": "causas-morte-eua-infecoes-doencas-cronicas-1900-2024",
+   "kind": "descoberta",
+   "theme": "saude",
+   "themeLabel": "Saúde",
+   "vizType": "linha",
+   "vizLabel": "Linhas · 1900–2024",
+   "interactive": false,
+   "title": "Em 1900, quase uma em cada três mortes nos EUA vinha da tuberculose, pneumonia, gripe ou diarreias. Em 2024, menos de uma em cinquenta",
+   "question": "Do que se morria há 125 anos num país rico, e quando mudou?",
+   "finding": "Em 1900, a tuberculose, a pneumonia, a gripe e as doenças diarreicas explicavam 31,4% das mortes registadas nos EUA; em 1918, ano da pandemia de gripe, 44,8%; em 2024, 1,8%. As doenças do coração, o cancro, os AVC e a diabetes passaram-lhes à frente de vez em 1921, chegaram a 70,0% das mortes em 1979 e pesam hoje 50,9%.",
+   "context": "O Centro Nacional de Estatísticas de Saúde dos EUA publica tabelas de mortes por causa com dados desde 1900. A Our World in Data juntou-as aos dados atuais do CDC em quatro grupos que se podem seguir ao longo de todo o século. Até 1932, só contam os estados com registo fiável de óbitos: em 1900 eram dez, mais Washington. As classificações de doenças mudaram nove vezes desde 1900.",
+   "interpretation": "É a transição epidemiológica, que Portugal e o resto da Europa também fizeram: vacinas, antibióticos, água tratada e saneamento tiraram as infeções do topo, e mais gente passou a viver o suficiente para morrer de doenças crónicas. O peso destas desceu desde 1979 porque outras causas ganharam espaço; em 2021, com a COVID-19, as «outras causas» chegaram a 46,8% das mortes (46,1% em 2020).",
+   "chart": {
+    "type": "lines",
+    "dataset": "causas-morte-eua-1900-2024"
+   },
+   "period": "1900–2024",
+   "unit": "% das mortes",
+   "chartTitle": "Mortes nos EUA por grupo de causas (% do total de mortes)",
+   "sources": [
+    {
+     "name": "National Center for Health Statistics (CDC), tabelas históricas de mortalidade 1900–1998 (HIST290 e HIST290A), domínio público",
+     "url": "https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm",
+     "accessed": "2026-12-10"
+    },
+    {
+     "name": "National Center for Health Statistics (CDC), CDC WONDER — causa básica de morte, desde 1999, domínio público",
+     "url": "https://wonder.cdc.gov/ucd-icd10-expanded.html",
+     "accessed": "2026-12-10"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, cópia agregada em quatro grupos de causas (garden/cdc/2026-11-12/us_causes_of_death_since_1900/broad_cause_groups, secundária)",
+     "url": "https://catalog.ourworldindata.org/garden/cdc/2026-11-12/us_causes_of_death_since_1900/broad_cause_groups.feather",
+     "accessed": "2026-12-10"
+    }
+   ],
+   "method": [
+    "Percentagem das mortes de cada ano por grupo, calculada pela Our World in Data a partir das contagens do NCHS; os quatro grupos somam 100%. «Outras causas» = todas as mortes menos os três grupos nomeados; inclui as outras doenças infeciosas (difteria, sarampo) e a COVID-19. Arredondado a uma casa decimal.",
+    "Antes de 1933, os dados cobrem só os estados de registo (death-registration states). As revisões da Classificação Internacional de Doenças (1910, 1921, 1930, 1939, 1949, 1958, 1968, 1979, 1999) podem provocar saltos num grupo; a ultrapassagem definitiva das infeciosas pelas crónicas, em 1921, coincide com uma dessas revisões, por isso o ano exato depende da classificação, não a tendência. Brutos em raw/causas-morte-eua/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-10",
+    "note": "500 valores comparados com o catálogo da OWID (sem divergências); 31,4%, 44,8%, 1,8%, 1921, 70,0% e 50,9% recalculados; corrigido o 46,8% (só 2021; 46,1% em 2020) e acrescentada a ressalva da revisão da CID em 1921."
+   }
+  }
+ ],
+ "chave": {
+  "id": "dilema-da-seguranca",
+  "axis": "geopolitica",
+  "axisLabel": "Geopolítica e história",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "O dilema da segurança",
+  "concept": "Quando um Estado se arma para ficar mais seguro, os vizinhos veem nessa defesa uma ameaça e armam-se também. No fim, todos gastam mais e nenhum fica mais seguro, sem que qualquer deles precise de ter más intenções.",
+  "lesson": [
+   "Em fevereiro de 1906, o Reino Unido lançou o HMS Dreadnought, um couraçado que, de um dia para o outro, desvalorizou todos os couraçados existentes, incluindo os britânicos. A Alemanha passou a construir navios do mesmo tipo e Londres acelerou os seus. Cada lado via hostilidade no programa do outro. Em 1914, a corrida tinha custado fortunas aos dois e envenenado as relações entre Londres e Berlim.",
+   "O conceito foi formulado por John Herz em 1950 e desenvolvido por Robert Jervis em 1978. O nó está na incerteza: o mesmo canhão serve para defender e para atacar, e quem o vê do outro lado da fronteira não consegue ler intenções, só capacidades. É como dois vizinhos desavindos que compram cães de guarda cada vez maiores: cada cão novo do outro lado parece uma provocação.",
+   "Jervis mostrou que o dilema não é uma fatalidade: abranda quando as armas defensivas se distinguem das ofensivas, quando a defesa tem vantagem e quando há acordos de controlo de armamento. E nem todas as corridas são mal-entendidos: por vezes, um dos lados quer mesmo expandir-se, e ler isso como simples insegurança seria o erro oposto. Distinguir os dois casos é a dificuldade central."
+  ],
+  "diagram": {
+   "title": "A espiral do dilema da segurança",
+   "svg": "<svg viewBox=\"0 0 340 270\" role=\"img\" aria-label=\"Esquema do dilema da segurança: um ciclo de quatro passos. O Estado A arma-se para se defender; o Estado B, que só vê as armas de A e não as intenções, vê uma ameaça; B arma-se para se defender; A vê nisso uma ameaça e volta a armar-se. No centro: mais armas dos dois lados, e nenhum mais seguro.\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><rect x=\"95\" y=\"8\" width=\"150\" height=\"46\" rx=\"8\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-rule)\"/><text x=\"170\" y=\"27\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--key-ink)\">A arma-se</text><text x=\"170\" y=\"44\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink-2)\">«para se defender»</text><rect x=\"236\" y=\"112\" width=\"98\" height=\"46\" rx=\"8\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"285\" y=\"131\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--key-ink)\">B vê ameaça</text><text x=\"285\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink-2)\">só vê armas</text><rect x=\"95\" y=\"216\" width=\"150\" height=\"46\" rx=\"8\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-rule)\"/><text x=\"170\" y=\"235\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--key-ink)\">B arma-se</text><text x=\"170\" y=\"252\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink-2)\">«para se defender»</text><rect x=\"6\" y=\"112\" width=\"98\" height=\"46\" rx=\"8\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"55\" y=\"131\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--key-ink)\">A vê ameaça</text><text x=\"55\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink-2)\">só vê armas</text><path d=\"M246,40 Q286,62 285,108\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.6\" marker-end=\"url(#chave-seta)\"/><path d=\"M285,162 Q286,206 248,228\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.6\" marker-end=\"url(#chave-seta)\"/><path d=\"M94,230 Q54,208 55,162\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.6\" marker-end=\"url(#chave-seta)\"/><path d=\"M55,108 Q54,62 92,42\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.6\" marker-end=\"url(#chave-seta)\"/><text x=\"170\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-acc)\">Mais armas</text><text x=\"170\" y=\"131\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-acc)\">dos dois lados,</text><text x=\"170\" y=\"146\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-acc)\">nenhum</text><text x=\"170\" y=\"161\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-acc)\">mais seguro</text></svg>",
+   "caption": "Esquema conceptual (Herz, 1950; Jervis, 1978). Esquema ilustrativo, não são dados reais."
+  },
+  "aside": "A quilha do HMS Dreadnought foi assente em Portsmouth a 2 de outubro de 1905, e o navio foi lançado à água pelo rei Eduardo VII a 10 de fevereiro de 1906, pouco mais de quatro meses depois. O nome passou a designar uma categoria: os couraçados anteriores ficaram conhecidos como «pré-dreadnoughts».",
+  "application": "Aparece nas corridas aos armamentos, da naval anglo-alemã às nucleares da Guerra Fria; no reforço de tropas junto a fronteiras disputadas; nos sistemas de defesa antimíssil, que o adversário pode ler como forma de neutralizar a sua capacidade de dissuasão; e, fora da guerra convencional, na ciberdefesa, onde muitas das ferramentas que servem para proteger também servem para atacar.",
+  "motto": "A segurança de um pode ser o medo do outro.",
+  "sources": [
+   {
+    "name": "John H. Herz (1950), «Idealist Internationalism and the Security Dilemma», World Politics 2 (2): 157–180",
+    "url": "https://doi.org/10.2307/2009187",
+    "accessed": "2026-12-10"
+   },
+   {
+    "name": "Robert Jervis (1978), «Cooperation under the Security Dilemma», World Politics 30 (2): 167–214",
+    "url": "https://doi.org/10.2307/2009958",
+    "accessed": "2026-12-10"
+   },
+   {
+    "name": "Encyclopaedia Britannica, «Dreadnought» (couraçado e corrida naval anglo-alemã)",
+    "url": "https://www.britannica.com/technology/dreadnought",
+    "accessed": "2026-12-10"
+   },
+   {
+    "name": "Royal Museums Greenwich, programa da cerimónia de lançamento do HMS Dreadnought (10 de fevereiro de 1906), com a data da quilha",
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-1251340",
+    "accessed": "2026-12-10"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: o conceito é consensual na teoria das relações internacionais e aparece nos manuais desde os anos 1950. A ressalva: é debatido quanto explica cada conflito concreto (por exemplo, o peso da corrida naval nas origens da Primeira Guerra Mundial) e os realistas «ofensivos» defendem que muitos Estados procuram poder, não apenas segurança.",
+   "O primeiro parágrafo simplifica a corrida naval anglo-alemã, o exemplo clássico do conceito: a Alemanha praticamente desistiu dela em 1912–1913, e o seu peso nas origens da Primeira Guerra Mundial é discutido. A analogia dos vizinhos serve para explicar o mecanismo, não para o provar. O esquema é ilustrativo e não contém dados."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-10",
+   "note": "DOIs de Herz (1950) e Jervis (1978) e datas do Dreadnought confirmados por pesquisa (rmg.co.uk e api.crossref.org inacessíveis nesta sessão); corrigidos a sobreposição no esquema, a simplificação «tornou obsoletas todas as esquadras» e o fim do 1.º parágrafo, com fonte para a corrida naval."
+  }
+ }
+}

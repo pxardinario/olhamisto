@@ -2,28 +2,6 @@
  "_sobre": "Lista de espera editorial. Cada edição começa por aqui (ver AGENTS.md e docs/politica-editorial.md). Estados: pronta (dados e licença confirmados, falta produzir), bloqueada (falta resolver o campo bloqueio), descartada (não insistir; motivo em bloqueio). Não é publicada no site.",
  "candidatas": [
   {
-   "id": "idade-saida-casa-pais",
-   "tema": "sociedade",
-   "ideia": "Idade média de saída de casa dos pais, Portugal e UE",
-   "fonte": "Eurostat yth_demo_030",
-   "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "descartada",
-   "bloqueio": "2026-11-09: dados acessíveis, mas a série portuguesa tem um salto em 2021 (33,3 anos, contra 29,9 em 2020 e 30,1 em 2022) que parece quebra metodológica; confirmar nos metadados antes de usar. 2026-12-04: descartada para manter a lista com 30 entradas ativas; a quebra de 2021 continua por esclarecer.",
-   "registada": "2026-11-09",
-   "tentativas": 1
-  },
-  {
-   "id": "nobel-idade-premiados",
-   "tema": "ciencia",
-   "ideia": "Idade dos laureados com o Nobel no momento do prémio, por disciplina, 1901–2025",
-   "fonte": "Fundação Nobel, API de dados (CC0)",
-   "licenca": "CC0",
-   "estado": "descartada",
-   "bloqueio": "2026-11-09: api.nobelprize.org não está na lista de domínios do ambiente; procurar uma cópia no GitHub ou pedir ao Pedro para autorizar o domínio. 2026-11-12: api.nobelprize.org continua inacessível. 2026-12-03: descartada para manter a lista com 30 entradas ativas; bloqueio sem solução à vista.",
-   "registada": "2026-11-09",
-   "tentativas": 2
-  },
-  {
    "id": "altura-europeus-ncd-risc",
    "tema": "ciencia",
    "ideia": "Altura média por geração, 1896–1996: os portugueses cresceram 14 cm e continuam entre os mais baixos da Europa ocidental",
@@ -261,7 +239,7 @@
    "fonte": "Eurostat avia_paoc (trimestral)",
    "licenca": "CC BY 4.0",
    "estado": "descartada",
-   "bloqueio": "2026-11-25: o 3.º trimestre de 2026 só existia para seis países; tentar em dezembro. 2026-11-27: avia_paoc já tem o 3.º trimestre de 2026, mas só para Áustria, Bulgária, Chipre, Lituânia, Luxemburgo e Eslováquia; continua sem Portugal, Espanha ou a UE. 2026-12-04: avia_paoc foi atualizado a 03-12 com o 3.º trimestre de 2026; não confirmado hoje se já inclui Portugal (o pedido de teste usou um código de horário inválido). 2026-12-07: avia_paoc (atualizado a 03-12) continua sem o 3.º trimestre de 2026 para Portugal, Espanha, Itália, Grécia e a UE; ttr00016 (mensal) só chega a maio de 2026 para Portugal. 2026-12-08: ttr00016 passou a ter só julho de 2025 a outubro de 2026 (série curta); avia_paoc não foi revisto hoje.",
+   "bloqueio": "2026-11-25: o 3.º trimestre de 2026 só existia para seis países; tentar em dezembro. 2026-11-27: avia_paoc já tem o 3.º trimestre de 2026, mas só para Áustria, Bulgária, Chipre, Lituânia, Luxemburgo e Eslováquia; continua sem Portugal, Espanha ou a UE. 2026-12-04: avia_paoc foi atualizado a 03-12 com o 3.º trimestre de 2026; não confirmado hoje se já inclui Portugal (o pedido de teste usou um código de horário inválido). 2026-12-07: avia_paoc (atualizado a 03-12) continua sem o 3.º trimestre de 2026 para Portugal, Espanha, Itália, Grécia e a UE; ttr00016 (mensal) só chega a maio de 2026 para Portugal. 2026-12-08: ttr00016 passou a ter só julho de 2025 a outubro de 2026 (série curta); avia_paoc não foi revisto hoje. 2026-12-10: ttr00016 continua sem Portugal depois de maio de 2026.",
    "registada": "2026-11-25",
    "tentativas": 4
   },
@@ -472,6 +450,28 @@
    "estado": "bloqueada",
    "bloqueio": "2026-12-09: dados acessíveis; Portugal 22,6% contra 24,2% na UE em 2025 (27,1% em 2019), a meio da tabela, e a série portuguesa é ruidosa (27,7% em 2023, 23,8% em 2024). Usar só com um ângulo novo (p. ex. cobertura por pensão, ilc_pnp14, ou idades).",
    "registada": "2026-12-09",
+   "tentativas": 1
+  },
+  {
+   "id": "pobreza-ancorada-2008-portugal",
+   "tema": "sociedade",
+   "ideia": "Taxa de risco de pobreza ancorada em 2008 (limiar fixo em termos reais) contra a taxa relativa, Portugal e UE",
+   "fonte": "Eurostat ilc_li22b, ilc_li22 e ilc_li02 (atualizados a 08-12-2026)",
+   "licenca": "Eurostat: reutilização com atribuição",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-10: Portugal desce de 11,3% para 7,4% num só ano (2024→2025) e o rendimento mediano real (ilc_di18) sobe 11%, sem marca de quebra; provavelmente efeito dos dados do IRS sobre pensões. Confirmar nos metadados do INE/Eurostat antes de usar.",
+   "registada": "2026-12-10",
+   "tentativas": 1
+  },
+  {
+   "id": "sobrelotacao-habitacao-portugal",
+   "tema": "portugal",
+   "ideia": "Sobrelotação da habitação em Portugal (total e menores de 18), EU-SILC 2025",
+   "fonte": "Eurostat ilc_lvho05a (atualizado a 08-12-2026)",
+   "licenca": "Eurostat: reutilização com atribuição",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-10: Portugal 9,0% (2020) → 12,7% (2025); menores de 18 de 16,0% (2022) para 21,4%. Salto de 9,4% para 12,9% em 2023 sem marca de quebra; confirmar se há mudança de ponderação (Censos 2021) antes de usar.",
+   "registada": "2026-12-10",
    "tentativas": 1
   }
  ]

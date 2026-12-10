@@ -1,0 +1,3 @@
+Fonte primária: Global Wildfire Information System (GWIS, Comissão Europeia/JRC e Copernicus), área ardida anual por tipo de coberto (MODIS), CC BY 4.0.
+Cópia usada (secundária): Our World in Data, catálogo de dados, garden/climate/2026-11-11/yearly_burned_area/yearly_burned_area (.feather convertido para CSV sem alterações; metadados em .meta.json).
+Descarregado a 2026-12-10.

@@ -1,0 +1,214 @@
+{
+  "short_name": "broad_cause_groups",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "cdc",
+    "short_name": "us_causes_of_death_since_1900",
+    "title": "Causes of death in the United States since 1900",
+    "is_public": true,
+    "version": "2026-11-12",
+    "update_period_days": 365,
+    "non_redistributable": false,
+    "jsonld": false,
+    "owners": [
+      "Edouard Mathieu"
+    ],
+    "source_checksum": "0a6863ff54c4e9e694ee9220fd03a806"
+  },
+  "primary_key": [
+    "country",
+    "year",
+    "cause_group"
+  ],
+  "dimensions": [
+    {
+      "name": "country",
+      "slug": "country"
+    },
+    {
+      "name": "year",
+      "slug": "year"
+    },
+    {
+      "name": "cause_group",
+      "slug": "cause_group"
+    }
+  ],
+  "fields": {
+    "country": {},
+    "year": {
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Historical mortality tables, 1900\u20131998 (HIST290 and HIST290A)",
+          "description": "These tables from the National Center for Health Statistics (NCHS) give the number of deaths and death rates in the United States for a fixed list of causes, every year from 1900 to 1998, by sex, race, and 10-year age group. Death rates are deaths per 100,000 people in each group.\n\nBefore 1933, the figures cover only the \u201cdeath-registration states\u201d: the states that recorded deaths reliably enough to be included. These grew from ten states and the District of Columbia in 1900 to the whole country in 1933.\n\nCauses of death are classified with the International Classification of Diseases (ICD), which was revised several times over the century. NCHS publishes one table per revision period, and the list of causes grows from 16 in 1900\u20131939 to 72 in 1979\u20131998. The names and definitions of some causes change between periods, so a cause\u2019s trend can jump when a new revision comes into use.",
+          "citation_full": "National Center for Health Statistics. Historical Data, 1900\u20131998: HIST290, Death rates for selected causes by 10-year age groups, race, and sex: Death registration states, 1900\u201332, and United States, 1933\u201398; and HIST290A, Deaths for selected causes by 10-year age groups, race, and sex: Death registration states, 1900\u201332, and United States, 1933\u201398. Hyattsville, MD: National Center for Health Statistics.",
+          "attribution_short": "NCHS",
+          "url_main": "https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm",
+          "date_accessed": "2026-11-12",
+          "date_published": "2015-11-06",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        },
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Underlying Cause of Death (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cUnderlying Cause of Death\u201d data counts every death in the United States, based on death certificates, by the disease or injury that started the chain of events leading to death. The data comes from the National Center for Health Statistics (NCHS), which compiles the death records of all 50 states and the District of Columbia.\n\nThis snapshot covers the whole country from 1999 onward, for each cause in NCHS\u2019s list of 113 selected causes of death and for all causes together. For each year and cause, it gives the number of deaths, the population, and the crude death rate (deaths per 100,000 people). Causes are classified with the 10th revision of the International Classification of Diseases (ICD-10).",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. Underlying Cause of Death 1999\u20132020 on CDC WONDER Online Database, released in 2021, and Underlying Cause of Death by Single Race 2018\u20132024 on CDC WONDER Online Database, released in 2026. Data are from the Multiple Cause of Death Files, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/ucd-icd10-expanded.html",
+          "date_accessed": "2026-11-12",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ]
+    },
+    "cause_group": {
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Historical mortality tables, 1900\u20131998 (HIST290 and HIST290A)",
+          "description": "These tables from the National Center for Health Statistics (NCHS) give the number of deaths and death rates in the United States for a fixed list of causes, every year from 1900 to 1998, by sex, race, and 10-year age group. Death rates are deaths per 100,000 people in each group.\n\nBefore 1933, the figures cover only the \u201cdeath-registration states\u201d: the states that recorded deaths reliably enough to be included. These grew from ten states and the District of Columbia in 1900 to the whole country in 1933.\n\nCauses of death are classified with the International Classification of Diseases (ICD), which was revised several times over the century. NCHS publishes one table per revision period, and the list of causes grows from 16 in 1900\u20131939 to 72 in 1979\u20131998. The names and definitions of some causes change between periods, so a cause\u2019s trend can jump when a new revision comes into use.",
+          "citation_full": "National Center for Health Statistics. Historical Data, 1900\u20131998: HIST290, Death rates for selected causes by 10-year age groups, race, and sex: Death registration states, 1900\u201332, and United States, 1933\u201398; and HIST290A, Deaths for selected causes by 10-year age groups, race, and sex: Death registration states, 1900\u201332, and United States, 1933\u201398. Hyattsville, MD: National Center for Health Statistics.",
+          "attribution_short": "NCHS",
+          "url_main": "https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm",
+          "date_accessed": "2026-11-12",
+          "date_published": "2015-11-06",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        },
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Underlying Cause of Death (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cUnderlying Cause of Death\u201d data counts every death in the United States, based on death certificates, by the disease or injury that started the chain of events leading to death. The data comes from the National Center for Health Statistics (NCHS), which compiles the death records of all 50 states and the District of Columbia.\n\nThis snapshot covers the whole country from 1999 onward, for each cause in NCHS\u2019s list of 113 selected causes of death and for all causes together. For each year and cause, it gives the number of deaths, the population, and the crude death rate (deaths per 100,000 people). Causes are classified with the 10th revision of the International Classification of Diseases (ICD-10).",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. Underlying Cause of Death 1999\u20132020 on CDC WONDER Online Database, released in 2021, and Underlying Cause of Death by Single Race 2018\u20132024 on CDC WONDER Online Database, released in 2026. Data are from the Multiple Cause of Death Files, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/ucd-icd10-expanded.html",
+          "date_accessed": "2026-11-12",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ]
+    },
+    "deaths": {
+      "title": "Deaths from << cause_group | lower >>",
+      "description_short": "Annual number of deaths in the United States from <% if cause_group == \"All other causes\" %>causes other than heart disease, cancer, stroke, diabetes, tuberculosis, pneumonia, influenza, diarrheal diseases, and accidents<% else %><< cause_group | lower >><% endif %>.",
+      "description_key": [
+        "This data combines two sources from the US National Center for Health Statistics (NCHS), both based on death certificates: its historical mortality tables for 1900 to 1998, and the CDC WONDER database from 1999 onward.",
+        "Before 1933, the data covers only the \u201cdeath-registration states\u201d: the states that recorded deaths reliably enough to be counted. They grew from ten states and the District of Columbia in 1900 to the whole country in 1933. So the number of deaths before 1933 is lower than for the whole country, and death rates are calculated on the population of those states.",
+        "We group causes of death into four groups that add up to all deaths. We chose the first three because each can be followed since 1900: NCHS\u2019s tables for 1900 to 1939 list only a few causes. \u201cAll other causes\u201d includes everything else, including other infectious diseases, such as diphtheria and measles, and COVID-19, which explains its rise in 2020 and 2021.",
+        "Causes of death are classified with the International Classification of Diseases (ICD), which was revised several times over this period: in 1910, 1921, 1930, 1939, 1949, 1958, 1968, 1979, and 1999. A revision can change which deaths count toward a cause, so the data for a cause can jump in the year a new revision comes into use."
+      ],
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Historical mortality tables, 1900\u20131998 (HIST290 and HIST290A)",
+          "description": "These tables from the National Center for Health Statistics (NCHS) give the number of deaths and death rates in the United States for a fixed list of causes, every year from 1900 to 1998, by sex, race, and 10-year age group. Death rates are deaths per 100,000 people in each group.\n\nBefore 1933, the figures cover only the \u201cdeath-registration states\u201d: the states that recorded deaths reliably enough to be included. These grew from ten states and the District of Columbia in 1900 to the whole country in 1933.\n\nCauses of death are classified with the International Classification of Diseases (ICD), which was revised several times over the century. NCHS publishes one table per revision period, and the list of causes grows from 16 in 1900\u20131939 to 72 in 1979\u20131998. The names and definitions of some causes change between periods, so a cause\u2019s trend can jump when a new revision comes into use.",
+          "citation_full": "National Center for Health Statistics. Historical Data, 1900\u20131998: HIST290, Death rates for selected causes by 10-year age groups, race, and sex: Death registration states, 1900\u201332, and United States, 1933\u201398; and HIST290A, Deaths for selected causes by 10-year age groups, race, and sex: Death registration states, 1900\u201332, and United States, 1933\u201398. Hyattsville, MD: National Center for Health Statistics.",
+          "attribution_short": "NCHS",
+          "url_main": "https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm",
+          "date_accessed": "2026-11-12",
+          "date_published": "2015-11-06",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        },
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Underlying Cause of Death (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cUnderlying Cause of Death\u201d data counts every death in the United States, based on death certificates, by the disease or injury that started the chain of events leading to death. The data comes from the National Center for Health Statistics (NCHS), which compiles the death records of all 50 states and the District of Columbia.\n\nThis snapshot covers the whole country from 1999 onward, for each cause in NCHS\u2019s list of 113 selected causes of death and for all causes together. For each year and cause, it gives the number of deaths, the population, and the crude death rate (deaths per 100,000 people). Causes are classified with the 10th revision of the International Classification of Diseases (ICD-10).",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. Underlying Cause of Death 1999\u20132020 on CDC WONDER Online Database, released in 2021, and Underlying Cause of Death by Single Race 2018\u20132024 on CDC WONDER Online Database, released in 2026. Data are from the Multiple Cause of Death Files, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/ucd-icd10-expanded.html",
+          "date_accessed": "2026-11-12",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ],
+      "unit": "deaths",
+      "short_unit": "",
+      "display": {
+        "name": "<< cause_group >>",
+        "numDecimalPlaces": 0
+      },
+      "processing_level": "major",
+      "presentation": {
+        "title_public": "Deaths from << cause_group | lower >>",
+        "attribution_short": "NCHS",
+        "topic_tags": [
+          "Causes of Death"
+        ]
+      },
+      "description_processing": "We combine NCHS\u2019s historical tables, for 1900 to 1998, with CDC WONDER, from 1999 onward, matching each cause to its name in each table. We then add up the deaths from heart disease, cancer, stroke, and diabetes; from tuberculosis, pneumonia and influenza, and diarrheal diseases; and from accidents. \u201cAll other causes\u201d is all deaths minus these three groups."
+    },
+    "share_of_deaths": {
+      "title": "Share of deaths from << cause_group | lower >>",
+      "description_short": "Share of all deaths in the United States that are from <% if cause_group == \"All other causes\" %>causes other than heart disease, cancer, stroke, diabetes, tuberculosis, pneumonia, influenza, diarrheal diseases, and accidents<% else %><< cause_group | lower >><% endif %>.",
+      "description_key": [
+        "This data combines two sources from the US National Center for Health Statistics (NCHS), both based on death certificates: its historical mortality tables for 1900 to 1998, and the CDC WONDER database from 1999 onward.",
+        "Before 1933, the data covers only the \u201cdeath-registration states\u201d: the states that recorded deaths reliably enough to be counted. They grew from ten states and the District of Columbia in 1900 to the whole country in 1933. So the number of deaths before 1933 is lower than for the whole country, and death rates are calculated on the population of those states.",
+        "We group causes of death into four groups that add up to all deaths. We chose the first three because each can be followed since 1900: NCHS\u2019s tables for 1900 to 1939 list only a few causes. \u201cAll other causes\u201d includes everything else, including other infectious diseases, such as diphtheria and measles, and COVID-19, which explains its rise in 2020 and 2021.",
+        "Causes of death are classified with the International Classification of Diseases (ICD), which was revised several times over this period: in 1910, 1921, 1930, 1939, 1949, 1958, 1968, 1979, and 1999. A revision can change which deaths count toward a cause, so the data for a cause can jump in the year a new revision comes into use."
+      ],
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Historical mortality tables, 1900\u20131998 (HIST290 and HIST290A)",
+          "description": "These tables from the National Center for Health Statistics (NCHS) give the number of deaths and death rates in the United States for a fixed list of causes, every year from 1900 to 1998, by sex, race, and 10-year age group. Death rates are deaths per 100,000 people in each group.\n\nBefore 1933, the figures cover only the \u201cdeath-registration states\u201d: the states that recorded deaths reliably enough to be included. These grew from ten states and the District of Columbia in 1900 to the whole country in 1933.\n\nCauses of death are classified with the International Classification of Diseases (ICD), which was revised several times over the century. NCHS publishes one table per revision period, and the list of causes grows from 16 in 1900\u20131939 to 72 in 1979\u20131998. The names and definitions of some causes change between periods, so a cause\u2019s trend can jump when a new revision comes into use.",
+          "citation_full": "National Center for Health Statistics. Historical Data, 1900\u20131998: HIST290, Death rates for selected causes by 10-year age groups, race, and sex: Death registration states, 1900\u201332, and United States, 1933\u201398; and HIST290A, Deaths for selected causes by 10-year age groups, race, and sex: Death registration states, 1900\u201332, and United States, 1933\u201398. Hyattsville, MD: National Center for Health Statistics.",
+          "attribution_short": "NCHS",
+          "url_main": "https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm",
+          "date_accessed": "2026-11-12",
+          "date_published": "2015-11-06",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        },
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Underlying Cause of Death (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cUnderlying Cause of Death\u201d data counts every death in the United States, based on death certificates, by the disease or injury that started the chain of events leading to death. The data comes from the National Center for Health Statistics (NCHS), which compiles the death records of all 50 states and the District of Columbia.\n\nThis snapshot covers the whole country from 1999 onward, for each cause in NCHS\u2019s list of 113 selected causes of death and for all causes together. For each year and cause, it gives the number of deaths, the population, and the crude death rate (deaths per 100,000 people). Causes are classified with the 10th revision of the International Classification of Diseases (ICD-10).",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. Underlying Cause of Death 1999\u20132020 on CDC WONDER Online Database, released in 2021, and Underlying Cause of Death by Single Race 2018\u20132024 on CDC WONDER Online Database, released in 2026. Data are from the Multiple Cause of Death Files, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/ucd-icd10-expanded.html",
+          "date_accessed": "2026-11-12",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ],
+      "unit": "%",
+      "short_unit": "%",
+      "display": {
+        "name": "<< cause_group >>",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "major",
+      "presentation": {
+        "title_public": "Share of deaths from << cause_group | lower >>",
+        "attribution_short": "NCHS",
+        "topic_tags": [
+          "Causes of Death"
+        ]
+      },
+      "description_processing": "We combine NCHS\u2019s historical tables, for 1900 to 1998, with CDC WONDER, from 1999 onward, matching each cause to its name in each table. We then add up the deaths from heart disease, cancer, stroke, and diabetes; from tuberculosis, pneumonia and influenza, and diarrheal diseases; and from accidents. \u201cAll other causes\u201d is all deaths minus these three groups. We divide the deaths in each group by all deaths."
+    }
+  }
+}

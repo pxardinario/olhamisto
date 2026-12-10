@@ -1,0 +1,2 @@
+Eurostat, ilc_caindformal (crianças em cuidados formais por duração semanal, EU-SILC), age=Y_LT3, JSON-stat da API de disseminação, descarregado a 2026-12-10 sem alterações.
+https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_caindformal?age=Y_LT3

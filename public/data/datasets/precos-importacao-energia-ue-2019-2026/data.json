@@ -1,0 +1,661 @@
+{
+ "rows": [
+  {
+   "cat": "jan. 19",
+   "nrg": -0.5,
+   "xnrg": 0.9,
+   "idx": 86.9
+  },
+  {
+   "cat": "fev. 19",
+   "nrg": 6.8,
+   "xnrg": 1.3,
+   "idx": 89.6
+  },
+  {
+   "cat": "mar. 19",
+   "nrg": 9.3,
+   "xnrg": 1.4,
+   "idx": 90.9
+  },
+  {
+   "cat": "abr. 19",
+   "nrg": 7.1,
+   "xnrg": 1.5,
+   "idx": 94
+  },
+  {
+   "cat": "mai. 19",
+   "nrg": 0.9,
+   "xnrg": 0.7,
+   "idx": 94.3
+  },
+  {
+   "cat": "jun. 19",
+   "nrg": -9.7,
+   "xnrg": 0,
+   "idx": 86.9
+  },
+  {
+   "cat": "jul. 19",
+   "nrg": -11.4,
+   "xnrg": 0.1,
+   "idx": 86.1
+  },
+  {
+   "cat": "ago. 19",
+   "nrg": -14.7,
+   "xnrg": -0.1,
+   "idx": 82.4
+  },
+  {
+   "cat": "set. 19",
+   "nrg": -15.7,
+   "xnrg": 0.2,
+   "idx": 85.1
+  },
+  {
+   "cat": "out. 19",
+   "nrg": -20.6,
+   "xnrg": -0.1,
+   "idx": 84.8
+  },
+  {
+   "cat": "nov. 19",
+   "nrg": -9.6,
+   "xnrg": -0.3,
+   "idx": 87.8
+  },
+  {
+   "cat": "dez. 19",
+   "nrg": 3,
+   "xnrg": -0.2,
+   "idx": 90.4
+  },
+  {
+   "cat": "jan. 20",
+   "nrg": 0.6,
+   "xnrg": -0.1,
+   "idx": 87.4
+  },
+  {
+   "cat": "fev. 20",
+   "nrg": -11,
+   "xnrg": -0.1,
+   "idx": 79.7
+  },
+  {
+   "cat": "mar. 20",
+   "nrg": -37.3,
+   "xnrg": -0.6,
+   "idx": 57
+  },
+  {
+   "cat": "abr. 20",
+   "nrg": -54.7,
+   "xnrg": -0.8,
+   "idx": 42.6
+  },
+  {
+   "cat": "mai. 20",
+   "nrg": -50.7,
+   "xnrg": -0.9,
+   "idx": 46.5
+  },
+  {
+   "cat": "jun. 20",
+   "nrg": -39.4,
+   "xnrg": -1,
+   "idx": 52.7
+  },
+  {
+   "cat": "jul. 20",
+   "nrg": -35.3,
+   "xnrg": -1.3,
+   "idx": 55.7
+  },
+  {
+   "cat": "ago. 20",
+   "nrg": -31.1,
+   "xnrg": -1.5,
+   "idx": 56.8
+  },
+  {
+   "cat": "set. 20",
+   "nrg": -33.8,
+   "xnrg": -1.6,
+   "idx": 56.3
+  },
+  {
+   "cat": "out. 20",
+   "nrg": -33,
+   "xnrg": -1.3,
+   "idx": 56.8
+  },
+  {
+   "cat": "nov. 20",
+   "nrg": -32.7,
+   "xnrg": -1,
+   "idx": 59.1
+  },
+  {
+   "cat": "dez. 20",
+   "nrg": -28.9,
+   "xnrg": -1,
+   "idx": 64.3
+  },
+  {
+   "cat": "jan. 21",
+   "nrg": -20.7,
+   "xnrg": 0.1,
+   "idx": 69.3
+  },
+  {
+   "cat": "fev. 21",
+   "nrg": -4.1,
+   "xnrg": 0.8,
+   "idx": 76.4
+  },
+  {
+   "cat": "mar. 21",
+   "nrg": 40.9,
+   "xnrg": 2.1,
+   "idx": 80.3
+  },
+  {
+   "cat": "abr. 21",
+   "nrg": 90.1,
+   "xnrg": 3,
+   "idx": 81
+  },
+  {
+   "cat": "mai. 21",
+   "nrg": 83.2,
+   "xnrg": 4,
+   "idx": 85.2
+  },
+  {
+   "cat": "jun. 21",
+   "nrg": 72.5,
+   "xnrg": 5.1,
+   "idx": 90.9
+  },
+  {
+   "cat": "jul. 21",
+   "nrg": 77.7,
+   "xnrg": 6.5,
+   "idx": 99
+  },
+  {
+   "cat": "ago. 21",
+   "nrg": 77.3,
+   "xnrg": 7.6,
+   "idx": 100.7
+  },
+  {
+   "cat": "set. 21",
+   "nrg": 94,
+   "xnrg": 8,
+   "idx": 109.2
+  },
+  {
+   "cat": "out. 21",
+   "nrg": 130.3,
+   "xnrg": 8.6,
+   "idx": 130.8
+  },
+  {
+   "cat": "nov. 21",
+   "nrg": 133.7,
+   "xnrg": 9.5,
+   "idx": 138.1
+  },
+  {
+   "cat": "dez. 21",
+   "nrg": 116.3,
+   "xnrg": 10.4,
+   "idx": 139.1
+  },
+  {
+   "cat": "jan. 22",
+   "nrg": 124.7,
+   "xnrg": 10.9,
+   "idx": 155.7
+  },
+  {
+   "cat": "fev. 22",
+   "nrg": 106.8,
+   "xnrg": 11,
+   "idx": 158
+  },
+  {
+   "cat": "mar. 22",
+   "nrg": 129.9,
+   "xnrg": 12.1,
+   "idx": 184.6
+  },
+  {
+   "cat": "abr. 22",
+   "nrg": 143.7,
+   "xnrg": 13,
+   "idx": 197.4
+  },
+  {
+   "cat": "mai. 22",
+   "nrg": 130.2,
+   "xnrg": 13.1,
+   "idx": 196.1
+  },
+  {
+   "cat": "jun. 22",
+   "nrg": 122.2,
+   "xnrg": 12.8,
+   "idx": 202
+  },
+  {
+   "cat": "jul. 22",
+   "nrg": 111.6,
+   "xnrg": 12.4,
+   "idx": 209.5
+  },
+  {
+   "cat": "ago. 22",
+   "nrg": 122.6,
+   "xnrg": 12,
+   "idx": 224.2
+  },
+  {
+   "cat": "set. 22",
+   "nrg": 99.8,
+   "xnrg": 11.9,
+   "idx": 218.2
+  },
+  {
+   "cat": "out. 22",
+   "nrg": 61.2,
+   "xnrg": 11.2,
+   "idx": 210.9
+  },
+  {
+   "cat": "nov. 22",
+   "nrg": 40.3,
+   "xnrg": 9.4,
+   "idx": 193.8
+  },
+  {
+   "cat": "dez. 22",
+   "nrg": 29.3,
+   "xnrg": 8,
+   "idx": 179.9
+  },
+  {
+   "cat": "jan. 23",
+   "nrg": 8.6,
+   "xnrg": 6.5,
+   "idx": 169.1
+  },
+  {
+   "cat": "fev. 23",
+   "nrg": -4.1,
+   "xnrg": 5.5,
+   "idx": 151.6
+  },
+  {
+   "cat": "mar. 23",
+   "nrg": -23.6,
+   "xnrg": 3.5,
+   "idx": 141
+  },
+  {
+   "cat": "abr. 23",
+   "nrg": -32.8,
+   "xnrg": 1.2,
+   "idx": 132.7
+  },
+  {
+   "cat": "mai. 23",
+   "nrg": -37.6,
+   "xnrg": 0.1,
+   "idx": 122.3
+  },
+  {
+   "cat": "jun. 23",
+   "nrg": -41.8,
+   "xnrg": -0.7,
+   "idx": 117.6
+  },
+  {
+   "cat": "jul. 23",
+   "nrg": -42.2,
+   "xnrg": -2.3,
+   "idx": 121.1
+  },
+  {
+   "cat": "ago. 23",
+   "nrg": -43.1,
+   "xnrg": -2.9,
+   "idx": 127.6
+  },
+  {
+   "cat": "set. 23",
+   "nrg": -37.5,
+   "xnrg": -2.8,
+   "idx": 136.4
+  },
+  {
+   "cat": "out. 23",
+   "nrg": -34.3,
+   "xnrg": -2.8,
+   "idx": 138.5
+  },
+  {
+   "cat": "nov. 23",
+   "nrg": -30.1,
+   "xnrg": -2.6,
+   "idx": 135.4
+  },
+  {
+   "cat": "dez. 23",
+   "nrg": -29.2,
+   "xnrg": -2.1,
+   "idx": 127.4
+  },
+  {
+   "cat": "jan. 24",
+   "nrg": -27,
+   "xnrg": -3,
+   "idx": 123.4
+  },
+  {
+   "cat": "fev. 24",
+   "nrg": -19.3,
+   "xnrg": -2.9,
+   "idx": 122.3
+  },
+  {
+   "cat": "mar. 24",
+   "nrg": -12.4,
+   "xnrg": -2.8,
+   "idx": 123.5
+  },
+  {
+   "cat": "abr. 24",
+   "nrg": -5.4,
+   "xnrg": -1.8,
+   "idx": 125.6
+  },
+  {
+   "cat": "mai. 24",
+   "nrg": 1.1,
+   "xnrg": -1.4,
+   "idx": 123.6
+  },
+  {
+   "cat": "jun. 24",
+   "nrg": 6.1,
+   "xnrg": -1,
+   "idx": 124.8
+  },
+  {
+   "cat": "jul. 24",
+   "nrg": 4.8,
+   "xnrg": -0.4,
+   "idx": 126.9
+  },
+  {
+   "cat": "ago. 24",
+   "nrg": -2.8,
+   "xnrg": -0.4,
+   "idx": 124
+  },
+  {
+   "cat": "set. 24",
+   "nrg": -13.3,
+   "xnrg": -0.9,
+   "idx": 118.2
+  },
+  {
+   "cat": "out. 24",
+   "nrg": -14,
+   "xnrg": -0.6,
+   "idx": 119.1
+  },
+  {
+   "cat": "nov. 24",
+   "nrg": -9.6,
+   "xnrg": 0.3,
+   "idx": 122.4
+  },
+  {
+   "cat": "dez. 24",
+   "nrg": -2.3,
+   "xnrg": 0.7,
+   "idx": 124.5
+  },
+  {
+   "cat": "jan. 25",
+   "nrg": 4.6,
+   "xnrg": 1.7,
+   "idx": 129.1
+  },
+  {
+   "cat": "fev. 25",
+   "nrg": 6.9,
+   "xnrg": 1.7,
+   "idx": 130.7
+  },
+  {
+   "cat": "mar. 25",
+   "nrg": -0.3,
+   "xnrg": 1.3,
+   "idx": 123.1
+  },
+  {
+   "cat": "abr. 25",
+   "nrg": -10.2,
+   "xnrg": 0,
+   "idx": 112.8
+  },
+  {
+   "cat": "mai. 25",
+   "nrg": -13.7,
+   "xnrg": -0.2,
+   "idx": 106.7
+  },
+  {
+   "cat": "jun. 25",
+   "nrg": -12.6,
+   "xnrg": -0.7,
+   "idx": 109.1
+  },
+  {
+   "cat": "jul. 25",
+   "nrg": -12.8,
+   "xnrg": -0.9,
+   "idx": 110.6
+  },
+  {
+   "cat": "ago. 25",
+   "nrg": -13.5,
+   "xnrg": -0.7,
+   "idx": 107.3
+  },
+  {
+   "cat": "set. 25",
+   "nrg": -10,
+   "xnrg": -0.5,
+   "idx": 106.4
+  },
+  {
+   "cat": "out. 25",
+   "nrg": -13.4,
+   "xnrg": -0.7,
+   "idx": 103.1
+  },
+  {
+   "cat": "nov. 25",
+   "nrg": -15.3,
+   "xnrg": -0.8,
+   "idx": 103.7
+  },
+  {
+   "cat": "dez. 25",
+   "nrg": -19.4,
+   "xnrg": -1,
+   "idx": 100.3
+  },
+  {
+   "cat": "jan. 26",
+   "nrg": -21.5,
+   "xnrg": -1,
+   "alt": true,
+   "idx": 101.4
+  },
+  {
+   "cat": "fev. 26",
+   "nrg": -17.8,
+   "xnrg": -0.9,
+   "alt": true,
+   "idx": 107.4
+  },
+  {
+   "cat": "mar. 26",
+   "nrg": 7.3,
+   "xnrg": 0.3,
+   "alt": true,
+   "idx": 132.1
+  },
+  {
+   "cat": "abr. 26",
+   "nrg": 32.4,
+   "xnrg": 1.8,
+   "alt": true,
+   "idx": 149.3
+  },
+  {
+   "cat": "mai. 26",
+   "nrg": 36.7,
+   "xnrg": 2.5,
+   "alt": true,
+   "idx": 145.9
+  },
+  {
+   "cat": "jun. 26",
+   "nrg": 21.6,
+   "xnrg": 3.4,
+   "alt": true,
+   "idx": 132.7
+  },
+  {
+   "cat": "jul. 26",
+   "nrg": 20,
+   "xnrg": 3.8,
+   "alt": true,
+   "idx": 132.7
+  },
+  {
+   "cat": "ago. 26",
+   "nrg": 32.3,
+   "xnrg": 4.1,
+   "alt": true,
+   "idx": 142
+  },
+  {
+   "cat": "set. 26",
+   "nrg": 50,
+   "xnrg": 4.5,
+   "alt": true,
+   "idx": 159.6
+  }
+ ],
+ "views": [
+  {
+   "id": "nrg",
+   "label": "Energia",
+   "yLabel": "Preços da energia importada de fora da UE: variação face ao mesmo mês do ano anterior (%)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    36,
+    44
+   ],
+   "valueLabels": false,
+   "labelEvery": 12,
+   "labelEveryNarrow": 24,
+   "series": [
+    {
+     "key": "nrg",
+     "label": "Energia importada",
+     "color": "--accent-2",
+     "altColor": "--accent-3",
+     "altLabel": "2026"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "set. 26",
+     "text": "Setembro de 2026: +50,0%",
+     "short": "set.: +50%"
+    },
+    {
+     "cat": "abr. 22",
+     "text": "Abr. 2022: +143,7%",
+     "short": "+143,7%"
+    }
+   ]
+  },
+  {
+   "id": "xnrg",
+   "label": "Restante indústria",
+   "yLabel": "Preços dos produtos industriais importados de fora da UE, exceto energia: variação face ao mesmo mês do ano anterior (%)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    36,
+    44
+   ],
+   "valueLabels": false,
+   "labelEvery": 12,
+   "labelEveryNarrow": 24,
+   "series": [
+    {
+     "key": "xnrg",
+     "label": "Produtos industriais, exceto energia",
+     "color": "--ink-3",
+     "altColor": "--accent-3",
+     "altLabel": "2026"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "set. 26",
+     "text": "Setembro de 2026: +4,5%",
+     "short": "set.: +4,5%"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "last": "2026-09",
+  "yoyL": 50,
+  "prevHigher": "2022-10",
+  "prevHigherV": 61.2,
+  "idxL": 159.6,
+  "peakIdx": "2022-08",
+  "peakV": 224.2,
+  "xL": 4.5,
+  "feb26": -17.8,
+  "jan26": -21.5,
+  "mar26": 7.3,
+  "apr26": 32.4,
+  "idxFeb26": 107.4,
+  "idx19": 90.4,
+  "maxYoy": 143.7,
+  "maxYoyM": "2022-04",
+  "totL": 13.1,
+  "xPeak22": 13.1,
+  "updated": "2026-12-04T11:00:00+0100",
+  "belowPeak": 28.8,
+  "sinceFeb": 48.6
+ }
+}
