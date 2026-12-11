@@ -1,0 +1,389 @@
+{
+ "rows": [
+  {
+   "label": "Albânia",
+   "highlight": false,
+   "diff": -17.8,
+   "d24": -17.6,
+   "nat": 22541,
+   "un": 27433,
+   "nat24": 23310,
+   "un24": 28283
+  },
+  {
+   "label": "Áustria",
+   "highlight": false,
+   "diff": 0.9,
+   "d24": 1.3,
+   "nat": 76067,
+   "un": 75378,
+   "nat24": 77238,
+   "un24": 76247
+  },
+  {
+   "label": "Bielorrússia",
+   "highlight": false,
+   "diff": -13,
+   "d24": -7.4,
+   "nat": 54257,
+   "un": 62332,
+   "nat24": 58938,
+   "un24": 63679
+  },
+  {
+   "label": "Bélgica",
+   "highlight": false,
+   "diff": 6.8,
+   "d24": 6.7,
+   "nat": 108033,
+   "un": 101192,
+   "nat24": 108150,
+   "un24": 101368
+  },
+  {
+   "label": "Bósnia e Herzegovina",
+   "short": "Bósnia-Herz.",
+   "highlight": false,
+   "diff": 7.6,
+   "d24": 6.6,
+   "nat": 26108,
+   "un": 24258,
+   "nat24": 26037,
+   "un24": 24430
+  },
+  {
+   "label": "Bulgária",
+   "highlight": false,
+   "diff": -16.8,
+   "d24": -13.1,
+   "nat": 50241,
+   "un": 60380,
+   "nat24": 53428,
+   "un24": 61463
+  },
+  {
+   "label": "Croácia",
+   "highlight": false,
+   "diff": 4.8,
+   "d24": 2.2,
+   "nat": 32479,
+   "un": 30995,
+   "nat24": 32069,
+   "un24": 31379
+  },
+  {
+   "label": "Chéquia",
+   "highlight": false,
+   "diff": -10.7,
+   "d24": -6.5,
+   "nat": 77636,
+   "un": 86926,
+   "nat24": 84311,
+   "un24": 90211
+  },
+  {
+   "label": "Dinamarca",
+   "highlight": false,
+   "diff": 0.4,
+   "d24": -2.7,
+   "nat": 59443,
+   "un": 59225,
+   "nat24": 57079,
+   "un24": 58646
+  },
+  {
+   "label": "Estónia",
+   "highlight": false,
+   "diff": -12.9,
+   "d24": -11.3,
+   "nat": 9240,
+   "un": 10605,
+   "nat24": 9690,
+   "un24": 10926
+  },
+  {
+   "label": "Finlândia",
+   "highlight": false,
+   "diff": 4.3,
+   "d24": -0.2,
+   "nat": 45832,
+   "un": 43926,
+   "nat24": 43720,
+   "un24": 43829
+  },
+  {
+   "label": "França",
+   "highlight": false,
+   "diff": -3.8,
+   "d24": -1.4,
+   "nat": 610186,
+   "un": 634528,
+   "nat24": 626776,
+   "un24": 635995
+  },
+  {
+   "label": "Alemanha",
+   "highlight": false,
+   "diff": -7.6,
+   "d24": -5.6,
+   "nat": 654241,
+   "un": 707972,
+   "nat24": 677117,
+   "un24": 717268
+  },
+  {
+   "label": "Grécia",
+   "highlight": false,
+   "diff": -3.7,
+   "d24": -4.1,
+   "nat": 65618,
+   "un": 68148,
+   "nat24": 68467,
+   "un24": 71411
+  },
+  {
+   "label": "Hungria",
+   "highlight": false,
+   "diff": -14.6,
+   "d24": -8.8,
+   "nat": 72017,
+   "un": 84300,
+   "nat24": 77511,
+   "un24": 85003
+  },
+  {
+   "label": "Irlanda",
+   "highlight": false,
+   "diff": 2.6,
+   "d24": 0.8,
+   "nat": 53963,
+   "un": 52616,
+   "nat24": 53189,
+   "un24": 52767
+  },
+  {
+   "label": "Itália",
+   "highlight": false,
+   "diff": -7,
+   "d24": -3.8,
+   "nat": 355772,
+   "un": 382523,
+   "nat24": 369944,
+   "un24": 384703
+  },
+  {
+   "label": "Letónia",
+   "highlight": false,
+   "diff": -13,
+   "d24": -8.1,
+   "nat": 11931,
+   "un": 13706,
+   "nat24": 12887,
+   "un24": 14017
+  },
+  {
+   "label": "Lituânia",
+   "highlight": false,
+   "diff": -22.2,
+   "d24": -17.2,
+   "nat": 17185,
+   "un": 22099,
+   "nat24": 18377,
+   "un24": 22186
+  },
+  {
+   "label": "Países Baixos",
+   "short": "P. Baixos",
+   "highlight": false,
+   "diff": -4.4,
+   "d24": -3.1,
+   "nat": 166588,
+   "un": 174210,
+   "nat24": 166143,
+   "un24": 171524
+  },
+  {
+   "label": "Macedónia do Norte",
+   "short": "Maced. do Norte",
+   "highlight": false,
+   "diff": -2.8,
+   "d24": -3.2,
+   "nat": 15850,
+   "un": 16313,
+   "nat24": 16061,
+   "un24": 16587
+  },
+  {
+   "label": "Noruega",
+   "highlight": false,
+   "diff": 4.6,
+   "d24": 2.9,
+   "nat": 55401,
+   "un": 52978,
+   "nat24": 54013,
+   "un24": 52516
+  },
+  {
+   "label": "Polónia",
+   "highlight": false,
+   "diff": -19.9,
+   "d24": -18.7,
+   "nat": 238264,
+   "un": 297389,
+   "nat24": 251782,
+   "un24": 309612
+  },
+  {
+   "label": "Portugal",
+   "highlight": true,
+   "diff": 2.5,
+   "d24": -1.8,
+   "nat": 87764,
+   "un": 85660,
+   "nat24": 84642,
+   "un24": 86151
+  },
+  {
+   "label": "Roménia",
+   "highlight": false,
+   "diff": -24.8,
+   "d24": -20.6,
+   "nat": 134238,
+   "un": 178474,
+   "nat24": 143637,
+   "un24": 180942
+  },
+  {
+   "label": "Sérvia",
+   "highlight": false,
+   "diff": 2.3,
+   "d24": 3.1,
+   "nat": 59483,
+   "un": 58142,
+   "nat24": 60845,
+   "un24": 58988
+  },
+  {
+   "label": "Eslováquia",
+   "highlight": false,
+   "diff": -15.3,
+   "d24": -9.5,
+   "nat": 42019,
+   "un": 49631,
+   "nat24": 46241,
+   "un24": 51117
+  },
+  {
+   "label": "Eslovénia",
+   "highlight": false,
+   "diff": -1.4,
+   "d24": -3.9,
+   "nat": 16961,
+   "un": 17209,
+   "nat24": 16875,
+   "un24": 17563
+  },
+  {
+   "label": "Espanha",
+   "highlight": false,
+   "diff": -2.5,
+   "d24": -4.5,
+   "nat": 321684,
+   "un": 330044,
+   "nat24": 318005,
+   "un24": 333155
+  },
+  {
+   "label": "Suécia",
+   "highlight": false,
+   "diff": 0.5,
+   "d24": 1,
+   "nat": 97491,
+   "un": 97002,
+   "nat24": 98451,
+   "un24": 97489
+  },
+  {
+   "label": "Suíça",
+   "highlight": false,
+   "diff": -4.5,
+   "d24": -5.6,
+   "nat": 78153,
+   "un": 81819,
+   "nat24": 78256,
+   "un24": 82864
+  },
+  {
+   "label": "Reino Unido",
+   "highlight": false,
+   "diff": -4.5,
+   "d24": -3.5,
+   "nat": 649525,
+   "un": 680076,
+   "nat24": 659856,
+   "un24": 683910
+  }
+ ],
+ "config": {
+  "views": [
+   {
+    "id": "diff",
+    "label": "2025",
+    "key": "diff",
+    "axisLabel": "Nascimentos registados em 2025 face à projeção da ONU de julho de 2024 para esse ano (%)",
+    "axisShort": "2025: registados face à projeção (%)"
+   },
+   {
+    "id": "d24",
+    "label": "2024",
+    "key": "d24",
+    "axisLabel": "Nascimentos registados em 2024 face à projeção da ONU de julho de 2024 para esse ano (%)",
+    "axisShort": "2024: registados face à projeção (%)"
+   }
+  ],
+  "independentScale": false,
+  "unit": "%",
+  "decimals": 1,
+  "posLabel": "Mais do que a ONU projetou",
+  "negLabel": "Menos do que a ONU projetou",
+  "howToRead": "Cada barra é um país europeu com estatísticas nacionais de nascimentos de 2025: quanto o número de bebés registados pelo próprio país ficou acima ou abaixo do que a ONU projetava para 2025 nas Perspetivas da População Mundial publicadas em julho de 2024. Barras para a esquerda: nasceram menos bebés do que a ONU previa. A segunda vista mostra o mesmo para 2024."
+ },
+ "summary": {
+  "n24eur": 32,
+  "below24eur": 24,
+  "n": 63,
+  "nBelow": 49,
+  "nEur": 32,
+  "nEurBelow": 21,
+  "relMax": 0,
+  "allN": 17027740,
+  "allU": 18941188,
+  "allGap": 1913448,
+  "allRel": -10.1,
+  "eurN": 4366211,
+  "eurU": 4667489,
+  "eurRel": -6.5,
+  "worst": "Bolivia:-45.2,Singapore:-40.1,Colombia:-36.3,Sri Lanka:-32.6,Jordan:-31.5,Cuba:-27.2",
+  "best": "Belgium:6.8,Qatar:7.5,Bosnia and Herzegovina:7.6,Mauritius:15.2",
+  "pt": {
+   "n": 87764,
+   "u": 85660,
+   "rel": 2.5
+  },
+  "pl": -19.9,
+  "ro": -24.8,
+  "de": -7.6,
+  "it": -7,
+  "es": -2.5,
+  "lt": -22.2,
+  "co": {
+   "n": 441537,
+   "u": 692792,
+   "rel": -36.3
+  },
+  "n23": 76,
+  "below23": 58,
+  "med23": -3,
+  "ptSeries": "2010:101381/100745,2011:96856/96535,2012:89841/89706,2013:82787/83046,2014:82367/82184,2015:85500/84792,2016:87126/86453,2017:86154/85621,2018:87020/86023,2019:86579/85246,2020:84530/83378,2021:79582/77859,2022:83671/84319,2023:85699/86646,2024:84642/86151,2025:87764/85660"
+ }
+}

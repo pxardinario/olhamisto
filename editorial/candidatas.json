@@ -46,17 +46,6 @@
    "tentativas": 1
   },
   {
-   "id": "temperatura-global-2026",
-   "tema": "ambiente",
-   "ideia": "2026 entre os quatro anos mais quentes (OMM, novembro de 2026): anomalia mensal da temperatura global",
-   "fonte": "NASA GISTEMP / NOAA / Copernicus ERA5",
-   "licenca": "Domínio público (NASA, NOAA); Copernicus com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-12: NASA, NOAA e Copernicus inacessíveis pela linha de comandos; a cópia no GitHub (datasets/global-temp) só chega a julho de 2026. Tentar quando o ano fechar (janeiro de 2027). 2026-11-26: o catálogo da OWID tem a ERA5 do Copernicus por país e mundial até outubro de 2026 (garden/climate/2026-11-11/surface_temperature); publicada a peça de Portugal (jan.–out.). Para o mundo, esperar pelo ano completo.",
-   "registada": "2026-11-12",
-   "tentativas": 1
-  },
-  {
    "id": "many-analysts-arbitros",
    "tema": "comportamento",
    "ideia": "29 equipas de investigadores, os mesmos dados (cartões vermelhos e cor da pele dos futebolistas), respostas diferentes: Silberzahn et al. (2018), «Many Analysts, One Data Set»",
@@ -206,9 +195,9 @@
    "fonte": "NASA Ozone Watch, via catálogo da OWID (garden/climate/<versão>/nasa_ozone_hole)",
    "licenca": "CC BY (NASA)",
    "estado": "bloqueada",
-   "bloqueio": "2026-11-23: a tabela da OWID (versão 2026-11-11) só vai até 2025; ozonewatch.gsfc.nasa.gov é recusado pelo proxy. Tentar quando a OWID acrescentar 2026 (provavelmente em dezembro).",
+   "bloqueio": "2026-11-23: a tabela da OWID (versão 2026-11-11) só vai até 2025; ozonewatch.gsfc.nasa.gov é recusado pelo proxy. Tentar quando a OWID acrescentar 2026 (provavelmente em dezembro). 2026-12-11: a versão de 2026-12-10 do catálogo da OWID (garden/climate/2026-12-10/nasa_ozone_hole) continua a terminar em 2025.",
    "registada": "2026-11-23",
-   "tentativas": 1
+   "tentativas": 2
   },
   {
    "id": "fomes-historicas-wpf",
@@ -387,17 +376,6 @@
    "tentativas": 1
   },
   {
-   "id": "nascimentos-nacionais-vs-onu",
-   "tema": "sociedade",
-   "ideia": "Nascimentos registados pelos institutos nacionais contra as estimativas da ONU: onde a ONU sobrestima a natalidade recente",
-   "fonte": "OWID, garden/demography/2026-11-27/births_fertility_national_vs_un (CC BY 4.0; ONU WPP 2024, CC BY 3.0 IGO)",
-   "licenca": "CC BY 4.0 / CC BY 3.0 IGO",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-03: adiada por excesso de peças sobre natalidade em novembro; confirmar os valores nacionais de alguns países nas fontes primárias.",
-   "registada": "2026-12-03",
-   "tentativas": 0
-  },
-  {
    "id": "perdas-economicas-clima-ue",
    "tema": "ambiente",
    "ideia": "Perdas económicas por fenómenos meteorológicos e climáticos na UE, 1980–2025, por tipo (meteorológicos, hidrológicos, climatológicos), com a média móvel de 30 anos",
@@ -472,6 +450,17 @@
    "estado": "bloqueada",
    "bloqueio": "2026-12-10: Portugal 9,0% (2020) → 12,7% (2025); menores de 18 de 16,0% (2022) para 21,4%. Salto de 9,4% para 12,9% em 2023 sem marca de quebra; confirmar se há mudança de ponderação (Censos 2021) antes de usar.",
    "registada": "2026-12-10",
+   "tentativas": 1
+  },
+  {
+   "id": "hidrogenio-producao-ue-2024",
+   "tema": "ambiente",
+   "ideia": "Produção de hidrogénio na UE por tecnologia (2024): quase dois terços a partir de gás natural, 3,4% por eletrólise, longe da meta de 10 milhões de toneladas de hidrogénio renovável em 2030 (REPowerEU)",
+   "fonte": "Eurostat nrg_ind_psth2 (novo, atualizado a 10-12-2026; 2022–2025, em TJ) e nrg_inf_h2stpc (capacidade)",
+   "licenca": "Eurostat: reutilização com atribuição",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-11: o agregado da UE só existe para 2024 e com estimativas («e»); as tecnologias publicadas (gás natural 247 030 TJ, petróleo 66 831, eletrólise 13 025) deixam 51 342 TJ do total (378 352) por atribuir; a eletrólise a partir de renováveis dedicadas não tem valor para a UE. Confirmar nos metadados (nrg_h2_esms) a unidade (PCI?) e as categorias em falta antes de converter para toneladas.",
+   "registada": "2026-12-11",
    "tentativas": 1
   }
  ]

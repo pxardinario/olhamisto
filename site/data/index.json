@@ -1,8 +1,98 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-10T07:29:32.650Z",
- "latest": "2026-12-10",
+ "updated": "2026-12-11T07:36:01.689Z",
+ "latest": "2026-12-11",
  "editions": [
+  {
+   "date": "2026-12-11",
+   "number": 29,
+   "lead": "temperatura-global-novembro-2026-recorde",
+   "opening": "Quatro histórias para sexta-feira: o mês em que o planeta mais se afastou do normal, os aviões que a Europa ainda não recuperou, os anos de vida em que Portugal passou a Alemanha e os bebés que a ONU contou a mais.",
+   "pieces": [
+    {
+     "id": "temperatura-global-novembro-2026-recorde",
+     "title": "Nunca um mês tinha ficado tão acima do normal: em novembro, o planeta esteve 1,16 °C mais quente do que a média de 1991–2020",
+     "kind": "atualidade",
+     "theme": "ambiente",
+     "themeLabel": "Ambiente",
+     "vizType": "linha",
+     "vizLabel": "Linha mensal com média móvel e recorde assinalado · 1940–2026",
+     "interactive": true,
+     "question": "Quão fora do comum foi o calor de novembro de 2026 à escala do planeta?",
+     "finding": "Em novembro de 2026, a temperatura média do ar à superfície da Terra foi de 14,53 °C, 1,16 °C acima da média de novembro entre 1991 e 2020. É o maior desvio de qualquer mês desde 1940, 0,23 °C acima do recorde anterior (setembro de 2023) e o único mês acima de 1 °C. De janeiro a novembro, 2026 é o segundo período mais quente, depois de 2024.",
+     "period": "janeiro de 1940 – novembro de 2026",
+     "dataset": "temperatura-global-mensal-era5-1940-2026",
+     "sourceNames": [
+      "Copernicus Climate Change Service (C3S/ECMWF), ERA5 — médias mensais em níveis únicos, temperatura a 2 metros (Hersbach et al., 2023, DOI 10.24381/cds.f17050d7)",
+      "Our World in Data, catálogo de dados, garden/climate/2026-12-10/surface_temperature (cópia secundária do ERA5, média mundial ponderada pela latitude)",
+      "Copernicus, «November 2026 is the first month on record to exceed 2°C above pre-industrial levels» (boletim mensal, dezembro de 2026)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "voos-comerciais-ue-novembro-2026",
+     "title": "A UE ainda tem menos voos do que em 2019. A Alemanha perdeu 18%; Portugal ganhou 15%",
+     "kind": "atualidade",
+     "theme": "turismo",
+     "themeLabel": "Turismo",
+     "vizType": "barras",
+     "vizLabel": "Barras divergentes com duas vistas · 2019 e 2026",
+     "interactive": true,
+     "question": "Seis anos depois da pandemia, a aviação europeia já voltou ao nível de 2019, e onde ficou para trás?",
+     "finding": "De janeiro a novembro de 2026, houve na UE menos 0,9% de voos comerciais do que nos mesmos meses de 2019; só em novembro, menos 3,5%. Em 15 dos 27 países ainda se voa menos do que antes da pandemia: a Alemanha tem menos 17,6% de voos, a Áustria menos 14,6% e a Suécia menos 27,7%. Portugal tem mais 15,0%, a Espanha mais 16,6% e a Grécia mais 27,3%.",
+     "period": "janeiro a novembro de 2019 e de 2026",
+     "dataset": "voos-comerciais-ue-2019-2026",
+     "sourceNames": [
+      "Eurostat, avia_tf_cm — Voos comerciais por país declarante e tipo de horário, dados mensais (dados do Eurocontrol)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "esperanca-vida-portugal-alemanha-2024",
+     "title": "Em 2000, um português vivia menos 1,5 anos do que um alemão. Em 2024, vive mais 1,6",
+     "kind": "descoberta",
+     "theme": "saude",
+     "themeLabel": "Saúde",
+     "vizType": "linha",
+     "vizLabel": "Linhas com cursor · 2000–2024",
+     "interactive": true,
+     "question": "Como evoluiu a esperança de vida em Portugal face aos países mais ricos da Europa?",
+     "finding": "Em 2024, a esperança de vida à nascença em Portugal chegou a 82,8 anos, mais 6,0 do que em 2000 e mais 1,6 do que na Alemanha (81,2), que em 2000 estava 1,5 anos à frente. Portugal passou a Alemanha em 2011 e está sempre acima desde 2013. A Alemanha ainda não ultrapassou o valor de 2019; Portugal está 0,8 anos acima do seu.",
+     "period": "2000–2024",
+     "dataset": "esperanca-vida-portugal-alemanha-2000-2024",
+     "sourceNames": [
+      "Eurostat, demo_mlexpec — Esperança de vida por idade e sexo (idade inferior a 1 ano, ambos os sexos)",
+      "D. Jasilionis, A. van Raalte, S. Klüsener e P. Grigoriev (2023), «The underwhelming German life expectancy», European Journal of Epidemiology 38: 839–850"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "nascimentos-projecao-onu-europa-2025",
+     "title": "Em 2025 nasceram menos bebés do que a ONU previa em 21 de 32 países europeus com dados. Na Roménia, menos 25%",
+     "kind": "descoberta",
+     "theme": "sociedade",
+     "themeLabel": "Sociedade",
+     "vizType": "barras",
+     "vizLabel": "Barras divergentes com duas vistas · 2024 e 2025",
+     "interactive": true,
+     "question": "As projeções de população da ONU, usadas por governos e organizações de todo o mundo, estão a acertar na natalidade?",
+     "finding": "Em 49 de 63 países com estatísticas nacionais completas de 2025, nasceram menos bebés do que a ONU projetava em julho de 2024. Nos 32 países europeus, foram menos 301 278 (−6,5%): a Roménia ficou 24,8% abaixo, a Lituânia 22,2% e a Polónia 19,9%. Portugal está entre as exceções: 87 764 nascimentos, mais 2,5% do que a projeção.",
+     "period": "2024 e 2025",
+     "dataset": "nascimentos-nacionais-projecao-onu-2025",
+     "sourceNames": [
+      "Our World in Data (2026), «Births and fertility rates from national statistics» — compilação de institutos nacionais de estatística, registos civis e ministérios da saúde, garden/demography/2026-11-27/births_fertility_national_vs_un (CC BY 4.0)",
+      "Nações Unidas, Divisão de População, World Population Prospects 2024 (variante média; CC BY 3.0 IGO)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "efeito-mpemba",
+    "title": "O efeito Mpemba",
+    "axis": "ciencia",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-10",
    "number": 28,

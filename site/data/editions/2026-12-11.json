@@ -1,0 +1,257 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-11",
+ "number": 29,
+ "status": "publicada",
+ "opening": "Quatro histórias para sexta-feira: o mês em que o planeta mais se afastou do normal, os aviões que a Europa ainda não recuperou, os anos de vida em que Portugal passou a Alemanha e os bebés que a ONU contou a mais.",
+ "lead": "temperatura-global-novembro-2026-recorde",
+ "generatedAt": "2026-12-11T08:30:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. A API do INE voltou a falhar (403), o que deixou de fora as candidatas portuguesas que dependiam dela, e nenhuma quinta candidata reuniu dados limpos, licença aberta e uma descoberta forte que não repetisse temas recentes.",
+  "Mistura da edição: 2 peças de atualidade (temperatura de novembro, voos até novembro) e 2 de descoberta. Comparações oficiais «Portugal e a Europa»: duas (voos e esperança de vida). Fontes não oficiais: a reanálise ERA5 do Copernicus e a compilação de nascimentos da Our World in Data. Sem Portugal como ângulo principal: temperatura mundial. Tipos de gráfico: duas linhas e duas barras.",
+  "Candidatas rejeitadas ou adiadas: produção de hidrogénio na UE (Eurostat nrg_ind_psth2, conjunto novo; só 2024 para a UE, com estimativas, e 14% do total sem tecnologia atribuída); buraco do ozono de 2026 (a cópia da OWID ainda acaba em 2025); supercomputadores TOP500 («© TOP500.org»), receitas da Nvidia («© NVIDIA») e rendimentos agrícolas de longo prazo do Reino Unido (copyright dos autores): licenças sem reutilização; pesquisa de notícias de dezembro de 2026 com poucos resultados.",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas depois de oito correções obrigatórias (eixo da temperatura, «maior mercado» nos voos, data de publicação da esperança de vida, número de países da compilação de nascimentos, e, na Chave, sobreposição no esquema, fonte de Lu e Raz e descrição do estudo de 2016). Os números do boletim do Copernicus e os factos da Royal Society of Chemistry foram confirmados por pesquisa, porque climate.copernicus.eu, rsc.org e doi.org não abrem nesta sessão.",
+  "Acesso: no net-check falharam a API do INE (403), o Banco Mundial (tempo esgotado) e o grapher da OWID (403). Os dados do ERA5 e da compilação de nascimentos vieram do catálogo da OWID (cópias identificadas como secundárias); os do Eurostat, da API oficial."
+ ],
+ "pieces": [
+  {
+   "id": "temperatura-global-novembro-2026-recorde",
+   "slug": "novembro-2026-mes-mais-quente-face-ao-normal-era5",
+   "kind": "atualidade",
+   "theme": "ambiente",
+   "themeLabel": "Ambiente",
+   "vizType": "linha",
+   "vizLabel": "Linha mensal com média móvel e recorde assinalado · 1940–2026",
+   "interactive": true,
+   "title": "Nunca um mês tinha ficado tão acima do normal: em novembro, o planeta esteve 1,16 °C mais quente do que a média de 1991–2020",
+   "question": "Quão fora do comum foi o calor de novembro de 2026 à escala do planeta?",
+   "finding": "Em novembro de 2026, a temperatura média do ar à superfície da Terra foi de 14,53 °C, 1,16 °C acima da média de novembro entre 1991 e 2020. É o maior desvio de qualquer mês desde 1940, 0,23 °C acima do recorde anterior (setembro de 2023) e o único mês acima de 1 °C. De janeiro a novembro, 2026 é o segundo período mais quente, depois de 2024.",
+   "context": "Os dados vêm da reanálise ERA5 do serviço Copernicus da União Europeia, que combina observações de estações, navios, boias e satélites com um modelo meteorológico e cobre todo o planeta, mês a mês, desde 1940. Cada valor compara a temperatura de um mês com a média desse mesmo mês nos trinta anos de 1991 a 2020, o período de referência do Copernicus.",
+   "interpretation": "O salto de outubro para novembro, de 0,90 para 1,16 °C, coincide com um El Niño muito intenso, que liberta calor do Pacífico para a atmosfera. Segundo o Copernicus, novembro foi o primeiro mês a passar 2 °C acima do período pré-industrial de 1850–1900. Um mês não define o clima: a média dos últimos 12 meses (0,67 °C) continua abaixo do máximo de 2024.",
+   "chart": {
+    "type": "lines",
+    "dataset": "temperatura-global-mensal-era5-1940-2026"
+   },
+   "period": "janeiro de 1940 – novembro de 2026",
+   "unit": "°C",
+   "chartTitle": "Temperatura média do ar à superfície no mundo: diferença face à média de 1991–2020 do mesmo mês (°C)",
+   "sources": [
+    {
+     "name": "Copernicus Climate Change Service (C3S/ECMWF), ERA5 — médias mensais em níveis únicos, temperatura a 2 metros (Hersbach et al., 2023, DOI 10.24381/cds.f17050d7)",
+     "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-monthly-means?tab=overview",
+     "accessed": "2026-12-11"
+    },
+    {
+     "name": "Our World in Data, catálogo de dados, garden/climate/2026-12-10/surface_temperature (cópia secundária do ERA5, média mundial ponderada pela latitude)",
+     "url": "https://catalog.ourworldindata.org/garden/climate/2026-12-10/surface_temperature/surface_temperature.meta.json",
+     "accessed": "2026-12-11"
+    },
+    {
+     "name": "Copernicus, «November 2026 is the first month on record to exceed 2°C above pre-industrial levels» (boletim mensal, dezembro de 2026)",
+     "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "method": [
+    "Anomalia = temperatura média mensal a 2 metros menos a média do mesmo mês em 1991–2020, para a média mundial (terra e oceano), como calculada pela Our World in Data a partir das grelhas do ERA5 com ponderação pela latitude; os valores coincidem com os do boletim do Copernicus (14,53 °C e 1,16 °C em novembro de 2026). Média móvel de 12 meses calculada na preparação.",
+    "Os meses mais recentes vêm da versão preliminar ERA5T e podem ser ligeiramente revistos. O valor de 2,05 °C acima de 1850–1900 é do Copernicus, que o estima a partir de outras séries; não se calcula aqui. Licença Copernicus: reutilização livre, incluindo comercial, com atribuição. Brutos em raw/temperatura-global-era5/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-11",
+    "note": "1 043 anomalias e temperaturas comparadas com o ERA5 descarregado de novo do catálogo da OWID (sem divergências); recorde, 2.º lugar de janeiro a novembro e média de 12 meses recalculados; os números do boletim do Copernicus (14,53 °C, +1,16 °C, 2,05 °C acima de 1850–1900) confirmados só por pesquisa, porque climate.copernicus.eu não abre nesta sessão; corrigido o limite inferior do eixo."
+   }
+  },
+  {
+   "id": "voos-comerciais-ue-novembro-2026",
+   "slug": "voos-comerciais-ue-2026-face-2019-alemanha-portugal",
+   "kind": "atualidade",
+   "theme": "turismo",
+   "themeLabel": "Turismo",
+   "vizType": "barras",
+   "vizLabel": "Barras divergentes com duas vistas · 2019 e 2026",
+   "interactive": true,
+   "title": "A UE ainda tem menos voos do que em 2019. A Alemanha perdeu 18%; Portugal ganhou 15%",
+   "question": "Seis anos depois da pandemia, a aviação europeia já voltou ao nível de 2019, e onde ficou para trás?",
+   "finding": "De janeiro a novembro de 2026, houve na UE menos 0,9% de voos comerciais do que nos mesmos meses de 2019; só em novembro, menos 3,5%. Em 15 dos 27 países ainda se voa menos do que antes da pandemia: a Alemanha tem menos 17,6% de voos, a Áustria menos 14,6% e a Suécia menos 27,7%. Portugal tem mais 15,0%, a Espanha mais 16,6% e a Grécia mais 27,3%.",
+   "context": "O Eurostat publica todos os meses o número de voos comerciais, de passageiros e de carga, declarados por cada país a partir dos dados do Eurocontrol, o organismo que gere o tráfego aéreo europeu. A série começa em 2019, o último ano antes da pandemia, e chega a novembro de 2026. Aqui compara-se cada país com os mesmos meses de 2019.",
+   "interpretation": "A recuperação dividiu a Europa: os destinos turísticos do Sul e vários países do Leste voam mais do que em 2019, o Norte e os países de língua alemã voam menos. A Alemanha, o país com mais voos em 2019, tem menos 311 mil do que nos mesmos meses desse ano. Os números mostram o desvio, não as causas. Face a 2025, a UE tem mais 1,4% de voos.",
+   "chart": {
+    "type": "bars",
+    "dataset": "voos-comerciais-ue-2019-2026"
+   },
+   "period": "janeiro a novembro de 2019 e de 2026",
+   "unit": "%",
+   "chartTitle": "Voos comerciais por país da UE: variação face aos mesmos meses de 2019 (%)",
+   "sources": [
+    {
+     "name": "Eurostat, avia_tf_cm — Voos comerciais por país declarante e tipo de horário, dados mensais (dados do Eurocontrol)",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/avia_tf_cm/default/table",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "method": [
+    "Voos comerciais totais (regulares e não regulares; unidade NR), por país declarante. Variação de janeiro a novembro = soma dos 11 meses de 2026 a dividir pela soma dos mesmos meses de 2019, menos 1. A variação de novembro recalculada coincide com a publicada pelo Eurostat (unidade PCH_SM_19) em todos os países. Sem marcas de provisório no último mês.",
+    "Um voo entre dois países da UE conta em ambos; por isso, a soma dos países é maior do que o total da UE, que conta cada voo uma vez. A comparação entre países faz-se em percentagem, não em números absolutos. Brutos em raw/voos-comerciais-ue/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-11",
+    "note": "Dados do Eurostat descarregados de novo (idênticos); 28 países e agregados × 6 valores recalculados; variações de novembro iguais às publicadas pelo Eurostat; corrigido «o maior mercado da UE» (em 2026, a Espanha já tem mais voos do que a Alemanha)."
+   }
+  },
+  {
+   "id": "esperanca-vida-portugal-alemanha-2024",
+   "slug": "esperanca-vida-portugal-ultrapassou-alemanha-2024",
+   "kind": "descoberta",
+   "theme": "saude",
+   "themeLabel": "Saúde",
+   "vizType": "linha",
+   "vizLabel": "Linhas com cursor · 2000–2024",
+   "interactive": true,
+   "title": "Em 2000, um português vivia menos 1,5 anos do que um alemão. Em 2024, vive mais 1,6",
+   "question": "Como evoluiu a esperança de vida em Portugal face aos países mais ricos da Europa?",
+   "finding": "Em 2024, a esperança de vida à nascença em Portugal chegou a 82,8 anos, mais 6,0 do que em 2000 e mais 1,6 do que na Alemanha (81,2), que em 2000 estava 1,5 anos à frente. Portugal passou a Alemanha em 2011 e está sempre acima desde 2013. A Alemanha ainda não ultrapassou o valor de 2019; Portugal está 0,8 anos acima do seu.",
+   "context": "A esperança de vida à nascença é o número médio de anos que viveria um bebé se, ao longo da vida, enfrentasse as taxas de mortalidade de cada idade observadas nesse ano. Não é uma previsão, mas um retrato da mortalidade de um ano. Os valores são os da atualização do Eurostat de 10 de dezembro de 2026, a partir dos dados de cada instituto nacional de estatística.",
+   "interpretation": "Portugal está em 9.º lugar entre os 27 países da UE, e a Alemanha em 17.º, abaixo da média da UE (81,5). Um estudo de 2023 atribui o atraso alemão sobretudo à mortalidade cardiovascular, persistentemente mais alta a partir da idade próxima da reforma. A Espanha (84,0) continua no topo da UE, 1,2 anos à frente de Portugal.",
+   "chart": {
+    "type": "lines",
+    "dataset": "esperanca-vida-portugal-alemanha-2000-2024"
+   },
+   "period": "2000–2024",
+   "unit": "anos",
+   "chartTitle": "Esperança de vida à nascença em Portugal, Espanha, Alemanha e na UE (anos)",
+   "sources": [
+    {
+     "name": "Eurostat, demo_mlexpec — Esperança de vida por idade e sexo (idade inferior a 1 ano, ambos os sexos)",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table",
+     "accessed": "2026-12-11"
+    },
+    {
+     "name": "D. Jasilionis, A. van Raalte, S. Klüsener e P. Grigoriev (2023), «The underwhelming German life expectancy», European Journal of Epidemiology 38: 839–850",
+     "url": "https://doi.org/10.1007/s10654-023-00995-5",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "method": [
+    "Esperança de vida à nascença (idade «menos de 1 ano»), ambos os sexos, em anos, como publicada pelo Eurostat, arredondada a uma casa decimal. O eixo vertical começa em 76 anos para mostrar as diferenças; as linhas comparam níveis, não variações. O agregado da UE27 só existe desde 2002 e tem estimativas do Eurostat; 2024 é provisório para a UE.",
+    "Há quebras de série assinaladas pelo Eurostat («b»): em Portugal em 2014 e 2022 (sem explicação nos metadados consultados); na Alemanha em 2011, 2014, 2022 e 2023. A explicação da estagnação alemã é da literatura demográfica e não se testa com estes dados. Brutos em raw/esperanca-vida-ue/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-11",
+    "note": "Dados do Eurostat descarregados de novo (idênticos); 97 valores, 27 posições e marcas de quebra conferidos; afirmação de Jasilionis et al. (2023) confirmada; corrigida a data de publicação dos valores de 2024 (primeira publicação em 2025, revista a 10-12-2026)."
+   }
+  },
+  {
+   "id": "nascimentos-projecao-onu-europa-2025",
+   "slug": "nascimentos-2025-abaixo-projecao-onu-europa-portugal",
+   "kind": "descoberta",
+   "theme": "sociedade",
+   "themeLabel": "Sociedade",
+   "vizType": "barras",
+   "vizLabel": "Barras divergentes com duas vistas · 2024 e 2025",
+   "interactive": true,
+   "title": "Em 2025 nasceram menos bebés do que a ONU previa em 21 de 32 países europeus com dados. Na Roménia, menos 25%",
+   "question": "As projeções de população da ONU, usadas por governos e organizações de todo o mundo, estão a acertar na natalidade?",
+   "finding": "Em 49 de 63 países com estatísticas nacionais completas de 2025, nasceram menos bebés do que a ONU projetava em julho de 2024. Nos 32 países europeus, foram menos 301 278 (−6,5%): a Roménia ficou 24,8% abaixo, a Lituânia 22,2% e a Polónia 19,9%. Portugal está entre as exceções: 87 764 nascimentos, mais 2,5% do que a projeção.",
+   "context": "As Perspetivas da População Mundial, das Nações Unidas, são a referência para comparar países e planear pensões, escolas e saúde. A edição de 2024 estima os nascimentos até 2023 e projeta-os a partir de 2024. Em novembro de 2026, a Our World in Data juntou os nascimentos registados por institutos de estatística e registos civis de 79 países, 63 deles já com 2025, e comparou-os com a ONU.",
+   "interpretation": "A diferença não é só um erro de projeção: em 2023, um ano que a ONU ainda tratava como estimativa, 58 de 76 países já registavam menos nascimentos do que ela. Na Europa, a quebra recente da natalidade no Leste foi mais rápida do que o modelo previa. Diferenças de poucos pontos podem refletir definições diferentes de população; as grandes não.",
+   "chart": {
+    "type": "bars",
+    "dataset": "nascimentos-nacionais-projecao-onu-2025"
+   },
+   "period": "2024 e 2025",
+   "unit": "%",
+   "chartTitle": "Nascimentos registados nos países europeus face à projeção da ONU de 2024 para o mesmo ano (%)",
+   "sources": [
+    {
+     "name": "Our World in Data (2026), «Births and fertility rates from national statistics» — compilação de institutos nacionais de estatística, registos civis e ministérios da saúde, garden/demography/2026-11-27/births_fertility_national_vs_un (CC BY 4.0)",
+     "url": "https://catalog.ourworldindata.org/garden/demography/2026-11-27/births_fertility_national_vs_un/births_fertility_national_vs_un.meta.json",
+     "accessed": "2026-12-11"
+    },
+    {
+     "name": "Nações Unidas, Divisão de População, World Population Prospects 2024 (variante média; CC BY 3.0 IGO)",
+     "url": "https://population.un.org/wpp/downloads/",
+     "accessed": "2026-12-11"
+    }
+   ],
+   "method": [
+    "Diferença = nascimentos registados pelo país menos nascimentos da ONU (WPP 2024, variante média), a dividir pelos da ONU; recalculada e coincidente com a coluna da OWID. Para 2024 e 2025, os valores da ONU são projeções; até 2023, estimativas. Os números nacionais de 2025 podem ser provisórios. Europa = os 32 países europeus com dados de 2025 na compilação.",
+    "A OWID só inclui países com registo de nascimentos pelo menos 90% completo, publicado por um organismo oficial e com a mesma cobertura de população da ONU (diferenças abaixo de 3% são aceites com nota). Os 63 países não representam o mundo. Para alguns países, os números do Eurostat diferem dos usados pela OWID (por exemplo, Lituânia 17 642 contra 17 185; a França é a metropolitana, como na ONU); segue-se a compilação da OWID. Brutos em raw/nascimentos-onu-nacionais/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-11",
+    "note": "Compilação da OWID descarregada de novo (idêntica); contagens (49 de 63, 21 de 32, 58 de 76) e totais recalculados; Portugal, Polónia, Roménia e Alemanha conferidos no Eurostat (demo_gind); corrigido o número de países da compilação (79) e acrescentada nota sobre diferenças com o Eurostat."
+   }
+  }
+ ],
+ "chave": {
+  "id": "efeito-mpemba",
+  "axis": "ciencia",
+  "axisLabel": "Ciência e tecnologia",
+  "certainty": "Tese debatida",
+  "title": "O efeito Mpemba",
+  "concept": "A ideia de que, em certas condições, a água quente congela mais depressa do que a fria. É relatada há séculos, mas na água continua por demonstrar de forma reprodutível; noutros sistemas físicos, já se mediu um efeito parecido.",
+  "lesson": [
+   "Em 1963, Erasto Mpemba, aluno de uma escola secundária do Tanganica, hoje Tanzânia, pôs no congelador uma mistura de gelado ainda quente, para não perder a vez, e reparou que solidificou antes da dos colegas, que a tinham deixado arrefecer. O professor não acreditou. Anos depois, Mpemba e o físico Denis Osborne publicaram as suas experiências na revista Physics Education, em 1969.",
+   "As explicações propostas são várias: a água quente evapora mais e perde massa, liberta gases dissolvidos, cria correntes de convecção mais fortes ou fica menos tempo líquida abaixo de 0 °C. O difícil é medir. «Congelar» pode ser o primeiro cristal ou o bloco inteiro, e um termómetro um centímetro mais acima muda o resultado. É como cronometrar uma corrida sem combinar onde fica a meta.",
+   "Em 2016, Henry Burridge e Paul Linden repetiram as medições com cuidado e concluíram que a água quente não chega mais depressa a 0 °C do que a fria. Em 2020, Avinash Kumar e John Bechhoefer mostraram um fenómeno análogo noutro sistema, uma partícula microscópica em água, em que o estado de partida mais quente arrefecia exponencialmente mais depressa. Para a água do congelador, a pergunta continua em aberto."
+  ],
+  "diagram": {
+   "title": "O que o efeito Mpemba afirma",
+   "svg": "<svg viewBox=\"0 0 340 230\" role=\"img\" aria-label=\"Esquema ilustrativo do efeito Mpemba: duas curvas de arrefecimento, com a temperatura no eixo vertical e o tempo no horizontal. A água que começa quente desce mais depressa, cruza a curva da água que começa morna e chega primeiro à linha de 0 °C, o ponto de congelação. É isto que o efeito afirma; não são dados reais.\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><line x1=\"40\" y1=\"24\" x2=\"40\" y2=\"190\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.2\" marker-start=\"url(#chave-seta)\"/><line x1=\"40\" y1=\"190\" x2=\"328\" y2=\"190\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.2\" marker-end=\"url(#chave-seta)\"/><text x=\"46\" y=\"18\" font-size=\"11\" fill=\"var(--key-ink-2)\">Temperatura</text><text x=\"326\" y=\"208\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--key-ink-2)\">Tempo</text><line x1=\"40\" y1=\"160\" x2=\"326\" y2=\"160\" stroke=\"var(--key-rule)\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><text x=\"46\" y=\"177\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">0 °C: ponto de congelação</text><path d=\"M42,40 C95,120 140,150 200,160\" fill=\"none\" stroke=\"var(--key-acc)\" stroke-width=\"2.4\"/><path d=\"M42,92 C120,118 190,138 262,160\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2\" stroke-dasharray=\"7 4\"/><circle cx=\"200\" cy=\"160\" r=\"5\" fill=\"var(--key-acc)\"/><circle cx=\"262\" cy=\"160\" r=\"5\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2\"/><text x=\"52\" y=\"38\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-acc)\">Água quente</text><text x=\"135\" y=\"112\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-ink)\">Água morna</text><rect x=\"178\" y=\"30\" width=\"150\" height=\"58\" rx=\"8\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-rule)\"/><text x=\"253\" y=\"50\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">O que o efeito afirma:</text><text x=\"253\" y=\"65\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">a quente chega</text><text x=\"253\" y=\"80\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">primeiro a 0 °C</text><text x=\"200\" y=\"179\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--key-acc)\">1.º</text><text x=\"262\" y=\"179\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--key-ink-2)\">2.º</text></svg>",
+   "caption": "Duas curvas de arrefecimento: segundo o efeito, a água que parte quente cruza a curva da morna e chega primeiro a 0 °C. Esquema ilustrativo, não são dados reais."
+  },
+  "aside": "Em 2012, a Royal Society of Chemistry abriu um concurso para explicar o efeito Mpemba, com um prémio de 1 000 libras, e recebeu cerca de 22 000 propostas. O vencedor, Nikola Bregović, da Universidade de Zagreb, foi anunciado em Londres a 10 de janeiro de 2013 pelo próprio Erasto Mpemba. O enigma não ficou resolvido.",
+  "application": "Aparece nos laboratórios de física que estudam como os sistemas regressam ao equilíbrio, onde versões do efeito são hoje um tema de investigação; nas aulas de ciências, como exemplo de como a definição do que se mede muda a conclusão; e nos debates sobre replicação, como caso de um resultado popular que resiste mal a medições controladas.",
+  "motto": "Antes de perguntar porque acontece, convém confirmar que acontece.",
+  "sources": [
+   {
+    "name": "E. B. Mpemba e D. G. Osborne (1969), «Cool?», Physics Education 4 (3): 172–175",
+    "url": "https://doi.org/10.1088/0031-9120/4/3/312",
+    "accessed": "2026-12-11"
+   },
+   {
+    "name": "H. C. Burridge e P. F. Linden (2016), «Questioning the Mpemba effect: hot water does not cool more quickly than cold», Scientific Reports 6: 37665",
+    "url": "https://doi.org/10.1038/srep37665",
+    "accessed": "2026-12-11"
+   },
+   {
+    "name": "A. Kumar e J. Bechhoefer (2020), «Exponentially faster cooling in a colloidal system», Nature 584: 64–68",
+    "url": "https://doi.org/10.1038/s41586-020-2560-x",
+    "accessed": "2026-12-11"
+   },
+   {
+    "name": "Z. Lu e O. Raz (2017), «Nonequilibrium thermodynamics of the Markovian Mpemba effect and its inverse», PNAS 114 (20): 5083–5088",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5441807/",
+    "accessed": "2026-12-11"
+   },
+   {
+    "name": "Royal Society of Chemistry, «Erasto Mpemba announces RSC competition winner» (janeiro de 2013)",
+    "url": "https://www.rsc.org/news/2013/january/erasto-mpemba-announces-rsc-competition-winner",
+    "accessed": "2026-12-11"
+   },
+   {
+    "name": "Royal Society of Chemistry, «RSC offers £1000 for explanation of an unsolved legendary phenomenon» (junho de 2012)",
+    "url": "https://www.rsc.org/news/2012/june/rsc-offers-%C2%A31000-for-explanation-of-an-unsolved-legendary-phenomenon",
+    "accessed": "2026-12-11"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: tese debatida. Para a água, não há consenso: o estudo controlado de Burridge e Linden (2016) não encontrou o efeito e atribuiu observações anteriores a diferenças de medição; outros trabalhos continuam a relatá-lo. Em sistemas sem mudança de fase, como o de Kumar e Bechhoefer (2020), um efeito do mesmo tipo foi demonstrado e tem enquadramento teórico (Lu e Raz, 2017).",
+   "Observações parecidas foram descritas por Aristóteles, Francis Bacon e René Descartes, como recordam Burridge e Linden (2016); daí o «há séculos». A história de Mpemba segue o relato do próprio artigo de 1969. A analogia da corrida serve para explicar a dificuldade de medição, não para provar nada. O esquema é ilustrativo e não contém dados."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-11",
+   "note": "Factos conferidos por pesquisa (doi.org, rsc.org e api.crossref.org não abrem nesta sessão): Mpemba e Osborne (1969), Burridge e Linden (2016), Kumar e Bechhoefer (2020), Lu e Raz (2017) e o concurso da Royal Society of Chemistry; corrigidas a sobreposição de rótulos no esquema, a descrição do estudo de 2016 (tempo até 0 °C, não congelação), a fonte em falta de Lu e Raz e o nome do país em 1963 (Tanganica)."
+  }
+ }
+}
