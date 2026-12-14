@@ -272,7 +272,7 @@ ${avisos.map((x) => `<tr><td class="d">${dia(x.fim)} ${x.fim.slice(0, 4)}</td><t
 <tr><td class="d">21 dez.</td><td class="l"><b>Fecho da fase de candidaturas ao apoio à contratação qualificada</b><br><span class="mut">Centro 2030, avisos CENTRO2030-2026-13 e CENTRO2030-2026-14.</span></td></tr>
 </table>
 
-<div class="fim"><p><b>Sobre esta edição modelo.</b> Os indicadores são reais, das fontes oficiais indicadas em cada página, consultadas entre 13 e 23 de novembro de 2026 (o desemprego de outubro foi consultado a 8 de dezembro). A edição simula a que sairia a 24 de novembro de 2026. A nota de abertura, o radar dos associados, a entrevista e a agenda são fictícios, escritos para mostrar o formato, e estão assinalados.</p><p><b>Uso de inteligência artificial.</b> Esta edição modelo foi produzida com inteligência artificial: os dados foram recolhidos, calculados e verificados de forma automática, e os textos foram gerados por IA. Indicação proposta para as edições regulares: dados tratados com inteligência artificial, edição revista pela ACIFF.</p></div>
+<div class="fim"><p><b>Sobre esta edição modelo.</b> Os indicadores são reais, das fontes oficiais indicadas em cada página, consultadas entre 13 e 23 de novembro de 2026 (o desemprego de outubro foi consultado a 8 de dezembro). A edição simula a que sairia a 24 de novembro de 2026. A nota de abertura, o radar dos associados, a entrevista e a agenda são fictícios, escritos para mostrar o formato, e estão assinalados.</p></div>
 `);
 
 const css = `
