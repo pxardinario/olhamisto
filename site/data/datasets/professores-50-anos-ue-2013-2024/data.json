@@ -1,0 +1,211 @@
+{
+ "rows": [
+  {
+   "label": "Bélgica",
+   "highlight": false,
+   "a": 21.6,
+   "b": 25.7
+  },
+  {
+   "label": "Bulgária",
+   "highlight": false,
+   "a": 38.9,
+   "b": 49.1
+  },
+  {
+   "label": "Chéquia",
+   "highlight": false,
+   "a": 31.1,
+   "b": 45.9
+  },
+  {
+   "label": "Alemanha",
+   "highlight": false,
+   "a": 44.5,
+   "b": 37
+  },
+  {
+   "label": "Estónia",
+   "highlight": false,
+   "a": 38,
+   "b": 49.1
+  },
+  {
+   "label": "Irlanda",
+   "highlight": false,
+   "a": 22.4,
+   "b": 15.8
+  },
+  {
+   "label": "Grécia",
+   "highlight": false,
+   "a": 48.5,
+   "b": 40.7
+  },
+  {
+   "label": "Espanha",
+   "highlight": false,
+   "a": 32.7,
+   "b": 29.5
+  },
+  {
+   "label": "França",
+   "highlight": false,
+   "a": 21.1,
+   "b": 28.8
+  },
+  {
+   "label": "Itália",
+   "highlight": false,
+   "a": 51.4,
+   "b": 58.2
+  },
+  {
+   "label": "Chipre",
+   "highlight": false,
+   "a": 3.2,
+   "b": 24
+  },
+  {
+   "label": "Letónia",
+   "highlight": false,
+   "a": 36,
+   "b": 49.7
+  },
+  {
+   "label": "Lituânia",
+   "highlight": false,
+   "a": 38.8,
+   "b": 57.3
+  },
+  {
+   "label": "Luxemburgo",
+   "highlight": false,
+   "a": 19.4,
+   "b": 17.1
+  },
+  {
+   "label": "Hungria",
+   "highlight": false,
+   "a": 34,
+   "b": 48
+  },
+  {
+   "label": "Malta",
+   "highlight": false,
+   "a": 13.4,
+   "b": 16.7
+  },
+  {
+   "label": "Países Baixos",
+   "highlight": false,
+   "a": 36.5,
+   "b": 30.5
+  },
+  {
+   "label": "Áustria",
+   "highlight": false,
+   "a": 36.8,
+   "b": 32.8
+  },
+  {
+   "label": "Polónia",
+   "highlight": false,
+   "a": 23.1,
+   "b": 43.6
+  },
+  {
+   "label": "Portugal",
+   "highlight": true,
+   "a": 34.1,
+   "b": 51.6
+  },
+  {
+   "label": "Roménia",
+   "highlight": false,
+   "a": 31.5,
+   "b": 30.3
+  },
+  {
+   "label": "Eslovénia",
+   "highlight": false,
+   "a": 27.2,
+   "b": 31.2
+  },
+  {
+   "label": "Eslováquia",
+   "highlight": false,
+   "a": 26.8,
+   "b": 31.6
+  },
+  {
+   "label": "Finlândia",
+   "highlight": false,
+   "a": 29.9,
+   "b": 36.3
+  },
+  {
+   "label": "Suécia",
+   "highlight": false,
+   "a": 39.3,
+   "b": 38.6
+  }
+ ],
+ "config": {
+  "aLabel": "2013",
+  "bLabel": "2024",
+  "unit": "%",
+  "decimals": 1,
+  "domain": [
+   0,
+   70
+  ],
+  "itemLabel": "país",
+  "labelWidth": 120,
+  "labelWidthNarrow": 84,
+  "ref": 37.7,
+  "refLabel": "UE em 2024: 37,7%",
+  "sorts": [
+   [
+    "b",
+    "Valor em 2024"
+   ],
+   [
+    "delta",
+    "Subida desde 2013"
+   ]
+  ],
+  "howToRead": "Cada linha é um país da UE: a percentagem de professores do ensino primário (em Portugal, 1.º e 2.º ciclos do ensino básico) com 50 ou mais anos. O ponto cinzento é 2013, o ponto azul 2024. Quanto mais comprida a linha, maior a mudança; quando o ponto azul está à direita do cinzento, a fatia com 50 ou mais anos subiu. Portugal está a terracota; a linha tracejada é a média da UE em 2024."
+ },
+ "summary": {
+  "pt13": 34.1,
+  "pt24": 51.6,
+  "eu13": 34.6,
+  "eu24": 37.7,
+  "eu13flag": "d",
+  "it24": 58.2,
+  "lt24": 57.3,
+  "es24": 29.5,
+  "ptRank13": 11,
+  "ptRank24": 3,
+  "n": 25,
+  "top24": "IT:58.2,LT:57.3,PT:51.6,LV:49.7",
+  "ptRankDelta": 4,
+  "topDelta": "CY:20.8,PL:20.5,LT:18.5,PT:17.5",
+  "ptpp": 17.5,
+  "eupp": 3.1,
+  "ptU30_13": 2.2,
+  "ptU30_24": 3.2,
+  "euU30_24": 9.6,
+  "pt60_24": 19.3,
+  "ptSec13": 33.1,
+  "ptSec24": 58,
+  "ptSecFlag": "d",
+  "euSec24": 42.1,
+  "ptSum24": 100,
+  "pt25": null,
+  "flags24": "DE:e,FR:d,MT:p,SI:d",
+  "excluded": "DK,HR",
+  "updated": "2026-12-11T11:00:00+0100"
+ }
+}

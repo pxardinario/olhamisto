@@ -1,0 +1,266 @@
+{
+ "rows": [
+  {
+   "cat": "2011",
+   "pu": 5.6,
+   "ps": 4.8,
+   "eu": 5.4,
+   "es": 6.1,
+   "pt": 10.4,
+   "et": 11.5
+  },
+  {
+   "cat": "2012",
+   "pu": 6.3,
+   "ps": 6.4,
+   "eu": 5.5,
+   "es": 6.3,
+   "pt": 12.7,
+   "et": 11.8
+  },
+  {
+   "cat": "2013",
+   "pu": 6.7,
+   "ps": 7.3,
+   "eu": 4.9,
+   "es": 7,
+   "pt": 14,
+   "et": 11.9
+  },
+  {
+   "cat": "2014",
+   "pu": 6.6,
+   "ps": 7.8,
+   "eu": 4.8,
+   "es": 6.9,
+   "pt": 14.4,
+   "et": 11.7
+  },
+  {
+   "cat": "2015",
+   "pu": 6.2,
+   "ps": 8,
+   "eu": 4.9,
+   "es": 8.1,
+   "pt": 14.2,
+   "et": 13
+  },
+  {
+   "cat": "2016",
+   "pu": 6.3,
+   "ps": 8.1,
+   "eu": 4.8,
+   "es": 8.3,
+   "pt": 14.4,
+   "et": 13.1
+  },
+  {
+   "cat": "2017",
+   "pu": 5.9,
+   "ps": 8.4,
+   "eu": 5.1,
+   "es": 8,
+   "pt": 14.3,
+   "et": 13.1
+  },
+  {
+   "cat": "2018",
+   "pu": 6.1,
+   "ps": 8.7,
+   "eu": 5.2,
+   "es": 8.4,
+   "pt": 14.8,
+   "et": 13.6
+  },
+  {
+   "cat": "2019",
+   "pu": 6.6,
+   "ps": 9.1,
+   "eu": 5.4,
+   "es": 9,
+   "pt": 15.7,
+   "et": 14.4
+  },
+  {
+   "cat": "2020",
+   "pu": 13.8,
+   "ps": 8.7,
+   "eu": 12.1,
+   "es": 8.6,
+   "pt": 22.5,
+   "et": 20.7
+  },
+  {
+   "cat": "2021",
+   "pu": 14.4,
+   "ps": 11.3,
+   "eu": 13.3,
+   "es": 10.8,
+   "pt": 25.7,
+   "et": 24.1
+  },
+  {
+   "cat": "2022",
+   "pu": 8,
+   "ps": 10.7,
+   "eu": 10,
+   "es": 12.4,
+   "pt": 18.7,
+   "et": 22.4
+  },
+  {
+   "cat": "2023",
+   "pu": 7.7,
+   "ps": 10,
+   "eu": 8.9,
+   "es": 13.3,
+   "pt": 17.7,
+   "et": 22.2
+  },
+  {
+   "cat": "2024",
+   "pu": 8.7,
+   "ps": 12.1,
+   "eu": 8.9,
+   "es": 13.7,
+   "pt": 20.8,
+   "et": 22.6
+  },
+  {
+   "cat": "2025",
+   "pu": 8.9,
+   "ps": 12.4,
+   "eu": 8.8,
+   "es": 14.2,
+   "pt": 21.3,
+   "et": 23
+  }
+ ],
+ "views": [
+  {
+   "id": "pt",
+   "label": "Portugal",
+   "yLabel": "Empregados dos 15 aos 64 anos que trabalham a partir de casa, em Portugal (%)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "valueLabels": false,
+   "labelEvery": 2,
+   "labelEveryNarrow": 4,
+   "series": [
+    {
+     "key": "pu",
+     "label": "Habitualmente",
+     "color": "--accent-2"
+    },
+    {
+     "key": "ps",
+     "label": "Às vezes",
+     "color": "--ink-3"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "pt",
+     "label": "Total",
+     "suffix": "%"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2020",
+     "text": "2020: pandemia",
+     "short": "2020"
+    },
+    {
+     "cat": "2021",
+     "text": "2021: quebra de série",
+     "short": "2021"
+    }
+   ]
+  },
+  {
+   "id": "eu",
+   "label": "UE",
+   "yLabel": "Empregados dos 15 aos 64 anos que trabalham a partir de casa, na UE (%)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "valueLabels": false,
+   "labelEvery": 2,
+   "labelEveryNarrow": 4,
+   "series": [
+    {
+     "key": "eu",
+     "label": "Habitualmente",
+     "color": "--accent-2"
+    },
+    {
+     "key": "es",
+     "label": "Às vezes",
+     "color": "--ink-3"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "et",
+     "label": "Total",
+     "suffix": "%"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2020",
+     "text": "2020: pandemia",
+     "short": "2020"
+    },
+    {
+     "cat": "2021",
+     "text": "2021: quebra de série",
+     "short": "2021"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "pt19": 15.7,
+  "pt25": 21.3,
+  "eu19": 14.4,
+  "eu25": 23,
+  "ptu19": 6.6,
+  "ptu25": 8.9,
+  "eu_u19": 5.4,
+  "eu_u25": 8.8,
+  "pts19": 9.1,
+  "pts25": 12.4,
+  "eus19": 9,
+  "eus25": 14.2,
+  "ptu21": 14.4,
+  "eu_u21": 13.3,
+  "pt21": 25.7,
+  "eu21": 24.1,
+  "pt22": 18.7,
+  "eu22": 22.4,
+  "ptPP": 5.6,
+  "euPP": 8.6,
+  "ptSmtPP": 3.3,
+  "euSmtPP": 5.2,
+  "ptUsuPP": 2.3,
+  "euUsuPP": 3.4,
+  "ptRank25": 13,
+  "ptRankU25": 12,
+  "n25": 27,
+  "top25": "NL:52.3,SE:44.5,LU:42.9",
+  "bot25": "EL:6.7,BG:4,RO:3.6",
+  "nl25": 52.3,
+  "closeTo100": true,
+  "flags": "PT2011:b,PT2021:b,EU27_20202021:b",
+  "updated": "2026-12-10T23:00:00+0100"
+ }
+}

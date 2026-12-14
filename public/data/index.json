@@ -1,8 +1,100 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-11T07:36:01.689Z",
- "latest": "2026-12-11",
+ "updated": "2026-12-14T07:38:02.743Z",
+ "latest": "2026-12-14",
  "editions": [
+  {
+   "date": "2026-12-14",
+   "number": 30,
+   "lead": "sarampo-eua-2026-maximo-desde-1991",
+   "opening": "Quatro histórias para segunda-feira: o sarampo que voltou aos EUA, os professores portugueses que envelhecem mais depressa do que os europeus, o teletrabalho que recuou mais depressa em Portugal e o oceano que bate recordes de calor há nove anos.",
+   "pieces": [
+    {
+     "id": "sarampo-eua-2026-maximo-desde-1991",
+     "title": "Os EUA já contam 7 828 casos de sarampo em 2026, o máximo desde 1991. Em 2024 foram 285",
+     "kind": "atualidade",
+     "theme": "saude",
+     "themeLabel": "Saúde",
+     "vizType": "linha",
+     "vizLabel": "Linha com escala logarítmica ⇄ linear · 1944–2026",
+     "interactive": true,
+     "question": "Quão longe estão os EUA de voltar ao sarampo de antes da vacina, e quão depressa se perdeu o terreno ganho?",
+     "finding": "Até 10 de dezembro, os EUA registaram 7 828 casos confirmados de sarampo em 2026, 3,4 vezes os 2 289 de 2025 e mais de 27 vezes os 285 de 2024. É o número mais alto desde 1991 (9 643). Ainda assim, é 1,5% da média anual de 1944–1962, antes da vacina: cerca de 512 mil casos notificados por ano.",
+     "period": "1944–2026",
+     "dataset": "sarampo-eua-1944-2026",
+     "sourceNames": [
+      "CDC (Centers for Disease Control and Prevention) — Measles Cases and Outbreaks, casos anuais desde 1985 (dados até 10-12-2026)",
+      "CDC — Morbidity and Mortality Weekly Report, Summary of Notifiable Diseases 1993, vol. 42, n.º 53 (casos de 1944 a 1984)",
+      "Our World in Data — «Measles cases, United States» (compilação; cópia secundária usada para descarregar os dados)",
+      "OMS Europa e UNICEF — comunicado de 13-03-2025 sobre os casos de sarampo de 2024 na Região Europeia",
+      "Contagion Live (notícia, secundária) — atualização sobre o sarampo de 11-12-2026 (retirada do estatuto de eliminação pela OPAS em novembro)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "professores-50-anos-portugal-ue-2024",
+     "title": "Em 2013, um em cada três professores do 1.º e 2.º ciclos tinha 50 ou mais anos. Em 2024, mais de metade",
+     "kind": "descoberta",
+     "theme": "sociedade",
+     "themeLabel": "Educação",
+     "vizType": "halteres",
+     "vizLabel": "Halteres 2013 → 2024 · ordenação alternável",
+     "interactive": true,
+     "question": "Quão depressa envelheceram os professores portugueses em comparação com os do resto da Europa?",
+     "finding": "Em 2024, 51,6% dos professores do ensino primário em Portugal (1.º e 2.º ciclos) tinham 50 ou mais anos, contra 34,1% em 2013. Portugal passou do 11.º para o 3.º lugar entre 25 países da UE, atrás de Itália (58,2%) e Lituânia (57,3%). Na média da UE, a subida foi de 3,1 pontos, para 37,7%. Só 3,2% dos professores portugueses têm menos de 30 anos.",
+     "period": "2013–2024",
+     "dataset": "professores-50-anos-ue-2013-2024",
+     "sourceNames": [
+      "Eurostat, educ_uoe_perd01 — Distribuição dos professores por nível de ensino e grupo etário (ISCED 1, ambos os sexos)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "teletrabalho-portugal-ue-2025",
+     "title": "Em 2021, Portugal trabalhava mais a partir de casa do que a média da UE. Em 2025, menos: 21,3% contra 23,0%",
+     "kind": "atualidade",
+     "theme": "economia",
+     "themeLabel": "Economia e trabalho",
+     "vizType": "colunas",
+     "vizLabel": "Colunas empilhadas com duas vistas · 2011–2025",
+     "interactive": true,
+     "question": "O trabalho a partir de casa que ficou depois da pandemia é igual em Portugal e no resto da Europa?",
+     "finding": "Em 2021, 25,7% dos empregados portugueses dos 15 aos 64 anos trabalhavam a partir de casa, pelo menos às vezes, acima da UE (24,1%). Em 2022, Portugal caiu para 18,7% e a UE ficou em 22,4%. Em 2025, Portugal está nos 21,3% e a UE nos 23,0%. A diferença está no «às vezes»: 12,4% em Portugal e 14,2% na UE.",
+     "period": "2011–2025",
+     "dataset": "teletrabalho-portugal-ue-2011-2025",
+     "sourceNames": [
+      "Eurostat, lfsa_ehomp — Empregados que trabalham a partir de casa, por situação na profissão (% do emprego total; 15–64 anos)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "calor-oceano-recorde-2025",
+     "title": "Desde 2017, cada ano bate o anterior: os primeiros 2 000 metros do oceano nunca guardaram tanto calor como em 2025",
+     "kind": "descoberta",
+     "theme": "ciencia",
+     "themeLabel": "Ciência",
+     "vizType": "linha",
+     "vizLabel": "Linhas · 1955–2025",
+     "interactive": true,
+     "question": "Para onde vai o calor a mais que o planeta acumula, e o que dizem os dados mais recentes?",
+     "finding": "Em 2025, os primeiros 2 000 metros do oceano tinham 32,5 × 10²² joules de calor acima da média de 1955–2006, um recorde pelo nono ano seguido, desde 2017. Em 2005, primeiro ano da série anual, eram 10,2. A camada até 700 metros, medida desde 1955, também bateu o recorde, com 22,8.",
+     "period": "1955–2025",
+     "dataset": "calor-oceano-1955-2025",
+     "sourceNames": [
+      "NOAA National Centers for Environmental Information (NCEI) — Global Ocean Heat and Salt Content, séries anuais por bacia (oceano mundial, 0–700 m e 0–2000 m)",
+      "Our World in Data — «Ocean heat content» (cópia secundária usada para descarregar os dados, versão de 2026-12-10)",
+      "IPCC (2021), Sexto Relatório de Avaliação, Grupo de Trabalho I, Resumo Técnico e Capítulo 7 (parte do aquecimento do sistema climático absorvida pelo oceano, 1971–2018)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "falacia-custo-irrecuperavel",
+    "title": "A falácia do custo irrecuperável",
+    "axis": "sabedoria",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-11",
    "number": 29,

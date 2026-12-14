@@ -1,0 +1,335 @@
+{
+  "short_name": "measles_long_run",
+  "description": "Data on historical measles cases in the United States, compiled from a selection of government sources.\n\nSources for each year are as follows:\n\n* 1919: Public Health Reports (1896-1970), Vol. 36, No. 8 - [The Notifiable Diseases: Prevalence during 1919 in States](https://www.jstor.org/stable/4575902?seq=25)\n\n* 1921: Public Health Reports Vol. 37, No. 41 - [The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever](https://www.jstor.org/stable/4576538?seq=1)\n\n* 1924: Public Health Reports Vol. 40, No. 51 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4577735?seq=34)\n\n* 1925: Public Health Reports Vol. 42, No. 1 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4578131?seq=2)\n\n* 1938-1943: US Census Bureau - [Part 2 - Vital Statistics, Statistical Abstract of the United States 1944-45](https://www.census.gov/library/publications/1945/compendia/statab/66ed.html)\n\n* 1944-1984: [Morbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service](https://www.cdc.gov/mmwr/preview/index93.html)",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "health",
+    "short_name": "measles_long_run",
+    "title": "Long-run reported cases of measles in the United States",
+    "description": "Data on historical measles cases in the United States, compiled from a selection of government sources.\n\nSources for each year are as follows:\n\n* 1919: Public Health Reports (1896-1970), Vol. 36, No. 8 - [The Notifiable Diseases: Prevalence during 1919 in States](https://www.jstor.org/stable/4575902?seq=25)\n\n* 1921: Public Health Reports Vol. 37, No. 41 - [The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever](https://www.jstor.org/stable/4576538?seq=1)\n\n* 1924: Public Health Reports Vol. 40, No. 51 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4577735?seq=34)\n\n* 1925: Public Health Reports Vol. 42, No. 1 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4578131?seq=2)\n\n* 1938-1943: US Census Bureau - [Part 2 - Vital Statistics, Statistical Abstract of the United States 1944-45](https://www.census.gov/library/publications/1945/compendia/statab/66ed.html)\n\n* 1944-1984: [Morbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service](https://www.cdc.gov/mmwr/preview/index93.html)",
+    "is_public": true,
+    "version": "latest",
+    "update_period_days": 7,
+    "non_redistributable": false,
+    "dataset_page": false,
+    "owners": [
+      "Fiona Spooner"
+    ],
+    "source_checksum": "2d473c981ba98908563bbdaae897776d"
+  },
+  "primary_key": [
+    "country",
+    "year"
+  ],
+  "dimensions": [
+    {
+      "name": "country",
+      "slug": "country"
+    },
+    {
+      "name": "year",
+      "slug": "year"
+    }
+  ],
+  "fields": {
+    "country": {
+      "title": "Country",
+      "origins": [
+        {
+          "producer": "Public Health Reports; US Census Bureau; Centers for Disease Control and Prevention",
+          "title": "Historical Measles Cases \u2013 United States",
+          "description": "Data on historical measles cases in the United States, compiled from a selection of government sources.\n\nSources for each year are as follows:\n\n* 1919: Public Health Reports (1896-1970), Vol. 36, No. 8 - [The Notifiable Diseases: Prevalence during 1919 in States](https://www.jstor.org/stable/4575902?seq=25)\n\n* 1921: Public Health Reports Vol. 37, No. 41 - [The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever](https://www.jstor.org/stable/4576538?seq=1)\n\n* 1924: Public Health Reports Vol. 40, No. 51 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4577735?seq=34)\n\n* 1925: Public Health Reports Vol. 42, No. 1 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4578131?seq=2)\n\n* 1938-1943: US Census Bureau - [Part 2 - Vital Statistics, Statistical Abstract of the United States 1944-45](https://www.census.gov/library/publications/1945/compendia/statab/66ed.html)\n\n* 1944-1984: [Morbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service](https://www.cdc.gov/mmwr/preview/index93.html)",
+          "citation_full": "Public Health Reports (1896-1970), Vol. 36, No. 8. The Notifiable Diseases: Prevalence during 1919 in States.\n\nPublic Health Reports Vol. 37, No. 41. The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever.\n\nPublic Health Reports Vol. 40, No. 51. The Notifiable Diseases: Prevalence during 1924 in States.\n\nUS Census Bureau. Part 2 \u2013 Vital Statistics, Statistical Abstract of the United States 1944-45.\n\nMorbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service.",
+          "url_main": "https://www.jstor.org/stable/4575902?seq=25; https://www.jstor.org/stable/4577735?seq=34; https://www.jstor.org/stable/4578131?seq=2; https://www.census.gov/library/publications/1945/compendia/statab/66ed.html; https://www.cdc.gov/mmwr/preview/index93.html",
+          "date_accessed": "2025-02-19",
+          "date_published": "1994-10-21",
+          "license": {
+            "name": "Public domain"
+          }
+        },
+        {
+          "producer": "Centers for Disease Control and Prevention (CDC)",
+          "title": "CDC Yearly measles cases (1985-present)",
+          "description": "Annual measles cases as reported by the Centers for Disease Control and Prevention (CDC).",
+          "citation_full": "Measles Cases and Outbreaks (2025). Centers for Disease Control and Prevention (CDC).",
+          "attribution_short": "CDC",
+          "url_main": "https://www.cdc.gov/measles/data-research/",
+          "url_download": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesYear.json",
+          "date_accessed": "2026-12-14",
+          "date_published": "2026-12-10",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        },
+        {
+          "producer": "Various sources",
+          "title": "Population",
+          "description": "Our World in Data builds and maintains a long-run dataset on population by country, region, and for the world, based on various sources.\n\nYou can find more information on these sources and how our time series is constructed on this page: https://ourworldindata.org/population-sources",
+          "citation_full": "The long-run data on population is based on various sources, described on this page: https://ourworldindata.org/population-sources",
+          "attribution": "Population based on various sources (2024)",
+          "attribution_short": "Population",
+          "url_main": "https://ourworldindata.org/population-sources",
+          "date_accessed": "2026-10-22",
+          "date_published": "2024-07-15",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ]
+    },
+    "year": {
+      "description": "Population by country and year.",
+      "origins": [
+        {
+          "producer": "Public Health Reports; US Census Bureau; Centers for Disease Control and Prevention",
+          "title": "Historical Measles Cases \u2013 United States",
+          "description": "Data on historical measles cases in the United States, compiled from a selection of government sources.\n\nSources for each year are as follows:\n\n* 1919: Public Health Reports (1896-1970), Vol. 36, No. 8 - [The Notifiable Diseases: Prevalence during 1919 in States](https://www.jstor.org/stable/4575902?seq=25)\n\n* 1921: Public Health Reports Vol. 37, No. 41 - [The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever](https://www.jstor.org/stable/4576538?seq=1)\n\n* 1924: Public Health Reports Vol. 40, No. 51 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4577735?seq=34)\n\n* 1925: Public Health Reports Vol. 42, No. 1 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4578131?seq=2)\n\n* 1938-1943: US Census Bureau - [Part 2 - Vital Statistics, Statistical Abstract of the United States 1944-45](https://www.census.gov/library/publications/1945/compendia/statab/66ed.html)\n\n* 1944-1984: [Morbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service](https://www.cdc.gov/mmwr/preview/index93.html)",
+          "citation_full": "Public Health Reports (1896-1970), Vol. 36, No. 8. The Notifiable Diseases: Prevalence during 1919 in States.\n\nPublic Health Reports Vol. 37, No. 41. The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever.\n\nPublic Health Reports Vol. 40, No. 51. The Notifiable Diseases: Prevalence during 1924 in States.\n\nUS Census Bureau. Part 2 \u2013 Vital Statistics, Statistical Abstract of the United States 1944-45.\n\nMorbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service.",
+          "url_main": "https://www.jstor.org/stable/4575902?seq=25; https://www.jstor.org/stable/4577735?seq=34; https://www.jstor.org/stable/4578131?seq=2; https://www.census.gov/library/publications/1945/compendia/statab/66ed.html; https://www.cdc.gov/mmwr/preview/index93.html",
+          "date_accessed": "2025-02-19",
+          "date_published": "1994-10-21",
+          "license": {
+            "name": "Public domain"
+          }
+        },
+        {
+          "producer": "Centers for Disease Control and Prevention (CDC)",
+          "title": "CDC Yearly measles cases (1985-present)",
+          "description": "Annual measles cases as reported by the Centers for Disease Control and Prevention (CDC).",
+          "citation_full": "Measles Cases and Outbreaks (2025). Centers for Disease Control and Prevention (CDC).",
+          "attribution_short": "CDC",
+          "url_main": "https://www.cdc.gov/measles/data-research/",
+          "url_download": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesYear.json",
+          "date_accessed": "2026-12-14",
+          "date_published": "2026-12-10",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        },
+        {
+          "producer": "Various sources",
+          "title": "Population",
+          "description": "Our World in Data builds and maintains a long-run dataset on population by country, region, and for the world, based on various sources.\n\nYou can find more information on these sources and how our time series is constructed on this page: https://ourworldindata.org/population-sources",
+          "citation_full": "The long-run data on population is based on various sources, described on this page: https://ourworldindata.org/population-sources",
+          "attribution": "Population based on various sources (2024)",
+          "attribution_short": "Population",
+          "url_main": "https://ourworldindata.org/population-sources",
+          "date_accessed": "2026-10-22",
+          "date_published": "2024-07-15",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ],
+      "short_unit": "",
+      "display": {
+        "isProjection": "<% if (variant is defined) and (variant != 'estimates') -%> true <%- else -%> false <%- endif -%>",
+        "roundingMode": "significantFigures",
+        "numSignificantFigures": 4
+      },
+      "processing_level": "minor"
+    },
+    "cases": {
+      "title": "Number of measles cases",
+      "description_short": "Reported number of measles cases. Data for 2026 is incomplete and includes reported cases up to 10 December 2026.",
+      "origins": [
+        {
+          "producer": "Public Health Reports; US Census Bureau; Centers for Disease Control and Prevention",
+          "title": "Historical Measles Cases \u2013 United States",
+          "description": "Data on historical measles cases in the United States, compiled from a selection of government sources.\n\nSources for each year are as follows:\n\n* 1919: Public Health Reports (1896-1970), Vol. 36, No. 8 - [The Notifiable Diseases: Prevalence during 1919 in States](https://www.jstor.org/stable/4575902?seq=25)\n\n* 1921: Public Health Reports Vol. 37, No. 41 - [The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever](https://www.jstor.org/stable/4576538?seq=1)\n\n* 1924: Public Health Reports Vol. 40, No. 51 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4577735?seq=34)\n\n* 1925: Public Health Reports Vol. 42, No. 1 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4578131?seq=2)\n\n* 1938-1943: US Census Bureau - [Part 2 - Vital Statistics, Statistical Abstract of the United States 1944-45](https://www.census.gov/library/publications/1945/compendia/statab/66ed.html)\n\n* 1944-1984: [Morbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service](https://www.cdc.gov/mmwr/preview/index93.html)",
+          "citation_full": "Public Health Reports (1896-1970), Vol. 36, No. 8. The Notifiable Diseases: Prevalence during 1919 in States.\n\nPublic Health Reports Vol. 37, No. 41. The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever.\n\nPublic Health Reports Vol. 40, No. 51. The Notifiable Diseases: Prevalence during 1924 in States.\n\nUS Census Bureau. Part 2 \u2013 Vital Statistics, Statistical Abstract of the United States 1944-45.\n\nMorbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service.",
+          "url_main": "https://www.jstor.org/stable/4575902?seq=25; https://www.jstor.org/stable/4577735?seq=34; https://www.jstor.org/stable/4578131?seq=2; https://www.census.gov/library/publications/1945/compendia/statab/66ed.html; https://www.cdc.gov/mmwr/preview/index93.html",
+          "date_accessed": "2025-02-19",
+          "date_published": "1994-10-21",
+          "license": {
+            "name": "Public domain"
+          }
+        },
+        {
+          "producer": "Centers for Disease Control and Prevention (CDC)",
+          "title": "CDC Yearly measles cases (1985-present)",
+          "description": "Annual measles cases as reported by the Centers for Disease Control and Prevention (CDC).",
+          "citation_full": "Measles Cases and Outbreaks (2025). Centers for Disease Control and Prevention (CDC).",
+          "attribution_short": "CDC",
+          "url_main": "https://www.cdc.gov/measles/data-research/",
+          "url_download": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesYear.json",
+          "date_accessed": "2026-12-14",
+          "date_published": "2026-12-10",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ],
+      "unit": "cases",
+      "display": {
+        "entityAnnotationsMap": "United States: Data for 2026 is incomplete"
+      },
+      "presentation": {
+        "attribution": "Public Health Reports (1919-1925); US Census Bureau (1945); Centers for Disease Control and Prevention (1994; 2026)",
+        "topic_tags": [
+          "Vaccination"
+        ]
+      }
+    },
+    "case_rate": {
+      "title": "Reported measles case rate (updated weekly)",
+      "description_short": "Reported number of measles cases in the United States per 100,000 people. Data for 2026 is incomplete and includes reported cases up to 10 December 2026.",
+      "origins": [
+        {
+          "producer": "Public Health Reports; US Census Bureau; Centers for Disease Control and Prevention",
+          "title": "Historical Measles Cases \u2013 United States",
+          "description": "Data on historical measles cases in the United States, compiled from a selection of government sources.\n\nSources for each year are as follows:\n\n* 1919: Public Health Reports (1896-1970), Vol. 36, No. 8 - [The Notifiable Diseases: Prevalence during 1919 in States](https://www.jstor.org/stable/4575902?seq=25)\n\n* 1921: Public Health Reports Vol. 37, No. 41 - [The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever](https://www.jstor.org/stable/4576538?seq=1)\n\n* 1924: Public Health Reports Vol. 40, No. 51 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4577735?seq=34)\n\n* 1925: Public Health Reports Vol. 42, No. 1 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4578131?seq=2)\n\n* 1938-1943: US Census Bureau - [Part 2 - Vital Statistics, Statistical Abstract of the United States 1944-45](https://www.census.gov/library/publications/1945/compendia/statab/66ed.html)\n\n* 1944-1984: [Morbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service](https://www.cdc.gov/mmwr/preview/index93.html)",
+          "citation_full": "Public Health Reports (1896-1970), Vol. 36, No. 8. The Notifiable Diseases: Prevalence during 1919 in States.\n\nPublic Health Reports Vol. 37, No. 41. The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever.\n\nPublic Health Reports Vol. 40, No. 51. The Notifiable Diseases: Prevalence during 1924 in States.\n\nUS Census Bureau. Part 2 \u2013 Vital Statistics, Statistical Abstract of the United States 1944-45.\n\nMorbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service.",
+          "url_main": "https://www.jstor.org/stable/4575902?seq=25; https://www.jstor.org/stable/4577735?seq=34; https://www.jstor.org/stable/4578131?seq=2; https://www.census.gov/library/publications/1945/compendia/statab/66ed.html; https://www.cdc.gov/mmwr/preview/index93.html",
+          "date_accessed": "2025-02-19",
+          "date_published": "1994-10-21",
+          "license": {
+            "name": "Public domain"
+          }
+        },
+        {
+          "producer": "Centers for Disease Control and Prevention (CDC)",
+          "title": "CDC Yearly measles cases (1985-present)",
+          "description": "Annual measles cases as reported by the Centers for Disease Control and Prevention (CDC).",
+          "citation_full": "Measles Cases and Outbreaks (2025). Centers for Disease Control and Prevention (CDC).",
+          "attribution_short": "CDC",
+          "url_main": "https://www.cdc.gov/measles/data-research/",
+          "url_download": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesYear.json",
+          "date_accessed": "2026-12-14",
+          "date_published": "2026-12-10",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        },
+        {
+          "producer": "Various sources",
+          "title": "Population",
+          "description": "Our World in Data builds and maintains a long-run dataset on population by country, region, and for the world, based on various sources.\n\nYou can find more information on these sources and how our time series is constructed on this page: https://ourworldindata.org/population-sources",
+          "citation_full": "The long-run data on population is based on various sources, described on this page: https://ourworldindata.org/population-sources",
+          "attribution": "Population based on various sources (2024)",
+          "attribution_short": "Population",
+          "url_main": "https://ourworldindata.org/population-sources",
+          "date_accessed": "2026-10-22",
+          "date_published": "2024-07-15",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ],
+      "unit": "cases per 100,000 people",
+      "display": {
+        "entityAnnotationsMap": "United States: Data for 2026 is incomplete"
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "attribution": "Public Health Reports (1919-1925); US Census Bureau (1945); Centers for Disease Control and Prevention (1994; 2026)",
+        "topic_tags": [
+          "Vaccination"
+        ]
+      },
+      "description_processing": "We calculate the case rate by dividing the number of reported cases by population, using our [long-term population estimates](https://ourworldindata.org/population-sources). Population estimates from 2024 onwards are projections released by the UN."
+    },
+    "cases_static": {
+      "title": "Reported measles cases",
+      "description_short": "Reported number of measles cases in the United States.",
+      "origins": [
+        {
+          "producer": "Public Health Reports; US Census Bureau; Centers for Disease Control and Prevention",
+          "title": "Historical Measles Cases \u2013 United States",
+          "description": "Data on historical measles cases in the United States, compiled from a selection of government sources.\n\nSources for each year are as follows:\n\n* 1919: Public Health Reports (1896-1970), Vol. 36, No. 8 - [The Notifiable Diseases: Prevalence during 1919 in States](https://www.jstor.org/stable/4575902?seq=25)\n\n* 1921: Public Health Reports Vol. 37, No. 41 - [The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever](https://www.jstor.org/stable/4576538?seq=1)\n\n* 1924: Public Health Reports Vol. 40, No. 51 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4577735?seq=34)\n\n* 1925: Public Health Reports Vol. 42, No. 1 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4578131?seq=2)\n\n* 1938-1943: US Census Bureau - [Part 2 - Vital Statistics, Statistical Abstract of the United States 1944-45](https://www.census.gov/library/publications/1945/compendia/statab/66ed.html)\n\n* 1944-1984: [Morbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service](https://www.cdc.gov/mmwr/preview/index93.html)",
+          "citation_full": "Public Health Reports (1896-1970), Vol. 36, No. 8. The Notifiable Diseases: Prevalence during 1919 in States.\n\nPublic Health Reports Vol. 37, No. 41. The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever.\n\nPublic Health Reports Vol. 40, No. 51. The Notifiable Diseases: Prevalence during 1924 in States.\n\nUS Census Bureau. Part 2 \u2013 Vital Statistics, Statistical Abstract of the United States 1944-45.\n\nMorbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service.",
+          "url_main": "https://www.jstor.org/stable/4575902?seq=25; https://www.jstor.org/stable/4577735?seq=34; https://www.jstor.org/stable/4578131?seq=2; https://www.census.gov/library/publications/1945/compendia/statab/66ed.html; https://www.cdc.gov/mmwr/preview/index93.html",
+          "date_accessed": "2025-02-19",
+          "date_published": "1994-10-21",
+          "license": {
+            "name": "Public domain"
+          }
+        },
+        {
+          "producer": "Centers for Disease Control and Prevention (CDC)",
+          "title": "CDC Yearly measles cases (1985-present)",
+          "description": "Annual measles cases as reported by the Centers for Disease Control and Prevention (CDC).",
+          "citation_full": "Measles Cases and Outbreaks (2025). Centers for Disease Control and Prevention (CDC).",
+          "attribution_short": "CDC",
+          "url_main": "https://www.cdc.gov/measles/data-research/",
+          "url_download": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesYear.json",
+          "date_accessed": "2026-12-14",
+          "date_published": "2026-12-10",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ],
+      "unit": "cases",
+      "presentation": {
+        "topic_tags": [
+          "Vaccination"
+        ]
+      }
+    },
+    "case_rate_static": {
+      "title": "Reported measles case rate",
+      "description_short": "Reported number of measles cases in the United States per 100,000 people.",
+      "origins": [
+        {
+          "producer": "Public Health Reports; US Census Bureau; Centers for Disease Control and Prevention",
+          "title": "Historical Measles Cases \u2013 United States",
+          "description": "Data on historical measles cases in the United States, compiled from a selection of government sources.\n\nSources for each year are as follows:\n\n* 1919: Public Health Reports (1896-1970), Vol. 36, No. 8 - [The Notifiable Diseases: Prevalence during 1919 in States](https://www.jstor.org/stable/4575902?seq=25)\n\n* 1921: Public Health Reports Vol. 37, No. 41 - [The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever](https://www.jstor.org/stable/4576538?seq=1)\n\n* 1924: Public Health Reports Vol. 40, No. 51 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4577735?seq=34)\n\n* 1925: Public Health Reports Vol. 42, No. 1 - [The Notifiable Diseases: Prevalence during 1924 in States](https://www.jstor.org/stable/4578131?seq=2)\n\n* 1938-1943: US Census Bureau - [Part 2 - Vital Statistics, Statistical Abstract of the United States 1944-45](https://www.census.gov/library/publications/1945/compendia/statab/66ed.html)\n\n* 1944-1984: [Morbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service](https://www.cdc.gov/mmwr/preview/index93.html)",
+          "citation_full": "Public Health Reports (1896-1970), Vol. 36, No. 8. The Notifiable Diseases: Prevalence during 1919 in States.\n\nPublic Health Reports Vol. 37, No. 41. The Notifiable Diseases: Prevalence during 1921 in States. Anthrax, Cerebrospinal Meningitis, Dengue, Diphtheria, Gonorrhea, Influenza, Malaria, Measles, Pneumonia, Poliomyelitis, Rabies, Rocky Mountain Spotted Fever, Scarlet Fever, Septic Sore Throat, Smallpox, Syphilis, Tuberculosis (All Forms and Pulmonary), Typhoid Fever, and Typhus Fever.\n\nPublic Health Reports Vol. 40, No. 51. The Notifiable Diseases: Prevalence during 1924 in States.\n\nUS Census Bureau. Part 2 \u2013 Vital Statistics, Statistical Abstract of the United States 1944-45.\n\nMorbidity and Mortality Weekly Report Annual Supplement Summary 1993 Vol. 42, No. 53 by the Centers for Disease Control and Prevention (CDC), US Public Health Service.",
+          "url_main": "https://www.jstor.org/stable/4575902?seq=25; https://www.jstor.org/stable/4577735?seq=34; https://www.jstor.org/stable/4578131?seq=2; https://www.census.gov/library/publications/1945/compendia/statab/66ed.html; https://www.cdc.gov/mmwr/preview/index93.html",
+          "date_accessed": "2025-02-19",
+          "date_published": "1994-10-21",
+          "license": {
+            "name": "Public domain"
+          }
+        },
+        {
+          "producer": "Centers for Disease Control and Prevention (CDC)",
+          "title": "CDC Yearly measles cases (1985-present)",
+          "description": "Annual measles cases as reported by the Centers for Disease Control and Prevention (CDC).",
+          "citation_full": "Measles Cases and Outbreaks (2025). Centers for Disease Control and Prevention (CDC).",
+          "attribution_short": "CDC",
+          "url_main": "https://www.cdc.gov/measles/data-research/",
+          "url_download": "https://www.cdc.gov/wcms/vizdata/measles/MeaslesCasesYear.json",
+          "date_accessed": "2026-12-14",
+          "date_published": "2026-12-10",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        },
+        {
+          "producer": "Various sources",
+          "title": "Population",
+          "description": "Our World in Data builds and maintains a long-run dataset on population by country, region, and for the world, based on various sources.\n\nYou can find more information on these sources and how our time series is constructed on this page: https://ourworldindata.org/population-sources",
+          "citation_full": "The long-run data on population is based on various sources, described on this page: https://ourworldindata.org/population-sources",
+          "attribution": "Population based on various sources (2024)",
+          "attribution_short": "Population",
+          "url_main": "https://ourworldindata.org/population-sources",
+          "date_accessed": "2026-10-22",
+          "date_published": "2024-07-15",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      ],
+      "unit": "cases per 100,000 people",
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Vaccination"
+        ]
+      },
+      "description_processing": "We calculate the case rate by dividing the number of reported cases by population, using our [long-term population estimates](https://ourworldindata.org/population-sources). Population estimates from 2024 onwards are projections released by the UN."
+    }
+  }
+}

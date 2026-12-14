@@ -1,0 +1,258 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-14",
+ "number": 30,
+ "status": "publicada",
+ "opening": "Quatro histórias para segunda-feira: o sarampo que voltou aos EUA, os professores portugueses que envelhecem mais depressa do que os europeus, o teletrabalho que recuou mais depressa em Portugal e o oceano que bate recordes de calor há nove anos.",
+ "lead": "sarampo-eua-2026-maximo-desde-1991",
+ "generatedAt": "2026-12-14T08:30:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. A API do INE voltou a falhar (ligação reiniciada), o que deixou de fora as candidatas portuguesas que dependiam dela, e nenhuma quinta candidata reuniu dados limpos, licença aberta e uma descoberta forte sem repetir temas das últimas edições.",
+  "Mistura da edição: 2 peças de atualidade (sarampo até 10 de dezembro, teletrabalho de 2025) e 2 de descoberta. Comparações oficiais «Portugal e a Europa»: duas (professores e teletrabalho). Fonte não oficial: a série histórica longa do sarampo nos EUA desde 1944 (compilação da Our World in Data). Dados vindos de cópia secundária (OWID): o sarampo e o calor do oceano da NOAA. Sem Portugal como ângulo principal: sarampo e oceano. Tipos de gráfico: duas linhas, um haltere e colunas.",
+  "Candidatas rejeitadas ou adiadas: patentes concedidas nos EUA (USPTO, domínio público; a série de patentes a residentes estrangeiros acaba em 2020 e mistura tipos de patente, o que impede a comparação com o total); comércio mundial de resíduos de plástico (UN Comtrade, «© 2026 United Nations», sem reutilização aberta); pedidos de asilo até novembro e construção na UE até outubro (temas repetidos nas últimas semanas).",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas depois de oito correções obrigatórias (anos em falta na série do sarampo, guia de leitura dos professores, decomposição e definição no teletrabalho, texto fora da caixa e «diferenças desapareceram» na Chave) e de várias recomendadas (título do oceano restringido à camada até 2 000 m, terracota retirado da anotação do sarampo, quebra de 2021 assinalada no teletrabalho).",
+  "Acesso: no net-check falharam a API do INE (ligação reiniciada) e o grapher da OWID (403). Os sítios primários do sarampo (www.cdc.gov) e do calor do oceano (www.ncei.noaa.gov) foram recusados pelo proxy: os dados vieram de cópias da OWID, identificadas como secundárias, e os números do CDC foram confirmados por pesquisa.",
+  "Domínios recusados pelo proxy que fizeram falta: www.cdc.gov (sarampo), www.ncei.noaa.gov (calor do oceano), www.paho.org (estatuto de eliminação do sarampo) e cognition.aau.at (artigo de 1985 da Chave do Dia)."
+ ],
+ "pieces": [
+  {
+   "id": "sarampo-eua-2026-maximo-desde-1991",
+   "slug": "sarampo-eua-2026-mais-casos-desde-1991",
+   "kind": "atualidade",
+   "theme": "saude",
+   "themeLabel": "Saúde",
+   "vizType": "linha",
+   "vizLabel": "Linha com escala logarítmica ⇄ linear · 1944–2026",
+   "interactive": true,
+   "title": "Os EUA já contam 7 828 casos de sarampo em 2026, o máximo desde 1991. Em 2024 foram 285",
+   "question": "Quão longe estão os EUA de voltar ao sarampo de antes da vacina, e quão depressa se perdeu o terreno ganho?",
+   "finding": "Até 10 de dezembro, os EUA registaram 7 828 casos confirmados de sarampo em 2026, 3,4 vezes os 2 289 de 2025 e mais de 27 vezes os 285 de 2024. É o número mais alto desde 1991 (9 643). Ainda assim, é 1,5% da média anual de 1944–1962, antes da vacina: cerca de 512 mil casos notificados por ano.",
+   "context": "O sarampo é uma das doenças mais contagiosas que se conhecem. A primeira vacina foi licenciada nos EUA em 1963 e, em 2000, o país declarou o sarampo eliminado, o que significa ausência de transmissão contínua durante 12 meses ou mais. Os números são casos confirmados e notificados ao CDC; o de 2026 é provisório e vai até 10 de dezembro.",
+   "interpretation": "Na escala logarítmica, a subida desde 2024 aparece com a dimensão real: um salto maior, em proporção, do que o da epidemia de 1989–1991, depois de duas décadas quase sempre abaixo dos 300 casos. Em novembro, a Organização Pan-Americana da Saúde retirou aos EUA o estatuto de eliminação. Em 2024, a Região Europeia da OMS registou o maior número de casos desde 1997.",
+   "chart": {
+    "type": "lines",
+    "dataset": "sarampo-eua-1944-2026"
+   },
+   "period": "1944–2026",
+   "unit": "casos notificados por ano",
+   "chartTitle": "Casos de sarampo notificados nos Estados Unidos (casos por ano)",
+   "sources": [
+    {
+     "name": "CDC (Centers for Disease Control and Prevention) — Measles Cases and Outbreaks, casos anuais desde 1985 (dados até 10-12-2026)",
+     "url": "https://www.cdc.gov/measles/data-research/",
+     "accessed": "2026-12-14"
+    },
+    {
+     "name": "CDC — Morbidity and Mortality Weekly Report, Summary of Notifiable Diseases 1993, vol. 42, n.º 53 (casos de 1944 a 1984)",
+     "url": "https://www.cdc.gov/mmwr/preview/index93.html",
+     "accessed": "2026-12-14"
+    },
+    {
+     "name": "Our World in Data — «Measles cases, United States» (compilação; cópia secundária usada para descarregar os dados)",
+     "url": "https://catalog.ourworldindata.org/garden/health/latest/measles_long_run/measles_long_run.meta.json",
+     "accessed": "2026-12-14"
+    },
+    {
+     "name": "OMS Europa e UNICEF — comunicado de 13-03-2025 sobre os casos de sarampo de 2024 na Região Europeia",
+     "url": "https://www.who.int/europe/news/item/13-03-2025-european-region-reports-highest-number-of-measles-cases-in-more-than-25-years---unicef--who-europe",
+     "accessed": "2026-12-14"
+    },
+    {
+     "name": "Contagion Live (notícia, secundária) — atualização sobre o sarampo de 11-12-2026 (retirada do estatuto de eliminação pela OPAS em novembro)",
+     "url": "https://www.contagionlive.com/view/measles-update-december-11-2026",
+     "accessed": "2026-12-14"
+    }
+   ],
+   "method": [
+    "Casos de sarampo confirmados e notificados em cada ano civil, tal como compilados pela Our World in Data a partir do CDC (1944–1984: resumo anual do MMWR; desde 1985: página de dados do CDC, consultada pela OWID a 14-12-2026, com o valor de 2026 até 10 de dezembro). Usa-se a série desde 1944, quando começa o resumo do MMWR; os anos de 1938 a 1943 vêm de outra fonte (Census Bureau) e antes de 1938 há anos em falta. Os casos notificados subestimam os reais, sobretudo antes da vacina.",
+    "A média anterior à vacina é a média simples dos casos de 1944 a 1962 (511 757). A escala logarítmica está assinalada no eixo; a vista linear começa em zero. O CDC e o sítio da OPAS não abriram neste ambiente (www.cdc.gov recusado pelo proxy); o valor de 2026 e a retirada do estatuto de eliminação foram confirmados por pesquisa. Brutos em raw/sarampo-eua/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-14",
+    "note": "Série da OWID descarregada de novo (idêntica, 93 anos); todos os números recalculados; 7 828 casos até 10-12-2026, máximo desde 1991, 2 289 em 2025, retirada do estatuto de eliminação pela OPAS a 17-11-2026 e casos de 2024 na Região Europeia da OMS confirmados por pesquisa (www.cdc.gov e www.paho.org recusados pelo proxy). Corrigida a descrição dos anos em falta antes de 1944."
+   }
+  },
+  {
+   "id": "professores-50-anos-portugal-ue-2024",
+   "slug": "professores-primario-50-anos-portugal-2024",
+   "kind": "descoberta",
+   "theme": "sociedade",
+   "themeLabel": "Educação",
+   "vizType": "halteres",
+   "vizLabel": "Halteres 2013 → 2024 · ordenação alternável",
+   "interactive": true,
+   "title": "Em 2013, um em cada três professores do 1.º e 2.º ciclos tinha 50 ou mais anos. Em 2024, mais de metade",
+   "question": "Quão depressa envelheceram os professores portugueses em comparação com os do resto da Europa?",
+   "finding": "Em 2024, 51,6% dos professores do ensino primário em Portugal (1.º e 2.º ciclos) tinham 50 ou mais anos, contra 34,1% em 2013. Portugal passou do 11.º para o 3.º lugar entre 25 países da UE, atrás de Itália (58,2%) e Lituânia (57,3%). Na média da UE, a subida foi de 3,1 pontos, para 37,7%. Só 3,2% dos professores portugueses têm menos de 30 anos.",
+   "context": "O Eurostat recolhe todos os anos, com a UNESCO e a OCDE, a idade dos professores de cada nível de ensino. No primário (em Portugal, o 1.º e o 2.º ciclos do ensino básico), há dados para 25 países da UE em 2013 e 2024. Os valores de 2025 já saíram para alguns países, mas ainda não para Portugal.",
+   "interpretation": "Em onze anos, a fatia com 50 ou mais anos subiu 17,5 pontos em Portugal, a quarta maior subida da UE. Quase um em cada cinco professores (19,3%) tem 60 ou mais anos e estará em idade de reforma nos próximos anos, enquanto na média europeia 9,6% têm menos de 30, três vezes a proporção portuguesa. O padrão repete-se no 3.º ciclo e no secundário.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "professores-50-anos-ue-2013-2024"
+   },
+   "period": "2013–2024",
+   "unit": "% dos professores",
+   "chartTitle": "Professores do ensino primário com 50 ou mais anos, por país da UE (% do total de professores)",
+   "sources": [
+    {
+     "name": "Eurostat, educ_uoe_perd01 — Distribuição dos professores por nível de ensino e grupo etário (ISCED 1, ambos os sexos)",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perd01/default/table",
+     "accessed": "2026-12-14"
+    }
+   ],
+   "method": [
+    "Percentagem de professores com 50 ou mais anos no ensino primário (ISCED 1, que em Portugal corresponde ao 1.º e 2.º ciclos do ensino básico), segundo a recolha conjunta UNESCO-OCDE-Eurostat (atualização de 11-12-2026). Ficam de fora a Dinamarca e a Croácia, sem valor num dos anos. O valor da UE e o da Hungria em 2013 têm marca «d» (definição diferente); em 2024, a Alemanha tem marca «e» (estimativa), França e Eslovénia «d» e Malta «p» (provisório).",
+    "Os menores de 30 somam os escalões «menos de 25» e «25 a 29»; os de 60 ou mais somam «60 a 64» e «65 ou mais». Nos níveis 2 a 4 (3.º ciclo, secundário e pós-secundário), Portugal passa de 33,1% (2014) para 58,0% (2024), ambos com marca «d»; a UE tem 42,1% em 2024. A idade não mede, sozinha, a falta de professores. Brutos em raw/professores-idade-ue/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-14",
+    "note": "Dados do Eurostat descarregados de novo (idênticos); todos os valores, posições e escalões recalculados; correspondência ISCED 1 = 1.º e 2.º ciclos confirmada. Corrigido o guia de leitura (em nove países a fatia desceu) e acrescentadas marcas de definição."
+   }
+  },
+  {
+   "id": "teletrabalho-portugal-ue-2025",
+   "slug": "teletrabalho-portugal-recuou-mais-ue-2025",
+   "kind": "atualidade",
+   "theme": "economia",
+   "themeLabel": "Economia e trabalho",
+   "vizType": "colunas",
+   "vizLabel": "Colunas empilhadas com duas vistas · 2011–2025",
+   "interactive": true,
+   "title": "Em 2021, Portugal trabalhava mais a partir de casa do que a média da UE. Em 2025, menos: 21,3% contra 23,0%",
+   "question": "O trabalho a partir de casa que ficou depois da pandemia é igual em Portugal e no resto da Europa?",
+   "finding": "Em 2021, 25,7% dos empregados portugueses dos 15 aos 64 anos trabalhavam a partir de casa, pelo menos às vezes, acima da UE (24,1%). Em 2022, Portugal caiu para 18,7% e a UE ficou em 22,4%. Em 2025, Portugal está nos 21,3% e a UE nos 23,0%. A diferença está no «às vezes»: 12,4% em Portugal e 14,2% na UE.",
+   "context": "O Inquérito ao Emprego pergunta a quem trabalha se, nas quatro semanas anteriores, trabalhou a partir de casa: habitualmente (pelo menos metade do tempo de trabalho), às vezes (menos de metade, mas pelo menos uma hora), ou nunca. O Eurostat publicou os resultados anuais de 2025 a 10 de dezembro. A série tem uma quebra em 2021, quando o inquérito mudou de regulamento europeu.",
+   "interpretation": "Face a 2019, o trabalho a partir de casa subiu 5,6 pontos em Portugal e 8,6 na UE, numa comparação que atravessa a quebra de 2021. Cerca de dois terços dessa diferença vêm do regime misto: o «às vezes» subiu 5,2 pontos na UE e 3,3 em Portugal. Quem trabalha habitualmente em casa pesa hoje o mesmo dos dois lados (8,9% e 8,8%). Portugal fica em 13.º entre os 27.",
+   "chart": {
+    "type": "columns",
+    "dataset": "teletrabalho-portugal-ue-2011-2025"
+   },
+   "period": "2011–2025",
+   "unit": "% dos empregados dos 15 aos 64 anos",
+   "chartTitle": "Empregados que trabalham a partir de casa em Portugal e na UE, habitualmente ou às vezes (% dos empregados dos 15 aos 64 anos)",
+   "sources": [
+    {
+     "name": "Eurostat, lfsa_ehomp — Empregados que trabalham a partir de casa, por situação na profissão (% do emprego total; 15–64 anos)",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ehomp/default/table",
+     "accessed": "2026-12-14"
+    }
+   ],
+   "method": [
+    "Percentagem dos empregados dos 15 aos 64 anos (por conta de outrem e por conta própria) que trabalharam a partir de casa habitualmente ou às vezes, segundo o Inquérito ao Emprego (atualização de 10-12-2026). As três respostas (habitualmente, às vezes, nunca) somam 100% com diferenças de arredondamento até 0,2 pontos. O total é a soma de «habitualmente» e «às vezes», arredondada a uma casa.",
+    "O gráfico começa em 2011 por causa de uma quebra de série em Portugal nesse ano («b»). Há outra quebra, em Portugal e na UE, em 2021, com a entrada em vigor do regulamento IESS, que mudou a definição de «habitualmente» e «às vezes». Por isso, comparações entre 2019 e 2025 atravessam a quebra e devem ler-se com cuidado. Brutos em raw/teletrabalho-ue/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-14",
+    "note": "Dados do Eurostat descarregados de novo (idênticos); 36 pontos PT/UE e somas a 100% conferidos; quebras de série confirmadas. Corrigidos a decomposição da diferença desde 2019 (cerca de dois terços no «às vezes») e a definição de «habitualmente» segundo as notas explicativas do inquérito desde 2021."
+   }
+  },
+  {
+   "id": "calor-oceano-recorde-2025",
+   "slug": "calor-oceano-nono-recorde-seguido-2025",
+   "kind": "descoberta",
+   "theme": "ciencia",
+   "themeLabel": "Ciência",
+   "vizType": "linha",
+   "vizLabel": "Linhas · 1955–2025",
+   "interactive": true,
+   "title": "Desde 2017, cada ano bate o anterior: os primeiros 2 000 metros do oceano nunca guardaram tanto calor como em 2025",
+   "question": "Para onde vai o calor a mais que o planeta acumula, e o que dizem os dados mais recentes?",
+   "finding": "Em 2025, os primeiros 2 000 metros do oceano tinham 32,5 × 10²² joules de calor acima da média de 1955–2006, um recorde pelo nono ano seguido, desde 2017. Em 2005, primeiro ano da série anual, eram 10,2. A camada até 700 metros, medida desde 1955, também bateu o recorde, com 22,8.",
+   "context": "O oceano absorve a maior parte do calor que os gases com efeito de estufa retêm no planeta, cerca de 91% segundo o IPCC. A NOAA calcula o calor acumulado a partir de milhões de perfis de temperatura, desde 2005 sobretudo com as boias Argo, que descem até 2 000 metros. Os valores são diferenças face à média de 1955–2006.",
+   "interpretation": "Entre 2005 e 2025, a camada até 2 000 metros ganhou 22,4 × 10²² joules, em média 1,1 por ano. A temperatura do ar sobe e desce com o El Niño e a La Niña; o calor do oceano quase não recua, porque a água guarda o que recebe. Por isso, é dos indicadores mais estáveis do aquecimento: em 20 anos, só desceu duas vezes, em 2007 e 2016.",
+   "chart": {
+    "type": "lines",
+    "dataset": "calor-oceano-1955-2025"
+   },
+   "period": "1955–2025",
+   "unit": "10²² joules face à média de 1955–2006",
+   "chartTitle": "Calor acumulado no oceano mundial, até 700 e até 2 000 metros de profundidade (10²² joules face à média de 1955–2006)",
+   "sources": [
+    {
+     "name": "NOAA National Centers for Environmental Information (NCEI) — Global Ocean Heat and Salt Content, séries anuais por bacia (oceano mundial, 0–700 m e 0–2000 m)",
+     "url": "https://www.ncei.noaa.gov/products/ocean-heat-salt-sea-level",
+     "accessed": "2026-12-14"
+    },
+    {
+     "name": "Our World in Data — «Ocean heat content» (cópia secundária usada para descarregar os dados, versão de 2026-12-10)",
+     "url": "https://catalog.ourworldindata.org/garden/climate/2026-12-10/ocean_heat_content/ocean_heat_content_annual.meta.json",
+     "accessed": "2026-12-14"
+    },
+    {
+     "name": "IPCC (2021), Sexto Relatório de Avaliação, Grupo de Trabalho I, Resumo Técnico e Capítulo 7 (parte do aquecimento do sistema climático absorvida pelo oceano, 1971–2018)",
+     "url": "https://www.ipcc.ch/report/ar6/wg1/",
+     "accessed": "2026-12-14"
+    }
+   ],
+   "method": [
+    "Conteúdo de calor do oceano mundial, médias anuais, em 10²² joules, como diferença face à climatologia de 1955–2006 do World Ocean Atlas 2009 (método de Levitus et al., 2012). A série 0–700 m começa em 1955; a série anual 0–2000 m começa em 2005, quando as boias Argo passaram a cobrir quase todo o oceano. Zero não significa ausência de calor. Valores arredondados a uma casa.",
+    "O sítio da NCEI foi recusado pelo proxy neste ambiente (www.ncei.noaa.gov); os dados vieram da cópia da OWID, que cita o ficheiro original da NCEI. A percentagem de 91% é do IPCC (aquecimento do sistema climático entre 1971 e 2018) e não se calcula com estes dados. Brutos em raw/calor-oceano/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-14",
+    "note": "Série da OWID descarregada de novo (idêntica); todos os números, recordes e descidas recalculados; base 1955–2006 e série anual 0–2000 m desde 2005 confirmadas por pesquisa (www.ncei.noaa.gov recusado pelo proxy); 91% do IPCC confirmado. Título restringido à camada até 2 000 m."
+   }
+  }
+ ],
+ "chave": {
+  "id": "falacia-custo-irrecuperavel",
+  "axis": "sabedoria",
+  "axisLabel": "Produtividade e sabedoria prática",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "A falácia do custo irrecuperável",
+  "concept": "Tendência para continuar um projeto, uma compra ou um compromisso por causa do que já se gastou nele, em dinheiro, tempo ou esforço, mesmo quando esse gasto já não pode ser recuperado e não muda o que se ganha ou perde daqui para a frente.",
+  "lesson": [
+   "Em 1982, à bilheteira do teatro da Universidade de Ohio, Hal Arkes e Catherine Blumer fizeram vender as assinaturas da época a 60 compradores, uns ao preço inteiro de 15 dólares, outros com descontos de 2 ou de 7 dólares, sorteados à partida. Na primeira metade da época, quem pagou o preço inteiro foi em média a 4,11 peças; os que tiveram desconto, a cerca de 3,3.",
+   "O dinheiro já gasto é igual em todos os futuros possíveis: vá-se ou não ao teatro, os 15 dólares não voltam. Uma decisão racional só compara o que cada opção ainda vai custar e render. É como continuar a ver um filme mau porque o bilhete foi caro: o bilhete está pago nos dois casos, só as duas horas seguintes estão em jogo.",
+   "O mesmo estudo mostra o limite do efeito: na segunda metade da época, as diferenças entre os grupos deixaram de ser estatisticamente significativas. E nem sempre continuar é erro. Ter investido muito pode significar que se aprendeu algo útil, que desistir custa reputação ou que há penalizações por abandonar. A falácia está em usar o gasto passado como razão, não em continuar."
+  ],
+  "diagram": {
+   "title": "O que já se gastou não entra na conta",
+   "svg": "<svg viewBox=\"0 0 340 262\" role=\"img\" aria-label=\"Esquema da falácia do custo irrecuperável. À esquerda, uma caixa com o que já foi gasto, que é igual seja qual for a decisão e por isso não entra na conta. À direita, duas opções, continuar ou parar, cada uma com os seus custos e benefícios futuros: só estes devem ser comparados. Em baixo, o resultado da experiência de Arkes e Blumer (1985) com assinaturas de teatro: na primeira metade da época, quem pagou o preço inteiro foi em média a 4,11 peças, quem teve 2 dólares de desconto a 3,32 e quem teve 7 dólares de desconto a 3,29; na segunda metade da época, a diferença deixou de ser estatisticamente significativa.\"><rect x=\"10\" y=\"14\" width=\"112\" height=\"76\" fill=\"none\" stroke=\"var(--key-rule)\" stroke-dasharray=\"4 3\"/><text x=\"66\" y=\"36\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\">Já gasto</text><text x=\"66\" y=\"54\" font-size=\"10.5\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\">igual em</text><text x=\"66\" y=\"68\" font-size=\"10.5\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\">qualquer escolha:</text><text x=\"66\" y=\"82\" font-size=\"10.5\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\">fica fora da conta</text><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-acc)\"/></marker></defs><text x=\"150\" y=\"56\" font-size=\"10.5\" fill=\"var(--key-ink)\">Hoje</text><line x1=\"176\" y1=\"52\" x2=\"204\" y2=\"34\" stroke=\"var(--key-acc)\" stroke-width=\"1.6\" marker-end=\"url(#chave-seta)\"/><line x1=\"176\" y1=\"56\" x2=\"204\" y2=\"74\" stroke=\"var(--key-acc)\" stroke-width=\"1.6\" marker-end=\"url(#chave-seta)\"/><rect x=\"208\" y=\"16\" width=\"122\" height=\"34\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"1.4\"/><text x=\"216\" y=\"30\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">Continuar</text><text x=\"216\" y=\"44\" font-size=\"10.5\" fill=\"var(--key-ink)\">custos e ganhos</text><rect x=\"208\" y=\"58\" width=\"122\" height=\"34\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"1.4\"/><text x=\"216\" y=\"72\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">Parar</text><text x=\"216\" y=\"86\" font-size=\"10.5\" fill=\"var(--key-ink)\">custos e ganhos</text><line x1=\"10\" y1=\"112\" x2=\"330\" y2=\"112\" stroke=\"var(--key-rule)\"/><text x=\"10\" y=\"132\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-ink)\">Teatro, Ohio, 1982–83</text><text x=\"10\" y=\"148\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">Peças vistas na 1.ª metade da época (média)</text><text x=\"10\" y=\"176\" font-size=\"10.5\" fill=\"var(--key-ink)\">Preço inteiro</text><rect x=\"112\" y=\"165\" width=\"164\" height=\"15\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"1.4\"/><text x=\"282\" y=\"177\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">4,11</text><text x=\"10\" y=\"202\" font-size=\"10.5\" fill=\"var(--key-ink)\">Desconto de 2 $</text><rect x=\"112\" y=\"191\" width=\"133\" height=\"15\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"1.4\"/><text x=\"251\" y=\"203\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">3,32</text><text x=\"10\" y=\"228\" font-size=\"10.5\" fill=\"var(--key-ink)\">Desconto de 7 $</text><rect x=\"112\" y=\"217\" width=\"132\" height=\"15\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"1.4\"/><text x=\"250\" y=\"229\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">3,29</text><text x=\"10\" y=\"254\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">Na 2.ª metade, a diferença deixou de ser significativa.</text></svg>",
+   "caption": "Parte de cima: esquema ilustrativo, não são dados reais. Parte de baixo: médias publicadas por Arkes e Blumer (1985), experiência 2, com 60 compradores de assinaturas do teatro da Universidade de Ohio; a diferença na primeira metade da época foi estatisticamente significativa e deixou de o ser na segunda."
+  },
+  "aside": "Também se lhe chama «falácia do Concorde». O nome foi dado em 1976 por Richard Dawkins e Tamsie Carlisle, num artigo na Nature sobre o investimento dos animais nas crias, a propósito do avião supersónico franco-britânico, que os governos continuaram a financiar depois de ser claro que não daria lucro. Construíram-se 20 Concorde; o último voo comercial foi em 2003.",
+  "application": "Em obras públicas que se prolongam porque «já se gastou demasiado para parar»; em ações que se mantêm na carteira à espera de recuperar o preço de compra; em cursos, empregos ou relações mantidos pelos anos já investidos; em projetos informáticos de empresas que continuam a receber dinheiro depois de falharem os prazos; e em refeições pagas que se comem até ao fim sem fome.",
+  "motto": "O que já foi pago não volta; só o que falta pagar se pode decidir.",
+  "sources": [
+   {
+    "name": "Arkes, H. R. e Blumer, C. (1985), «The psychology of sunk cost», Organizational Behavior and Human Decision Processes, 35(1), 124–140 (DOI 10.1016/0749-5978(85)90049-4; PDF numa cópia de um sítio universitário)",
+    "url": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf",
+    "accessed": "2026-12-14"
+   },
+   {
+    "name": "Arkes, H. R. e Ayton, P. (1999), «The sunk cost and Concorde effects: Are humans less rational than lower animals?», Psychological Bulletin, 125(5), 591–600",
+    "url": "https://www.researchgate.net/profile/Hal-Arkes/publication/228471310_The_Sunk_Cost_and_Concorde_Effects_Are_Humans_Less_Rational_Than_Lower_Animals/links/0c96051dac2e285464000000/The-Sunk-Cost-and-Concorde-Effects-Are-Humans-Less-Rational-Than-Lower-Animals.pdf",
+    "accessed": "2026-12-14"
+   },
+   {
+    "name": "Dawkins, R. e Carlisle, T. R. (1976), «Parental investment, mate desertion and a fallacy», Nature, 262, 131–133",
+    "url": "https://doi.org/10.1038/262131a0",
+    "accessed": "2026-12-14"
+   },
+   {
+    "name": "Roth, S., Robbert, T. e Straus, L. (2015), «On the sunk-cost effect in economic decision-making: a meta-analytic review», Business Research, 8, 99–138",
+    "url": "https://link.springer.com/article/10.1007/s40685-014-0014-8",
+    "accessed": "2026-12-14"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: o efeito está bem documentado em experiências e em decisões reais, e a meta-análise de Roth, Robbert e Straus (2015) confirma-o, com tamanho variável consoante o contexto. A ressalva é dupla: no estudo do teatro, o efeito durou só metade da época; e continuar um investimento pode ser racional por razões que não são o gasto passado (informação, reputação, custos de saída).",
+   "Arkes e Ayton (1999) concluíram que não há provas claras de que outros animais cometam esta falácia, ao contrário do que o nome «Concorde» sugeria na biologia. O número de Concorde construídos (20, incluindo protótipos e aviões de pré-série) e o fim dos voos comerciais em 2003 são factos históricos amplamente documentados; o PDF de 1985 foi lido numa cópia de um sítio universitário."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-14",
+   "note": "Rotação de eixos, regras da rubrica e SVG conferidos; Arkes e Blumer (1985), Arkes e Ayton (1999), Dawkins e Carlisle (1976), Roth et al. (2015) e os factos do Concorde confirmados por pesquisa (PDF de 1985 lido em excertos; cognition.aau.at recusado pelo proxy). Corrigidos o texto que saía da caixa do esquema e a descrição da segunda metade da época (diferença deixou de ser significativa, não desapareceu)."
+  }
+ }
+}

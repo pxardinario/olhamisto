@@ -462,6 +462,28 @@
    "bloqueio": "2026-12-11: o agregado da UE só existe para 2024 e com estimativas («e»); as tecnologias publicadas (gás natural 247 030 TJ, petróleo 66 831, eletrólise 13 025) deixam 51 342 TJ do total (378 352) por atribuir; a eletrólise a partir de renováveis dedicadas não tem valor para a UE. Confirmar nos metadados (nrg_h2_esms) a unidade (PCI?) e as categorias em falta antes de converter para toneladas.",
    "registada": "2026-12-11",
    "tentativas": 1
+  },
+  {
+   "id": "patentes-eua-estrangeiros",
+   "tema": "tecnologia",
+   "ideia": "Patentes concedidas pelo USPTO desde 1790: a parte que vai para inventores fora dos EUA",
+   "fonte": "OWID catalog garden/research_development/2026-12-10/us_patents (USPTO, domínio público)",
+   "licenca": "Domínio público",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-14: a série de patentes a residentes estrangeiros acaba em 2020 (a tabela do USPTO saiu do ar) e inclui patentes de desenho e de plantas, enquanto o total disponível é só de utilidade. Procurar no PatentsView ou nos relatórios anuais do USPTO uma série por origem até 2025.",
+   "registada": "2026-12-14",
+   "tentativas": 1
+  },
+  {
+   "id": "residuos-plastico-comercio",
+   "tema": "ambiente",
+   "ideia": "Exportações mundiais de resíduos de plástico depois da proibição chinesa de 2018",
+   "fonte": "OWID catalog garden/un/2026-12-05/plastic_waste_trade (UN Comtrade)",
+   "licenca": "«© 2026 United Nations» — sem reutilização aberta",
+   "estado": "descartada",
+   "bloqueio": "2026-12-14: licença do UN Comtrade sem reutilização pública clara. Só voltar com uma fonte aberta (p. ex. Eurostat env_wasship ou comext para a UE).",
+   "registada": "2026-12-14",
+   "tentativas": 1
   }
  ]
 }
