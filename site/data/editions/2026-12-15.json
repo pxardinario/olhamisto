@@ -1,0 +1,293 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-15",
+ "number": 31,
+ "status": "publicada",
+ "opening": "Quatro histórias para terça-feira: a gripe que, ao contrário do ano passado, ainda não chegou aos centros de saúde, as rendas de Lisboa que subiram mais do que em qualquer outra das 38 cidades europeias comparáveis do Eurostat, sessenta anos de impostos em Portugal e na OCDE e o metano que sobe cada vez mais devagar.",
+ "lead": "gripe-centros-saude-dezembro-2026",
+ "generatedAt": "2026-12-15T08:30:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. A API do INE respondeu com erro 403 do próprio servidor durante toda a execução, o que deixou de fora as candidatas portuguesas que dependiam dela, e nenhuma quinta candidata reuniu dados limpos, licença aberta e uma descoberta forte sem repetir temas das últimas edições.",
+  "Mistura da edição: 2 peças de atualidade (gripe até 13 de dezembro, rendas publicadas a 14 de dezembro) e 2 de descoberta. Comparações oficiais «Portugal e a Europa/OCDE»: duas (rendas e impostos). Fonte fora da estatística oficial: a série da NOAA sobre o metano, de uma agência científica dos EUA (dados vindos de cópia secundária da OWID). Sem Portugal como ângulo principal: metano. Tipos de gráfico: duas linhas, um haltere e colunas.",
+  "Candidatas rejeitadas ou adiadas: dependência energética da UE em 2025 (Eurostat nrg_ind_id; Portugal 65,4%, sem mínimo novo e com muitas peças de energia nas últimas semanas); violência contra as mulheres (Eurostat gbv_vtp_*, só 2021 e só Portugal); homicídios da UNODC («© United Nations») e desigualdade do Luxembourg Income Study (termos de uso próprios), excluídos por licença; uso de IA pelos programadores (Stack Overflow, ODbL, apenas quatro pontos); jornalistas mortos em 2026 (Repórteres sem Fronteiras, sem dados com licença aberta); testamentos vitais e utentes à espera de vaga nos cuidados continuados (SNS, séries com campos incoerentes e lacunas que pedem mais verificação).",
+  "Acesso: no net-check falharam a API do INE (403) e o grapher da OWID (403). O laboratório da NOAA (gml.noaa.gov) foi recusado pelo proxy: o metano veio da cópia da OWID, identificada como secundária. Para a Chave do Dia, o WebFetch e a linha de comandos não chegaram ao Smithsonian, à Heritage Foundation, à AEA, a Berkeley nem ao IGM Forum; as passagens foram confirmadas por pesquisa.",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas depois de três correções obrigatórias nas peças (greve geral de 11-12-2025 na comparação da gripe, média da OCDE de 2025, data de recolha do metano) e de duas na Chave (definição dos 73% de Diamond e Saez e rótulos do esquema), além de várias recomendadas.",
+  "Domínios recusados que fizeram falta: gml.noaa.gov (metano), americanhistory.si.edu e si.edu (guardanapo de Laffer), www.heritage.org (texto de Laffer de 2004), www.aeaweb.org e eml.berkeley.edu (artigo de Diamond e Saez), kentclarkcenter.org (inquérito IGM)."
+ ],
+ "pieces": [
+  {
+   "id": "gripe-centros-saude-dezembro-2026",
+   "slug": "gripe-centros-saude-899-consultas-dezembro-2026",
+   "kind": "atualidade",
+   "theme": "saude",
+   "themeLabel": "Saúde",
+   "vizType": "linha",
+   "vizLabel": "Linhas por época de gripe · outubro a março, 2022/23–2026/27",
+   "interactive": true,
+   "title": "Na semana até 13 de dezembro, os centros de saúde fizeram 899 consultas por gripe. Há um ano, foram 7 603",
+   "question": "A época de gripe deste inverno está a seguir o caminho da do ano passado, que começou cedo e com força?",
+   "finding": "De 7 a 13 de dezembro de 2026, os centros de saúde do continente registaram 899 consultas por gripe; na mesma semana de 2025 foram 7 603, 8,5 vezes as deste ano. Fora das épocas da pandemia, é o valor mais baixo para esta semana desde o início da série, em 2016. Nas urgências hospitalares, 7,5% dos episódios tiveram diagnóstico de infeção respiratória, contra 14,5% há um ano.",
+   "context": "A gripe costuma ganhar força entre o fim de dezembro e fevereiro. Na Europa, a época do inverno passado começou cerca de quatro semanas mais cedo: um novo subclado do vírus A(H3N2), o K, fez subir as consultas em novembro, e o pico, com 10 632 consultas numa semana, veio antes do Natal. Os números do mês mais recente são provisórios e costumam subir na atualização seguinte.",
+   "interpretation": "A diferença não vem de menos atividade nos centros de saúde: a gripe pesou 1,5 em cada mil consultas, contra 14,1 há um ano, embora a semana de 2025 tenha tido menos consultas por causa da greve geral de 11 de dezembro. Uma semana calma também não garante um inverno calmo: em 2023/24, a gripe chegou ao pico em janeiro, com 11 416 consultas numa semana.",
+   "chart": {
+    "type": "lines",
+    "dataset": "gripe-consultas-csp-2022-2026"
+   },
+   "period": "outubro a março, épocas 2022/23 a 2026/27 (2026/27 até 13-12-2026)",
+   "unit": "consultas por semana",
+   "chartTitle": "Consultas por gripe nos centros de saúde do continente, por época (consultas por semana)",
+   "sources": [
+    {
+     "name": "SNS — Portal da Transparência (ACSS), «Atividade do Síndrome Gripal nos Cuidados de Saúde Primários» (atendimentos-nos-csp-gripe, diário por região desde 1-11-2016, atualizado a 14-12-2026)",
+     "url": "https://transparencia.sns.gov.pt/explore/dataset/atendimentos-nos-csp-gripe/",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "SNS — Portal da Transparência (ACSS), «Atividade do Síndrome Gripal nos Cuidados de Saúde Hospitalares» (atividade-sindrome-gripal-csh, urgências, desde 14-9-2025)",
+     "url": "https://transparencia.sns.gov.pt/explore/dataset/atividade-sindrome-gripal-csh/",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "dados.gov.pt — cópia do conjunto da ACSS com a licença CC BY (secundária, usada para confirmar a licença)",
+     "url": "https://dados.gov.pt/datasets/atividade-do-sindrome-gripal-nos-cuidados-de-saude-primarios-1",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "ECDC — Threat Assessment Brief, «Assessing the risk of increasing circulation of A(H3N2) subclade K», 20-11-2025",
+     "url": "https://www.ecdc.europa.eu/en/publications-data/threat-assessment-brief-assessing-risk-influenza-november-2025",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "OMS Europa — comunicado de 17-12-2025 sobre a época de gripe precoce e intensa causada pela nova estirpe",
+     "url": "https://www.who.int/europe/news/item/17-12-2025-more-than-half-of-who-european-region-experiencing-intense--early-influenza-season-driven-by-new-strain",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "method": [
+    "Soma diária das cinco regiões de saúde do continente (Norte, Centro, Lisboa e Vale do Tejo, Alentejo e Algarve) do campo «Nº Consultas Gripe nos CSP», agrupada em semanas de sete dias com as mesmas datas em todas as épocas: a semana de referência vai de 7 a 13 de dezembro e as restantes andam de sete em sete dias, de 28 de setembro–4 de outubro a 22–28 de março. Não são semanas epidemiológicas oficiais. Nos anos bissextos, as semanas depois de fevereiro ficam desfasadas um dia.",
+    "Segundo a ACSS, os dados do mês publicado mais recente são provisórios e costumam aumentar no fim do mês seguinte; não incluem consultas registadas no programa MedicineOne. As épocas da pandemia (2020/21 e 2021/22) quase não tiveram gripe e ficam fora do gráfico; contam-se na tabela de comparação do método (74 e 276 consultas na semana de referência). A percentagem de urgências com infeção respiratória é a média simples dos valores diários de Portugal continental de 7 a 13 de dezembro. Consultas por gripe são diagnósticos clínicos, não casos confirmados em laboratório. Brutos em raw/gripe-csp/. A semana de referência de 2025 inclui a greve geral de 11-12-2025, que reduziu as consultas desse dia para menos de metade (69 624, contra cerca de 160 000 nos dias úteis anteriores); o valor de 2025 fica, por isso, mais baixo do que seria, e a comparação é conservadora."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-15",
+    "note": "Brutos descarregados de novo (idênticos); todos os números recalculados; contexto do subclado K confirmado (ECDC, OMS Europa). Corrigida a interpretação, que atribuía o aumento das consultas totais à atividade quando a semana de 2025 incluiu a greve geral de 11-12-2025; passa a usar consultas de gripe por mil consultas e o método assinala a greve."
+   }
+  },
+  {
+   "id": "rendas-t2-lisboa-cidades-europeias-2026",
+   "slug": "rendas-t2-lisboa-subiram-161-por-cento-desde-2013",
+   "kind": "atualidade",
+   "theme": "portugal",
+   "themeLabel": "Portugal",
+   "vizType": "halteres",
+   "vizLabel": "Halteres 2013 → 2026, com 2019 · 38 cidades, ordenação alternável",
+   "interactive": true,
+   "title": "Desde 2013, a renda de um T2 em Lisboa subiu 161%. Em nenhuma de 38 cidades europeias subiu tanto",
+   "question": "Como se compara a subida das rendas em Lisboa com a de outras cidades europeias, medida da mesma maneira?",
+   "finding": "Nos bairros acompanhados pelo Eurostat, a renda média de um T2 de 90 m² em Lisboa passou de 690 euros por mês em 2013 para 1 800 em 2026, mais 161%. É a maior subida entre 38 cidades europeias, à frente de Reiquiavique (145%) e Sófia (139%); a subida mediana foi de 66%. A maior parte aconteceu até 2019 (mais 117%).",
+   "context": "Todos os anos, o Eurostat e agências imobiliárias registam as rendas de casas comparáveis em bairros escolhidos das capitais europeias e de outras cidades com instituições internacionais, para ajustar os salários dos funcionários europeus. A série saiu a 14 de dezembro. Não mede a renda média de todos os arrendamentos, mas compara o mesmo tipo de casa, no mesmo tipo de bairro, ao longo do tempo.",
+   "interpretation": "Em 2013, Lisboa estava entre as dez cidades mais baratas da lista; em 2026 está na metade mais cara, em 14.º lugar, e já cobra mais por mês do que Madrid. Por metro quadrado continua abaixo, 20 euros contra 25, porque o T2 de referência de Madrid tem 70 m². Desde 2019, a subida abrandou para 20%, com recuos em 2021 e 2024.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "rendas-t2-cidades-europeias-2013-2026"
+   },
+   "period": "2013–2026",
+   "unit": "euros por mês",
+   "chartTitle": "Renda média mensal de um apartamento T2 em 38 cidades europeias (euros por mês)",
+   "sources": [
+    {
+     "name": "Eurostat — Average rent per month in cities by type of dwelling (prc_colc_rents), atualizado a 14-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_colc_rents/default/table",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "Eurostat — Typical dwelling sizes by type of dwelling in each surveyed city (prc_colc_surf), atualizado a 14-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_colc_surf/default/table",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "Eurostat — metadados das rendas nas cidades (prc_colc_rents_esms)",
+     "url": "https://ec.europa.eu/eurostat/cache/metadata/en/prc_colc_rents_esms.htm",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "method": [
+    "Renda média mensal de um apartamento de dois quartos (T2), em euros, no inquérito anual às agências imobiliárias organizado pelo Eurostat, pelo serviço de remunerações das Organizações Coordenadas e pelos institutos de estatística, para calcular os coeficientes de correção dos salários dos funcionários da UE. Os bairros são escolhidos por serem comparáveis aos dos funcionários em Bruxelas e são revistos todos os anos. Os valores vêm arredondados (em geral, a dezenas de euros). As casas inquiridas são de qualidade boa a muito boa, construídas ou renovadas nos últimos dez anos e sem mobília; por isso, os valores não são comparáveis com os índices nacionais de rendas de todos os contratos (como o usado na peça de 10-11-2026, que dava uma subida de 36% em Portugal desde 2015).",
+    "Ficam as 38 cidades com valores em 2013 e 2026 e com a mesma área de referência do T2 em todos os anos (Lisboa 90 m², Madrid 70 m²); Podgorica sai porque a área mudou de 70 para 90 m²; Karlsruhe, Bona e Culham não têm 2026, e Sarajevo e Pristina não têm 2013. O próprio Eurostat avisa que a série foi pensada para comparar cidades no mesmo ano e que a evolução no tempo deve ser lida com cuidado; nas cidades fora da zona euro, os valores em euros dependem também da taxa de câmbio de julho de cada ano. As subidas são variações percentuais nominais, sem descontar a inflação. Brutos em raw/rendas-cidades/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-15",
+    "note": "Brutos idênticos à API do Eurostat; 38 cidades, posições, percentagens e áreas recalculadas; metodologia confirmada nos metadados. Acrescentados ao método o tipo de casas inquiridas, as cidades excluídas e a diferença face aos índices nacionais de rendas."
+   }
+  },
+  {
+   "id": "carga-fiscal-portugal-ocde-1965-2025",
+   "slug": "impostos-portugal-ocde-1965-2025",
+   "kind": "descoberta",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "linha",
+   "vizLabel": "Linhas com cursor · 1965–2025",
+   "interactive": true,
+   "title": "Em 1965, Portugal cobrava em impostos 15,7% do PIB, muito abaixo da média da OCDE. Desde 2013, fica sempre acima",
+   "question": "Como mudou o peso dos impostos em Portugal em sessenta anos, comparado com os outros países da OCDE?",
+   "finding": "Segundo a OCDE, os impostos e contribuições sociais cobrados em Portugal subiram de 15,7% do PIB em 1965 para 35,4% em 2025, mais 19,8 pontos. Entre os 22 países com dados desde 1965, só Espanha (23,4 pontos) e Grécia (22,6) subiram mais. Portugal passou de 9,2 pontos abaixo da média da OCDE para 1,2 acima e está acima em todos os anos desde 2013.",
+   "context": "A OCDE publicou a 10 de dezembro as Revenue Statistics 2026, com dados de 1965 a 2025. A medida soma os impostos e as contribuições obrigatórias para a segurança social cobrados por todas as administrações públicas e divide-os pelo PIB. Em 2025, a média dos países membros chegou a 34,2%, a mais alta da série; o valor de 2025 é preliminar e ainda falta para a Austrália e o Japão.",
+   "interpretation": "Em 1965, Portugal tinha a terceira carga fiscal mais baixa desses 22 países. A subida coincidiu com a democratização e a expansão do Estado social, como em Espanha e na Grécia, que partiram de níveis próximos. O máximo português foi em 2022, com 35,9%. Em 2025, 18 dos 36 países com dados cobravam mais do que Portugal, incluindo Espanha (37,6%).",
+   "chart": {
+    "type": "lines",
+    "dataset": "carga-fiscal-ocde-1965-2025"
+   },
+   "period": "1965–2025",
+   "unit": "% do PIB",
+   "chartTitle": "Receita fiscal em Portugal, Espanha, Grécia e média da OCDE (% do PIB)",
+   "sources": [
+    {
+     "name": "OCDE — Revenue Statistics 2026, «Revenue Statistics in OECD member countries – Comparative tax revenues» (DSD_REV_COMP_OECD@DF_RSOECD, versão 2.0), publicado a 10-12-2026",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,2.0/.TAX_REV.S13._T._T.PT_B1GQ.A?startPeriod=1965&format=csvfilewithlabels",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "OCDE — comunicado de imprensa «Labour taxes push tax revenues in OECD countries to new high in 2025», dezembro de 2026",
+     "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/labour-taxes-push-tax-revenues-in-oecd-countries-to-new-high-in-2025.html",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "method": [
+    "Receita fiscal total das administrações públicas (código S13), incluindo contribuições obrigatórias para a segurança social, em percentagem do PIB, tal como harmonizada pela OCDE (pode diferir ligeiramente da carga fiscal publicada pelo INE). A média da OCDE é a média simples dos países membros com dados em cada ano: em 1965 inclui menos países do que hoje, porque vários só têm dados a partir dos anos 1990; em 2025, sem dados para a Austrália e o Japão, a OCDE estima a média aplicando a variação média dos restantes 36 países à média de 2024.",
+    "Os 22 países com dados em 1965 e 2025 são os usados na comparação das subidas; a Austrália e o Japão não têm 2025. O valor de 2025 é preliminar. A coincidência temporal com a democratização não demonstra uma causa única. Brutos em raw/carga-fiscal-ocde/. As diferenças em pontos são calculadas com os valores não arredondados."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-15",
+    "note": "Brutos idênticos à API da OCDE; todos os valores e posições recalculados; nota da OCDE sobre Portugal confirma 35,4% e o máximo de 2022. Corrigida a definição da média de 2025 (estimada pela OCDE para a Austrália e o Japão)."
+   }
+  },
+  {
+   "id": "metano-subida-mais-lenta-desde-2011",
+   "slug": "metano-atmosfera-subida-mais-lenta-2026",
+   "kind": "descoberta",
+   "theme": "ambiente",
+   "themeLabel": "Ambiente",
+   "vizType": "colunas",
+   "vizLabel": "Colunas · 1985–2026",
+   "interactive": true,
+   "title": "O metano na atmosfera continua a subir, mas em 2026 ao ritmo mais lento desde 2011",
+   "question": "Depois da subida recorde de 2020 a 2022, o metano no ar continua a acelerar?",
+   "finding": "De janeiro a agosto de 2026, a concentração média global de metano ficou 4,1 partes por mil milhões (ppb) acima da do mesmo período de 2025, segundo a NOAA. Por esta medida, é a subida mais pequena desde 2011 e menos de um quarto da de 2022 (17,8 ppb), a maior por esta medida. Em 2025, a concentração média foi de 1 936 ppb, cerca de 2,8 vezes a de 1743 medida nos núcleos de gelo.",
+   "context": "O metano é o segundo gás com efeito de estufa mais importante causado pela atividade humana, depois do CO₂: aquece muito mais por tonelada, mas dura cerca de uma década no ar. Vem de zonas húmidas, gado, arrozais, aterros e da extração de combustíveis fósseis. Quase estabilizou entre 1999 e 2006, voltou a subir e acelerou de 2020 a 2022, por razões ainda debatidas.",
+   "interpretation": "Ainda não se sabe se o abrandamento vai durar: os dados de 2026 são provisórios, só chegam a agosto, e a subida oscila muito de ano para ano. Também não significa que as emissões caíram, porque a concentração sobe sempre que as emissões superam o que a atmosfera destrói. Em 2021, mais de cem países comprometeram-se com um corte coletivo de pelo menos 30% das emissões de metano até 2030, face a 2020.",
+   "chart": {
+    "type": "columns",
+    "dataset": "metano-subida-anual-1985-2026"
+   },
+   "period": "1985–2026 (2026 até agosto)",
+   "unit": "partes por mil milhões (ppb)",
+   "chartTitle": "Aumento da concentração média global de metano face ao ano anterior, janeiro a agosto (partes por mil milhões)",
+   "sources": [
+    {
+     "name": "NOAA Global Monitoring Laboratory — Trends in Atmospheric Methane, média global mensal à superfície (Lan, Thoning e Dlugokencky), versão de 19-11-2026, recolhida pela OWID a 10-12-2026",
+     "url": "https://gml.noaa.gov/ccgg/trends_ch4/",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "Our World in Data — catálogo, «Monthly greenhouse gas concentration» (garden/climate/2026-12-10/ghg_concentration; cópia secundária usada para descarregar os dados)",
+     "url": "https://catalog.ourworldindata.org/garden/climate/2026-12-10/ghg_concentration/ghg_concentration.meta.json",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "EPA — Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases (núcleos de gelo), via OWID long_run_ghg_concentration (cópia secundária)",
+     "url": "https://catalog.ourworldindata.org/garden/climate/2026-12-10/long_run_ghg_concentration/long_run_ghg_concentration.meta.json",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "NOAA Research — «Increase in atmospheric methane set another record during 2021», 7-4-2022",
+     "url": "https://research.noaa.gov/2022/04/07/increase-in-atmospheric-methane-set-another-record-during-2021/",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "NASA Earth Observatory — «Why methane surged in 2020» (sobre Peng et al., Nature, 2022)",
+     "url": "https://science.nasa.gov/earth/earth-observatory/why-methane-surged-in-2020-150967",
+     "accessed": "2026-12-15"
+    },
+    {
+     "name": "AIE — Global Methane Pledge (ficha da política)",
+     "url": "https://www.iea.org/policies/14258-global-methane-pledge",
+     "accessed": "2026-12-15"
+    }
+   ],
+   "method": [
+    "Cada coluna é a diferença entre a concentração média de janeiro a agosto de um ano e a de janeiro a agosto do ano anterior, calculada a partir da média global mensal da NOAA. Usam-se só esses oito meses em todos os anos para poder incluir 2026, que só tem dados até agosto; a série começa em julho de 1983, por isso a primeira comparação possível é 1985. Esta medida não é a «subida anual» oficial da NOAA, que compara o início e o fim de cada ano da tendência sem sazonalidade: por essa medida, a NOAA deu 2021 como o ano recorde (cerca de 17 ppb).",
+    "Os valores recentes da NOAA são preliminares e podem ser revistos. O valor de 1743 vem da compilação de núcleos de gelo da EPA e é um único ponto. O endereço da NOAA (gml.noaa.gov) foi recusado pelo proxy deste ambiente; os dados vieram da cópia da OWID (licença CC BY 4.0). Brutos em raw/metano/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-15",
+    "note": "Brutos coincidentes com o feather da OWID; subidas de janeiro a agosto recalculadas; vida do metano, recorde oficial de 2021 e Compromisso Global do Metano confirmados por pesquisa (gml.noaa.gov recusado pelo proxy). Corrigidas a data de recolha da OWID e a meta coletiva do compromisso; medida não oficial assinalada."
+   }
+  }
+ ],
+ "chave": {
+  "id": "curva-de-laffer",
+  "axis": "economia",
+  "axisLabel": "Economia e finanças",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "A curva de Laffer",
+  "concept": "A ideia de que, para um dado imposto, existe uma taxa que maximiza a receita: abaixo dela, subir a taxa aumenta o que se cobra; acima dela, baixar a taxa aumenta o que se cobra, porque as pessoas trabalham, declaram ou investem menos quando a taxa é muito alta.",
+  "lesson": [
+   "Em 1974, em Washington, o economista Arthur Laffer terá desenhado num guardanapo, para Dick Cheney e Donald Rumsfeld, que nesse ano passaram a dirigir o gabinete da Casa Branca de Gerald Ford, uma curva que liga a taxa de imposto à receita. Um guardanapo com a curva, dedicado a Rumsfeld, está no Museu Nacional de História Americana. Laffer diz não se lembrar bem desse encontro e que o guardanapo do museu foi desenhado anos depois.",
+   "O raciocínio é aritmético. Com uma taxa de 0%, o Estado não cobra nada; com uma taxa de 100%, quase ninguém trabalha ou declara rendimentos para entregar tudo, e a receita volta a ser quase nula. Entre os dois extremos há um máximo. É como o preço de um parque de estacionamento: barato demais rende pouco, caro demais fica vazio.",
+   "A curva diz que o máximo existe, mas não onde está. Diamond e Saez estimaram em 2011 que, nos EUA, a taxa marginal máxima que maximiza a receita, somando todos os impostos sobre o rendimento do último escalão, rondaria os 73%; uma revisão crítica de modelos de longo prazo aponta para 22% a 49%. Por isso, a curva serve tanto para defender cortes de impostos como para os contestar."
+  ],
+  "diagram": {
+   "title": "Entre 0% e 100% há um máximo",
+   "svg": "<svg viewBox=\"0 0 340 250\" role=\"img\" aria-label=\"Esquema da curva de Laffer. O eixo horizontal é a taxa de um imposto, de 0% a 100%; o eixo vertical é a receita cobrada. A curva começa em zero com uma taxa de 0%, sobe até um máximo e volta a zero perto dos 100%. À esquerda do máximo, subir a taxa aumenta a receita; à direita, baixar a taxa aumenta a receita. A posição do máximo está marcada com um ponto de interrogação, porque não é conhecida com rigor e varia com o imposto, o país e o prazo.\"><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><line x1=\"40\" y1=\"200\" x2=\"326\" y2=\"200\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.2\" marker-end=\"url(#chave-seta)\"/><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"22\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.2\" marker-end=\"url(#chave-seta)\"/><text x=\"40\" y=\"16\" font-size=\"11\" fill=\"var(--key-ink-2)\">Receita</text><text x=\"40\" y=\"216\" font-size=\"11\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\">0%</text><text x=\"300\" y=\"216\" font-size=\"11\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\">100%</text><text x=\"170\" y=\"236\" font-size=\"11\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\">Taxa do imposto</text><rect x=\"126\" y=\"40\" width=\"72\" height=\"160\" fill=\"rgba(200,144,42,.16)\"/><path d=\"M40,200 C90,60 140,48 165,52 C200,58 260,120 300,200\" fill=\"none\" stroke=\"var(--key-acc)\" stroke-width=\"2.4\"/><circle cx=\"162\" cy=\"51\" r=\"4\" fill=\"var(--key-acc)\"/><text x=\"162\" y=\"36\" font-size=\"12\" font-weight=\"700\" fill=\"var(--key-ink)\" text-anchor=\"middle\">máximo: onde?</text><text x=\"58\" y=\"178\" font-size=\"10.5\" fill=\"var(--key-ink)\">subir a taxa</text><text x=\"58\" y=\"192\" font-size=\"10.5\" fill=\"var(--key-ink)\">aumenta a receita</text><text x=\"282\" y=\"174\" font-size=\"10.5\" fill=\"var(--key-ink)\" text-anchor=\"end\">baixar a taxa</text><text x=\"282\" y=\"188\" font-size=\"10.5\" fill=\"var(--key-ink)\" text-anchor=\"end\">aumenta a receita</text><line x1=\"162\" y1=\"56\" x2=\"162\" y2=\"200\" stroke=\"var(--key-rule)\" stroke-dasharray=\"3 3\"/></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais. A curva real não tem de ser simétrica, e o máximo muda com o imposto, o país e o prazo considerado."
+  },
+  "aside": "Laffer não reclamou a invenção. Num texto de 2004 para a Heritage Foundation, cita antecessores como o historiador Ibn Khaldun, que no século XIV escreveu na «Muqaddimah» que, no início de uma dinastia, os impostos rendem muito com taxas baixas e, no fim, rendem pouco com taxas altas. O nome «curva de Laffer» foi popularizado pelo jornalista Jude Wanniski num artigo de 1978.",
+  "application": "A curva aparece nos debates sobre o escalão máximo do IRS e sobre o IRC, nos impostos sobre o tabaco e o álcool, em que taxas muito altas alimentam o contrabando, e nas amnistias fiscais. Também ajuda a ler a carga fiscal: a carga fiscal de 35,4% do PIB em Portugal em 2025 não é uma taxa marginal e, sozinha, não diz de que lado do máximo está cada imposto.",
+  "motto": "Entre zero e cem há sempre um máximo; o difícil é saber onde fica.",
+  "sources": [
+   {
+    "name": "Smithsonian, National Museum of American History — «Laffer Curve Napkin» (objeto 2014.3025.01, datado de 13-9-1974, oferta de Patricia Koyce Wanniski)",
+    "url": "https://si.edu/object/laffer-curve-napkin:nmah_1439217",
+    "accessed": "2026-12-15"
+   },
+   {
+    "name": "The New York Times — «This Is Not Arthur Laffer's Famous Napkin», 13-10-2017 (cópia em PDF no sítio do Smithsonian)",
+    "url": "https://torch.si.edu/wp-content/uploads/2017/10/This-Is-Not-Arthur-Laffer%E2%80%99s-Famous-Napkin-The-New-York-Times-10.13.17.pdf",
+    "accessed": "2026-12-15"
+   },
+   {
+    "name": "Arthur B. Laffer — «The Laffer Curve: Past, Present, and Future», Heritage Foundation, Backgrounder n.º 1765, 1-6-2004",
+    "url": "https://www.heritage.org/taxes/report/the-laffer-curve-past-present-and-future",
+    "accessed": "2026-12-15"
+   },
+   {
+    "name": "Peter Diamond e Emmanuel Saez — «The Case for a Progressive Tax: From Basic Research to Policy Recommendations», Journal of Economic Perspectives, 25(4), 2011",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/jep.25.4.165",
+    "accessed": "2026-12-15"
+   },
+   {
+    "name": "Alan Reynolds — «Optimal Top Tax Rates: A Review and Critique», Cato Journal, outono de 2019",
+    "url": "https://www.cato.org/cato-journal/fall-2019/optimal-top-tax-rates-review-critique",
+    "accessed": "2026-12-15"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: que existe uma taxa que maximiza a receita é consensual entre economistas, porque decorre dos extremos de 0% e 100%; onde fica essa taxa para cada imposto, e se um corte concreto se paga a si próprio, é debatido. A estimativa de 73% de Diamond e Saez refere-se à taxa marginal combinada (impostos federal, estaduais e locais sobre o rendimento, Medicare e impostos sobre o consumo), é estática e supõe uma elasticidade do rendimento tributável de 0,25; os valores de 22% a 49% são do resumo de modelos dinâmicos feito por Reynolds (2019), um crítico da estimativa.",
+   "A história do guardanapo é contada por Wanniski; a data do jantar é discutida (o guardanapo do museu tem 13-9-1974, uma semana antes de Rumsfeld assumir a chefia do gabinete; Wanniski aponta para dezembro de 1974, as memórias de Rumsfeld de 2011 para setembro de 1975, e há relatos de que Rumsfeld não esteve presente). Os sítios do Smithsonian, da Heritage Foundation, da AEA e de Berkeley não abriram neste ambiente; as passagens foram confirmadas por pesquisa. A analogia do parque de estacionamento serve para explicar, não para provar."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-15",
+   "note": "Rotação e factos confirmados por pesquisa (sítios do Smithsonian, Heritage, AEA, Cato e Berkeley recusados pelo proxy). Corrigidas a definição dos 73% de Diamond e Saez (taxa marginal combinada, não só o imposto federal) e os rótulos do esquema que a curva atravessava; ajustadas a cronologia de Rumsfeld e a atribuição dos 22–49%."
+  }
+ }
+}

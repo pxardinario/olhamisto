@@ -2,50 +2,6 @@
  "_sobre": "Lista de espera editorial. Cada edição começa por aqui (ver AGENTS.md e docs/politica-editorial.md). Estados: pronta (dados e licença confirmados, falta produzir), bloqueada (falta resolver o campo bloqueio), descartada (não insistir; motivo em bloqueio). Não é publicada no site.",
  "candidatas": [
   {
-   "id": "altura-europeus-ncd-risc",
-   "tema": "ciencia",
-   "ideia": "Altura média por geração, 1896–1996: os portugueses cresceram 14 cm e continuam entre os mais baixos da Europa ocidental",
-   "fonte": "NCD-RisC (2016), «A century of trends in adult human height», eLife; cópia em owid-datasets («Human Height - NCD RisC (2017)»)",
-   "licenca": "Por confirmar: o artigo é CC BY 4.0, mas a licença dos dados descarregáveis não foi confirmada",
-   "estado": "descartada",
-   "bloqueio": "2026-11-10: ncdrisc.org e elifesciences.org inacessíveis neste ambiente; o datapackage da OWID não indica licença. Pedir ao Pedro para autorizar ncdrisc.org ou encontrar a declaração de licença. 2026-12-04: o Pedro desbloqueou ncdrisc.org; o domínio responde pela linha de comandos. Tentar de novo (confirmar a licença). 2026-12-07: ncdrisc.org responde, mas a página de descargas diz «© Copyright 2026 NCD Risk Factor Collaboration. All Rights Reserved»; sem licença aberta para os dados. Descartada: licença.",
-   "registada": "2026-11-10",
-   "tentativas": 2
-  },
-  {
-   "id": "castanha-portugal",
-   "tema": "agricultura",
-   "ideia": "Castanha em Portugal: a área de castanheiro cresceu, a produção não",
-   "fonte": "Eurostat apro_cpsh1 (F4400)",
-   "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "descartada",
-   "bloqueio": "2026-11-10: salto da área de 41 para 52 mil ha em 2019, sem salto na produção; confirmar nos metadados do INE se é quebra de método (recenseamento agrícola de 2019). 2026-11-12: adiada outra vez (seria a segunda peça agrícola em três edições); a quebra de 2019 continua por confirmar nos metadados do INE. 2026-11-30: descartada para manter a lista com 30 entradas ativas; a quebra de 2019 continua por esclarecer.",
-   "registada": "2026-11-10",
-   "tentativas": 2
-  },
-  {
-   "id": "populacao-ex-urss-1991-2024",
-   "tema": "geopolitica",
-   "ideia": "População dos 15 países da antiga URSS desde 1991: o Leste europeu encolheu, a Ásia Central quase duplicou",
-   "fonte": "Banco Mundial SP.POP.TOTL (API)",
-   "licenca": "CC BY 4.0",
-   "estado": "descartada",
-   "bloqueio": "2026-11-11: definições territoriais incompatíveis entre países e anos (Crimeia e territórios ocupados na Ucrânia, Transnístria, Abecásia e Ossétia do Sul); a série ucraniana cai 3,2 milhões de 2022 para 2023. Só avançar com os metadados do Banco Mundial/ONU sobre cobertura territorial de cada país. 2026-11-27: descartada para manter a lista com 30 entradas ativas; bloqueio sem solução à vista.",
-   "registada": "2026-11-11",
-   "tentativas": 1
-  },
-  {
-   "id": "voto-popular-compacto-eua",
-   "tema": "politica",
-   "ideia": "O pacto interestadual do voto popular nos EUA: quantos votos eleitorais faltam para os 270",
-   "fonte": "National Archives (votos eleitorais por estado); leis estaduais",
-   "licenca": "Domínio público (governo dos EUA)",
-   "estado": "descartada",
-   "bloqueio": "2026-11-11: sem fonte primária acessível pela linha de comandos para a lista de estados aderentes; archives.gov não testado. 2026-11-25: descartada para manter a lista com 30 entradas ativas; tema interno dos EUA sem fonte primária acessível.",
-   "registada": "2026-11-11",
-   "tentativas": 1
-  },
-  {
    "id": "many-analysts-arbitros",
    "tema": "comportamento",
    "ideia": "29 equipas de investigadores, os mesmos dados (cartões vermelhos e cor da pele dos futebolistas), respostas diferentes: Silberzahn et al. (2018), «Many Analysts, One Data Set»",
@@ -55,17 +11,6 @@
    "bloqueio": "2026-11-13: osf.io responde, mas os ficheiros estão em files.osf.io e api.osf.io, que o proxy recusa (403). Procurar uma cópia no GitHub dos resultados por equipa (tabela do artigo) ou pedir ao Pedro para autorizar files.osf.io. 2026-12-04: o Pedro desbloqueou files.osf.io; o domínio responde pela linha de comandos. Tentar de novo (confirmar a licença). 2026-12-07: api.osf.io voltou a ser recusado pelo proxy (403), e sem a API não se listam os ficheiros do projeto. Pedir ao Pedro para autorizar api.osf.io. 2026-12-08: api.osf.io continua recusado pelo proxy (403). Terceira tentativa falhada: descartada até o Pedro autorizar api.osf.io. 2026-12-08 (tarde): o Pedro desbloqueou api.osf.io; a API responde e lista os subprojetos (47tnc «Dataset», c9mkx «Results: Data»). Licença CC0. Pronta para produzir. 2026-12-09: a API lista os ficheiros (subprojeto c9mkx, p. ex. «Crowdsourcing Effects in OR.csv»), mas a descarga (osf.io/download/… e files.osf.io) redireciona para o armazenamento do OSF em idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com, recusado pelo proxy (403). Pedir ao Pedro para autorizar esse domínio; não se encontrou cópia no GitHub.",
    "registada": "2026-11-13",
    "tentativas": 4
-  },
-  {
-   "id": "emprego-publico-2019-2026",
-   "tema": "portugal",
-   "ideia": "Trabalhadores das administrações públicas contra o emprego total, a propósito da greve da função pública de 20/11 e do OE2027",
-   "fonte": "DGAEP, «Evolução do número de trabalhadores na Administração Pública» (dados.gov.pt, CC BY 4.0, trimestral desde 2019); Boletim Estatístico do Emprego Público para séries mais longas",
-   "licenca": "CC BY 4.0",
-   "estado": "descartada",
-   "bloqueio": "2026-11-13: o ficheiro do dados.gov.pt só começa em 2019 (690 mil → 768 mil, peso no emprego total estável em 14%); sem história clara. Precisa da série longa desde 2011 (Boletim Estatístico, xlsx no dados.gov.pt) para mostrar a troika e a recuperação. 2026-11-19: a peça de hoje usou a remuneração base média da DGAEP (dados.gov.pt, trimestral desde dez. 2011). O BOEP n.º 28 (xlsx no dados.gov.pt) tem o emprego por subsetor e ministério desde dez. 2011 (quadros Q.1.1.x a Q.1.4.x), o que resolve a série longa; falta uma história própria. 2026-12-01: descartada para manter a lista com 30 entradas ativas; sem dados completos acessíveis.",
-   "registada": "2026-11-13",
-   "tentativas": 1
   },
   {
    "id": "emigracao-permanente-1992-2025",
@@ -139,8 +84,8 @@
    "ideia": "Rendimento disponível bruto ajustado das famílias por habitante, em PPC, 2014–2025: Portugal passou de 80% para 86% da média da UE; Polónia e Lituânia quase alcançaram",
    "fonte": "Eurostat tec00113",
    "licenca": "Eurostat: reutilização com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-19: dados acessíveis (atualizados a 16/11/2026), mas sem descoberta forte e seria mais uma comparação Portugal–UE. Usar só com um ângulo novo (p. ex. regiões ou contraste com o PIB por habitante).",
+   "estado": "descartada",
+   "bloqueio": "2026-11-19: dados acessíveis (atualizados a 16/11/2026), mas sem descoberta forte e seria mais uma comparação Portugal–UE. Usar só com um ângulo novo (p. ex. regiões ou contraste com o PIB por habitante). 2026-12-15: descartada para manter a lista com 30 entradas ativas (sem ângulo novo).",
    "registada": "2026-11-19",
    "tentativas": 1
   },
@@ -392,8 +337,8 @@
    "ideia": "Comparação europeia da idade dos gestores agrícolas em 2023, quando o Eurostat publicar os países em falta (Espanha, Itália, Grécia, Polónia, Bulgária, Lituânia, Eslovénia) e o total da UE",
    "fonte": "Eurostat ef_m_farmang",
    "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-04: a peça de Portugal saiu hoje (agricultores-idade-portugal-2023); voltar só com a UE completa e um ângulo novo (p. ex. sucessão ou dimensão económica).",
+   "estado": "descartada",
+   "bloqueio": "2026-12-04: a peça de Portugal saiu hoje (agricultores-idade-portugal-2023); voltar só com a UE completa e um ângulo novo (p. ex. sucessão ou dimensão económica). 2026-12-15: descartada para manter a lista com 30 entradas ativas (sem ângulo novo).",
    "registada": "2026-12-04",
    "tentativas": 1
   },
@@ -483,6 +428,28 @@
    "estado": "descartada",
    "bloqueio": "2026-12-14: licença do UN Comtrade sem reutilização pública clara. Só voltar com uma fonte aberta (p. ex. Eurostat env_wasship ou comext para a UE).",
    "registada": "2026-12-14",
+   "tentativas": 1
+  },
+  {
+   "id": "rncci-espera-cuidados-continuados",
+   "tema": "saude",
+   "ideia": "Utentes à espera de vaga na Rede Nacional de Cuidados Continuados Integrados: máximo de cerca de 3 000 em agosto de 2026, contra cerca de 1 400 no fim de 2016",
+   "fonte": "SNS — Portal da Transparência, conjunto rncci-episodios (diário por região e tipologia desde 2016-12-15)",
+   "licenca": "sem licença no portal; termos do dados.gov.pt (CC BY 4.0), decisão do Pedro de 2026-11-11",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-15: a série diária tem meses inteiros em falta em 2017 e 2019 e tipologias que aparecem e desaparecem (p. ex. USO/IA, EAD/IA, EDSCP); confirmar na descrição do conjunto o que conta como «episódio» e se inclui quem espera em casa ou no hospital antes de publicar.",
+   "registada": "2026-12-15",
+   "tentativas": 1
+  },
+  {
+   "id": "dependencia-energetica-ue-2025",
+   "tema": "energia",
+   "ideia": "Dependência energética: Portugal importava 88,6% da energia em 2005 e 65,4% em 2025; abaixo de Espanha desde 2020",
+   "fonte": "Eurostat nrg_ind_id (atualizado a 11-12-2026, até 2025)",
+   "licenca": "Eurostat, reutilização com atribuição",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-15: dados acessíveis e limpos, mas sem mínimo novo em 2025 (64,5% em 2024) e muitas peças de energia nas últimas semanas; voltar com um ângulo novo (p. ex. por produto ou com a autossuficiência nrg_ind_esr).",
+   "registada": "2026-12-15",
    "tentativas": 1
   }
  ]

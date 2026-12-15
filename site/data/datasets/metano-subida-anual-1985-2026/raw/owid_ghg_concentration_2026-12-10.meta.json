@@ -1,0 +1,219 @@
+{
+  "short_name": "ghg_concentration",
+  "title": "Monthly greenhouse gas concentration",
+  "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "climate",
+    "short_name": "ghg_concentration",
+    "title": "Trends in Atmospheric Nitrous Oxide",
+    "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+    "is_public": true,
+    "version": "2026-12-10",
+    "update_period_days": 60,
+    "non_redistributable": false,
+    "dataset_page": false,
+    "owners": [
+      "Pablo Rosado"
+    ],
+    "source_checksum": "95e3430ba5a50cc4049094189f2ea6d6"
+  },
+  "primary_key": [
+    "location",
+    "date"
+  ],
+  "dimensions": [
+    {
+      "name": "location",
+      "slug": "location"
+    },
+    {
+      "name": "date",
+      "slug": "date"
+    }
+  ],
+  "fields": {
+    "location": {},
+    "date": {},
+    "co2_concentration": {
+      "title": "Monthly concentration of atmospheric carbon dioxide",
+      "description_short": "Measured in parts per million.",
+      "origins": [
+        {
+          "producer": "NOAA Global Monitoring Laboratory",
+          "title": "Trends in Atmospheric Carbon Dioxide",
+          "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+          "citation_full": "National Oceanic and Atmospheric Administration (NOAA) Global Monitoring Laboratory, Boulder, Colorado, USA (https://gml.noaa.gov) \u2013 Trends in Atmospheric Carbon Dioxide.\n\nLan, X., Tans, P. and K.W. Thoning: Trends in globally-averaged CO2 determined from NOAA Global Monitoring Laboratory measurements. https://doi.org/10.15138/9N0H-ZH07",
+          "attribution": "NOAA Global Monitoring Laboratory \u2013 Trends in Atmospheric Carbon Dioxide (2026)",
+          "attribution_short": "NOAA/GML",
+          "url_main": "https://gml.noaa.gov/ccgg/trends/gl_data.html",
+          "url_download": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_gl.csv",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-11-19",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://gml.noaa.gov/about/disclaimer.html"
+          }
+        }
+      ],
+      "unit": "parts per million",
+      "short_unit": "ppm",
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change"
+        ]
+      }
+    },
+    "co2_concentration_yearly_average": {
+      "title": "Rolling yearly average of the concentration of atmospheric carbon dioxide",
+      "description_short": "Measured in parts per million.",
+      "origins": [
+        {
+          "producer": "NOAA Global Monitoring Laboratory",
+          "title": "Trends in Atmospheric Carbon Dioxide",
+          "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+          "citation_full": "National Oceanic and Atmospheric Administration (NOAA) Global Monitoring Laboratory, Boulder, Colorado, USA (https://gml.noaa.gov) \u2013 Trends in Atmospheric Carbon Dioxide.\n\nLan, X., Tans, P. and K.W. Thoning: Trends in globally-averaged CO2 determined from NOAA Global Monitoring Laboratory measurements. https://doi.org/10.15138/9N0H-ZH07",
+          "attribution": "NOAA Global Monitoring Laboratory \u2013 Trends in Atmospheric Carbon Dioxide (2026)",
+          "attribution_short": "NOAA/GML",
+          "url_main": "https://gml.noaa.gov/ccgg/trends/gl_data.html",
+          "url_download": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_gl.csv",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-11-19",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://gml.noaa.gov/about/disclaimer.html"
+          }
+        }
+      ],
+      "unit": "parts per million",
+      "short_unit": "ppm",
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change"
+        ]
+      }
+    },
+    "ch4_concentration": {
+      "title": "Monthly concentration of atmospheric methane",
+      "description_short": "Measured in parts per billion.",
+      "origins": [
+        {
+          "producer": "NOAA Global Monitoring Laboratory",
+          "title": "Trends in Atmospheric Methane",
+          "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+          "citation_full": "National Oceanic and Atmospheric Administration (NOAA) Global Monitoring Laboratory, Boulder, Colorado, USA (https://gml.noaa.gov) \u2013 Trends in Atmospheric Methane.\n\nLan, X., K.W. Thoning, and E.J. Dlugokencky: Trends in globally-averaged CH4, N2O, and SF6 determined from NOAA Global Monitoring Laboratory measurements. https://doi.org/10.15138/P8XG-AA10",
+          "attribution": "NOAA Global Monitoring Laboratory \u2013 Trends in Atmospheric Methane (2026)",
+          "attribution_short": "NOAA/GML",
+          "url_main": "https://gml.noaa.gov/ccgg/trends_ch4/",
+          "url_download": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_mm_gl.csv",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-11-19",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://gml.noaa.gov/about/disclaimer.html"
+          }
+        }
+      ],
+      "unit": "parts per billion",
+      "short_unit": "ppb",
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change"
+        ]
+      }
+    },
+    "ch4_concentration_yearly_average": {
+      "title": "Rolling yearly average of the concentration of atmospheric methane",
+      "description_short": "Measured in parts per billion.",
+      "origins": [
+        {
+          "producer": "NOAA Global Monitoring Laboratory",
+          "title": "Trends in Atmospheric Methane",
+          "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+          "citation_full": "National Oceanic and Atmospheric Administration (NOAA) Global Monitoring Laboratory, Boulder, Colorado, USA (https://gml.noaa.gov) \u2013 Trends in Atmospheric Methane.\n\nLan, X., K.W. Thoning, and E.J. Dlugokencky: Trends in globally-averaged CH4, N2O, and SF6 determined from NOAA Global Monitoring Laboratory measurements. https://doi.org/10.15138/P8XG-AA10",
+          "attribution": "NOAA Global Monitoring Laboratory \u2013 Trends in Atmospheric Methane (2026)",
+          "attribution_short": "NOAA/GML",
+          "url_main": "https://gml.noaa.gov/ccgg/trends_ch4/",
+          "url_download": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_mm_gl.csv",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-11-19",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://gml.noaa.gov/about/disclaimer.html"
+          }
+        }
+      ],
+      "unit": "parts per billion",
+      "short_unit": "ppb",
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change"
+        ]
+      }
+    },
+    "n2o_concentration": {
+      "title": "Monthly concentration of atmospheric nitrous oxide",
+      "description_short": "Measured in parts per billion.",
+      "origins": [
+        {
+          "producer": "NOAA Global Monitoring Laboratory",
+          "title": "Trends in Atmospheric Nitrous Oxide",
+          "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+          "citation_full": "National Oceanic and Atmospheric Administration (NOAA) Global Monitoring Laboratory, Boulder, Colorado, USA (https://gml.noaa.gov) \u2013 Trends in Atmospheric Nitrous Oxide.\n\nLan, X., K.W. Thoning, and E.J. Dlugokencky: Trends in globally-averaged CH4, N2O, and SF6 determined from NOAA Global Monitoring Laboratory measurements. https://doi.org/10.15138/P8XG-AA10",
+          "attribution": "NOAA Global Monitoring Laboratory \u2013 Trends in Atmospheric Nitrous Oxide (2026)",
+          "attribution_short": "NOAA/GML",
+          "url_main": "https://gml.noaa.gov/ccgg/trends_n2o/",
+          "url_download": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_mm_gl.csv",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-11-19",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://gml.noaa.gov/about/disclaimer.html"
+          }
+        }
+      ],
+      "unit": "parts per billion",
+      "short_unit": "ppb",
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change"
+        ]
+      }
+    },
+    "n2o_concentration_yearly_average": {
+      "title": "Rolling yearly average of the concentration of atmospheric nitrous oxide",
+      "description_short": "Measured in parts per billion.",
+      "origins": [
+        {
+          "producer": "NOAA Global Monitoring Laboratory",
+          "title": "Trends in Atmospheric Nitrous Oxide",
+          "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+          "citation_full": "National Oceanic and Atmospheric Administration (NOAA) Global Monitoring Laboratory, Boulder, Colorado, USA (https://gml.noaa.gov) \u2013 Trends in Atmospheric Nitrous Oxide.\n\nLan, X., K.W. Thoning, and E.J. Dlugokencky: Trends in globally-averaged CH4, N2O, and SF6 determined from NOAA Global Monitoring Laboratory measurements. https://doi.org/10.15138/P8XG-AA10",
+          "attribution": "NOAA Global Monitoring Laboratory \u2013 Trends in Atmospheric Nitrous Oxide (2026)",
+          "attribution_short": "NOAA/GML",
+          "url_main": "https://gml.noaa.gov/ccgg/trends_n2o/",
+          "url_download": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_mm_gl.csv",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-11-19",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://gml.noaa.gov/about/disclaimer.html"
+          }
+        }
+      ],
+      "unit": "parts per billion",
+      "short_unit": "ppb",
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change"
+        ]
+      }
+    }
+  }
+}

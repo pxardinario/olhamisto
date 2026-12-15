@@ -1,0 +1,198 @@
+{
+  "short_name": "long_run_ghg_concentration",
+  "title": "Monthly greenhouse gas concentration",
+  "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "climate",
+    "short_name": "long_run_ghg_concentration",
+    "title": "Monthly greenhouse gas concentration",
+    "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+    "is_public": true,
+    "version": "2026-12-10",
+    "update_period_days": 0,
+    "non_redistributable": false,
+    "dataset_page": false,
+    "owners": [
+      "Pablo Rosado"
+    ],
+    "source_checksum": "0fd6f981b3cd50de07ce37ed3cf23624"
+  },
+  "primary_key": [
+    "location",
+    "year"
+  ],
+  "dimensions": [
+    {
+      "name": "location",
+      "slug": "location"
+    },
+    {
+      "name": "year",
+      "slug": "year"
+    }
+  ],
+  "fields": {
+    "location": {},
+    "year": {},
+    "ch4_concentration": {
+      "title": "Long-run CH\u2084 concentration",
+      "description_short": "Measured in parts per billion.",
+      "description_from_producer": "This indicator describes how the levels of major greenhouse gases (GHGs) in the atmosphere have changed over geological time and in recent years. Changes in atmospheric GHGs, in part caused by human activities, affect the amount of energy held in the Earth-atmosphere system and thus affect the Earth's climate. This indicator is highly relevant to climate change because greenhouse gases from human activities are the primary driver of observed climate change since the mid-20th century (IPCC, 2021).",
+      "description_key": [
+        "Based on ice core studies of historical concentration of greenhouse gases, and recent air monitoring sites around the world."
+      ],
+      "origins": [
+        {
+          "producer": "NOAA Global Monitoring Laboratory",
+          "title": "Trends in Atmospheric Methane",
+          "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+          "citation_full": "National Oceanic and Atmospheric Administration (NOAA) Global Monitoring Laboratory, Boulder, Colorado, USA (https://gml.noaa.gov) \u2013 Trends in Atmospheric Methane.\n\nLan, X., K.W. Thoning, and E.J. Dlugokencky: Trends in globally-averaged CH4, N2O, and SF6 determined from NOAA Global Monitoring Laboratory measurements. https://doi.org/10.15138/P8XG-AA10",
+          "attribution": "NOAA Global Monitoring Laboratory \u2013 Trends in Atmospheric Methane (2026)",
+          "attribution_short": "NOAA/GML",
+          "url_main": "https://gml.noaa.gov/ccgg/trends_ch4/",
+          "url_download": "https://gml.noaa.gov/webdata/ccgg/trends/ch4/ch4_mm_gl.csv",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-11-19",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://gml.noaa.gov/about/disclaimer.html"
+          }
+        },
+        {
+          "producer": "United States Environmental Protection Agency",
+          "title": "Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases",
+          "description": "This indicator describes how the levels of major greenhouse gases in the atmosphere have changed over time.\n\nThe data contains concentrations of carbon dioxide in the atmosphere from hundreds of thousands of years ago through 2021, measured in parts per million (ppm). The data come from a variety of historical ice core studies and recent air monitoring sites around the world.",
+          "title_snapshot": "Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases \u2013 Methane",
+          "citation_full": "United States Environmental Protection Agency (EPA) \u2013 Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases (2022)\n\nGlobal atmospheric concentration measurements for carbon dioxide, methane, and nitrous oxide come from a variety of monitoring programs and studies published in peer-reviewed literature.\n\nMore details can be found on [their technical documentation](https://www.epa.gov/sites/default/files/2021-03/documents/ghg-concentrations_td.pdf).",
+          "attribution": "EPA based on various sources (2022)",
+          "attribution_short": "EPA",
+          "url_main": "https://19january2025snapshot.epa.gov/climate-indicators/climate-change-indicators-atmospheric-concentrations-greenhouse-gases/",
+          "url_download": "https://www.epa.gov/system/files/other-files/2022-07/ghg-concentrations_fig-2.csv",
+          "date_accessed": "2024-04-17",
+          "date_published": "2022-07-01",
+          "license": {
+            "name": "Public domain",
+            "url": "https://edg.epa.gov/epa_data_license.html"
+          }
+        }
+      ],
+      "unit": "parts per billion",
+      "short_unit": "ppb",
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change",
+          "CO2 & Greenhouse Gas Emissions"
+        ]
+      },
+      "description_processing": "- Long-run data from ice core studies has been merged with recent measurements of atmospheric concentration of greenhouse gases."
+    },
+    "co2_concentration": {
+      "title": "Long-run CO\u2082 concentration",
+      "description_short": "Measured in parts per million.",
+      "description_from_producer": "This indicator describes how the levels of major greenhouse gases (GHGs) in the atmosphere have changed over geological time and in recent years. Changes in atmospheric GHGs, in part caused by human activities, affect the amount of energy held in the Earth-atmosphere system and thus affect the Earth's climate. This indicator is highly relevant to climate change because greenhouse gases from human activities are the primary driver of observed climate change since the mid-20th century (IPCC, 2021).",
+      "description_key": [
+        "Based on ice core studies of historical concentration of greenhouse gases, and recent air monitoring sites around the world."
+      ],
+      "origins": [
+        {
+          "producer": "NOAA Global Monitoring Laboratory",
+          "title": "Trends in Atmospheric Carbon Dioxide",
+          "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+          "citation_full": "National Oceanic and Atmospheric Administration (NOAA) Global Monitoring Laboratory, Boulder, Colorado, USA (https://gml.noaa.gov) \u2013 Trends in Atmospheric Carbon Dioxide.\n\nLan, X., Tans, P. and K.W. Thoning: Trends in globally-averaged CO2 determined from NOAA Global Monitoring Laboratory measurements. https://doi.org/10.15138/9N0H-ZH07",
+          "attribution": "NOAA Global Monitoring Laboratory \u2013 Trends in Atmospheric Carbon Dioxide (2026)",
+          "attribution_short": "NOAA/GML",
+          "url_main": "https://gml.noaa.gov/ccgg/trends/gl_data.html",
+          "url_download": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_gl.csv",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-11-19",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://gml.noaa.gov/about/disclaimer.html"
+          }
+        },
+        {
+          "producer": "United States Environmental Protection Agency",
+          "title": "Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases",
+          "description": "This indicator describes how the levels of major greenhouse gases in the atmosphere have changed over time.\n\nThe data contains concentrations of carbon dioxide in the atmosphere from hundreds of thousands of years ago through 2021, measured in parts per million (ppm). The data come from a variety of historical ice core studies and recent air monitoring sites around the world.",
+          "title_snapshot": "Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases \u2013 Carbon Dioxide",
+          "citation_full": "United States Environmental Protection Agency (EPA) \u2013 Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases (2022)\n\nGlobal atmospheric concentration measurements for carbon dioxide, methane, and nitrous oxide come from a variety of monitoring programs and studies published in peer-reviewed literature.\n\nMore details can be found on [their technical documentation](https://www.epa.gov/sites/default/files/2021-03/documents/ghg-concentrations_td.pdf).",
+          "attribution": "EPA based on various sources (2022)",
+          "attribution_short": "EPA",
+          "url_main": "https://19january2025snapshot.epa.gov/climate-indicators/climate-change-indicators-atmospheric-concentrations-greenhouse-gases/",
+          "url_download": "https://www.epa.gov/system/files/other-files/2022-07/ghg-concentrations_fig-1.csv",
+          "date_accessed": "2024-04-17",
+          "date_published": "2022-07-01",
+          "license": {
+            "name": "Public domain",
+            "url": "https://edg.epa.gov/epa_data_license.html"
+          }
+        }
+      ],
+      "unit": "parts per million",
+      "short_unit": "ppm",
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change",
+          "CO2 & Greenhouse Gas Emissions"
+        ]
+      },
+      "description_processing": "- Long-run data from ice core studies has been merged with recent measurements of atmospheric concentration of greenhouse gases."
+    },
+    "n2o_concentration": {
+      "title": "Long-run N\u2082O concentration",
+      "description_short": "Measured in parts per billion.",
+      "description_from_producer": "This indicator describes how the levels of major greenhouse gases (GHGs) in the atmosphere have changed over geological time and in recent years. Changes in atmospheric GHGs, in part caused by human activities, affect the amount of energy held in the Earth-atmosphere system and thus affect the Earth's climate. This indicator is highly relevant to climate change because greenhouse gases from human activities are the primary driver of observed climate change since the mid-20th century (IPCC, 2021).",
+      "description_key": [
+        "Based on ice core studies of historical concentration of greenhouse gases, and recent air monitoring sites around the world."
+      ],
+      "origins": [
+        {
+          "producer": "NOAA Global Monitoring Laboratory",
+          "title": "Trends in Atmospheric Nitrous Oxide",
+          "description": "The Carbon Cycle Greenhouse Gases (CCGG) research area operates the Global Greenhouse Gas Reference Network, measuring the atmospheric distribution and trends of the three main long-term drivers of climate change, carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O), as well as carbon monoxide (CO) which is an important indicator of air pollution.",
+          "citation_full": "National Oceanic and Atmospheric Administration (NOAA) Global Monitoring Laboratory, Boulder, Colorado, USA (https://gml.noaa.gov) \u2013 Trends in Atmospheric Nitrous Oxide.\n\nLan, X., K.W. Thoning, and E.J. Dlugokencky: Trends in globally-averaged CH4, N2O, and SF6 determined from NOAA Global Monitoring Laboratory measurements. https://doi.org/10.15138/P8XG-AA10",
+          "attribution": "NOAA Global Monitoring Laboratory \u2013 Trends in Atmospheric Nitrous Oxide (2026)",
+          "attribution_short": "NOAA/GML",
+          "url_main": "https://gml.noaa.gov/ccgg/trends_n2o/",
+          "url_download": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_mm_gl.csv",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-11-19",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://gml.noaa.gov/about/disclaimer.html"
+          }
+        },
+        {
+          "producer": "United States Environmental Protection Agency",
+          "title": "Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases",
+          "description": "This indicator describes how the levels of major greenhouse gases in the atmosphere have changed over time.\n\nThe data contains concentrations of carbon dioxide in the atmosphere from hundreds of thousands of years ago through 2021, measured in parts per million (ppm). The data come from a variety of historical ice core studies and recent air monitoring sites around the world.",
+          "title_snapshot": "Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases \u2013 Nitrous Oxide",
+          "citation_full": "United States Environmental Protection Agency (EPA) \u2013 Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases (2022)\n\nGlobal atmospheric concentration measurements for carbon dioxide, methane, and nitrous oxide come from a variety of monitoring programs and studies published in peer-reviewed literature.\n\nMore details can be found on [their technical documentation](https://www.epa.gov/sites/default/files/2021-03/documents/ghg-concentrations_td.pdf).",
+          "attribution": "EPA based on various sources (2022)",
+          "attribution_short": "EPA",
+          "url_main": "https://19january2025snapshot.epa.gov/climate-indicators/climate-change-indicators-atmospheric-concentrations-greenhouse-gases/",
+          "url_download": "https://www.epa.gov/system/files/other-files/2022-07/ghg-concentrations_fig-3.csv",
+          "date_accessed": "2024-04-17",
+          "date_published": "2022-07-01",
+          "license": {
+            "name": "Public domain",
+            "url": "https://edg.epa.gov/epa_data_license.html"
+          }
+        }
+      ],
+      "unit": "parts per billion",
+      "short_unit": "ppb",
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change",
+          "CO2 & Greenhouse Gas Emissions"
+        ]
+      },
+      "description_processing": "- Long-run data from ice core studies has been merged with recent measurements of atmospheric concentration of greenhouse gases."
+    }
+  }
+}

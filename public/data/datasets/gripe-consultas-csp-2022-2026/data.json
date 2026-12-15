@@ -1,0 +1,389 @@
+{
+ "rows": [
+  {
+   "x": -10,
+   "label": "Semana de 28 set. a 4 out.",
+   "s2022": 485,
+   "s2023": 403,
+   "s2024": 661,
+   "s2025": 791,
+   "s2026": 725
+  },
+  {
+   "x": -9,
+   "label": "Semana de 5 out. a 11 out.",
+   "s2022": 552,
+   "s2023": 360,
+   "s2024": 668,
+   "s2025": 777,
+   "s2026": 723
+  },
+  {
+   "x": -8,
+   "label": "Semana de 12 out. a 18 out.",
+   "s2022": 761,
+   "s2023": 382,
+   "s2024": 648,
+   "s2025": 682,
+   "s2026": 916
+  },
+  {
+   "x": -7,
+   "label": "Semana de 19 out. a 25 out.",
+   "s2022": 950,
+   "s2023": 576,
+   "s2024": 662,
+   "s2025": 577,
+   "s2026": 957
+  },
+  {
+   "x": -6,
+   "label": "Semana de 26 out. a 1 nov.",
+   "s2022": 1029,
+   "s2023": 388,
+   "s2024": 639,
+   "s2025": 583,
+   "s2026": 961
+  },
+  {
+   "x": -5,
+   "label": "Semana de 2 nov. a 8 nov.",
+   "s2022": 2197,
+   "s2023": 711,
+   "s2024": 729,
+   "s2025": 871,
+   "s2026": 1025
+  },
+  {
+   "x": -4,
+   "label": "Semana de 9 nov. a 15 nov.",
+   "s2022": 3205,
+   "s2023": 644,
+   "s2024": 861,
+   "s2025": 1215,
+   "s2026": 843
+  },
+  {
+   "x": -3,
+   "label": "Semana de 16 nov. a 22 nov.",
+   "s2022": 3604,
+   "s2023": 857,
+   "s2024": 1101,
+   "s2025": 1660,
+   "s2026": 653
+  },
+  {
+   "x": -2,
+   "label": "Semana de 23 nov. a 29 nov.",
+   "s2022": 3951,
+   "s2023": 1085,
+   "s2024": 1164,
+   "s2025": 3423,
+   "s2026": 719
+  },
+  {
+   "x": -1,
+   "label": "Semana de 30 nov. a 6 dez.",
+   "s2022": 3872,
+   "s2023": 1195,
+   "s2024": 1490,
+   "s2025": 5685,
+   "s2026": 620
+  },
+  {
+   "x": 0,
+   "label": "Semana de 7 dez. a 13 dez.",
+   "s2022": 3658,
+   "s2023": 1979,
+   "s2024": 2160,
+   "s2025": 7603,
+   "s2026": 899
+  },
+  {
+   "x": 1,
+   "label": "Semana de 14 dez. a 20 dez.",
+   "s2022": 3402,
+   "s2023": 3323,
+   "s2024": 2918,
+   "s2025": 10632,
+   "s2026": null
+  },
+  {
+   "x": 2,
+   "label": "Semana de 21 dez. a 27 dez.",
+   "s2022": 2140,
+   "s2023": 4278,
+   "s2024": 2384,
+   "s2025": 5923,
+   "s2026": null
+  },
+  {
+   "x": 3,
+   "label": "Semana de 28 dez. a 3 jan.",
+   "s2022": 2252,
+   "s2023": 7910,
+   "s2024": 3460,
+   "s2025": 6341,
+   "s2026": null
+  },
+  {
+   "x": 4,
+   "label": "Semana de 4 jan. a 10 jan.",
+   "s2022": 2316,
+   "s2023": 11416,
+   "s2024": 5548,
+   "s2025": 7053,
+   "s2026": null
+  },
+  {
+   "x": 5,
+   "label": "Semana de 11 jan. a 17 jan.",
+   "s2022": 1764,
+   "s2023": 7592,
+   "s2024": 4655,
+   "s2025": 4731,
+   "s2026": null
+  },
+  {
+   "x": 6,
+   "label": "Semana de 18 jan. a 24 jan.",
+   "s2022": 1731,
+   "s2023": 4879,
+   "s2024": 5620,
+   "s2025": 3392,
+   "s2026": null
+  },
+  {
+   "x": 7,
+   "label": "Semana de 25 jan. a 31 jan.",
+   "s2022": 1580,
+   "s2023": 2977,
+   "s2024": 4840,
+   "s2025": 2277,
+   "s2026": null
+  },
+  {
+   "x": 8,
+   "label": "Semana de 1 fev. a 7 fev.",
+   "s2022": 1689,
+   "s2023": 2105,
+   "s2024": 4299,
+   "s2025": 1494,
+   "s2026": null
+  },
+  {
+   "x": 9,
+   "label": "Semana de 8 fev. a 14 fev.",
+   "s2022": 1723,
+   "s2023": 1404,
+   "s2024": 4199,
+   "s2025": 1112,
+   "s2026": null
+  },
+  {
+   "x": 10,
+   "label": "Semana de 15 fev. a 21 fev.",
+   "s2022": 1338,
+   "s2023": 1530,
+   "s2024": 3907,
+   "s2025": 697,
+   "s2026": null
+  },
+  {
+   "x": 11,
+   "label": "Semana de 22 fev. a 28 fev.",
+   "s2022": 1692,
+   "s2023": 1400,
+   "s2024": 3229,
+   "s2025": 751,
+   "s2026": null
+  },
+  {
+   "x": 12,
+   "label": "Semana de 1 mar. a 7 mar.",
+   "s2022": 1634,
+   "s2023": 1356,
+   "s2024": 2364,
+   "s2025": 747,
+   "s2026": null
+  },
+  {
+   "x": 13,
+   "label": "Semana de 8 mar. a 14 mar.",
+   "s2022": 1360,
+   "s2023": 1373,
+   "s2024": 2604,
+   "s2025": 775,
+   "s2026": null
+  },
+  {
+   "x": 14,
+   "label": "Semana de 15 mar. a 21 mar.",
+   "s2022": 1184,
+   "s2023": 1231,
+   "s2024": 2217,
+   "s2025": 659,
+   "s2026": null
+  },
+  {
+   "x": 15,
+   "label": "Semana de 22 mar. a 28 mar.",
+   "s2022": 1033,
+   "s2023": 1007,
+   "s2024": 1791,
+   "s2025": 564,
+   "s2026": null
+  }
+ ],
+ "config": {
+  "x": {
+   "min": -10,
+   "max": 15,
+   "ticks": [
+    -10,
+    -6,
+    -2,
+    0,
+    3,
+    7,
+    11,
+    15
+   ],
+   "tickLabels": {
+    "0": "13 dez.",
+    "3": "3 jan.",
+    "7": "31 jan.",
+    "11": "28 fev.",
+    "15": "28 mar.",
+    "-10": "4 out.",
+    "-6": "1 nov.",
+    "-2": "29 nov."
+   },
+   "tableLabel": "Semana (as mesmas datas em todas as épocas)"
+  },
+  "y": {
+   "label": "Consultas por gripe nos centros de saúde do continente (por semana)",
+   "suffix": "",
+   "decimals": 0,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 12000,
+   "linTicks": [
+    0,
+    2000,
+    4000,
+    6000,
+    8000,
+    10000,
+    12000
+   ]
+  },
+  "series": [
+   {
+    "key": "s2026",
+    "label": "2026/27",
+    "short": "26/27",
+    "color": "--accent-2",
+    "width": 3
+   },
+   {
+    "key": "s2025",
+    "label": "2025/26",
+    "short": "25/26",
+    "color": "--ink",
+    "width": 2
+   },
+   {
+    "key": "s2024",
+    "label": "2024/25",
+    "short": "24/25",
+    "color": "--ink-3",
+    "width": 1.8
+   },
+   {
+    "key": "s2023",
+    "label": "2023/24",
+    "short": "23/24",
+    "color": "--ink-3",
+    "width": 1.4
+   },
+   {
+    "key": "s2022",
+    "label": "2022/23",
+    "short": "22/23",
+    "color": "--ink-3",
+    "width": 1.1,
+    "dash": true
+   }
+  ],
+  "dots": false,
+  "labelAtLastX": true,
+  "labelMargin": [
+   68,
+   96
+  ],
+  "annotations": [
+   {
+    "x": 0,
+    "key": "s2025",
+    "text": "13 dez. 2025: 7 603",
+    "short": "7 603",
+    "anchor": "end",
+    "dx": -8,
+    "dy": -6
+   }
+  ],
+  "howToRead": "Cada linha é uma época de gripe e mostra as consultas com diagnóstico de gripe nos centros de saúde do continente em cada semana de sete dias. As semanas têm as mesmas datas em todas as épocas, de outubro a março, para se poder comparar o mesmo momento do ano. A linha azul grossa é a época atual, que vai até 13 de dezembro."
+ },
+ "summary": {
+  "last": "2026-12-13",
+  "allFive": true,
+  "g26": 899,
+  "g25": 7603,
+  "c26": 599793,
+  "c25": 538366,
+  "ratio": 8.5,
+  "minNonPand": 1594,
+  "g17": 2508,
+  "g18": 1594,
+  "g19": 4028,
+  "g20": 74,
+  "g21": 276,
+  "g22": 3658,
+  "g23": 1979,
+  "g24": 2160,
+  "per1000_26": 1.5,
+  "per1000_25": 14.1,
+  "peak25": {
+   "g": 10632,
+   "k": 1,
+   "end": "2025-12-20"
+  },
+  "peak24": {
+   "g": 5620,
+   "k": 6,
+   "end": "2025-01-24"
+  },
+  "peak23": {
+   "g": 11416,
+   "k": 4,
+   "end": "2024-01-10"
+  },
+  "peak22": {
+   "g": 3951,
+   "k": -2,
+   "end": "2022-11-29"
+  },
+  "max26": 1025,
+  "urg25": {
+   "n": 7,
+   "m": 14.5
+  },
+  "urg26": {
+   "n": 7,
+   "m": 7.5
+  },
+  "g16": 6239,
+  "totPct": 11
+ }
+}

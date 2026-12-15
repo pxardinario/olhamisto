@@ -1,0 +1,4 @@
+Fonte: SNS — Portal da Transparência (ACSS), conjuntos «atendimentos-nos-csp-gripe» (consultas nos cuidados de saúde primários, diário por região desde 2016-11-01) e «atividade-sindrome-gripal-csh» (urgências hospitalares, desde 2025-09-14).
+Descarregados a 2026-12-15 de https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets/<id>/exports/csv?delimiter=%3B (sem alterações).
+Licença: o portal não indica licença; a cópia no dados.gov.pt (https://dados.gov.pt/datasets/atividade-do-sindrome-gripal-nos-cuidados-de-saude-primarios-1) aparece com «cc-by». Decisão do Pedro (2026-11-11): usar nestes termos.
+Observação da ACSS: os dados do mês publicado mais recente são provisórios e costumam aumentar na atualização do fim do mês seguinte. Não incluem as consultas registadas em MedicineOne.

@@ -1,0 +1,278 @@
+{
+ "rows": [
+  {
+   "cat": "1985",
+   "d": 12.59,
+   "alt": false
+  },
+  {
+   "cat": "1986",
+   "d": 13.43,
+   "alt": false
+  },
+  {
+   "cat": "1987",
+   "d": 12.71,
+   "alt": false
+  },
+  {
+   "cat": "1988",
+   "d": 10.35,
+   "alt": false
+  },
+  {
+   "cat": "1989",
+   "d": 11.75,
+   "alt": false
+  },
+  {
+   "cat": "1990",
+   "d": 9.52,
+   "alt": false
+  },
+  {
+   "cat": "1991",
+   "d": 9.47,
+   "alt": false
+  },
+  {
+   "cat": "1992",
+   "d": 13.98,
+   "alt": false
+  },
+  {
+   "cat": "1993",
+   "d": -1.03,
+   "alt": false
+  },
+  {
+   "cat": "1994",
+   "d": 5.36,
+   "alt": false
+  },
+  {
+   "cat": "1995",
+   "d": 7.91,
+   "alt": false
+  },
+  {
+   "cat": "1996",
+   "d": 1.77,
+   "alt": false
+  },
+  {
+   "cat": "1997",
+   "d": 3.58,
+   "alt": false
+  },
+  {
+   "cat": "1998",
+   "d": 9.47,
+   "alt": false
+  },
+  {
+   "cat": "1999",
+   "d": 9.1,
+   "alt": false
+  },
+  {
+   "cat": "2000",
+   "d": 1.44,
+   "alt": false
+  },
+  {
+   "cat": "2001",
+   "d": -2.38,
+   "alt": false
+  },
+  {
+   "cat": "2002",
+   "d": 0.54,
+   "alt": false
+  },
+  {
+   "cat": "2003",
+   "d": 4.07,
+   "alt": false
+  },
+  {
+   "cat": "2004",
+   "d": 2.05,
+   "alt": false
+  },
+  {
+   "cat": "2005",
+   "d": -4.06,
+   "alt": false
+  },
+  {
+   "cat": "2006",
+   "d": 1.23,
+   "alt": false
+  },
+  {
+   "cat": "2007",
+   "d": 4.49,
+   "alt": false
+  },
+  {
+   "cat": "2008",
+   "d": 5.77,
+   "alt": false
+  },
+  {
+   "cat": "2009",
+   "d": 8.15,
+   "alt": false
+  },
+  {
+   "cat": "2010",
+   "d": 4.2,
+   "alt": false
+  },
+  {
+   "cat": "2011",
+   "d": 4,
+   "alt": false
+  },
+  {
+   "cat": "2012",
+   "d": 5.2,
+   "alt": false
+  },
+  {
+   "cat": "2013",
+   "d": 5.83,
+   "alt": false
+  },
+  {
+   "cat": "2014",
+   "d": 7.43,
+   "alt": false
+  },
+  {
+   "cat": "2015",
+   "d": 12.03,
+   "alt": false
+  },
+  {
+   "cat": "2016",
+   "d": 9.7,
+   "alt": false
+  },
+  {
+   "cat": "2017",
+   "d": 5.99,
+   "alt": false
+  },
+  {
+   "cat": "2018",
+   "d": 7.6,
+   "alt": false
+  },
+  {
+   "cat": "2019",
+   "d": 9.09,
+   "alt": false
+  },
+  {
+   "cat": "2020",
+   "d": 10.82,
+   "alt": false
+  },
+  {
+   "cat": "2021",
+   "d": 15.24,
+   "alt": false
+  },
+  {
+   "cat": "2022",
+   "d": 17.81,
+   "alt": false
+  },
+  {
+   "cat": "2023",
+   "d": 10.85,
+   "alt": false
+  },
+  {
+   "cat": "2024",
+   "d": 7.52,
+   "alt": false
+  },
+  {
+   "cat": "2025",
+   "d": 7.26,
+   "alt": false
+  },
+  {
+   "cat": "2026",
+   "d": 4.12,
+   "alt": true
+  }
+ ],
+ "views": [
+  {
+   "id": "inc",
+   "label": "Subida anual",
+   "yLabel": "Aumento da concentração média global de metano, janeiro a agosto face ao mesmo período do ano anterior (partes por mil milhões)",
+   "unit": " ppb",
+   "decimals": 2,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "valueLabels": false,
+   "labelEvery": 5,
+   "labelEveryNarrow": 10,
+   "series": [
+    {
+     "key": "d",
+     "label": "Aumento face ao ano anterior",
+     "color": "--ink-3",
+     "altColor": "--accent-2",
+     "altLabel": "2026 (até agosto, provisório)"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2022",
+     "text": "2022: +17,8",
+     "short": "+17,8"
+    },
+    {
+     "cat": "2026",
+     "text": "2026: +4,1",
+     "short": "+4,1"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "lastY": 2026,
+  "lastM": 8,
+  "last": 1936.4,
+  "first": 1983,
+  "c2025": 1936,
+  "c1984": 1645,
+  "d26": 4.12,
+  "d25": 7.26,
+  "d24": 7.52,
+  "d23": 10.85,
+  "d22": 17.81,
+  "d21": 15.24,
+  "d20": 10.82,
+  "max": "2022:17.81",
+  "max2": "2021:15.24",
+  "lowerThan26": "1993,1996,1997,2000,2001,2002,2003,2004,2005,2006,2011",
+  "lastLower": 2011,
+  "pct26of22": 23,
+  "mean0006": 0.41,
+  "neg": "1993,2001,2005",
+  "annualMeanDiff25": 6.5,
+  "annualMeanDiff22": 16.2,
+  "annualMeanDiff21": 16,
+  "preY": "1743:682.7,1748:695.6,1766:726.8,1799:710.5",
+  "ratioPre": 2.8
+ }
+}

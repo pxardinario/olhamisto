@@ -1,0 +1,325 @@
+{
+ "rows": [
+  {
+   "label": "Bruxelas",
+   "highlight": false,
+   "a": 1050,
+   "b": 1500,
+   "c": 1060
+  },
+  {
+   "label": "Sófia",
+   "highlight": false,
+   "a": 380,
+   "b": 910,
+   "c": 590
+  },
+  {
+   "label": "Praga",
+   "highlight": false,
+   "a": 860,
+   "b": 1750,
+   "c": 1300
+  },
+  {
+   "label": "Copenhaga",
+   "highlight": false,
+   "a": 1300,
+   "b": 2400,
+   "c": 1900
+  },
+  {
+   "label": "Berlim",
+   "highlight": false,
+   "a": 1000,
+   "b": 1850,
+   "c": 1350
+  },
+  {
+   "label": "Munique",
+   "highlight": false,
+   "a": 1450,
+   "b": 2050,
+   "c": 1700
+  },
+  {
+   "label": "Talin",
+   "highlight": false,
+   "a": 640,
+   "b": 1100,
+   "c": 900
+  },
+  {
+   "label": "Dublin",
+   "highlight": false,
+   "a": 1300,
+   "b": 2800,
+   "c": 2150
+  },
+  {
+   "label": "Atenas",
+   "highlight": false,
+   "a": 760,
+   "b": 1550,
+   "c": 1000
+  },
+  {
+   "label": "Madrid",
+   "highlight": false,
+   "a": 960,
+   "b": 1750,
+   "c": 1350
+  },
+  {
+   "label": "Paris",
+   "highlight": false,
+   "a": 1850,
+   "b": 2550,
+   "c": 2200
+  },
+  {
+   "label": "Zagreb",
+   "highlight": false,
+   "a": 800,
+   "b": 1700,
+   "c": 950
+  },
+  {
+   "label": "Roma",
+   "highlight": false,
+   "a": 1250,
+   "b": 1700,
+   "c": 1250
+  },
+  {
+   "label": "Varese",
+   "highlight": false,
+   "a": 670,
+   "b": 1000,
+   "c": 750
+  },
+  {
+   "label": "Nicósia",
+   "highlight": false,
+   "a": 540,
+   "b": 990,
+   "c": 720
+  },
+  {
+   "label": "Riga",
+   "highlight": false,
+   "a": 900,
+   "b": 1200,
+   "c": 890
+  },
+  {
+   "label": "Vílnius",
+   "highlight": false,
+   "a": 640,
+   "b": 1400,
+   "c": 820
+  },
+  {
+   "label": "Luxemburgo",
+   "highlight": false,
+   "a": 1500,
+   "b": 2550,
+   "c": 2100
+  },
+  {
+   "label": "Budapeste",
+   "highlight": false,
+   "a": 740,
+   "b": 1300,
+   "c": 1050
+  },
+  {
+   "label": "Valeta",
+   "highlight": false,
+   "a": 640,
+   "b": 1450,
+   "c": 1100
+  },
+  {
+   "label": "Haia",
+   "highlight": false,
+   "a": 1350,
+   "b": 2200,
+   "c": 1450
+  },
+  {
+   "label": "Viena",
+   "highlight": false,
+   "a": 1150,
+   "b": 1750,
+   "c": 1200
+  },
+  {
+   "label": "Varsóvia",
+   "highlight": false,
+   "a": 950,
+   "b": 1450,
+   "c": 840
+  },
+  {
+   "label": "Lisboa",
+   "highlight": true,
+   "a": 690,
+   "b": 1800,
+   "c": 1500
+  },
+  {
+   "label": "Bucareste",
+   "highlight": false,
+   "a": 790,
+   "b": 1050,
+   "c": 840
+  },
+  {
+   "label": "Liubliana",
+   "highlight": false,
+   "a": 760,
+   "b": 1300,
+   "c": 1000
+  },
+  {
+   "label": "Bratislava",
+   "highlight": false,
+   "a": 860,
+   "b": 1400,
+   "c": 930
+  },
+  {
+   "label": "Helsínquia",
+   "highlight": false,
+   "a": 1400,
+   "b": 1550,
+   "c": 1500
+  },
+  {
+   "label": "Estocolmo",
+   "highlight": false,
+   "a": 2050,
+   "b": 2650,
+   "c": 2000
+  },
+  {
+   "label": "Reiquiavique",
+   "highlight": false,
+   "a": 940,
+   "b": 2300,
+   "c": 1600
+  },
+  {
+   "label": "Oslo",
+   "highlight": false,
+   "a": 2100,
+   "b": 2800,
+   "c": 2000
+  },
+  {
+   "label": "Berna",
+   "highlight": false,
+   "a": 1550,
+   "b": 2300,
+   "c": 1650
+  },
+  {
+   "label": "Genebra",
+   "highlight": false,
+   "a": 2400,
+   "b": 3600,
+   "c": 2450
+  },
+  {
+   "label": "Londres",
+   "highlight": false,
+   "a": 2500,
+   "b": 3350,
+   "c": 2350
+  },
+  {
+   "label": "Escópia",
+   "highlight": false,
+   "a": 380,
+   "b": 490,
+   "c": 360
+  },
+  {
+   "label": "Tirana",
+   "highlight": false,
+   "a": 500,
+   "b": 1000,
+   "c": 580
+  },
+  {
+   "label": "Belgrado",
+   "highlight": false,
+   "a": 900,
+   "b": 1100,
+   "c": 990
+  },
+  {
+   "label": "Ancara",
+   "highlight": false,
+   "a": 390,
+   "b": 790,
+   "c": 290
+  }
+ ],
+ "config": {
+  "aLabel": "2013",
+  "bLabel": "2026",
+  "cLabel": "2019",
+  "unit": " €",
+  "decimals": 0,
+  "domain": [
+   0,
+   3700
+  ],
+  "itemLabel": "cidade",
+  "tableHeader": "Cidade",
+  "labelWidth": 110,
+  "labelWidthNarrow": 84,
+  "sorts": [
+   [
+    "ratio",
+    "Subida desde 2013 (%)"
+   ],
+   [
+    "b",
+    "Renda em 2026"
+   ]
+  ],
+  "howToRead": "Cada linha é uma cidade: a renda média mensal de um apartamento T2 nos bairros que o Eurostat acompanha, em euros. O ponto cinzento é 2013, o anel 2019 e o ponto azul 2026. Por omissão, as cidades estão ordenadas pela subida percentual desde 2013; o outro botão ordena pela renda de 2026. Lisboa está a terracota. O tamanho do T2 de referência muda de cidade para cidade, mas não muda ao longo dos anos dentro de cada cidade."
+ },
+ "summary": {
+  "n": 38,
+  "excludedSize": "ME_CAP",
+  "lx13": 690,
+  "lx19": 1500,
+  "lx26": 1800,
+  "lxPct": 161,
+  "lxPct1926": 20,
+  "lxPct1319": 117,
+  "lxRankRatio": 1,
+  "second": "IS_CAP:145",
+  "third": "BG_CAP:139",
+  "medianPct": 66,
+  "lxRankB": 14,
+  "lxRankB13": 29,
+  "md13": 960,
+  "md26": 1750,
+  "mdPct": 82,
+  "be13": 1050,
+  "be26": 1500,
+  "bePct": 43,
+  "lxM2": 90,
+  "mdM2": 70,
+  "lxPerM2": 20,
+  "mdPerM2": 25,
+  "lxSeries": "2013:690,2014:720,2015:860,2016:1000,2017:1150,2018:1500,2019:1500,2020:1500,2021:1400,2022:1750,2023:1850,2024:1650,2025:1750,2026:1800",
+  "flags": 0,
+  "updated": "2026-12-14T23:00:00+0100"
+ }
+}

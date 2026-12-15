@@ -508,7 +508,7 @@ function columns(host, data) {
 }
 
 /* lines: séries temporais com escala log ⇄ linear, cursor, rótulos diretos.
-   data.rows[{x, key...}], data.config{x{min,max,ticks,tableLabel}, y{label,suffix,decimals,logDefault,logMin,logMax,linMin,linMax}; rows podem ter label (texto do cursor/tabela, p. ex. meses), series[{key,label,color,width,dash (linha tracejada),dotsOnly (só pontos, sem linha)}], y.logTicks/y.linTicks (marcas explícitas), scaleToggle, dots, gaps (anos sem valor ficam em branco, sem ligar os pontos), annotations[], shade[{from,to,label,short,exact,labelOnly,top}], refLine{value,label,short,at}} */
+   data.rows[{x, key...}], data.config{x{min,max,ticks,tableLabel}, y{label,suffix,decimals,logDefault,logMin,logMax,linMin,linMax}; rows podem ter label (texto do cursor/tabela, p. ex. meses), series[{key,label,color,width,dash (linha tracejada),dotsOnly (só pontos, sem linha)}], y.logTicks/y.linTicks (marcas explícitas), scaleToggle, dots, gaps (anos sem valor ficam em branco, sem ligar os pontos), annotations[], shade[{from,to,label,short,exact,labelOnly,top}], refLine{value,label,short,at}, x.tickLabels {valor: texto} (rótulos do eixo horizontal, p. ex. datas), labelAtLastX (rótulo direto no último ponto de cada série, não no fim do eixo)} */
 function lines(host, data) {
   const C = data.config, rows = data.rows;
   let log = !!C.y.logDefault;
@@ -539,7 +539,7 @@ function lines(host, data) {
     const yt = log ? (C.y.logTicks || y.ticks(10).filter((t) => [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200].some((k) => Math.abs(t - k) < 1e-9))) : (C.y.linTicks || y.ticks(6));
     svg.append("g").attr("class", "grid").selectAll("line").data(yt).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y);
     svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(yt).tickFormat((t) => fmtN(t, Number.isInteger(t) ? 0 : Math.abs(t * 10 - Math.round(t * 10)) < 1e-9 ? 1 : 2)).tickSize(0)).call((g) => g.select(".domain").remove());
-    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(narrow ? C.x.ticks.filter((_, i) => i % 2 === 0 || i === C.x.ticks.length - 1) : C.x.ticks).tickFormat(d3.format("d")).tickSizeOuter(0));
+    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(narrow ? C.x.ticks.filter((_, i) => i % 2 === 0 || i === C.x.ticks.length - 1) : C.x.ticks).tickFormat((t) => (C.x.tickLabels && C.x.tickLabels[t] != null ? C.x.tickLabels[t] : d3.format("d")(t))).tickSizeOuter(0));
     halo(svg.append("text").attr("class", "ann-muted").attr("x", m.l - (narrow ? 36 : 44)).attr("y", 14).text((narrow ? C.y.label.replace(/ \(.*\)$/, "") : C.y.label) + (log ? " — escala log." : "")));
     const order = [...C.series].sort((a, b) => (a.color === "--muted" ? -1 : 0) - (b.color === "--muted" ? -1 : 0));
     for (const s of order) {
@@ -553,12 +553,12 @@ function lines(host, data) {
     if (C.series.length > 1) {
       const L = rows.at(-1);
       const lastOf = (k) => [...rows].reverse().find((q) => q[k] != null) || L;
-      const labs = C.series.map((s) => ({ s, y: y(lastOf(s.key)[s.key]), v: lastOf(s.key)[s.key] })).sort((a, b) => a.y - b.y);
+      const labs = C.series.map((s) => ({ s, y: y(lastOf(s.key)[s.key]), v: lastOf(s.key)[s.key], lx: C.labelAtLastX ? lastOf(s.key).x : L.x })).sort((a, b) => a.y - b.y);
       const gap = narrow ? 12 : 13;
       for (let i = 1; i < labs.length; i++) if (labs[i].y - labs[i - 1].y < gap) labs[i].y = labs[i - 1].y + gap;
       const over = labs.at(-1).y - (H - m.b); if (over > 0) labs.forEach((l) => (l.y -= over));
       for (const l of labs) halo(svg.append("text").attr("class", "ann").style("font-size", narrow ? "10.5px" : "11.5px").style("font-weight", l.s.color === "--muted" ? 400 : 700)
-        .style("fill", l.s.color === "--muted" ? css("--ink-3") : css(l.s.color)).attr("x", x(L.x) + 6).attr("y", l.y + 4).text(`${narrow || C.shortEndLabels ? l.s.short || l.s.label.slice(0, 3) + "." : l.s.label} ${fmtN(l.v, d)}`));
+        .style("fill", l.s.color === "--muted" ? css("--ink-3") : css(l.s.color)).attr("x", x(l.lx) + 6).attr("y", l.y + 4).text(`${narrow || C.shortEndLabels ? l.s.short || l.s.label.slice(0, 3) + "." : l.s.label} ${fmtN(l.v, d)}`));
     }
     for (const a of C.annotations || []) {
       if ((a.logOnly && !log) || (a.linOnly && log)) continue;
@@ -582,7 +582,7 @@ function lines(host, data) {
 }
 
 /* dumbbell: dois valores por categoria (a → b), terceiro marcador opcional (c), linha de referência e faixa; ordenação alternável.
-   data.rows[{label,short (rótulo opcional para ecrãs estreitos),a,b,c,highlight}], data.config{aLabel,bLabel,cLabel,ref (opcional),refLabel,labelWidth/labelWidthNarrow (margem dos rótulos),band,bandLabel,unit,decimals,domain,sorts} */
+   data.rows[{label,short (rótulo opcional para ecrãs estreitos),a,b,c,highlight}], data.config{aLabel,bLabel,cLabel,ref (opcional),refLabel,sorts [["b"|"delta"|"ratio" (b ÷ a), rótulo]],labelWidth/labelWidthNarrow (margem dos rótulos),tableHeader (cabeçalho da 1.ª coluna da tabela; por omissão «País»),band,bandLabel,unit,decimals,domain,sorts} */
 function dumbbell(host, data) {
   const C = data.config; const d = C.decimals ?? 1;
   let sortKey = C.sorts?.[0]?.[0] || "b";
@@ -592,7 +592,7 @@ function dumbbell(host, data) {
   legend(host.legend, [{ color: css("--ink-3"), label: C.aLabel, shape: "dot" }, { color: css("--accent-2"), label: C.bLabel, shape: "dot" }, ...(C.cLabel ? [{ color: css("--ink"), label: C.cLabel, shape: "ring" }] : []), ...(C.band ? [{ color: css("--accent-2"), opacity: 0.25, label: `Faixa ${C.bandLabel}${C.bandNote ? ` (${C.bandNote})` : ""}` }] : [])]);
   const r = responsive(host.chart, (W) => {
     const narrow = W < 560;
-    const key = (q) => (sortKey === "delta" ? (q.b ?? -9) - q.a : q.b ?? -9);
+    const key = (q) => (sortKey === "delta" ? (q.b ?? -9) - q.a : sortKey === "ratio" ? (q.b == null ? -9 : q.b / q.a) : q.b ?? -9);
     const rows = [...data.rows].sort((p, q) => key(q) - key(p) || q.a - p.a);
     const rowH = narrow ? 17 : 18, m = { t: 44, r: narrow ? 30 : 60, b: 30, l: narrow ? C.labelWidthNarrow || 104 : C.labelWidth || 140 };
     const H = m.t + m.b + rows.length * rowH;
@@ -774,7 +774,7 @@ export function dataTable(type, data) {
       const lab = (k) => { for (const w of v) { const s = w.series.find((q) => q.key === k) || (w.line?.key === k ? w.line : null) || (w.tipExtra || []).find((q) => q.key === k); if (s) return s.label; } return k; };
       return T(["", ...cols.map(lab)], data.rows.map((r) => [r.cat, ...cols.map((k) => (typeof r[k] === "number" ? fmtN(r[k], Number.isInteger(r[k]) ? 0 : 2) : r[k] ?? "—"))])); }
     case "lines": return T([data.config.x.tableLabel || "Ano", ...data.config.series.map((s) => s.label)], data.rows.map((r) => [r.label ?? r.x, ...data.config.series.map((s) => (r[s.key] == null ? "—" : fmtN(r[s.key], data.config.y.decimals ?? 1)))]));
-    case "dumbbell": { const C = data.config; return T(["País", C.aLabel, C.bLabel, ...(C.cLabel ? [C.cLabel] : [])], [...data.rows].sort((a, b) => (b.b ?? -9) - (a.b ?? -9)).map((r) => [r.label, fmtN(r.a, C.decimals), r.b == null ? "—" : fmtN(r.b, C.decimals), ...(C.cLabel ? [r.c == null ? "" : fmtN(r.c, C.decimals)] : [])])); }
+    case "dumbbell": { const C = data.config; return T([C.tableHeader || "País", C.aLabel, C.bLabel, ...(C.cLabel ? [C.cLabel] : [])], [...data.rows].sort((a, b) => (b.b ?? -9) - (a.b ?? -9)).map((r) => [r.label, fmtN(r.a, C.decimals), r.b == null ? "—" : fmtN(r.b, C.decimals), ...(C.cLabel ? [r.c == null ? "" : fmtN(r.c, C.decimals)] : [])])); }
     case "scatter": { const C = data.config; if (C.views) return T([C.x.tipLabel || C.x.label, "", ...C.views.map((v) => v.y.tipLabel || v.y.label)], data.rows.map((r) => [fmtN(r.x, C.x.tipDecimals ?? 2), r.label, ...C.views.map((v) => (r[v.key] == null ? "—" : fmtN(r[v.key], v.y.tipDecimals ?? 2)))])); return T(["", ...(C.facets ? [C.facets.label || "Grupo"] : []), C.x.tipLabel || C.x.label, C.y.tipLabel || C.y.label, "Resultado"], data.rows.map((r) => [r.label, ...(C.facets ? [(C.facets.options.find((o) => o[0] === r[C.facets.key]) || [, r[C.facets.key]])[1]] : []), r.xLabel ?? fmtN(r.x, C.x.tipDecimals ?? 2), C.y.sci ? fmtSci(r.y) : fmtN(r.y, C.y.tipDecimals ?? 2), (C.groups.find((g) => g.key === r.group) || {}).label || ""])); }
     case "bars": { const C = data.config; return T(["", ...C.views.map((w) => w.label + (C.unit ? ` (${C.unit.trim()})` : ""))], data.rows.map((r) => [r.label, ...C.views.map((w) => fmtN(r[w.key], C.decimals ?? 1))])); }
     default: return "";

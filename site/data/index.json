@@ -1,8 +1,106 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-14T07:38:02.743Z",
- "latest": "2026-12-14",
+ "updated": "2026-12-15T07:38:03.848Z",
+ "latest": "2026-12-15",
  "editions": [
+  {
+   "date": "2026-12-15",
+   "number": 31,
+   "lead": "gripe-centros-saude-dezembro-2026",
+   "opening": "Quatro histórias para terça-feira: a gripe que, ao contrário do ano passado, ainda não chegou aos centros de saúde, as rendas de Lisboa que subiram mais do que em qualquer outra das 38 cidades europeias comparáveis do Eurostat, sessenta anos de impostos em Portugal e na OCDE e o metano que sobe cada vez mais devagar.",
+   "pieces": [
+    {
+     "id": "gripe-centros-saude-dezembro-2026",
+     "title": "Na semana até 13 de dezembro, os centros de saúde fizeram 899 consultas por gripe. Há um ano, foram 7 603",
+     "kind": "atualidade",
+     "theme": "saude",
+     "themeLabel": "Saúde",
+     "vizType": "linha",
+     "vizLabel": "Linhas por época de gripe · outubro a março, 2022/23–2026/27",
+     "interactive": true,
+     "question": "A época de gripe deste inverno está a seguir o caminho da do ano passado, que começou cedo e com força?",
+     "finding": "De 7 a 13 de dezembro de 2026, os centros de saúde do continente registaram 899 consultas por gripe; na mesma semana de 2025 foram 7 603, 8,5 vezes as deste ano. Fora das épocas da pandemia, é o valor mais baixo para esta semana desde o início da série, em 2016. Nas urgências hospitalares, 7,5% dos episódios tiveram diagnóstico de infeção respiratória, contra 14,5% há um ano.",
+     "period": "outubro a março, épocas 2022/23 a 2026/27 (2026/27 até 13-12-2026)",
+     "dataset": "gripe-consultas-csp-2022-2026",
+     "sourceNames": [
+      "SNS — Portal da Transparência (ACSS), «Atividade do Síndrome Gripal nos Cuidados de Saúde Primários» (atendimentos-nos-csp-gripe, diário por região desde 1-11-2016, atualizado a 14-12-2026)",
+      "SNS — Portal da Transparência (ACSS), «Atividade do Síndrome Gripal nos Cuidados de Saúde Hospitalares» (atividade-sindrome-gripal-csh, urgências, desde 14-9-2025)",
+      "dados.gov.pt — cópia do conjunto da ACSS com a licença CC BY (secundária, usada para confirmar a licença)",
+      "ECDC — Threat Assessment Brief, «Assessing the risk of increasing circulation of A(H3N2) subclade K», 20-11-2025",
+      "OMS Europa — comunicado de 17-12-2025 sobre a época de gripe precoce e intensa causada pela nova estirpe"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "rendas-t2-lisboa-cidades-europeias-2026",
+     "title": "Desde 2013, a renda de um T2 em Lisboa subiu 161%. Em nenhuma de 38 cidades europeias subiu tanto",
+     "kind": "atualidade",
+     "theme": "portugal",
+     "themeLabel": "Portugal",
+     "vizType": "halteres",
+     "vizLabel": "Halteres 2013 → 2026, com 2019 · 38 cidades, ordenação alternável",
+     "interactive": true,
+     "question": "Como se compara a subida das rendas em Lisboa com a de outras cidades europeias, medida da mesma maneira?",
+     "finding": "Nos bairros acompanhados pelo Eurostat, a renda média de um T2 de 90 m² em Lisboa passou de 690 euros por mês em 2013 para 1 800 em 2026, mais 161%. É a maior subida entre 38 cidades europeias, à frente de Reiquiavique (145%) e Sófia (139%); a subida mediana foi de 66%. A maior parte aconteceu até 2019 (mais 117%).",
+     "period": "2013–2026",
+     "dataset": "rendas-t2-cidades-europeias-2013-2026",
+     "sourceNames": [
+      "Eurostat — Average rent per month in cities by type of dwelling (prc_colc_rents), atualizado a 14-12-2026",
+      "Eurostat — Typical dwelling sizes by type of dwelling in each surveyed city (prc_colc_surf), atualizado a 14-12-2026",
+      "Eurostat — metadados das rendas nas cidades (prc_colc_rents_esms)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "carga-fiscal-portugal-ocde-1965-2025",
+     "title": "Em 1965, Portugal cobrava em impostos 15,7% do PIB, muito abaixo da média da OCDE. Desde 2013, fica sempre acima",
+     "kind": "descoberta",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "linha",
+     "vizLabel": "Linhas com cursor · 1965–2025",
+     "interactive": true,
+     "question": "Como mudou o peso dos impostos em Portugal em sessenta anos, comparado com os outros países da OCDE?",
+     "finding": "Segundo a OCDE, os impostos e contribuições sociais cobrados em Portugal subiram de 15,7% do PIB em 1965 para 35,4% em 2025, mais 19,8 pontos. Entre os 22 países com dados desde 1965, só Espanha (23,4 pontos) e Grécia (22,6) subiram mais. Portugal passou de 9,2 pontos abaixo da média da OCDE para 1,2 acima e está acima em todos os anos desde 2013.",
+     "period": "1965–2025",
+     "dataset": "carga-fiscal-ocde-1965-2025",
+     "sourceNames": [
+      "OCDE — Revenue Statistics 2026, «Revenue Statistics in OECD member countries – Comparative tax revenues» (DSD_REV_COMP_OECD@DF_RSOECD, versão 2.0), publicado a 10-12-2026",
+      "OCDE — comunicado de imprensa «Labour taxes push tax revenues in OECD countries to new high in 2025», dezembro de 2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "metano-subida-mais-lenta-desde-2011",
+     "title": "O metano na atmosfera continua a subir, mas em 2026 ao ritmo mais lento desde 2011",
+     "kind": "descoberta",
+     "theme": "ambiente",
+     "themeLabel": "Ambiente",
+     "vizType": "colunas",
+     "vizLabel": "Colunas · 1985–2026",
+     "interactive": true,
+     "question": "Depois da subida recorde de 2020 a 2022, o metano no ar continua a acelerar?",
+     "finding": "De janeiro a agosto de 2026, a concentração média global de metano ficou 4,1 partes por mil milhões (ppb) acima da do mesmo período de 2025, segundo a NOAA. Por esta medida, é a subida mais pequena desde 2011 e menos de um quarto da de 2022 (17,8 ppb), a maior por esta medida. Em 2025, a concentração média foi de 1 936 ppb, cerca de 2,8 vezes a de 1743 medida nos núcleos de gelo.",
+     "period": "1985–2026 (2026 até agosto)",
+     "dataset": "metano-subida-anual-1985-2026",
+     "sourceNames": [
+      "NOAA Global Monitoring Laboratory — Trends in Atmospheric Methane, média global mensal à superfície (Lan, Thoning e Dlugokencky), versão de 19-11-2026, recolhida pela OWID a 10-12-2026",
+      "Our World in Data — catálogo, «Monthly greenhouse gas concentration» (garden/climate/2026-12-10/ghg_concentration; cópia secundária usada para descarregar os dados)",
+      "EPA — Climate Change Indicators: Atmospheric Concentrations of Greenhouse Gases (núcleos de gelo), via OWID long_run_ghg_concentration (cópia secundária)",
+      "NOAA Research — «Increase in atmospheric methane set another record during 2021», 7-4-2022",
+      "NASA Earth Observatory — «Why methane surged in 2020» (sobre Peng et al., Nature, 2022)",
+      "AIE — Global Methane Pledge (ficha da política)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "curva-de-laffer",
+    "title": "A curva de Laffer",
+    "axis": "economia",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-14",
    "number": 30,
