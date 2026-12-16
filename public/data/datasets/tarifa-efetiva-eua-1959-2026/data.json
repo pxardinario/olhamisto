@@ -1,0 +1,2017 @@
+{
+ "rows": [
+  {
+   "x": 1959,
+   "label": "1.º trim. 1959",
+   "rate": 6.57,
+   "duties": 0.952,
+   "imports": 14.484
+  },
+  {
+   "x": 1959.25,
+   "label": "2.º trim. 1959",
+   "rate": 6.93,
+   "duties": 1.076,
+   "imports": 15.532
+  },
+  {
+   "x": 1959.5,
+   "label": "3.º trim. 1959",
+   "rate": 6.91,
+   "duties": 1.092,
+   "imports": 15.796
+  },
+  {
+   "x": 1959.75,
+   "label": "4.º trim. 1959",
+   "rate": 6.97,
+   "duties": 1.076,
+   "imports": 15.428
+  },
+  {
+   "x": 1960,
+   "label": "1.º trim. 1960",
+   "rate": 7.49,
+   "duties": 1.176,
+   "imports": 15.7
+  },
+  {
+   "x": 1960.25,
+   "label": "2.º trim. 1960",
+   "rate": 6.82,
+   "duties": 1.084,
+   "imports": 15.888
+  },
+  {
+   "x": 1960.5,
+   "label": "3.º trim. 1960",
+   "rate": 6.75,
+   "duties": 1.016,
+   "imports": 15.056
+  },
+  {
+   "x": 1960.75,
+   "label": "4.º trim. 1960",
+   "rate": 6.94,
+   "duties": 0.988,
+   "imports": 14.236
+  },
+  {
+   "x": 1961,
+   "label": "1.º trim. 1961",
+   "rate": 6.94,
+   "duties": 0.976,
+   "imports": 14.064
+  },
+  {
+   "x": 1961.25,
+   "label": "2.º trim. 1961",
+   "rate": 6.71,
+   "duties": 0.956,
+   "imports": 14.256
+  },
+  {
+   "x": 1961.5,
+   "label": "3.º trim. 1961",
+   "rate": 6.78,
+   "duties": 1.068,
+   "imports": 15.76
+  },
+  {
+   "x": 1961.75,
+   "label": "4.º trim. 1961",
+   "rate": 6.94,
+   "duties": 1.12,
+   "imports": 16.132
+  },
+  {
+   "x": 1962,
+   "label": "1.º trim. 1962",
+   "rate": 7.25,
+   "duties": 1.192,
+   "imports": 16.44
+  },
+  {
+   "x": 1962.25,
+   "label": "2.º trim. 1962",
+   "rate": 7.16,
+   "duties": 1.212,
+   "imports": 16.92
+  },
+  {
+   "x": 1962.5,
+   "label": "3.º trim. 1962",
+   "rate": 6.93,
+   "duties": 1.184,
+   "imports": 17.084
+  },
+  {
+   "x": 1962.75,
+   "label": "4.º trim. 1962",
+   "rate": 7.16,
+   "duties": 1.22,
+   "imports": 17.032
+  },
+  {
+   "x": 1963,
+   "label": "1.º trim. 1963",
+   "rate": 7.09,
+   "duties": 1.2,
+   "imports": 16.916
+  },
+  {
+   "x": 1963.25,
+   "label": "2.º trim. 1963",
+   "rate": 6.99,
+   "duties": 1.228,
+   "imports": 17.568
+  },
+  {
+   "x": 1963.5,
+   "label": "3.º trim. 1963",
+   "rate": 6.81,
+   "duties": 1.236,
+   "imports": 18.152
+  },
+  {
+   "x": 1963.75,
+   "label": "4.º trim. 1963",
+   "rate": 6.83,
+   "duties": 1.244,
+   "imports": 18.216
+  },
+  {
+   "x": 1964,
+   "label": "1.º trim. 1964",
+   "rate": 6.74,
+   "duties": 1.236,
+   "imports": 18.344
+  },
+  {
+   "x": 1964.25,
+   "label": "2.º trim. 1964",
+   "rate": 6.75,
+   "duties": 1.288,
+   "imports": 19.08
+  },
+  {
+   "x": 1964.5,
+   "label": "3.º trim. 1964",
+   "rate": 6.8,
+   "duties": 1.34,
+   "imports": 19.72
+  },
+  {
+   "x": 1964.75,
+   "label": "4.º trim. 1964",
+   "rate": 6.89,
+   "duties": 1.408,
+   "imports": 20.424
+  },
+  {
+   "x": 1965,
+   "label": "1.º trim. 1965",
+   "rate": 7.28,
+   "duties": 1.424,
+   "imports": 19.552
+  },
+  {
+   "x": 1965.25,
+   "label": "2.º trim. 1965",
+   "rate": 7.24,
+   "duties": 1.624,
+   "imports": 22.436
+  },
+  {
+   "x": 1965.5,
+   "label": "3.º trim. 1965",
+   "rate": 7.35,
+   "duties": 1.676,
+   "imports": 22.808
+  },
+  {
+   "x": 1965.75,
+   "label": "4.º trim. 1965",
+   "rate": 7.14,
+   "duties": 1.728,
+   "imports": 24.192
+  },
+  {
+   "x": 1966,
+   "label": "1.º trim. 1966",
+   "rate": 7.23,
+   "duties": 1.796,
+   "imports": 24.852
+  },
+  {
+   "x": 1966.25,
+   "label": "2.º trim. 1966",
+   "rate": 7.37,
+   "duties": 1.888,
+   "imports": 25.612
+  },
+  {
+   "x": 1966.5,
+   "label": "3.º trim. 1966",
+   "rate": 6.97,
+   "duties": 1.892,
+   "imports": 27.16
+  },
+  {
+   "x": 1966.75,
+   "label": "4.º trim. 1966",
+   "rate": 6.86,
+   "duties": 1.9,
+   "imports": 27.712
+  },
+  {
+   "x": 1967,
+   "label": "1.º trim. 1967",
+   "rate": 6.94,
+   "duties": 1.924,
+   "imports": 27.704
+  },
+  {
+   "x": 1967.25,
+   "label": "2.º trim. 1967",
+   "rate": 7.06,
+   "duties": 1.892,
+   "imports": 26.796
+  },
+  {
+   "x": 1967.5,
+   "label": "3.º trim. 1967",
+   "rate": 6.74,
+   "duties": 1.82,
+   "imports": 27.012
+  },
+  {
+   "x": 1967.75,
+   "label": "4.º trim. 1967",
+   "rate": 6.77,
+   "duties": 2,
+   "imports": 29.532
+  },
+  {
+   "x": 1968,
+   "label": "1.º trim. 1968",
+   "rate": 6.64,
+   "duties": 2.132,
+   "imports": 32.116
+  },
+  {
+   "x": 1968.25,
+   "label": "2.º trim. 1968",
+   "rate": 6.7,
+   "duties": 2.22,
+   "imports": 33.152
+  },
+  {
+   "x": 1968.5,
+   "label": "3.º trim. 1968",
+   "rate": 6.68,
+   "duties": 2.364,
+   "imports": 35.408
+  },
+  {
+   "x": 1968.75,
+   "label": "4.º trim. 1968",
+   "rate": 6.6,
+   "duties": 2.316,
+   "imports": 35.108
+  },
+  {
+   "x": 1969,
+   "label": "1.º trim. 1969",
+   "rate": 6.47,
+   "duties": 1.992,
+   "imports": 30.772
+  },
+  {
+   "x": 1969.25,
+   "label": "2.º trim. 1969",
+   "rate": 6.65,
+   "duties": 2.6,
+   "imports": 39.116
+  },
+  {
+   "x": 1969.5,
+   "label": "3.º trim. 1969",
+   "rate": 6.45,
+   "duties": 2.484,
+   "imports": 38.536
+  },
+  {
+   "x": 1969.75,
+   "label": "4.º trim. 1969",
+   "rate": 6.19,
+   "duties": 2.404,
+   "imports": 38.828
+  },
+  {
+   "x": 1970,
+   "label": "1.º trim. 1970",
+   "rate": 6.15,
+   "duties": 2.42,
+   "imports": 39.348
+  },
+  {
+   "x": 1970.25,
+   "label": "2.º trim. 1970",
+   "rate": 6.05,
+   "duties": 2.424,
+   "imports": 40.068
+  },
+  {
+   "x": 1970.5,
+   "label": "3.º trim. 1970",
+   "rate": 6.1,
+   "duties": 2.512,
+   "imports": 41.18
+  },
+  {
+   "x": 1970.75,
+   "label": "4.º trim. 1970",
+   "rate": 6.02,
+   "duties": 2.58,
+   "imports": 42.824
+  },
+  {
+   "x": 1971,
+   "label": "1.º trim. 1971",
+   "rate": 5.89,
+   "duties": 2.556,
+   "imports": 43.376
+  },
+  {
+   "x": 1971.25,
+   "label": "2.º trim. 1971",
+   "rate": 5.71,
+   "duties": 2.708,
+   "imports": 47.44
+  },
+  {
+   "x": 1971.5,
+   "label": "3.º trim. 1971",
+   "rate": 6.48,
+   "duties": 3.216,
+   "imports": 49.64
+  },
+  {
+   "x": 1971.75,
+   "label": "4.º trim. 1971",
+   "rate": 8.67,
+   "duties": 3.968,
+   "imports": 45.744
+  },
+  {
+   "x": 1972,
+   "label": "1.º trim. 1972",
+   "rate": 5.71,
+   "duties": 3.148,
+   "imports": 55.092
+  },
+  {
+   "x": 1972.25,
+   "label": "2.º trim. 1972",
+   "rate": 5.18,
+   "duties": 2.8,
+   "imports": 54.092
+  },
+  {
+   "x": 1972.5,
+   "label": "3.º trim. 1972",
+   "rate": 5.07,
+   "duties": 2.904,
+   "imports": 57.288
+  },
+  {
+   "x": 1972.75,
+   "label": "4.º trim. 1972",
+   "rate": 5.12,
+   "duties": 3.136,
+   "imports": 61.264
+  },
+  {
+   "x": 1973,
+   "label": "1.º trim. 1973",
+   "rate": 5.15,
+   "duties": 3.42,
+   "imports": 66.46
+  },
+  {
+   "x": 1973.25,
+   "label": "2.º trim. 1973",
+   "rate": 4.71,
+   "duties": 3.296,
+   "imports": 70.04
+  },
+  {
+   "x": 1973.5,
+   "label": "3.º trim. 1973",
+   "rate": 4.38,
+   "duties": 3.156,
+   "imports": 72.1
+  },
+  {
+   "x": 1973.75,
+   "label": "4.º trim. 1973",
+   "rate": 4.08,
+   "duties": 3.212,
+   "imports": 78.772
+  },
+  {
+   "x": 1974,
+   "label": "1.º trim. 1974",
+   "rate": 3.82,
+   "duties": 3.396,
+   "imports": 88.832
+  },
+  {
+   "x": 1974.25,
+   "label": "2.º trim. 1974",
+   "rate": 3.35,
+   "duties": 3.564,
+   "imports": 106.388
+  },
+  {
+   "x": 1974.5,
+   "label": "3.º trim. 1974",
+   "rate": 3.45,
+   "duties": 3.82,
+   "imports": 110.6
+  },
+  {
+   "x": 1974.75,
+   "label": "4.º trim. 1974",
+   "rate": 3.43,
+   "duties": 3.852,
+   "imports": 112.26
+  },
+  {
+   "x": 1975,
+   "label": "1.º trim. 1975",
+   "rate": 4.1,
+   "duties": 4.136,
+   "imports": 100.936
+  },
+  {
+   "x": 1975.25,
+   "label": "2.º trim. 1975",
+   "rate": 5.61,
+   "duties": 5.172,
+   "imports": 92.264
+  },
+  {
+   "x": 1975.5,
+   "label": "3.º trim. 1975",
+   "rate": 6.95,
+   "duties": 6.864,
+   "imports": 98.772
+  },
+  {
+   "x": 1975.75,
+   "label": "4.º trim. 1975",
+   "rate": 7,
+   "duties": 7.284,
+   "imports": 104.028
+  },
+  {
+   "x": 1976,
+   "label": "1.º trim. 1976",
+   "rate": 3.79,
+   "duties": 4.3,
+   "imports": 113.54
+  },
+  {
+   "x": 1976.25,
+   "label": "2.º trim. 1976",
+   "rate": 3.76,
+   "duties": 4.564,
+   "imports": 121.324
+  },
+  {
+   "x": 1976.5,
+   "label": "3.º trim. 1976",
+   "rate": 3.68,
+   "duties": 4.748,
+   "imports": 128.92
+  },
+  {
+   "x": 1976.75,
+   "label": "4.º trim. 1976",
+   "rate": 3.43,
+   "duties": 4.628,
+   "imports": 134.744
+  },
+  {
+   "x": 1977,
+   "label": "1.º trim. 1977",
+   "rate": 3.41,
+   "duties": 5.028,
+   "imports": 147.624
+  },
+  {
+   "x": 1977.25,
+   "label": "2.º trim. 1977",
+   "rate": 3.47,
+   "duties": 5.312,
+   "imports": 153.15
+  },
+  {
+   "x": 1977.5,
+   "label": "3.º trim. 1977",
+   "rate": 3.77,
+   "duties": 5.768,
+   "imports": 153.171
+  },
+  {
+   "x": 1977.75,
+   "label": "4.º trim. 1977",
+   "rate": 3.52,
+   "duties": 5.504,
+   "imports": 156.571
+  },
+  {
+   "x": 1978,
+   "label": "1.º trim. 1978",
+   "rate": 3.78,
+   "duties": 6.444,
+   "imports": 170.334
+  },
+  {
+   "x": 1978.25,
+   "label": "2.º trim. 1978",
+   "rate": 4.05,
+   "duties": 7.1,
+   "imports": 175.132
+  },
+  {
+   "x": 1978.5,
+   "label": "3.º trim. 1978",
+   "rate": 4.07,
+   "duties": 7.308,
+   "imports": 179.406
+  },
+  {
+   "x": 1978.75,
+   "label": "4.º trim. 1978",
+   "rate": 4.09,
+   "duties": 7.548,
+   "imports": 184.765
+  },
+  {
+   "x": 1979,
+   "label": "1.º trim. 1979",
+   "rate": 3.95,
+   "duties": 7.588,
+   "imports": 192.183
+  },
+  {
+   "x": 1979.25,
+   "label": "2.º trim. 1979",
+   "rate": 3.72,
+   "duties": 7.584,
+   "imports": 204.074
+  },
+  {
+   "x": 1979.5,
+   "label": "3.º trim. 1979",
+   "rate": 3.36,
+   "duties": 7.28,
+   "imports": 216.774
+  },
+  {
+   "x": 1979.75,
+   "label": "4.º trim. 1979",
+   "rate": 3.09,
+   "duties": 7.364,
+   "imports": 238.117
+  },
+  {
+   "x": 1980,
+   "label": "1.º trim. 1980",
+   "rate": 2.77,
+   "duties": 7.204,
+   "imports": 259.654
+  },
+  {
+   "x": 1980.25,
+   "label": "2.º trim. 1980",
+   "rate": 2.78,
+   "duties": 6.912,
+   "imports": 248.469
+  },
+  {
+   "x": 1980.5,
+   "label": "3.º trim. 1980",
+   "rate": 3.08,
+   "duties": 7.212,
+   "imports": 234.147
+  },
+  {
+   "x": 1980.75,
+   "label": "4.º trim. 1980",
+   "rate": 2.9,
+   "duties": 7.312,
+   "imports": 252.012
+  },
+  {
+   "x": 1981,
+   "label": "1.º trim. 1981",
+   "rate": 2.91,
+   "duties": 7.852,
+   "imports": 270.186
+  },
+  {
+   "x": 1981.25,
+   "label": "2.º trim. 1981",
+   "rate": 3.07,
+   "duties": 8.344,
+   "imports": 271.773
+  },
+  {
+   "x": 1981.5,
+   "label": "3.º trim. 1981",
+   "rate": 3.39,
+   "duties": 8.84,
+   "imports": 260.494
+  },
+  {
+   "x": 1981.75,
+   "label": "4.º trim. 1981",
+   "rate": 3.47,
+   "duties": 9.32,
+   "imports": 268.804
+  },
+  {
+   "x": 1982,
+   "label": "1.º trim. 1982",
+   "rate": 3.53,
+   "duties": 9.084,
+   "imports": 257.624
+  },
+  {
+   "x": 1982.25,
+   "label": "2.º trim. 1982",
+   "rate": 3.54,
+   "duties": 8.7,
+   "imports": 245.844
+  },
+  {
+   "x": 1982.5,
+   "label": "3.º trim. 1982",
+   "rate": 3.23,
+   "duties": 8.308,
+   "imports": 257.204
+  },
+  {
+   "x": 1982.75,
+   "label": "4.º trim. 1982",
+   "rate": 3.46,
+   "duties": 8.344,
+   "imports": 241.496
+  },
+  {
+   "x": 1983,
+   "label": "1.º trim. 1983",
+   "rate": 3.14,
+   "duties": 7.616,
+   "imports": 242.509
+  },
+  {
+   "x": 1983.25,
+   "label": "2.º trim. 1983",
+   "rate": 3.42,
+   "duties": 8.992,
+   "imports": 262.76
+  },
+  {
+   "x": 1983.5,
+   "label": "3.º trim. 1983",
+   "rate": 3.37,
+   "duties": 9.624,
+   "imports": 285.851
+  },
+  {
+   "x": 1983.75,
+   "label": "4.º trim. 1983",
+   "rate": 3.38,
+   "duties": 10.132,
+   "imports": 299.59
+  },
+  {
+   "x": 1984,
+   "label": "1.º trim. 1984",
+   "rate": 3.39,
+   "duties": 10.944,
+   "imports": 322.454
+  },
+  {
+   "x": 1984.25,
+   "label": "2.º trim. 1984",
+   "rate": 3.59,
+   "duties": 12.124,
+   "imports": 337.925
+  },
+  {
+   "x": 1984.5,
+   "label": "3.º trim. 1984",
+   "rate": 3.61,
+   "duties": 12.252,
+   "imports": 339.857
+  },
+  {
+   "x": 1984.75,
+   "label": "4.º trim. 1984",
+   "rate": 3.56,
+   "duties": 12.292,
+   "imports": 345.028
+  },
+  {
+   "x": 1985,
+   "label": "1.º trim. 1985",
+   "rate": 3.77,
+   "duties": 12.264,
+   "imports": 325.388
+  },
+  {
+   "x": 1985.25,
+   "label": "2.º trim. 1985",
+   "rate": 3.4,
+   "duties": 11.696,
+   "imports": 344.425
+  },
+  {
+   "x": 1985.5,
+   "label": "3.º trim. 1985",
+   "rate": 3.53,
+   "duties": 12.02,
+   "imports": 340.521
+  },
+  {
+   "x": 1985.75,
+   "label": "4.º trim. 1985",
+   "rate": 3.49,
+   "duties": 12.652,
+   "imports": 362.844
+  },
+  {
+   "x": 1986,
+   "label": "1.º trim. 1986",
+   "rate": 3.59,
+   "duties": 12.84,
+   "imports": 357.705
+  },
+  {
+   "x": 1986.25,
+   "label": "2.º trim. 1986",
+   "rate": 3.68,
+   "duties": 13.432,
+   "imports": 365.1
+  },
+  {
+   "x": 1986.5,
+   "label": "3.º trim. 1986",
+   "rate": 3.83,
+   "duties": 14.348,
+   "imports": 374.757
+  },
+  {
+   "x": 1986.75,
+   "label": "4.º trim. 1986",
+   "rate": 3.7,
+   "duties": 14.168,
+   "imports": 382.462
+  },
+  {
+   "x": 1987,
+   "label": "1.º trim. 1987",
+   "rate": 3.83,
+   "duties": 14.9,
+   "imports": 389.536
+  },
+  {
+   "x": 1987.25,
+   "label": "2.º trim. 1987",
+   "rate": 3.88,
+   "duties": 15.872,
+   "imports": 409.062
+  },
+  {
+   "x": 1987.5,
+   "label": "3.º trim. 1987",
+   "rate": 3.65,
+   "duties": 15.448,
+   "imports": 422.798
+  },
+  {
+   "x": 1987.75,
+   "label": "4.º trim. 1987",
+   "rate": 3.64,
+   "duties": 15.912,
+   "imports": 437.677
+  },
+  {
+   "x": 1988,
+   "label": "1.º trim. 1988",
+   "rate": 3.7,
+   "duties": 16.316,
+   "imports": 441.487
+  },
+  {
+   "x": 1988.25,
+   "label": "2.º trim. 1988",
+   "rate": 3.62,
+   "duties": 16.144,
+   "imports": 445.679
+  },
+  {
+   "x": 1988.5,
+   "label": "3.º trim. 1988",
+   "rate": 3.65,
+   "duties": 16.46,
+   "imports": 451.121
+  },
+  {
+   "x": 1988.75,
+   "label": "4.º trim. 1988",
+   "rate": 3.56,
+   "duties": 16.728,
+   "imports": 470.214
+  },
+  {
+   "x": 1989,
+   "label": "1.º trim. 1989",
+   "rate": 3.54,
+   "duties": 17.044,
+   "imports": 481.986
+  },
+  {
+   "x": 1989.25,
+   "label": "2.º trim. 1989",
+   "rate": 3.57,
+   "duties": 17.52,
+   "imports": 490.713
+  },
+  {
+   "x": 1989.5,
+   "label": "3.º trim. 1989",
+   "rate": 3.72,
+   "duties": 17.748,
+   "imports": 477.447
+  },
+  {
+   "x": 1989.75,
+   "label": "4.º trim. 1989",
+   "rate": 3.6,
+   "duties": 17.612,
+   "imports": 489.02
+  },
+  {
+   "x": 1990,
+   "label": "1.º trim. 1990",
+   "rate": 3.46,
+   "duties": 17.668,
+   "imports": 510.376
+  },
+  {
+   "x": 1990.25,
+   "label": "2.º trim. 1990",
+   "rate": 3.59,
+   "duties": 17.812,
+   "imports": 495.803
+  },
+  {
+   "x": 1990.5,
+   "label": "3.º trim. 1990",
+   "rate": 3.45,
+   "duties": 17.476,
+   "imports": 506.283
+  },
+  {
+   "x": 1990.75,
+   "label": "4.º trim. 1990",
+   "rate": 3.27,
+   "duties": 17.004,
+   "imports": 519.82
+  },
+  {
+   "x": 1991,
+   "label": "1.º trim. 1991",
+   "rate": 3.33,
+   "duties": 16.548,
+   "imports": 496.967
+  },
+  {
+   "x": 1991.25,
+   "label": "2.º trim. 1991",
+   "rate": 3.29,
+   "duties": 16.16,
+   "imports": 491.023
+  },
+  {
+   "x": 1991.5,
+   "label": "3.º trim. 1991",
+   "rate": 3.34,
+   "duties": 16.736,
+   "imports": 500.436
+  },
+  {
+   "x": 1991.75,
+   "label": "4.º trim. 1991",
+   "rate": 3.48,
+   "duties": 17.9,
+   "imports": 514.455
+  },
+  {
+   "x": 1992,
+   "label": "1.º trim. 1992",
+   "rate": 3.38,
+   "duties": 17.7,
+   "imports": 523.47
+  },
+  {
+   "x": 1992.25,
+   "label": "2.º trim. 1992",
+   "rate": 3.34,
+   "duties": 17.988,
+   "imports": 537.882
+  },
+  {
+   "x": 1992.5,
+   "label": "3.º trim. 1992",
+   "rate": 3.37,
+   "duties": 18.68,
+   "imports": 553.86
+  },
+  {
+   "x": 1992.75,
+   "label": "4.º trim. 1992",
+   "rate": 3.36,
+   "duties": 18.94,
+   "imports": 564.495
+  },
+  {
+   "x": 1993,
+   "label": "1.º trim. 1993",
+   "rate": 3.24,
+   "duties": 18.68,
+   "imports": 575.865
+  },
+  {
+   "x": 1993.25,
+   "label": "2.º trim. 1993",
+   "rate": 3.42,
+   "duties": 20.2,
+   "imports": 590.145
+  },
+  {
+   "x": 1993.5,
+   "label": "3.º trim. 1993",
+   "rate": 3.45,
+   "duties": 20.444,
+   "imports": 592.109
+  },
+  {
+   "x": 1993.75,
+   "label": "4.º trim. 1993",
+   "rate": 3.25,
+   "duties": 19.916,
+   "imports": 612.924
+  },
+  {
+   "x": 1994,
+   "label": "1.º trim. 1994",
+   "rate": 3.28,
+   "duties": 20.584,
+   "imports": 627.223
+  },
+  {
+   "x": 1994.25,
+   "label": "2.º trim. 1994",
+   "rate": 3.21,
+   "duties": 21.264,
+   "imports": 662.022
+  },
+  {
+   "x": 1994.5,
+   "label": "3.º trim. 1994",
+   "rate": 3.16,
+   "duties": 22.016,
+   "imports": 695.66
+  },
+  {
+   "x": 1994.75,
+   "label": "4.º trim. 1994",
+   "rate": 3.03,
+   "duties": 21.904,
+   "imports": 722.344
+  },
+  {
+   "x": 1995,
+   "label": "1.º trim. 1995",
+   "rate": 2.68,
+   "duties": 19.992,
+   "imports": 745.464
+  },
+  {
+   "x": 1995.25,
+   "label": "2.º trim. 1995",
+   "rate": 2.61,
+   "duties": 19.976,
+   "imports": 764.255
+  },
+  {
+   "x": 1995.5,
+   "label": "3.º trim. 1995",
+   "rate": 2.58,
+   "duties": 19.628,
+   "imports": 759.719
+  },
+  {
+   "x": 1995.75,
+   "label": "4.º trim. 1995",
+   "rate": 2.59,
+   "duties": 19.68,
+   "imports": 760.356
+  },
+  {
+   "x": 1996,
+   "label": "1.º trim. 1996",
+   "rate": 2.57,
+   "duties": 20.148,
+   "imports": 784.526
+  },
+  {
+   "x": 1996.25,
+   "label": "2.º trim. 1996",
+   "rate": 2.43,
+   "duties": 19.364,
+   "imports": 798.397
+  },
+  {
+   "x": 1996.5,
+   "label": "3.º trim. 1996",
+   "rate": 2.42,
+   "duties": 19.7,
+   "imports": 814.409
+  },
+  {
+   "x": 1996.75,
+   "label": "4.º trim. 1996",
+   "rate": 2.12,
+   "duties": 17.672,
+   "imports": 832.459
+  },
+  {
+   "x": 1997,
+   "label": "1.º trim. 1997",
+   "rate": 2.2,
+   "duties": 18.976,
+   "imports": 861.459
+  },
+  {
+   "x": 1997.25,
+   "label": "2.º trim. 1997",
+   "rate": 2.34,
+   "duties": 20.424,
+   "imports": 871.959
+  },
+  {
+   "x": 1997.5,
+   "label": "3.º trim. 1997",
+   "rate": 2.2,
+   "duties": 19.808,
+   "imports": 898.369
+  },
+  {
+   "x": 1997.75,
+   "label": "4.º trim. 1997",
+   "rate": 2.11,
+   "duties": 19.26,
+   "imports": 910.83
+  },
+  {
+   "x": 1998,
+   "label": "1.º trim. 1998",
+   "rate": 2.11,
+   "duties": 19.4,
+   "imports": 920.8
+  },
+  {
+   "x": 1998.25,
+   "label": "2.º trim. 1998",
+   "rate": 2.11,
+   "duties": 19.556,
+   "imports": 926.876
+  },
+  {
+   "x": 1998.5,
+   "label": "3.º trim. 1998",
+   "rate": 2.15,
+   "duties": 19.84,
+   "imports": 922.498
+  },
+  {
+   "x": 1998.75,
+   "label": "4.º trim. 1998",
+   "rate": 2.05,
+   "duties": 19.548,
+   "imports": 952.829
+  },
+  {
+   "x": 1999,
+   "label": "1.º trim. 1999",
+   "rate": 1.86,
+   "duties": 18.216,
+   "imports": 978.939
+  },
+  {
+   "x": 1999.25,
+   "label": "2.º trim. 1999",
+   "rate": 1.74,
+   "duties": 17.856,
+   "imports": 1024.016
+  },
+  {
+   "x": 1999.5,
+   "label": "3.º trim. 1999",
+   "rate": 1.83,
+   "duties": 19.708,
+   "imports": 1077.272
+  },
+  {
+   "x": 1999.75,
+   "label": "4.º trim. 1999",
+   "rate": 1.86,
+   "duties": 20.948,
+   "imports": 1124.611
+  },
+  {
+   "x": 2000,
+   "label": "1.º trim. 2000",
+   "rate": 1.67,
+   "duties": 19.952,
+   "imports": 1193.644
+  },
+  {
+   "x": 2000.25,
+   "label": "2.º trim. 2000",
+   "rate": 1.78,
+   "duties": 21.96,
+   "imports": 1232.293
+  },
+  {
+   "x": 2000.5,
+   "label": "3.º trim. 2000",
+   "rate": 1.68,
+   "duties": 21.576,
+   "imports": 1285.062
+  },
+  {
+   "x": 2000.75,
+   "label": "4.º trim. 2000",
+   "rate": 1.62,
+   "duties": 21.004,
+   "imports": 1293.691
+  },
+  {
+   "x": 2001,
+   "label": "1.º trim. 2001",
+   "rate": 1.73,
+   "duties": 21.864,
+   "imports": 1265.827
+  },
+  {
+   "x": 2001.25,
+   "label": "2.º trim. 2001",
+   "rate": 1.73,
+   "duties": 20.584,
+   "imports": 1188.641
+  },
+  {
+   "x": 2001.5,
+   "label": "3.º trim. 2001",
+   "rate": 1.74,
+   "duties": 19.9,
+   "imports": 1144.4
+  },
+  {
+   "x": 2001.75,
+   "label": "4.º trim. 2001",
+   "rate": 1.83,
+   "duties": 20.196,
+   "imports": 1105.885
+  },
+  {
+   "x": 2002,
+   "label": "1.º trim. 2002",
+   "rate": 1.68,
+   "duties": 18.857,
+   "imports": 1121.552
+  },
+  {
+   "x": 2002.25,
+   "label": "2.º trim. 2002",
+   "rate": 1.65,
+   "duties": 19.813,
+   "imports": 1197.398
+  },
+  {
+   "x": 2002.5,
+   "label": "3.º trim. 2002",
+   "rate": 1.68,
+   "duties": 20.564,
+   "imports": 1226.382
+  },
+  {
+   "x": 2002.75,
+   "label": "4.º trim. 2002",
+   "rate": 1.64,
+   "duties": 20.517,
+   "imports": 1250.075
+  },
+  {
+   "x": 2003,
+   "label": "1.º trim. 2003",
+   "rate": 1.69,
+   "duties": 21.661,
+   "imports": 1279.749
+  },
+  {
+   "x": 2003.25,
+   "label": "2.º trim. 2003",
+   "rate": 1.66,
+   "duties": 21.307,
+   "imports": 1281.91
+  },
+  {
+   "x": 2003.5,
+   "label": "3.º trim. 2003",
+   "rate": 1.66,
+   "duties": 21.461,
+   "imports": 1293.03
+  },
+  {
+   "x": 2003.75,
+   "label": "4.º trim. 2003",
+   "rate": 1.6,
+   "duties": 21.404,
+   "imports": 1341.454
+  },
+  {
+   "x": 2004,
+   "label": "1.º trim. 2004",
+   "rate": 1.59,
+   "duties": 22.432,
+   "imports": 1414.514
+  },
+  {
+   "x": 2004.25,
+   "label": "2.º trim. 2004",
+   "rate": 1.54,
+   "duties": 23.001,
+   "imports": 1495.996
+  },
+  {
+   "x": 2004.5,
+   "label": "3.º trim. 2004",
+   "rate": 1.53,
+   "duties": 23.511,
+   "imports": 1533.073
+  },
+  {
+   "x": 2004.75,
+   "label": "4.º trim. 2004",
+   "rate": 1.5,
+   "duties": 24.188,
+   "imports": 1610.899
+  },
+  {
+   "x": 2005,
+   "label": "1.º trim. 2005",
+   "rate": 1.52,
+   "duties": 25.045,
+   "imports": 1642.369
+  },
+  {
+   "x": 2005.25,
+   "label": "2.º trim. 2005",
+   "rate": 1.5,
+   "duties": 25.355,
+   "imports": 1687.464
+  },
+  {
+   "x": 2005.5,
+   "label": "3.º trim. 2005",
+   "rate": 1.47,
+   "duties": 25.544,
+   "imports": 1733.059
+  },
+  {
+   "x": 2005.75,
+   "label": "4.º trim. 2005",
+   "rate": 1.39,
+   "duties": 25.397,
+   "imports": 1828.111
+  },
+  {
+   "x": 2006,
+   "label": "1.º trim. 2006",
+   "rate": 1.4,
+   "duties": 25.928,
+   "imports": 1857.676
+  },
+  {
+   "x": 2006.25,
+   "label": "2.º trim. 2006",
+   "rate": 1.43,
+   "duties": 27.157,
+   "imports": 1899.932
+  },
+  {
+   "x": 2006.5,
+   "label": "3.º trim. 2006",
+   "rate": 1.43,
+   "duties": 27.811,
+   "imports": 1944.032
+  },
+  {
+   "x": 2006.75,
+   "label": "4.º trim. 2006",
+   "rate": 1.36,
+   "duties": 25.852,
+   "imports": 1900.921
+  },
+  {
+   "x": 2007,
+   "label": "1.º trim. 2007",
+   "rate": 1.47,
+   "duties": 28.43,
+   "imports": 1938.16
+  },
+  {
+   "x": 2007.25,
+   "label": "2.º trim. 2007",
+   "rate": 1.43,
+   "duties": 28.229,
+   "imports": 1980.15
+  },
+  {
+   "x": 2007.5,
+   "label": "3.º trim. 2007",
+   "rate": 1.44,
+   "duties": 28.982,
+   "imports": 2015.055
+  },
+  {
+   "x": 2007.75,
+   "label": "4.º trim. 2007",
+   "rate": 1.42,
+   "duties": 29.531,
+   "imports": 2077.517
+  },
+  {
+   "x": 2008,
+   "label": "1.º trim. 2008",
+   "rate": 1.36,
+   "duties": 29.494,
+   "imports": 2165.461
+  },
+  {
+   "x": 2008.25,
+   "label": "2.º trim. 2008",
+   "rate": 1.32,
+   "duties": 29.77,
+   "imports": 2258.725
+  },
+  {
+   "x": 2008.5,
+   "label": "3.º trim. 2008",
+   "rate": 1.29,
+   "duties": 29.272,
+   "imports": 2274.715
+  },
+  {
+   "x": 2008.75,
+   "label": "4.º trim. 2008",
+   "rate": 1.5,
+   "duties": 28.436,
+   "imports": 1895.813
+  },
+  {
+   "x": 2009,
+   "label": "1.º trim. 2009",
+   "rate": 1.6,
+   "duties": 24.353,
+   "imports": 1522.976
+  },
+  {
+   "x": 2009.25,
+   "label": "2.º trim. 2009",
+   "rate": 1.52,
+   "duties": 22.336,
+   "imports": 1473.612
+  },
+  {
+   "x": 2009.5,
+   "label": "3.º trim. 2009",
+   "rate": 1.33,
+   "duties": 21.326,
+   "imports": 1606.562
+  },
+  {
+   "x": 2009.75,
+   "label": "4.º trim. 2009",
+   "rate": 1.39,
+   "duties": 24.309,
+   "imports": 1749.307
+  },
+  {
+   "x": 2010,
+   "label": "1.º trim. 2010",
+   "rate": 1.43,
+   "duties": 26.217,
+   "imports": 1838.02
+  },
+  {
+   "x": 2010.25,
+   "label": "2.º trim. 2010",
+   "rate": 1.45,
+   "duties": 27.856,
+   "imports": 1925.769
+  },
+  {
+   "x": 2010.5,
+   "label": "3.º trim. 2010",
+   "rate": 1.51,
+   "duties": 30.031,
+   "imports": 1982.309
+  },
+  {
+   "x": 2010.75,
+   "label": "4.º trim. 2010",
+   "rate": 1.48,
+   "duties": 30.308,
+   "imports": 2042.076
+  },
+  {
+   "x": 2011,
+   "label": "1.º trim. 2011",
+   "rate": 1.42,
+   "duties": 30.695,
+   "imports": 2159.841
+  },
+  {
+   "x": 2011.25,
+   "label": "2.º trim. 2011",
+   "rate": 1.44,
+   "duties": 32.177,
+   "imports": 2231.487
+  },
+  {
+   "x": 2011.5,
+   "label": "3.º trim. 2011",
+   "rate": 1.46,
+   "duties": 32.883,
+   "imports": 2249.944
+  },
+  {
+   "x": 2011.75,
+   "label": "4.º trim. 2011",
+   "rate": 1.39,
+   "duties": 31.809,
+   "imports": 2283.255
+  },
+  {
+   "x": 2012,
+   "label": "1.º trim. 2012",
+   "rate": 1.38,
+   "duties": 32.019,
+   "imports": 2319.464
+  },
+  {
+   "x": 2012.25,
+   "label": "2.º trim. 2012",
+   "rate": 1.47,
+   "duties": 33.98,
+   "imports": 2304.247
+  },
+  {
+   "x": 2012.5,
+   "label": "3.º trim. 2012",
+   "rate": 1.5,
+   "duties": 34.134,
+   "imports": 2273.133
+  },
+  {
+   "x": 2012.75,
+   "label": "4.º trim. 2012",
+   "rate": 1.49,
+   "duties": 33.88,
+   "imports": 2276.217
+  },
+  {
+   "x": 2013,
+   "label": "1.º trim. 2013",
+   "rate": 1.53,
+   "duties": 35.081,
+   "imports": 2289.169
+  },
+  {
+   "x": 2013.25,
+   "label": "2.º trim. 2013",
+   "rate": 1.51,
+   "duties": 34.533,
+   "imports": 2290.145
+  },
+  {
+   "x": 2013.5,
+   "label": "3.º trim. 2013",
+   "rate": 1.53,
+   "duties": 35.187,
+   "imports": 2295.565
+  },
+  {
+   "x": 2013.75,
+   "label": "4.º trim. 2013",
+   "rate": 1.61,
+   "duties": 37.071,
+   "imports": 2300.673
+  },
+  {
+   "x": 2014,
+   "label": "1.º trim. 2014",
+   "rate": 1.56,
+   "duties": 36.728,
+   "imports": 2360.774
+  },
+  {
+   "x": 2014.25,
+   "label": "2.º trim. 2014",
+   "rate": 1.52,
+   "duties": 36.657,
+   "imports": 2405.659
+  },
+  {
+   "x": 2014.5,
+   "label": "3.º trim. 2014",
+   "rate": 1.56,
+   "duties": 37.344,
+   "imports": 2392.715
+  },
+  {
+   "x": 2014.75,
+   "label": "4.º trim. 2014",
+   "rate": 1.61,
+   "duties": 38.723,
+   "imports": 2398.103
+  },
+  {
+   "x": 2015,
+   "label": "1.º trim. 2015",
+   "rate": 1.61,
+   "duties": 37.615,
+   "imports": 2330.096
+  },
+  {
+   "x": 2015.25,
+   "label": "2.º trim. 2015",
+   "rate": 1.79,
+   "duties": 41.396,
+   "imports": 2309.085
+  },
+  {
+   "x": 2015.5,
+   "label": "3.º trim. 2015",
+   "rate": 1.54,
+   "duties": 35.231,
+   "imports": 2290.923
+  },
+  {
+   "x": 2015.75,
+   "label": "4.º trim. 2015",
+   "rate": 1.72,
+   "duties": 38.251,
+   "imports": 2228.26
+  },
+  {
+   "x": 2016,
+   "label": "1.º trim. 2016",
+   "rate": 1.78,
+   "duties": 38.859,
+   "imports": 2179.765
+  },
+  {
+   "x": 2016.25,
+   "label": "2.º trim. 2016",
+   "rate": 1.71,
+   "duties": 37.422,
+   "imports": 2193.644
+  },
+  {
+   "x": 2016.5,
+   "label": "3.º trim. 2016",
+   "rate": 1.67,
+   "duties": 37.232,
+   "imports": 2224.643
+  },
+  {
+   "x": 2016.75,
+   "label": "4.º trim. 2016",
+   "rate": 1.61,
+   "duties": 36.623,
+   "imports": 2276.733
+  },
+  {
+   "x": 2017,
+   "label": "1.º trim. 2017",
+   "rate": 1.6,
+   "duties": 37.392,
+   "imports": 2332.997
+  },
+  {
+   "x": 2017.25,
+   "label": "2.º trim. 2017",
+   "rate": 1.66,
+   "duties": 38.997,
+   "imports": 2347.581
+  },
+  {
+   "x": 2017.5,
+   "label": "3.º trim. 2017",
+   "rate": 1.63,
+   "duties": 38.156,
+   "imports": 2338.417
+  },
+  {
+   "x": 2017.75,
+   "label": "4.º trim. 2017",
+   "rate": 1.61,
+   "duties": 39.506,
+   "imports": 2460.606
+  },
+  {
+   "x": 2018,
+   "label": "1.º trim. 2018",
+   "rate": 1.64,
+   "duties": 41.337,
+   "imports": 2526.65
+  },
+  {
+   "x": 2018.25,
+   "label": "2.º trim. 2018",
+   "rate": 1.84,
+   "duties": 46.657,
+   "imports": 2538.03
+  },
+  {
+   "x": 2018.5,
+   "label": "3.º trim. 2018",
+   "rate": 2.06,
+   "duties": 53.244,
+   "imports": 2584.777
+  },
+  {
+   "x": 2018.75,
+   "label": "4.º trim. 2018",
+   "rate": 2.78,
+   "duties": 71.898,
+   "imports": 2586.742
+  },
+  {
+   "x": 2019,
+   "label": "1.º trim. 2019",
+   "rate": 2.99,
+   "duties": 75.735,
+   "imports": 2533.731
+  },
+  {
+   "x": 2019.25,
+   "label": "2.º trim. 2019",
+   "rate": 2.73,
+   "duties": 70.03,
+   "imports": 2561.04
+  },
+  {
+   "x": 2019.5,
+   "label": "3.º trim. 2019",
+   "rate": 3.17,
+   "duties": 79.886,
+   "imports": 2519.01
+  },
+  {
+   "x": 2019.75,
+   "label": "4.º trim. 2019",
+   "rate": 3.48,
+   "duties": 85.356,
+   "imports": 2452.962
+  },
+  {
+   "x": 2020,
+   "label": "1.º trim. 2020",
+   "rate": 3.35,
+   "duties": 79.515,
+   "imports": 2372.814
+  },
+  {
+   "x": 2020.25,
+   "label": "2.º trim. 2020",
+   "rate": 2.86,
+   "duties": 55.361,
+   "imports": 1938.596
+  },
+  {
+   "x": 2020.5,
+   "label": "3.º trim. 2020",
+   "rate": 2.81,
+   "duties": 66.4,
+   "imports": 2360.466
+  },
+  {
+   "x": 2020.75,
+   "label": "4.º trim. 2020",
+   "rate": 2.87,
+   "duties": 73.23,
+   "imports": 2548.498
+  },
+  {
+   "x": 2021,
+   "label": "1.º trim. 2021",
+   "rate": 3.07,
+   "duties": 81.759,
+   "imports": 2665.531
+  },
+  {
+   "x": 2021.25,
+   "label": "2.º trim. 2021",
+   "rate": 3.15,
+   "duties": 88.181,
+   "imports": 2796.611
+  },
+  {
+   "x": 2021.5,
+   "label": "3.º trim. 2021",
+   "rate": 3.12,
+   "duties": 88.826,
+   "imports": 2846.742
+  },
+  {
+   "x": 2021.75,
+   "label": "4.º trim. 2021",
+   "rate": 3.19,
+   "duties": 97.64,
+   "imports": 3057.557
+  },
+  {
+   "x": 2022,
+   "label": "1.º trim. 2022",
+   "rate": 3.36,
+   "duties": 108.681,
+   "imports": 3232.58
+  },
+  {
+   "x": 2022.25,
+   "label": "2.º trim. 2022",
+   "rate": 3.22,
+   "duties": 108.544,
+   "imports": 3369.48
+  },
+  {
+   "x": 2022.5,
+   "label": "3.º trim. 2022",
+   "rate": 3.11,
+   "duties": 101.05,
+   "imports": 3253.104
+  },
+  {
+   "x": 2022.75,
+   "label": "4.º trim. 2022",
+   "rate": 2.87,
+   "duties": 91.055,
+   "imports": 3177.761
+  },
+  {
+   "x": 2023,
+   "label": "1.º trim. 2023",
+   "rate": 2.76,
+   "duties": 85.687,
+   "imports": 3105.795
+  },
+  {
+   "x": 2023.25,
+   "label": "2.º trim. 2023",
+   "rate": 2.7,
+   "duties": 82.33,
+   "imports": 3044.88
+  },
+  {
+   "x": 2023.5,
+   "label": "3.º trim. 2023",
+   "rate": 2.55,
+   "duties": 78.861,
+   "imports": 3096.972
+  },
+  {
+   "x": 2023.75,
+   "label": "4.º trim. 2023",
+   "rate": 2.55,
+   "duties": 79.653,
+   "imports": 3125.801
+  },
+  {
+   "x": 2024,
+   "label": "1.º trim. 2024",
+   "rate": 2.56,
+   "duties": 80.48,
+   "imports": 3144.372
+  },
+  {
+   "x": 2024.25,
+   "label": "2.º trim. 2024",
+   "rate": 2.45,
+   "duties": 79.679,
+   "imports": 3252.683
+  },
+  {
+   "x": 2024.5,
+   "label": "3.º trim. 2024",
+   "rate": 2.54,
+   "duties": 85.084,
+   "imports": 3344.085
+  },
+  {
+   "x": 2024.75,
+   "label": "4.º trim. 2024",
+   "rate": 2.68,
+   "duties": 89.104,
+   "imports": 3321.715
+  },
+  {
+   "x": 2025,
+   "label": "1.º trim. 2025",
+   "rate": 2.85,
+   "duties": 103.66,
+   "imports": 3638.671
+  },
+  {
+   "x": 2025.25,
+   "label": "2.º trim. 2025",
+   "rate": 8.29,
+   "duties": 270.592,
+   "imports": 3265.204
+  },
+  {
+   "x": 2025.5,
+   "label": "3.º trim. 2025",
+   "rate": 10.31,
+   "duties": 333.75,
+   "imports": 3238.31
+  },
+  {
+   "x": 2025.75,
+   "label": "4.º trim. 2025",
+   "rate": 11.3,
+   "duties": 366.651,
+   "imports": 3243.832
+  },
+  {
+   "x": 2026,
+   "label": "1.º trim. 2026",
+   "rate": 9.48,
+   "duties": 326.223,
+   "imports": 3439.879
+  },
+  {
+   "x": 2026.25,
+   "label": "2.º trim. 2026",
+   "rate": 8.22,
+   "duties": 306.398,
+   "imports": 3727.887
+  },
+  {
+   "x": 2026.5,
+   "label": "3.º trim. 2026",
+   "rate": 6.86,
+   "duties": 275.296,
+   "imports": 4011.671
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 1959,
+   "max": 2026.75,
+   "ticks": [
+    1960,
+    1970,
+    1980,
+    1990,
+    2000,
+    2010,
+    2026
+   ],
+   "tableLabel": "Trimestre"
+  },
+  "y": {
+   "label": "Direitos aduaneiros ÷ importações de bens (%)",
+   "suffix": "%",
+   "decimals": 1,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 12,
+   "linTicks": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  },
+  "series": [
+   {
+    "key": "rate",
+    "label": "Taxa tarifária efetiva",
+    "short": "Taxa",
+    "color": "--accent-2",
+    "width": 2.4
+   }
+  ],
+  "dots": false,
+  "labelMargin": [
+   40,
+   40
+  ],
+  "shortEndLabels": false,
+  "shade": [
+   {
+    "from": 2025,
+    "to": 2026.5,
+    "exact": true,
+    "label": "2025–26",
+    "short": "2025–26"
+   }
+  ],
+  "annotations": [
+   {
+    "x": 2025.75,
+    "key": "rate",
+    "text": "4.º trim. 2025: 11,3%",
+    "short": "11,3%",
+    "anchor": "end",
+    "dx": -8,
+    "dy": -4
+   },
+   {
+    "x": 2026.5,
+    "key": "rate",
+    "text": "3.º trim. 2026: 6,9%",
+    "short": "6,9%",
+    "anchor": "end",
+    "dx": -10,
+    "dy": 18
+   },
+   {
+    "x": 1971.75,
+    "key": "rate",
+    "text": "1971: sobretaxa de Nixon",
+    "short": "1971",
+    "anchor": "start",
+    "dx": 6,
+    "dy": -6
+   }
+  ],
+  "howToRead": "A linha divide, em cada trimestre, os direitos aduaneiros cobrados pelo governo federal dos EUA pelo valor dos bens importados. É uma taxa média efetiva: não é a tarifa anunciada, mas o que se pagou de facto, depois de isenções, acordos e mudanças nas compras. A faixa sombreada marca o período das novas tarifas."
+ },
+ "summary": {
+  "first": "1959-01-01",
+  "last": "2026-07-01",
+  "n": 271,
+  "q4_24": 2.68,
+  "q1_25": 2.85,
+  "q2_25": 8.29,
+  "q3_25": 10.31,
+  "q4_25": 11.3,
+  "q1_26": 9.48,
+  "q2_26": 8.22,
+  "q3_26": 6.86,
+  "peak": "2025-10-01:11.3",
+  "maxBefore": "1971-10-01:8.67",
+  "lastAtLeastQ3_26": "1975-10-01",
+  "y2024": 2.56,
+  "y2023": 2.64,
+  "y1960": 7,
+  "y1971": 6.69,
+  "y2000": 1.69,
+  "dutQ4_25": 366.651,
+  "dutQ3_26": 275.296,
+  "impQ4_25": 3243.832,
+  "impQ3_26": 4011.671,
+  "dutQ4_24": 89.104,
+  "dutDrop": 25,
+  "impRise": 24,
+  "ratio26to24": 2.6
+ }
+}

@@ -1,8 +1,101 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-15T07:38:03.848Z",
- "latest": "2026-12-15",
+ "updated": "2026-12-16T07:31:52.322Z",
+ "latest": "2026-12-16",
  "editions": [
+  {
+   "date": "2026-12-16",
+   "number": 32,
+   "lead": "ia-empresas-ue-2026",
+   "opening": "Quatro histórias para quarta-feira: as empresas europeias que adotaram a inteligência artificial em força num só ano, enquanto Portugal ficou onde a UE estava em 2025, a subida e a descida das tarifas efetivas dos EUA, o envelhecimento do parque automóvel português e a espera, cada vez mais longa, entre a descoberta e o Nobel.",
+   "pieces": [
+    {
+     "id": "ia-empresas-ue-2026",
+     "title": "Em 2026, quase uma em cada três empresas da UE já usa inteligência artificial. Portugal está onde a UE estava há um ano",
+     "kind": "atualidade",
+     "theme": "tecnologia",
+     "themeLabel": "Tecnologia e IA",
+     "vizType": "linha",
+     "vizLabel": "Linhas com cursor · 2021–2026",
+     "interactive": true,
+     "question": "Quanto avançou o uso de inteligência artificial nas empresas portuguesas em 2026, comparado com o resto da UE?",
+     "finding": "Segundo o inquérito do Eurostat publicado a 15 de dezembro, 32,5% das empresas da UE com 10 ou mais pessoas usaram pelo menos uma tecnologia de IA em 2026, contra 19,9% em 2025. Em Portugal, foram 19,6%, quase o valor europeu do ano anterior. A distância passou de 0,4 pontos em 2021 para 12,9, e Portugal ficou em 21.º lugar entre os 27.",
+     "period": "2021–2026",
+     "dataset": "ia-empresas-ue-2021-2026",
+     "sourceNames": [
+      "Eurostat — Enterprises using AI technologies, by type of AI technology and size class (isoc_e_aits), atualizado a 15-12-2026",
+      "Eurostat — metadados do inquérito à utilização de TIC e comércio eletrónico nas empresas (isoc_e_esms)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "tarifa-efetiva-eua-2026",
+     "title": "No fim de 2025, os EUA cobraram em tarifas 11,3% do valor dos bens importados, o máximo da série, que começa em 1959. Em 2026, a taxa desceu para 6,9%",
+     "kind": "atualidade",
+     "theme": "geopolitica",
+     "themeLabel": "Geopolítica e comércio",
+     "vizType": "linha",
+     "vizLabel": "Linha trimestral com cursor · 1959–2026",
+     "interactive": true,
+     "question": "Quanto pesaram de facto as novas tarifas dos EUA, e o que lhes aconteceu depois de o Supremo Tribunal as ter travado?",
+     "finding": "Dividindo os direitos aduaneiros cobrados pelo governo federal pelo valor das importações de bens, a taxa efetiva dos EUA passou de 2,7% no 4.º trimestre de 2024 para 11,3% no 4.º trimestre de 2025, o valor mais alto da série, que começa em 1959. Desceu nos três trimestres seguintes e ficou em 6,9% no 3.º trimestre de 2026, ainda 2,6 vezes o nível anterior às novas tarifas.",
+     "period": "1.º trim. 1959 – 3.º trim. 2026",
+     "dataset": "tarifa-efetiva-eua-1959-2026",
+     "sourceNames": [
+      "U.S. Bureau of Economic Analysis — Federal government current tax receipts: customs duties (B235RC1Q027SBEA), via FRED, atualizado a 29-10-2026",
+      "U.S. Bureau of Economic Analysis — Imports of goods (A255RC1Q027SBEA), via FRED, atualizado a 25-11-2026",
+      "Congressional Research Service — «Section 122 of the Trade Act of 1974» (IF13199), abril de 2026 (cópia EveryCRSReport)",
+      "American Bar Association — «IEEPA tariffs struck down, replacement tariffs expired», outono de 2026 (secundária)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "carros-mais-20-anos-portugal-2025",
+     "title": "Quase três em cada dez carros em Portugal têm mais de 20 anos. Em 2015, eram 15%",
+     "kind": "descoberta",
+     "theme": "portugal",
+     "themeLabel": "Portugal",
+     "vizType": "halteres",
+     "vizLabel": "Halteres 2015 → 2025, com 2020 · 19 países, ordenação alternável",
+     "interactive": true,
+     "question": "Quão velho está o parque automóvel português, e como se compara com o de outros países europeus?",
+     "finding": "No fim de 2025, 1,85 milhões dos 6,34 milhões de automóveis de passageiros registados em Portugal tinham mais de 20 anos, 29,3% do total. Em 2015 eram 707 mil, 15,0%. Os carros com mais de 20 anos aumentaram 162%, enquanto o parque cresceu 34%. Entre 19 países da UE com dados completos, a subida da proporção (14,3 pontos) foi a terceira maior, depois da Hungria e da Finlândia.",
+     "period": "2015–2025",
+     "dataset": "carros-mais-20-anos-ue-2015-2025",
+     "sourceNames": [
+      "Eurostat — Passenger cars by age (road_eqs_carage), atualizado a 13-12-2026",
+      "Eurostat — metadados do equipamento de transporte rodoviário (road_eqs_esms)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "nobel-espera-descoberta-premio-1901-2016",
+     "title": "Até 1940, o Nobel da ciência chegava, em mediana, oito anos depois do artigo premiado. Desde 2000, 24 anos",
+     "kind": "descoberta",
+     "theme": "ciencia",
+     "themeLabel": "Ciência",
+     "vizType": "colunas",
+     "vizLabel": "Colunas por década · duas vistas",
+     "interactive": true,
+     "question": "Quanto tempo esperam os cientistas entre a publicação do trabalho que lhes vale o Nobel e o prémio?",
+     "finding": "Entre 544 laureados de física, química e medicina de 1902 a 2016, a espera mediana entre o primeiro artigo premiado e o Nobel foi de 8 anos nos prémios anteriores a 1940 e de 24 anos nos de 2000 a 2016. Antes de 1940, 61% recebiam o prémio menos de dez anos depois; desde 2000, 13%. A espera de 20 anos ou mais passou de 11% para 65% dos laureados.",
+     "period": "1902–2016",
+     "dataset": "nobel-espera-artigo-premio-1901-2016",
+     "sourceNames": [
+      "Li et al. (2019) — Li, Yin, Fortunato e Wang, «A dataset of publication records for Nobel laureates», Scientific Data 6, 33; dados na Harvard Dataverse (doi:10.7910/DVN/6NJ5RN), CC0",
+      "Li et al. (2019) — artigo em Scientific Data",
+      "Fundação Nobel — estatutos (§ 4: prémio não atribuído a título póstumo, desde 1974)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "taxa-de-esforco",
+    "title": "A taxa de esforço",
+    "axis": "portugal",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-15",
    "number": 31,

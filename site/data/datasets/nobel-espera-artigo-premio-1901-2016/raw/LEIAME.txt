@@ -1,0 +1,4 @@
+Fonte: Li, J., Yin, Y., Fortunato, S. e Wang, D. (2019), «A dataset of publication records for Nobel laureates», Scientific Data 6, 33. Dados na Harvard Dataverse, doi:10.7910/DVN/6NJ5RN, ficheiro «Prize-winning paper record.tab» (id 3323580), descarregado em formato original (CSV) a 2026-12-16 sem alterações: https://dataverse.harvard.edu/api/access/datafile/3323580?format=original
+Metadados do conjunto (licença e descrição) guardados em dataverse_DVN-6NJ5RN_metadata_2026-12-16.json.
+Licença: CC0 1.0 (domínio público), indicada nos metadados da Dataverse.
+Cobertura: 545 dos 590 laureados de física, química e fisiologia ou medicina de 1901 a 2016 (92,4%), segundo a descrição do conjunto; cada linha é um artigo identificado como premiado para um laureado.

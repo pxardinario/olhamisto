@@ -1,0 +1,242 @@
+{
+ "rows": [
+  {
+   "cat": "1900–09",
+   "n": 5,
+   "med": 9,
+   "p20": 20,
+   "med_phys": 10,
+   "med_chem": 6,
+   "med_med": null,
+   "n_phys": 4,
+   "n_chem": 1,
+   "n_med": 0
+  },
+  {
+   "cat": "1910–19",
+   "n": 13,
+   "med": 5,
+   "p20": 0,
+   "med_phys": 2,
+   "med_chem": 8,
+   "med_med": 8.5,
+   "n_phys": 7,
+   "n_chem": 4,
+   "n_med": 2
+  },
+  {
+   "cat": "1920–29",
+   "n": 30,
+   "med": 9,
+   "p20": 13.3,
+   "med_phys": 9,
+   "med_chem": 6.5,
+   "med_med": 9.5,
+   "n_phys": 12,
+   "n_chem": 10,
+   "n_med": 8
+  },
+  {
+   "cat": "1930–39",
+   "n": 36,
+   "med": 7.5,
+   "p20": 11.1,
+   "med_phys": 5,
+   "med_chem": 9,
+   "med_med": 8,
+   "n_phys": 11,
+   "n_chem": 13,
+   "n_med": 12
+  },
+  {
+   "cat": "1940–49",
+   "n": 30,
+   "med": 16,
+   "p20": 30,
+   "med_phys": 20,
+   "med_chem": 16,
+   "med_med": 12.5,
+   "n_phys": 7,
+   "n_chem": 9,
+   "n_med": 14
+  },
+  {
+   "cat": "1950–59",
+   "n": 53,
+   "med": 11,
+   "p20": 24.5,
+   "med_phys": 8,
+   "med_chem": 12.5,
+   "med_med": 12,
+   "n_phys": 20,
+   "n_chem": 14,
+   "n_med": 19
+  },
+  {
+   "cat": "1960–69",
+   "n": 57,
+   "med": 11,
+   "p20": 19.3,
+   "med_phys": 14,
+   "med_chem": 11,
+   "med_med": 11,
+   "n_phys": 17,
+   "n_chem": 15,
+   "n_med": 25
+  },
+  {
+   "cat": "1970–79",
+   "n": 64,
+   "med": 15,
+   "p20": 32.8,
+   "med_phys": 15,
+   "med_chem": 15,
+   "med_med": 13,
+   "n_phys": 25,
+   "n_chem": 15,
+   "n_med": 24
+  },
+  {
+   "cat": "1980–89",
+   "n": 66,
+   "med": 18.5,
+   "p20": 43.9,
+   "med_phys": 21,
+   "med_chem": 17,
+   "med_med": 19,
+   "n_phys": 22,
+   "n_chem": 21,
+   "n_med": 23
+  },
+  {
+   "cat": "1990–99",
+   "n": 60,
+   "med": 21,
+   "p20": 55,
+   "med_phys": 22,
+   "med_chem": 23,
+   "med_med": 17.5,
+   "n_phys": 22,
+   "n_chem": 18,
+   "n_med": 20
+  },
+  {
+   "cat": "2000–09",
+   "n": 79,
+   "med": 24,
+   "p20": 62,
+   "med_phys": 31,
+   "med_chem": 21,
+   "med_med": 25,
+   "n_phys": 28,
+   "n_chem": 25,
+   "n_med": 26
+  },
+  {
+   "cat": "2010–16",
+   "n": 51,
+   "med": 26,
+   "p20": 68.6,
+   "med_phys": 17,
+   "med_chem": 29,
+   "med_med": 28,
+   "n_phys": 17,
+   "n_chem": 18,
+   "n_med": 16
+  }
+ ],
+ "views": [
+  {
+   "id": "med",
+   "label": "Espera mediana",
+   "yLabel": "Anos entre o primeiro artigo premiado e o Nobel, mediana por década do prémio (anos)",
+   "unit": " anos",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "valueLabels": true,
+   "series": [
+    {
+     "key": "med",
+     "label": "Espera mediana (física, química e medicina)",
+     "color": "--accent-2"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "n",
+     "label": "Laureados com dados",
+     "suffix": ""
+    },
+    {
+     "key": "med_phys",
+     "label": "Física",
+     "suffix": " anos"
+    },
+    {
+     "key": "med_chem",
+     "label": "Química",
+     "suffix": " anos"
+    },
+    {
+     "key": "med_med",
+     "label": "Medicina",
+     "suffix": " anos"
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "label": "20 anos ou mais",
+   "yLabel": "Laureados premiados 20 ou mais anos depois do primeiro artigo premiado, por década do prémio (%)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "valueLabels": true,
+   "series": [
+    {
+     "key": "p20",
+     "label": "Espera de 20 anos ou mais",
+     "color": "--accent-2"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "n",
+     "label": "Laureados com dados",
+     "suffix": ""
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "records": 874,
+  "laureatePrizes": 545,
+  "bad": 1,
+  "badIds": "10189:1911:1983",
+  "used": 544,
+  "first": 1902,
+  "last": 2016,
+  "medPre40": 8,
+  "nPre40": 84,
+  "medPost2000": 24,
+  "nPost2000": 130,
+  "p20pre40": 10.7,
+  "p20post2000": 64.6,
+  "p10pre40": 60.7,
+  "p10post2000": 13.1,
+  "medPhysPost2000": 24,
+  "medChemPost2000": 24,
+  "medMedPost2000": 25,
+  "medPhysPre40": 8,
+  "medChemPre40": 7,
+  "medMedPre40": 8,
+  "longest": "Medicine:30120:1966:56,Physics:10078:1986:54,Physics:10036:2003:53",
+  "byDecade": "1900–09:n5:med9:p20 20 | 1910–19:n13:med5:p20 0 | 1920–29:n30:med9:p20 13.3 | 1930–39:n36:med7.5:p20 11.1 | 1940–49:n30:med16:p20 30 | 1950–59:n53:med11:p20 24.5 | 1960–69:n57:med11:p20 19.3 | 1970–79:n64:med15:p20 32.8 | 1980–89:n66:med18.5:p20 43.9 | 1990–99:n60:med21:p20 55 | 2000–09:n79:med24:p20 62 | 2010–16:n51:med26:p20 68.6"
+ }
+}

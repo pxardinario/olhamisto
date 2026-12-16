@@ -189,17 +189,6 @@
    "tentativas": 1
   },
   {
-   "id": "ia-empresas-portugal-2026",
-   "tema": "tecnologia",
-   "ideia": "Empresas portuguesas que usam IA em 2026 por setor (19,6% no total; 72,3% nas TIC; 9,4% na construção)",
-   "fonte": "INE 0015009 (inquérito TIC nas empresas 2026, CAE Rev.4)",
-   "licenca": "CC BY 4.0",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-26: série nova (CAE Rev.4) sem comparação direta com 2025; a peça de 09-11 já tratou a IA nas empresas. Esperar pelo Eurostat de 2026 para comparar com a UE.",
-   "registada": "2026-11-26",
-   "tentativas": 1
-  },
-  {
    "id": "disparidade-salarial-idade-ue-2024",
    "tema": "sociedade",
    "ideia": "Disparidade salarial entre homens e mulheres por idade (Portugal e UE, 2024): a diferença cresce com a idade?",
@@ -450,6 +439,17 @@
    "estado": "bloqueada",
    "bloqueio": "2026-12-15: dados acessíveis e limpos, mas sem mínimo novo em 2025 (64,5% em 2024) e muitas peças de energia nas últimas semanas; voltar com um ângulo novo (p. ex. por produto ou com a autossuficiência nrg_ind_esr).",
    "registada": "2026-12-15",
+   "tentativas": 1
+  },
+  {
+   "id": "despesa-familias-funcao-portugal",
+   "tema": "economia",
+   "ideia": "Em que gastam as famílias portuguesas desde 1995 (alimentação, habitação, restaurantes), com a nova classificação COICOP 2018",
+   "fonte": "Eurostat nama_10_cp18 (atualizado a 15-12-2026, Portugal desde 1995)",
+   "licenca": "Eurostat: reutilização com atribuição",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-16: os dados estão acessíveis, mas a despesa é no conceito interno (inclui o que os turistas gastam em Portugal): restaurantes e alojamento chegam a 15,5% em 2025. Procurar o conceito nacional (só residentes) ou os itens de ajustamento (compras de não residentes) antes de usar.",
+   "registada": "2026-12-16",
    "tentativas": 1
   }
  ]

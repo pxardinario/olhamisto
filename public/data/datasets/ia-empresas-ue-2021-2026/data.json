@@ -1,0 +1,174 @@
+{
+ "rows": [
+  {
+   "x": 2021,
+   "pt": 7.2,
+   "eu": 7.6,
+   "es": 7.7,
+   "dk": 23.9,
+   "pl": 2.9
+  },
+  {
+   "x": 2023,
+   "pt": 7.9,
+   "eu": 8.1,
+   "es": 9.2,
+   "dk": 15.2,
+   "pl": 3.7
+  },
+  {
+   "x": 2024,
+   "pt": 8.6,
+   "eu": 13.5,
+   "es": 11.3,
+   "dk": 27.6,
+   "pl": 5.9
+  },
+  {
+   "x": 2025,
+   "pt": 11.5,
+   "eu": 19.9,
+   "es": 20.3,
+   "dk": 42,
+   "pl": 8.4
+  },
+  {
+   "x": 2026,
+   "pt": 19.6,
+   "eu": 32.5,
+   "es": 33,
+   "dk": 58.8,
+   "pl": 17.5
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 2021,
+   "max": 2026,
+   "ticks": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "tableLabel": "Ano"
+  },
+  "y": {
+   "label": "Empresas que usam IA (% das empresas)",
+   "suffix": "%",
+   "decimals": 1,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 60,
+   "linTicks": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60
+   ]
+  },
+  "series": [
+   {
+    "key": "pt",
+    "label": "Portugal",
+    "short": "PT",
+    "color": "--accent",
+    "width": 3
+   },
+   {
+    "key": "eu",
+    "label": "UE",
+    "short": "UE",
+    "color": "--ink",
+    "width": 2,
+    "dash": true
+   },
+   {
+    "key": "dk",
+    "label": "Dinamarca",
+    "short": "DK",
+    "color": "--accent-2",
+    "width": 1.6
+   },
+   {
+    "key": "es",
+    "label": "Espanha",
+    "short": "ES",
+    "color": "--ink-3",
+    "width": 1.6
+   },
+   {
+    "key": "pl",
+    "label": "Polónia",
+    "short": "PL",
+    "color": "--ink-3",
+    "width": 1.2,
+    "dash": true
+   }
+  ],
+  "dots": true,
+  "labelMargin": [
+   62,
+   96
+  ],
+  "shortEndLabels": false,
+  "refLine": {
+   "value": 19.9,
+   "label": "UE em 2025: 19,9%",
+   "short": "UE 2025",
+   "at": 2024.4
+  },
+  "howToRead": "Cada linha mostra a percentagem de empresas com 10 ou mais pessoas ao serviço que usam pelo menos uma tecnologia de inteligência artificial, como análise de texto, geração de texto ou imagem, reconhecimento de imagem ou aprendizagem automática. O inquérito não perguntou sobre IA em 2022: a linha liga 2021 a 2023. A linha horizontal fina marca o valor da UE em 2025."
+ },
+ "summary": {
+  "updated": "2026-12-15T11:00:00+0100",
+  "complete": true,
+  "n26": 27,
+  "pt21": 7.2,
+  "pt23": 7.9,
+  "pt24": 8.6,
+  "pt25": 11.5,
+  "pt26": 19.6,
+  "eu21": 7.6,
+  "eu23": 8.1,
+  "eu24": 13.5,
+  "eu25": 19.9,
+  "eu26": 32.5,
+  "gap21": 0.4,
+  "gap25": 8.4,
+  "gap26": 12.9,
+  "dPT": 8.1,
+  "dEU": 12.6,
+  "ptRank26": 21,
+  "below26": "BG,EL,LV,HU,PL,RO",
+  "top26": "DK:58.8,NL:58.8,FI:55.1",
+  "es25": 20.3,
+  "es26": 33,
+  "dk26": 58.8,
+  "nl26": 58.8,
+  "fi26": 55.1,
+  "pl26": 17.5,
+  "ro26": 12,
+  "el26": 18.4,
+  "ptRankChange": 24,
+  "minChange": "LV:6.3",
+  "ptBig26": 65.5,
+  "euBig26": 70.8,
+  "ptSmall26": 16.3,
+  "euSmall26": 28.8,
+  "ptBig25": 49.1,
+  "euBig25": 55,
+  "ptNLG26": 9.5,
+  "euNLG26": 15.2,
+  "ptTM26": 12.2,
+  "euTM26": 20.7,
+  "flagsPT": "",
+  "flagsEU": "",
+  "nlFlag25": "b"
+ }
+}

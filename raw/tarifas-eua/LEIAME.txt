@@ -1,0 +1,4 @@
+Fonte primária: U.S. Bureau of Economic Analysis (BEA), contas nacionais (NIPA), via FRED (Federal Reserve Bank of St. Louis). Descarregado a 2026-12-16 sem alterações:
+- B235RC1Q027SBEA: Federal government current tax receipts: Taxes on production and imports: Customs duties (mil milhões de dólares, taxa anual corrigida de sazonalidade), trimestral desde 1959; atualizado a 29-10-2026. https://fred.stlouisfed.org/graph/fredgraph.csv?id=B235RC1Q027SBEA
+- A255RC1Q027SBEA: Imports of goods (mil milhões de dólares, taxa anual corrigida de sazonalidade), trimestral desde 1947; atualizado a 25-11-2026. https://fred.stlouisfed.org/graph/fredgraph.csv?id=A255RC1Q027SBEA
+Licença: dados do BEA, domínio público (obra do governo federal dos EUA); citação da fonte.

@@ -1,0 +1,253 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-16",
+ "number": 32,
+ "status": "publicada",
+ "opening": "Quatro histórias para quarta-feira: as empresas europeias que adotaram a inteligência artificial em força num só ano, enquanto Portugal ficou onde a UE estava em 2025, a subida e a descida das tarifas efetivas dos EUA, o envelhecimento do parque automóvel português e a espera, cada vez mais longa, entre a descoberta e o Nobel.",
+ "lead": "ia-empresas-ue-2026",
+ "generatedAt": "2026-12-16T09:30:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. A API do INE respondeu com erro 403 durante a execução e o grapher e o catálogo da OWID foram recusados pelo proxy; a quinta candidata mais adiantada, a despesa das famílias por função (Eurostat nama_10_cp18, atualizado a 15-12-2026), foi posta de lado porque o conceito interno inclui as compras dos turistas, o que torna enganadora a subida dos restaurantes e alojamento em Portugal (15,5% da despesa em 2025).",
+  "Mistura da edição: 2 peças de atualidade (IA nas empresas, publicada a 15-12; tarifas efetivas dos EUA até ao 3.º trimestre de 2026) e 2 de descoberta. Comparações oficiais «Portugal e a Europa»: duas (IA e automóveis). Fonte fora da estatística oficial: a base académica de Li, Yin, Fortunato e Wang (2019) sobre os laureados do Nobel. Sem Portugal como ângulo principal: tarifas dos EUA e Nobel (as tarifas são tema dos EUA com impacto global). Tipos de gráfico: duas linhas, um haltere e colunas.",
+  "Candidatas rejeitadas ou adiadas: salário mínimo de 2027 (ainda sem decreto-lei aprovado à data da pesquisa); projeções de dezembro do Banco de Portugal (ainda não publicadas); revisão de 2026 das projeções da ONU (o portal só tem a revisão de 2024); idade média do parque de veículos pesados e incidentes de segurança informática nas empresas (Eurostat, mesmos inquéritos das peças do dia); pedidos de asilo e importações de gás de novembro (temas recentes ou com coerência por resolver); Nobel a partir da API da Fundação Nobel (api.nobelprize.org recusado pelo proxy).",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas depois de duas correções obrigatórias (a «terceira maior subida» dos carros refere-se à proporção, em pontos; o conceito da Chave passou a dizer que a subida de teste do juro só se aplica às taxas variáveis e mistas) e de várias recomendadas.",
+  "Acesso: no net-check falharam a API do INE (403) e o grapher da OWID (403); ncdrisc.org e api.nobelprize.org foram recusados pelo proxy; o sítio do Banco de Portugal devolveu uma verificação de segurança da Cloudflare à linha de comandos.",
+  "Domínios recusados que fizeram falta: api.nobelprize.org e www.nobelprize.org (dados e estatutos do Nobel), www.ncdrisc.org (altura dos adultos por país), catalog.ourworldindata.org e ourworldindata.org; na verificação, www.everycrsreport.com e www.americanbar.org (fontes de contexto das tarifas)."
+ ],
+ "pieces": [
+  {
+   "id": "ia-empresas-ue-2026",
+   "slug": "ia-empresas-portugal-ue-2026",
+   "kind": "atualidade",
+   "theme": "tecnologia",
+   "themeLabel": "Tecnologia e IA",
+   "vizType": "linha",
+   "vizLabel": "Linhas com cursor · 2021–2026",
+   "interactive": true,
+   "title": "Em 2026, quase uma em cada três empresas da UE já usa inteligência artificial. Portugal está onde a UE estava há um ano",
+   "question": "Quanto avançou o uso de inteligência artificial nas empresas portuguesas em 2026, comparado com o resto da UE?",
+   "finding": "Segundo o inquérito do Eurostat publicado a 15 de dezembro, 32,5% das empresas da UE com 10 ou mais pessoas usaram pelo menos uma tecnologia de IA em 2026, contra 19,9% em 2025. Em Portugal, foram 19,6%, quase o valor europeu do ano anterior. A distância passou de 0,4 pontos em 2021 para 12,9, e Portugal ficou em 21.º lugar entre os 27.",
+   "context": "O Eurostat publicou ontem os resultados de 2026 do inquérito anual à utilização de tecnologias digitais nas empresas, já com a nova classificação de atividades (NACE Rev. 2.1), que obrigou a recalcular a série desde 2021. Conta as empresas que usam pelo menos uma de oito tecnologias de inteligência artificial, da análise e geração de texto ao reconhecimento de imagem e à aprendizagem automática.",
+   "interpretation": "Num só ano, a média da UE subiu 12,6 pontos e Portugal 8,1, um dos quatro menores avanços. A diferença está sobretudo nas pequenas empresas: entre as que têm 10 a 49 pessoas, 16,3% usam IA em Portugal, contra 28,8% na UE; nas de 250 ou mais, 65,5% contra 70,8%. Na Dinamarca e nos Países Baixos, a proporção chegou a 58,8%.",
+   "chart": {
+    "type": "lines",
+    "dataset": "ia-empresas-ue-2021-2026"
+   },
+   "period": "2021–2026",
+   "unit": "% das empresas",
+   "chartTitle": "Empresas que usam inteligência artificial em Portugal, na UE e em três países (% das empresas com 10 ou mais pessoas)",
+   "sources": [
+    {
+     "name": "Eurostat — Enterprises using AI technologies, by type of AI technology and size class (isoc_e_aits), atualizado a 15-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Eurostat — metadados do inquérito à utilização de TIC e comércio eletrónico nas empresas (isoc_e_esms)",
+     "url": "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_e_esms.htm",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "method": [
+    "Indicador «Any of the AI technologies»: empresas que usam pelo menos uma tecnologia de IA (análise de texto, reconhecimento de voz, geração de linguagem escrita ou falada, geração de imagem, vídeo ou som, reconhecimento de imagem, aprendizagem automática, automatização de processos com IA, robôs e veículos autónomos), em percentagem de todas as empresas com 10 ou mais pessoas ao serviço, em todas as atividades exceto agricultura, pesca, indústrias extrativas e setor financeiro. O inquérito não perguntou sobre IA em 2022. Os valores de 2021 a 2025 são os recalculados pelo Eurostat com a NACE Rev. 2.1 e diferem ligeiramente dos publicados antes (a UE tinha 20,0% em 2025 na série anterior, usada na peça de 9-11-2026).",
+    "O Eurostat assinala quebras de série em França (2023), na Suécia (2023) e nos Países Baixos (2025); Portugal e a UE não têm marcas. Posições entre os 27 Estados-membros com os valores publicados. O valor português das empresas de 50 a 249 pessoas tem a marca «u» (baixa fiabilidade) e não é citado. O indicador conta empresas que usam pelo menos uma tecnologia, não a intensidade nem a qualidade do uso; a composição do tecido empresarial de cada país, com mais ou menos pequenas empresas, pesa nos resultados. Brutos em raw/ia-empresas-2026/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-16",
+    "note": "Valores, diferenças, variações, posições entre os 27 e classes de dimensão recalculados a partir do Eurostat isoc_e_aits (atualizado a 15-12-2026), idêntico ao bruto guardado; quebras de série conferidas."
+   }
+  },
+  {
+   "id": "tarifa-efetiva-eua-2026",
+   "slug": "tarifa-efetiva-eua-maximo-2025-descida-2026",
+   "kind": "atualidade",
+   "theme": "geopolitica",
+   "themeLabel": "Geopolítica e comércio",
+   "vizType": "linha",
+   "vizLabel": "Linha trimestral com cursor · 1959–2026",
+   "interactive": true,
+   "title": "No fim de 2025, os EUA cobraram em tarifas 11,3% do valor dos bens importados, o máximo da série, que começa em 1959. Em 2026, a taxa desceu para 6,9%",
+   "question": "Quanto pesaram de facto as novas tarifas dos EUA, e o que lhes aconteceu depois de o Supremo Tribunal as ter travado?",
+   "finding": "Dividindo os direitos aduaneiros cobrados pelo governo federal pelo valor das importações de bens, a taxa efetiva dos EUA passou de 2,7% no 4.º trimestre de 2024 para 11,3% no 4.º trimestre de 2025, o valor mais alto da série, que começa em 1959. Desceu nos três trimestres seguintes e ficou em 6,9% no 3.º trimestre de 2026, ainda 2,6 vezes o nível anterior às novas tarifas.",
+   "context": "Em 2025, o governo dos EUA impôs tarifas sobre quase todos os parceiros comerciais. A 20 de fevereiro de 2026, o Supremo Tribunal decidiu que a lei de emergência económica (IEEPA) usada para muitas delas não autorizava tarifas. Seguiu-se uma tarifa global temporária de 10%, que expirou a 24 de julho, e novas tarifas ao abrigo de outras leis. As contas nacionais mostram o efeito agregado.",
+   "interpretation": "O máximo anterior da série era de 8,7%, no fim de 1971, depois de Nixon impor, em agosto, uma sobretaxa de 10% às importações sujeitas a direitos. Mesmo depois da descida, nenhum trimestre entre 1976 e 2024 teve uma taxa tão alta como a do 3.º trimestre de 2026. Entre o fim de 2025 e o 3.º trimestre de 2026, os direitos caíram 25% e as importações subiram 24%.",
+   "chart": {
+    "type": "lines",
+    "dataset": "tarifa-efetiva-eua-1959-2026"
+   },
+   "period": "1.º trim. 1959 – 3.º trim. 2026",
+   "unit": "% das importações de bens",
+   "chartTitle": "Taxa tarifária efetiva dos EUA: direitos aduaneiros em percentagem das importações de bens (%)",
+   "sources": [
+    {
+     "name": "U.S. Bureau of Economic Analysis — Federal government current tax receipts: customs duties (B235RC1Q027SBEA), via FRED, atualizado a 29-10-2026",
+     "url": "https://fred.stlouisfed.org/series/B235RC1Q027SBEA",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "U.S. Bureau of Economic Analysis — Imports of goods (A255RC1Q027SBEA), via FRED, atualizado a 25-11-2026",
+     "url": "https://fred.stlouisfed.org/series/A255RC1Q027SBEA",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Congressional Research Service — «Section 122 of the Trade Act of 1974» (IF13199), abril de 2026 (cópia EveryCRSReport)",
+     "url": "https://www.everycrsreport.com/reports/IF13199.html",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "American Bar Association — «IEEPA tariffs struck down, replacement tariffs expired», outono de 2026 (secundária)",
+     "url": "https://www.americanbar.org/groups/public_contract_law/resources/procurement-lawyer/2026-fall/ieepa-tariffs-struck-down-replacement-tariffs-expired/",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "method": [
+    "Taxa efetiva = direitos aduaneiros cobrados pelo governo federal (contas nacionais do BEA, receitas correntes) ÷ importações de bens (contas nacionais), ambos em mil milhões de dólares a taxa anual corrigida de sazonalidade, em cada trimestre. É uma média sobre todos os bens importados, incluindo os isentos; não é a tarifa anunciada. Os direitos são registados quando cobrados, por isso há desfasamentos face às importações e aos anúncios; eventuais reembolsos das tarifas anuladas pelo Supremo podem afetar os valores de 2026 consoante o modo de registo do BEA, que esta peça não determina.",
+    "As duas séries têm datas de atualização diferentes (direitos a 29-10-2026, com a primeira estimativa do 3.º trimestre; importações a 25-11-2026, com a segunda) e serão revistas a 23-12-2026. A série de direitos aduaneiros começa em 1959. A referência à sobretaxa de 1971 é contexto histórico, não um cálculo desta peça. Brutos em raw/tarifas-eua/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-16",
+    "note": "Taxa recalculada para os 271 trimestres a partir das séries do BEA via FRED, idênticas aos brutos; máximo, máximo anterior, rácio e variações conferidos; datas do Supremo, da Section 122 e de 1971 confirmadas em fontes secundárias (CRS e ABA bloqueados)."
+   }
+  },
+  {
+   "id": "carros-mais-20-anos-portugal-2025",
+   "slug": "carros-mais-20-anos-portugal-ue-2015-2025",
+   "kind": "descoberta",
+   "theme": "portugal",
+   "themeLabel": "Portugal",
+   "vizType": "halteres",
+   "vizLabel": "Halteres 2015 → 2025, com 2020 · 19 países, ordenação alternável",
+   "interactive": true,
+   "title": "Quase três em cada dez carros em Portugal têm mais de 20 anos. Em 2015, eram 15%",
+   "question": "Quão velho está o parque automóvel português, e como se compara com o de outros países europeus?",
+   "finding": "No fim de 2025, 1,85 milhões dos 6,34 milhões de automóveis de passageiros registados em Portugal tinham mais de 20 anos, 29,3% do total. Em 2015 eram 707 mil, 15,0%. Os carros com mais de 20 anos aumentaram 162%, enquanto o parque cresceu 34%. Entre 19 países da UE com dados completos, a subida da proporção (14,3 pontos) foi a terceira maior, depois da Hungria e da Finlândia.",
+   "context": "O Eurostat publicou a 13 de dezembro o parque automóvel de 2025 por idade, com os registos de cada país a 31 de dezembro. A idade dos carros pesa nas emissões, na segurança rodoviária e na despesa das famílias com reparações. Em 2025, um em cada dez carros registados em Portugal tinha menos de dois anos, mais do que em 2015 (6,7%).",
+   "interpretation": "Portugal tem a sexta maior proporção entre os 19 países; a Finlândia lidera, com 36,3%, e na Alemanha é 10,7%. A parte com mais de dez anos quase não mudou (63% em 2015, 60% em 2025): o que mudou foi o peso dos muito antigos, com mais carros a passar a fasquia dos 20 anos do que a sair do registo.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "carros-mais-20-anos-ue-2015-2025"
+   },
+   "period": "2015–2025",
+   "unit": "% dos automóveis de passageiros",
+   "chartTitle": "Automóveis de passageiros com mais de 20 anos, por país da UE (% do parque registado)",
+   "sources": [
+    {
+     "name": "Eurostat — Passenger cars by age (road_eqs_carage), atualizado a 13-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carage/default/table",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Eurostat — metadados do equipamento de transporte rodoviário (road_eqs_esms)",
+     "url": "https://ec.europa.eu/eurostat/cache/metadata/en/road_eqs_esms.htm",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "method": [
+    "Parque de automóveis de passageiros registados a 31 de dezembro, por classe de idade (menos de 2, 2 a 5, 5 a 10, 10 a 20 e mais de 20 anos), segundo o questionário comum do Eurostat, da UNECE e do ITF. A percentagem é a classe de mais de 20 anos sobre o total. Entram os 19 Estados-membros em que as cinco classes somam o total (diferença inferior a 0,5%) em 2015 e em 2025; ficam de fora Bulgária, Irlanda, Grécia, Itália, Roménia e Eslováquia (classes em falta), Chéquia (zero na classe de mais de 20 anos em 2015 e sem classes em 2025) e França (descida de 12,4% em 2024 para 8,7% em 2025, incoerente com a série).",
+    "O Eurostat assinala uma quebra de série entre 2024 e 2025, porque os veículos para fins especiais passaram a contar nas categorias internacionais; Portugal, Estónia e Eslovénia têm a marca em 2025 e a Polónia em 2015 e 2024; Bélgica e Países Baixos têm valores imputados pelo Eurostat em 2024, e os Países Baixos também em 2025. Em 2024, sem essa quebra, Portugal tinha 28,6% de carros com mais de 20 anos. O registo pode incluir carros que já não circulam mas não foram cancelados. Brutos em raw/carros-idade/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-16",
+    "note": "Proporções, contagens, variações e posições recalculadas a partir do Eurostat road_eqs_carage (13-12-2026), idêntico ao bruto; quebra de série de 2025 confirmada nos metadados; corrigida a frase da 3.ª maior subida (refere-se à proporção, em pontos)."
+   }
+  },
+  {
+   "id": "nobel-espera-descoberta-premio-1901-2016",
+   "slug": "nobel-espera-artigo-premio-ciencia",
+   "kind": "descoberta",
+   "theme": "ciencia",
+   "themeLabel": "Ciência",
+   "vizType": "colunas",
+   "vizLabel": "Colunas por década · duas vistas",
+   "interactive": true,
+   "title": "Até 1940, o Nobel da ciência chegava, em mediana, oito anos depois do artigo premiado. Desde 2000, 24 anos",
+   "question": "Quanto tempo esperam os cientistas entre a publicação do trabalho que lhes vale o Nobel e o prémio?",
+   "finding": "Entre 544 laureados de física, química e medicina de 1902 a 2016, a espera mediana entre o primeiro artigo premiado e o Nobel foi de 8 anos nos prémios anteriores a 1940 e de 24 anos nos de 2000 a 2016. Antes de 1940, 61% recebiam o prémio menos de dez anos depois; desde 2000, 13%. A espera de 20 anos ou mais passou de 11% para 65% dos laureados.",
+   "context": "Os Nobel de 2026 foram entregues a 10 de dezembro em Estocolmo. Em 2019, quatro investigadores das universidades Northwestern e de Indiana publicaram uma base com os artigos de 545 dos 590 laureados das três ciências até 2016 e identificaram, para cada um, os artigos que o comité premiou. A diferença entre o ano do prémio e o ano do primeiro desses artigos mede a espera.",
+   "interpretation": "O alongamento aparece nas três áreas: a mediana desde 2000 é de 24 anos na física e na química e de 25 na medicina, contra 7 a 8 antes de 1940. Como o Nobel não é atribuído a título póstumo desde 1974, uma espera maior aumenta o risco de um autor morrer sem o receber. Os dados não dizem porquê; mostram que o reconhecimento chega cada vez mais tarde.",
+   "chart": {
+    "type": "columns",
+    "dataset": "nobel-espera-artigo-premio-1901-2016"
+   },
+   "period": "1902–2016",
+   "unit": "anos",
+   "chartTitle": "Espera entre o primeiro artigo premiado e o Nobel de física, química ou medicina, por década do prémio (anos e % dos laureados)",
+   "sources": [
+    {
+     "name": "Li et al. (2019) — Li, Yin, Fortunato e Wang, «A dataset of publication records for Nobel laureates», Scientific Data 6, 33; dados na Harvard Dataverse (doi:10.7910/DVN/6NJ5RN), CC0",
+     "url": "https://doi.org/10.7910/DVN/6NJ5RN",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Li et al. (2019) — artigo em Scientific Data",
+     "url": "https://doi.org/10.1038/s41597-019-0033-6",
+     "accessed": "2026-12-16"
+    },
+    {
+     "name": "Fundação Nobel — estatutos (§ 4: prémio não atribuído a título póstumo, desde 1974)",
+     "url": "https://www.nobelprize.org/about/statutes-of-the-nobel-foundation/",
+     "accessed": "2026-12-16"
+    }
+   ],
+   "method": [
+    "Ficheiro «Prize-winning paper record»: 874 artigos identificados como premiados para 545 laureados-prémio. Para cada laureado e prémio usa-se o ano do artigo premiado mais antigo; a espera é o ano do prémio menos esse ano. Exclui-se um registo com espera negativa (Wilhelm Wien, prémio de 1911, com um artigo datado de 1983, erro evidente), ficando 544. Medianas por década do prémio; a última década vai só de 2010 a 2016. O número de laureados com dados por década, entre 5 (1900–09) e 79 (2000–09), aparece na tabela e ao passar o cursor.",
+    "A base cobre 92,4% dos laureados das três ciências até 2016; faltam 45, sobretudo dos primeiros anos, cujos artigos não foram encontrados. Os artigos vêm da Microsoft Academic Graph e de identificação manual; datas de publicação podem ter erros pontuais. A espera mede o intervalo até ao prémio desde o primeiro artigo premiado, não desde a descoberta em si. Dados com licença CC0; brutos em raw/nobel-espera/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-16",
+    "note": "Esperas, medianas, percentagens e contagens por década e área recalculadas a partir do ficheiro da Harvard Dataverse (CC0), idêntico ao bruto; exclusão de Wien confirmada; autores, DOI e regra de 1974 conferidos (nobelprize.org bloqueado)."
+   }
+  }
+ ],
+ "chave": {
+  "id": "taxa-de-esforco",
+  "axis": "portugal",
+  "axisLabel": "Portugal em foco",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "A taxa de esforço",
+  "concept": "A taxa de esforço é a parte do rendimento líquido mensal que vai para prestações de crédito. Em Portugal, o Banco de Portugal recomenda que um empréstimo novo não a leve acima de 45%, calculada, nas taxas variáveis e mistas, com um juro mais alto do que o contratado.",
+  "lesson": [
+   "Um casal com 2 000 euros líquidos por mês pede ao banco um empréstimo para comprar casa. Antes de olhar para o preço, o banco soma todas as prestações que o casal passaria a pagar, a do carro incluída, e divide-as pelo rendimento. Esse quociente é a taxa de esforço. Se passar de 45%, o empréstimo, em regra, não é concedido nesses termos.",
+   "A regra vem de uma recomendação do Banco de Portugal de 2018. A prestação nova não usa o juro de hoje: nas taxas variáveis ou mistas, soma-se ao indexante uma subida de teste, de 1,5 pontos nos prazos acima de dez anos. É como testar uma ponte com mais peso do que o previsto. Desde 1 de agosto de 2026, o limite é de 45%, e não 50%.",
+   "A taxa de esforço mede o peso das dívidas, não o que sobra para viver: 45% de 1 200 euros deixa muito menos para o resto do que 45% de 5 000. É uma recomendação, não uma lei: quem não a cumpre tem de justificar, e até 10% do crédito de cada banco por ano pode ficar acima do limite. Em 2025, as exceções rondaram 6% do crédito novo."
+  ],
+  "diagram": {
+   "title": "Como se calcula a taxa de esforço",
+   "svg": "<svg viewBox=\"0 0 340 250\" role=\"img\" aria-label=\"Esquema ilustrativo do cálculo da taxa de esforço. Uma barra horizontal representa o rendimento líquido mensal, de zero a cem por cento. Da esquerda, um primeiro segmento representa as prestações dos créditos que já existem, por exemplo o do carro; a seguir, um segundo segmento destacado representa a prestação do crédito novo, calculada, nas taxas variáveis e mistas, com uma subida de teste do juro. Uma linha vertical tracejada marca o limite de 45 por cento. A soma dos dois segmentos tem de ficar à esquerda dessa linha; a parte da barra à direita é o rendimento que sobra para o resto do mês. Por baixo, a fórmula: taxa de esforço igual a todas as prestações mensais a dividir pelo rendimento líquido mensal.\"><text x=\"10\" y=\"18\" font-size=\"11\" fill=\"var(--key-ink-2)\">Rendimento líquido mensal (esquema ilustrativo)</text><rect x=\"10\" y=\"40\" width=\"320\" height=\"34\" fill=\"none\" stroke=\"var(--key-rule)\"/><rect x=\"10\" y=\"40\" width=\"54\" height=\"34\" fill=\"none\" stroke=\"var(--key-ink-2)\"/><rect x=\"64\" y=\"40\" width=\"80\" height=\"34\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\"/><line x1=\"154\" y1=\"30\" x2=\"154\" y2=\"86\" stroke=\"var(--key-ink)\" stroke-dasharray=\"4 3\"/><text x=\"154\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">limite: 45%</text><text x=\"37\" y=\"61\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">atuais</text><text x=\"104\" y=\"61\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">nova</text><text x=\"245\" y=\"61\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">o que sobra</text><text x=\"10\" y=\"122\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">atuais: prestações dos créditos que já existem</text><text x=\"10\" y=\"137\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">nova: prestação do crédito pedido, com o juro</text><text x=\"10\" y=\"152\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">subido em 0,5 a 1,5 pontos para o teste</text><line x1=\"10\" y1=\"168\" x2=\"330\" y2=\"168\" stroke=\"var(--key-rule)\"/><text x=\"170\" y=\"192\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">taxa de esforço =</text><text x=\"170\" y=\"212\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">todas as prestações do mês</text><line x1=\"80\" y1=\"218\" x2=\"260\" y2=\"218\" stroke=\"var(--key-ink)\"/><text x=\"170\" y=\"236\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">rendimento líquido do mês</text></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais: as larguras não correspondem a um caso concreto. A subida de teste do juro depende do prazo (0,5, 1 ou 1,5 pontos) e aplica-se às taxas variáveis e mistas."
+  },
+  "aside": "Segundo o Banco de Portugal, quem comprava casa pela primeira vez pesava cerca de 55% dos novos créditos à habitação entre 2018 e julho de 2024, e cerca de 62% entre agosto de 2024 e março de 2026, período em que entraram em vigor as isenções de IMT e imposto do selo para jovens e a garantia pública para a primeira casa.",
+  "application": "O conceito aparece na simulação de qualquer crédito à habitação ou ao consumo, nas discussões sobre a garantia pública para a compra da primeira casa pelos jovens, nos relatórios de estabilidade financeira do Banco de Portugal e nas comparações entre países europeus, onde os limites e a forma de os calcular variam.",
+  "motto": "Antes do preço da casa, vem o peso da prestação.",
+  "sources": [
+   {
+    "name": "Banco de Portugal — notificação ao Comité Europeu do Risco Sistémico da revisão da recomendação macroprudencial (DSTI, LTV e maturidade), 2 de julho de 2026",
+    "url": "https://www.esrb.europa.eu/pub/pdf/other/Esrb.notification260702_Othermacroprudentialmeasures_PT~155a9efa59.en.pdf",
+    "accessed": "2026-12-16"
+   },
+   {
+    "name": "ECO — «Banco de Portugal aperta regras do crédito a partir de agosto», 2 de julho de 2026 (secundária)",
+    "url": "https://eco.sapo.pt/2026/07/02/banco-de-portugal-aperta-regras-do-credito-a-partir-de-agosto/",
+    "accessed": "2026-12-16"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: a definição e os limites citados são os da recomendação macroprudencial do Banco de Portugal, tal como descrita na notificação ao Comité Europeu do Risco Sistémico (decisão de 16-06-2026, aplicação a partir de 1-08-2026). A ressalva está no texto: o rácio não mede o rendimento que sobra, e a recomendação segue o princípio «cumprir ou explicar», não é uma lei.",
+   "O exemplo do casal com 2 000 euros é ilustrativo. A subida de teste do juro, segundo a mesma fonte, é de 0,5 pontos nos prazos até cinco anos, 1 ponto entre cinco e dez anos e 1,5 pontos acima de dez anos, para taxas variáveis e mistas; o cálculo considera ainda uma redução do rendimento a partir dos 70 anos. O sítio do Banco de Portugal não respondeu neste ambiente (verificação de segurança da Cloudflare)."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-16",
+   "note": "Limites, exceção de 10% por ano, subidas de teste, datas, 6% de exceções e quotas de 55% e 62% conferidos na notificação do Banco de Portugal ao ESRB (2-07-2026); rotação de eixos e regras do esquema cumpridas; corrigido o alcance da subida do juro."
+  }
+ }
+}

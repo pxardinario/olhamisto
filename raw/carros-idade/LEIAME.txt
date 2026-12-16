@@ -1,0 +1,2 @@
+Fonte: Eurostat, «Passenger cars by age» (road_eqs_carage), parque de automóveis de passageiros a 31 de dezembro, por classe de idade, 2013–2025; atualizado a 13-12-2026. Descarregado da API (JSON-stat) a 2026-12-16 sem alterações: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_eqs_carage?format=JSON&lang=EN
+Licença: Eurostat, reutilização com atribuição (CC BY 4.0).
