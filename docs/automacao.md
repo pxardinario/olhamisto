@@ -15,6 +15,7 @@
 6b. Atualiza `editorial/candidatas.json` (e `docs/fontes.md` se for o caso); se a Chave usou uma ideia de `editorial/chaves.json`, retira-a.
 7. `git commit -m "Edição n.º X — AAAA-MM-DD"` e `git push origin main`.
 8. Mensagem curta: títulos, ligação https://olhamisto.com e limitações.
+8b. Se um domínio não autorizado impediu a saída de uma peça, email ao Pedro com os domínios e as peças afetadas (regra 8c de AGENTS.md, pedido de 2026-12-17).
 
 ## Falhas
 - Validação, verificação ou testes falham sem correção possível → **não há push**; fica a edição anterior.
