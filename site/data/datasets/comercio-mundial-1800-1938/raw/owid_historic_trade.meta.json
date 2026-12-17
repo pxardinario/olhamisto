@@ -1,0 +1,83 @@
+{
+  "short_name": "historic_trade",
+  "title": "Federico-Tena World Trade Historical Database",
+  "description": "The Federico-Tena World Trade Historical Database reports the imports and exports of almost every country and colony from 1800 to 1938, at current and constant prices, and within both their borders at the time and their 1913 borders. Its world trade index measures the volume of world trade as the sum of all countries\u2019 exports at constant prices.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "trade",
+    "short_name": "historic_trade",
+    "title": "Federico-Tena World Trade Historical Database",
+    "description": "The Federico-Tena World Trade Historical Database reports the imports and exports of almost every country and colony from 1800 to 1938, at current and constant prices, and within both their borders at the time and their 1913 borders. Its world trade index measures the volume of world trade as the sum of all countries\u2019 exports at constant prices.",
+    "is_public": true,
+    "version": "2025-09-22",
+    "update_period_days": 365,
+    "non_redistributable": false,
+    "jsonld": false,
+    "owners": [
+      "Pablo Arriagada"
+    ],
+    "source_checksum": "54d56af19155f0ad58bc03be8b4b9df1"
+  },
+  "primary_key": [
+    "country",
+    "year"
+  ],
+  "dimensions": [
+    {
+      "name": "country",
+      "slug": "country"
+    },
+    {
+      "name": "year",
+      "slug": "year"
+    }
+  ],
+  "fields": {
+    "country": {},
+    "year": {
+      "origins": [
+        {
+          "producer": "Federico and Tena-Junguito",
+          "title": "Federico-Tena World Trade Historical Database",
+          "description": "The Federico-Tena World Trade Historical Database reports the imports and exports of almost every country and colony from 1800 to 1938, at current and constant prices, and within both their borders at the time and their 1913 borders. Its world trade index measures the volume of world trade as the sum of all countries\u2019 exports at constant prices.",
+          "citation_full": "Federico, G., & Tena-Junguito, A. (2019). World trade, 1800-1938: A new synthesis. Revista de Historia Econ\u00f3mica / Journal of Iberian and Latin American Economic History, 37(1), 9\u201341. https://doi.org/10.1017/S0212610918000216",
+          "url_main": "https://doi.org/10.1017/S0212610918000216",
+          "date_accessed": "2025-09-22",
+          "date_published": "2019-03-15",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://edatos.consorciomadrono.es/dataset.xhtml?persistentId=doi:10.21950/JKZFDP"
+          }
+        }
+      ]
+    },
+    "volume_index": {
+      "title": "Trade volume index",
+      "description_short": "Average of export and import volumes, reconstructed from historical sources and standardized to modern definitions, expressed as an index with 1913 = 100.",
+      "origins": [
+        {
+          "producer": "Federico and Tena-Junguito",
+          "title": "Federico-Tena World Trade Historical Database",
+          "description": "The Federico-Tena World Trade Historical Database reports the imports and exports of almost every country and colony from 1800 to 1938, at current and constant prices, and within both their borders at the time and their 1913 borders. Its world trade index measures the volume of world trade as the sum of all countries\u2019 exports at constant prices.",
+          "citation_full": "Federico, G., & Tena-Junguito, A. (2019). World trade, 1800-1938: A new synthesis. Revista de Historia Econ\u00f3mica / Journal of Iberian and Latin American Economic History, 37(1), 9\u201341. https://doi.org/10.1017/S0212610918000216",
+          "url_main": "https://doi.org/10.1017/S0212610918000216",
+          "date_accessed": "2025-09-22",
+          "date_published": "2019-03-15",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://edatos.consorciomadrono.es/dataset.xhtml?persistentId=doi:10.21950/JKZFDP"
+          }
+        }
+      ],
+      "unit": "index 1913=100",
+      "display": {
+        "numDecimalPlaces": 1
+      },
+      "presentation": {
+        "topic_tags": [
+          "Trade & Globalization"
+        ]
+      }
+    }
+  }
+}

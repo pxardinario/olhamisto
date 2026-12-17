@@ -1,0 +1,176 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-17",
+ "number": 33,
+ "status": "publicada",
+ "opening": "Três histórias para quinta-feira: os quilómetros de alta velocidade que a Espanha acrescentou enquanto Portugal ficou no zero, os custos de construir casas novas a subir ao ritmo mais rápido desde 2023, e o comércio mundial que levou onze anos a recuperar da Primeira Guerra e que, em 1938, ainda não tinha voltado ao nível de 1929.",
+ "lead": "alta-velocidade-ferrovia-ue-2025",
+ "generatedAt": "2026-12-17T08:30:00+00:00",
+ "limitations": [
+  "Edição com três peças em vez de cinco. A API do INE não respondeu (403 no net-check) e o grapher da OWID foi recusado pelo proxy; das cerca de 15 candidatas avaliadas, as que restavam ou tinham dados incompletos, ou licenças que não permitem reutilização, ou repetiam temas das últimas edições (ver abaixo). Preferiu-se publicar menos a enfraquecer a seleção.",
+  "Verificação independente: as peças da alta velocidade e dos custos de construção ficaram verificadas depois de correções obrigatórias (a Áustria deixou de contar como zero nas linhas adaptadas; a quota espanhola de 39% passou a referir-se a 2024; aviso de que a escala do índice começa em 40; marcas de dados provisórios). A peça do comércio mundial sai como parcial: os números estão conferidos, mas a licença da base Federico-Tena está por confirmar (CC BY 4.0 segundo a página do projeto na Universidade Carlos III de Madrid e a OWID; CC BY-NC-ND 3.0 num registo do repositório Rebiun); decidiu-se publicar com base na página dos próprios autores, e a peça será retirada se se confirmar uma licença não comercial.",
+  "Chave do Dia: «A ancoragem» foi escrita e conferida, mas ficou só parcialmente verificada, porque os artigos originais (Tversky e Kahneman, 1974; Englich, Mussweiler e Strack, 2006) não abriram neste ambiente; a edição sai sem Chave e o rascunho fica guardado para uma próxima edição.",
+  "Mistura da edição: 2 peças de atualidade (alta velocidade ferroviária, Eurostat de 15-12, e custos de construção de habitação, Eurostat de 16-12) e 1 de descoberta. Comparações oficiais «Portugal e a Europa»: duas (alta velocidade e custos de construção). Fonte fora da estatística oficial: a base académica de Federico e Tena-Junguito (2019) sobre o comércio mundial. Sem Portugal como ângulo principal: comércio mundial. Tipos de gráfico: barras e duas linhas.",
+  "Candidatas rejeitadas ou adiadas: ajuda ao desenvolvimento por país recetor em 2025 (OCDE DAC2A, atualizado a 15-12: 2025 só com parte dos doadores e sem os EUA); obesidade em 2025 (Eurostat sdg_02_10: dados autodeclarados e fontes diferentes entre anos); mobilidade educativa entre pais e filhos (ilc_igtp01: só 2019 e 2023, com variações bruscas sem explicação, p. ex. França); excesso de mortalidade mensal (demo_mexrt: base 2016–2019 sem ajuste ao envelhecimento); ondas gravitacionais detetadas (catálogo incompleto da campanha O4; gwosc.org recusado); derrames de petróleo (ITOPF), preço do carbono (RFF, CC BY-NC-SA), criminalização da homossexualidade (Mignot, © HAL) e emprego por setor desde o século XIX (Herrendorf et al., ©), por licença; custo das baterias (repetiria a peça dos painéis solares de 4-11); dracunculose (OMS, CC BY-NC-SA).",
+  "Acesso: no net-check falharam a API do INE (403) e o grapher da OWID (403); o catálogo da OWID respondeu. Domínios recusados que fizeram falta: edatos.consorciomadrono.es (repositório original da base Federico-Tena; usou-se a cópia da OWID), gwosc.org (catálogo de ondas gravitacionais), www.infraestruturasdeportugal.pt e es.euronews.com (WebFetch, contexto da alta velocidade; usou-se o comunicado do Governo em portugal.gov.pt); na verificação, doi.org, journals.sagepub.com e www.science.org (artigos da Chave), www.uc3m.es e repositorio.rebiun.org (licença da base Federico-Tena)."
+ ],
+ "pieces": [
+  {
+   "id": "alta-velocidade-ferrovia-ue-2025",
+   "slug": "alta-velocidade-espanha-portugal-2025",
+   "kind": "atualidade",
+   "theme": "portugal",
+   "themeLabel": "Portugal e transportes",
+   "vizType": "barras",
+   "vizLabel": "Barras horizontais com duas vistas",
+   "interactive": true,
+   "title": "Desde 2008, as linhas de alta velocidade em Espanha cresceram quase 2 000 km. Portugal continua sem um quilómetro",
+   "question": "Onde está Portugal na alta velocidade ferroviária europeia, agora que começou a construção da primeira linha?",
+   "finding": "Segundo o Eurostat, a Espanha tinha 3 192 km de linhas construídas para 250 km/h ou mais em 2025, contra 1 244 km em 2008; em 2024, eram 39% das linhas deste tipo na UE. Portugal declara zero quilómetros, dedicados ou adaptados, em todos os anos da série. A rede ferroviária portuguesa tem hoje 2 525 km, menos 19,2% do que em 1990.",
+   "context": "O Eurostat atualizou a 15 de dezembro a extensão das linhas ferroviárias por velocidade máxima, com dados de 2025. Em Portugal, as obras do primeiro troço da linha de alta velocidade entre Lisboa e o Porto, os 71 km entre Porto-Campanhã e Oiã, começaram a 12 de outubro, segundo o comunicado do Governo da véspera. O troço seguinte, até Soure, ainda não estava adjudicado.",
+   "interpretation": "Só sete dos 25 países da UE com comboios têm linhas construídas de raiz para alta velocidade, e a Espanha tem mais do que a França (2 388 km), a Alemanha (1 165 km) ou a Itália (1 097 km). Contando as linhas adaptadas para cerca de 200 km/h, juntam-se a Suécia, a Finlândia, a Polónia e a Áustria. Portugal é um dos 14 que declaram zero quilómetros.",
+   "chart": {
+    "type": "bars",
+    "dataset": "alta-velocidade-ferrovia-ue-2008-2025"
+   },
+   "period": "2025",
+   "unit": "km",
+   "chartTitle": "Linhas ferroviárias de alta velocidade por país da UE (km)",
+   "sources": [
+    {
+     "name": "Eurostat — Length of railway lines by maximum permitted speed (rail_if_line_sp), atualizado a 15-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/rail_if_line_sp/default/table",
+     "accessed": "2026-12-17"
+    },
+    {
+     "name": "Eurostat — glossário, «High-speed rail» (definição das linhas dedicadas e adaptadas)",
+     "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Glossary:High-speed_rail",
+     "accessed": "2026-12-17"
+    },
+    {
+     "name": "Eurostat — metadados das estatísticas de infraestrutura ferroviária (rail_if_esms)",
+     "url": "https://ec.europa.eu/eurostat/cache/metadata/en/rail_if_esms.htm",
+     "accessed": "2026-12-17"
+    },
+    {
+     "name": "Governo de Portugal, Ministério das Infraestruturas e Habitação — «Governo arranca com Alta Velocidade Porto-Oiã», comunicado de 11-10-2026",
+     "url": "https://portugal.gov.pt/gc25/comunicacao/comunicados/governo-arranca-com-alta-velocidade-porto-oia-ligacao-porto-lisboa-em-1h15-e-ligacao-a-europa-em-marcha",
+     "accessed": "2026-12-17"
+    }
+   ],
+   "method": [
+    "Linhas dedicadas (RL_DHSPD): construídas para velocidades geralmente iguais ou superiores a 250 km/h; adaptadas (RL_UHSPD): linhas melhoradas para velocidades da ordem dos 200 km/h, segundo o glossário do Eurostat. Valores de 2025; a Áustria e a Polónia ainda não publicaram 2025 nestas categorias: usa-se 2024 nas dedicadas (ambas com 0 km) e o último ano publicado nas adaptadas (Áustria: 254 km em 2023; não há valor de 2024, que não se trata como zero). O valor francês de 2025 tem a marca «e» (estimativa) e repete o de 2017. Chipre e Malta não têm rede ferroviária. O total da UE só existe até 2024 (8 193 km dedicados).",
+    "A série das linhas de alta velocidade começa em 2008; a da rede total começa em 1990. A queda da rede portuguesa concentra-se entre 1997 e 1998 (de 3 038 para 2 794 km) e entre 2011 e 2012 (de 2 794 para 2 541 km). A subida espanhola é a variação líquida dos quilómetros declarados, que incluem reclassificações (marca «i» em 2013). Os quilómetros medem a extensão das linhas, não o número de vias nem o serviço oferecido. As datas do troço Porto–Oiã são as do comunicado do Governo de 11-10-2026. Brutos em raw/alta-velocidade-ue/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-17",
+    "note": "Quilómetros, variações, quota de 2024, contagens de países e definições conferidos com o Eurostat rail_if_line_sp (idêntico ao bruto) e o glossário do Eurostat; datas e extensão do troço Porto–Oiã conferidas no comunicado do Governo. Corrigido o tratamento da Áustria (valor em falta em 2024 deixou de contar como zero)."
+   }
+  },
+  {
+   "id": "custos-construcao-habitacao-portugal-2026",
+   "slug": "custos-construcao-casas-novas-portugal-2026",
+   "kind": "atualidade",
+   "theme": "economia",
+   "themeLabel": "Economia e habitação",
+   "vizType": "linha",
+   "vizLabel": "Linhas mensais com cursor · 2000–2026",
+   "interactive": true,
+   "title": "Construir uma casa nova em Portugal custa mais 7,6% do que há um ano, a subida mais rápida desde o início de 2023",
+   "question": "A que ritmo estão a subir os custos de construir habitação nova em Portugal, e como se compara com os anos anteriores?",
+   "finding": "Em outubro, o índice dos custos de construção de edifícios residenciais novos estava 7,6% acima de outubro de 2025, a maior subida homóloga desde fevereiro de 2023 e quase o dobro da inflação (3,9%). Desde dezembro de 2020, os custos subiram 43,4%, quase tanto como nos 21 anos anteriores (45,5%).",
+   "context": "O Eurostat atualizou a 16 de dezembro os índices mensais de custos de construção de habitação nova, que em Portugal chegam a outubro de 2026. O índice mede o que as empresas pagam em materiais e mão de obra para construir, e não inclui o terreno. Não é o preço das casas, mas pesa nele e no número de obras que compensa começar.",
+   "interpretation": "Depois do choque de 2022, com um pico de 15,4% em abril, a subida abrandou: entre abril de 2023 e dezembro de 2025 ficou entre 1,6% e 4,9% ao ano. Em 2026 voltou a acelerar: de dezembro de 2025 a outubro de 2026, mais 7,6%. Em outubro, nenhum dos seis países da UE com índice mensal subia tanto; desde 2021, só a Lituânia subiu mais (54,1%).",
+   "chart": {
+    "type": "lines",
+    "dataset": "custos-construcao-habitacao-portugal-2000-2026"
+   },
+   "period": "janeiro de 2000 – outubro de 2026",
+   "unit": "índice, 2021 = 100",
+   "chartTitle": "Custos de construção de edifícios residenciais novos em Portugal e em quatro países da UE (índice, 2021 = 100)",
+   "sources": [
+    {
+     "name": "Eurostat — Construction producer prices or costs, new residential buildings, monthly data (sts_copi_m), atualizado a 16-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/sts_copi_m/default/table",
+     "accessed": "2026-12-17"
+    },
+    {
+     "name": "Eurostat — Harmonised index of consumer prices, ECOICOP ver. 2, monthly data (prc_hicp_minr), atualizado a 01-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table",
+     "accessed": "2026-12-17"
+    },
+    {
+     "name": "Eurostat — metadados das estatísticas conjunturais das empresas (sts_esms)",
+     "url": "https://ec.europa.eu/eurostat/cache/metadata/en/sts_esms.htm",
+     "accessed": "2026-12-17"
+    }
+   ],
+   "method": [
+    "Indicador «Costs» (indic_bt = COST) para edifícios residenciais novos, exceto residências coletivas, dados brutos, índice com a média de 2021 igual a 100; no gráfico, a escala começa em 40. Segundo os metadados do Eurostat, mede a evolução dos custos suportados pelo empreiteiro com materiais (sem IVA) e mão de obra; por construção, não inclui o terreno nem as margens.",
+    "Variação homóloga: mês face ao mesmo mês do ano anterior, calculada com os índices publicados (arredondados a uma casa decimal). Espanha, Lituânia, Países Baixos, Áustria, Portugal e Finlândia são os únicos da UE com índice mensal atualizado (até outubro ou novembro de 2026). São provisórios os valores de 2026 dos Países Baixos, os de Espanha desde maio e os da Áustria de outubro e novembro; os da Finlândia de 2025 e 2026 são estimativas. Em agosto e setembro, a variação espanhola (provisória) foi maior do que a portuguesa. Inflação: IHPC de Portugal. Brutos em raw/custos-construcao-pt/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-17",
+    "note": "Índices, variações homólogas, comparação com a inflação e com os outros cinco países recalculados a partir do Eurostat sts_copi_m e prc_hicp_minr (idênticos aos brutos); acrescentados o aviso de escala e as marcas de dados provisórios e estimados."
+   }
+  },
+  {
+   "id": "comercio-mundial-1800-1938",
+   "slug": "comercio-mundial-guerra-depressao-1800-1938",
+   "kind": "descoberta",
+   "theme": "historia",
+   "themeLabel": "História e economia",
+   "vizType": "linha",
+   "vizLabel": "Linha com escala logarítmica ⇄ linear · 1800–1938",
+   "interactive": true,
+   "title": "Entre 1929 e 1933, o comércio mundial encolheu 28%. Em 1938, ainda estava 14% abaixo",
+   "question": "Como é que o comércio mundial reagiu aos choques da primeira metade do século XX, depois de um século de crescimento?",
+   "finding": "Segundo a reconstrução de Federico e Tena-Junguito (2019), o volume do comércio mundial multiplicou-se por 41,8 entre 1800 e 1913, cerca de 3,4% ao ano. A Primeira Guerra cortou-o 26,4% em dois anos, e só em 1924 voltou ao nível de 1913. Entre 1929 e 1933 caiu 28,3%, e em 1938 ainda estava 13,8% abaixo de 1929.",
+   "context": "As tarifas dos EUA de 2025 trouxeram de volta as comparações com os anos 1930. Os historiadores Giovanni Federico e Antonio Tena-Junguito reconstruíram o comércio de quase todos os países e colónias entre 1800 e 1938, a preços constantes, e publicaram a base de dados em acesso aberto. É uma das reconstruções mais completas do comércio mundial antes da Segunda Guerra.",
+   "interpretation": "Antes de 1914, só as guerras napoleónicas travaram o comércio por muito tempo: em 1808 caiu 31%, e só em 1817 voltou ao nível de 1802. Depois disso, as quedas desfaziam-se em poucos anos. Depois de 1914, encadearam-se a guerra, a recessão de 1921 e a Grande Depressão, com a subida de tarifas e quotas, cujo peso na queda continua em debate.",
+   "chart": {
+    "type": "lines",
+    "dataset": "comercio-mundial-1800-1938"
+   },
+   "period": "1800–1938",
+   "unit": "índice, 1913 = 100",
+   "chartTitle": "Volume do comércio mundial (índice, 1913 = 100)",
+   "sources": [
+    {
+     "name": "Federico e Tena-Junguito (2019) — «World trade, 1800-1938: a new synthesis», Revista de Historia Económica, 37(1), 9–41",
+     "url": "https://doi.org/10.1017/S0212610918000216",
+     "accessed": "2026-12-17"
+    },
+    {
+     "name": "Federico e Tena-Junguito — Federico-Tena World Trade Historical Database (e-cienciaDatos), CC BY 4.0",
+     "url": "https://doi.org/10.21950/JKZFDP",
+     "accessed": "2026-12-17"
+    },
+    {
+     "name": "Federico e Tena-Junguito — página de metodologia e fontes da base de dados (Universidade Carlos III de Madrid)",
+     "url": "https://www.uc3m.es/ss/Satellite/UC3MInstitucional/es/TextoMixta/1371246238218/Methodology_and_sources",
+     "accessed": "2026-12-17"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, historic_trade (cópia secundária)",
+     "url": "https://catalog.ourworldindata.org/garden/trade/2025-09-22/historic_trade/historic_trade.meta.json",
+     "accessed": "2026-12-17"
+    }
+   ],
+   "method": [
+    "Índice do volume do comércio mundial, 1913 = 100, da base Federico-Tena, obtido na cópia do catálogo da Our World in Data (versão 2025-09-22), porque o repositório original não estava acessível neste ambiente. A cópia prolonga a série de 1950 a 2023 com dados da OMC, de licença restrita, que não se usam nem se republicam (o bruto foi cortado em 1938). Valores arredondados a uma casa decimal; variações calculadas com os valores completos.",
+    "Volume: comércio a preços constantes, isto é, descontada a variação dos preços (os metadados da OWID descrevem-no como média dos volumes de exportação e importação). A série soma países e colónias com fronteiras de cada época e tem mais incerteza no início do século XIX. Licença: a página de metodologia do projeto, na Universidade Carlos III de Madrid, indica CC BY 4.0, mas um registo no repositório Rebiun indica CC BY-NC-ND 3.0; o registo original não pôde ser aberto. Brutos em raw/comercio-mundial-historico/."
+   ],
+   "verification": {
+    "status": "parcial",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-17",
+    "note": "Todos os números conferidos na cópia da OWID e coerentes com os valores publicados pelos autores; a licença da base Federico-Tena está por confirmar na fonte primária (CC BY 4.0 segundo a página do projeto na UC3M e a OWID; CC BY-NC-ND 3.0 num registo do repositório Rebiun), porque o repositório original foi recusado pelo proxy."
+   }
+  }
+ ]
+}

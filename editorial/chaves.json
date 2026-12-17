@@ -1,16 +1,70 @@
 {
-  "schema": "olhamisto/chaves@1",
-  "nota": "Ideias para «A Chave do Dia». Algumas vêm de um projeto anterior do Pedro («Projecto Vassouradas») e trazem ressalvas de rigor obrigatórias. Uma ideia não é uma Chave: tem de ser investigada e verificada como qualquer peça. Depois de publicada, sai desta lista (o registo do que já saiu está em site/data/index.json, campo chave).",
-  "ideias": [
-    {
-      "axis": "pensamento",
-      "tema": "O efeito Dunning-Kruger",
-      "ressalva": "O «monte da estupidez» é um meme, não aparece no artigo de 1999; parte do efeito é discutida como artefacto estatístico. Só publicar com estas ressalvas."
+ "schema": "olhamisto/chaves@1",
+ "nota": "Ideias para «A Chave do Dia». Algumas vêm de um projeto anterior do Pedro («Projecto Vassouradas») e trazem ressalvas de rigor obrigatórias. Uma ideia não é uma Chave: tem de ser investigada e verificada como qualquer peça. Depois de publicada, sai desta lista (o registo do que já saiu está em site/data/index.json, campo chave).",
+ "ideias": [
+  {
+   "axis": "pensamento",
+   "tema": "O efeito Dunning-Kruger",
+   "ressalva": "O «monte da estupidez» é um meme, não aparece no artigo de 1999; parte do efeito é discutida como artefacto estatístico. Só publicar com estas ressalvas."
+  },
+  {
+   "axis": "pensamento",
+   "tema": "A navalha de Hanlon",
+   "ressalva": "Máxima, não lei empírica; atribuição de autoria incerta."
+  },
+  {
+   "axis": "pensamento",
+   "titulo": "A ancoragem",
+   "ideia": "Tversky e Kahneman (1974), roda da sorte 10/65 → medianas 25%/45%; Many Labs 1 (2014); Englich, Mussweiler e Strack (2006), juristas e pedido de pena",
+   "ressalva": "2026-12-17: rascunho completo preparado e retirado da edição n.º 33 por ter ficado só «parcial» na verificação: os artigos originais (doi.org, journals.sagepub.com, science.org) não abriram. Confirmar nos originais o desenho da roda (números de 0 a 100) e as médias de Englich et al. (cerca de 7,8 e 5,3 meses) antes de publicar.",
+   "rascunho": {
+    "id": "ancoragem",
+    "axis": "pensamento",
+    "axisLabel": "Pensamento crítico e modelos mentais",
+    "certainty": "Consenso, com uma ressalva",
+    "title": "A ancoragem",
+    "concept": "A ancoragem é a tendência para que uma estimativa fique presa ao primeiro número que se tem à frente, mesmo quando esse número não tem nada a ver com a pergunta. Quem parte de um valor alto acaba, em média, mais acima; quem parte de um valor baixo, mais abaixo.",
+    "lesson": [
+     "Em 1974, Amos Tversky e Daniel Kahneman fizeram girar diante de voluntários uma roda da sorte com números de 0 a 100 que, nos grupos descritos, parou no 10 ou no 65. Perguntaram-lhes depois se a percentagem de países africanos nas Nações Unidas era maior ou menor do que esse número, e qual seria. Quem viu o 10 respondeu, em mediana, 25%; quem viu o 65, 45%.",
+     "O mecanismo lembra um barco fundeado: a corrente leva-o, mas a âncora não o deixa ir longe. Perante uma pergunta difícil, parte-se do número disponível e ajusta-se a partir dele, quase sempre pouco. Um preço de partida numa negociação, um «antes» riscado numa etiqueta ou o valor pedido por uma casa podem funcionar como âncoras, e a explicação exata do mecanismo continua em discussão.",
+     "O efeito básico é dos mais sólidos da psicologia: no projeto Many Labs, que repetiu treze efeitos conhecidos em 36 amostras, a ancoragem foi dos que se replicaram com mais força. A ressalva está na dimensão fora do laboratório: em decisões com informação abundante e consequências reais, o efeito também aparece, mas a sua dimensão varia muito de estudo para estudo."
+    ],
+    "diagram": {
+     "title": "A roda da sorte de Tversky e Kahneman (1974)",
+     "svg": "<svg viewBox=\"0 0 340 232\" role=\"img\" aria-label=\"Esquema da experiência de Tversky e Kahneman de 1974. À esquerda, um primeiro grupo vê a roda da sorte parar no número 10; à direita, um segundo grupo vê-a parar no 65. Os dois grupos respondem à mesma pergunta: que percentagem dos países das Nações Unidas é africana. Por baixo, uma escala de zero a cem por cento mostra as respostas medianas: 25 por cento no grupo que viu o 10 e 45 por cento no grupo que viu o 65. Uma seta liga cada número da roda à resposta do seu grupo, mostrando que as respostas ficam puxadas para o número visto.\"><text x=\"170\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink-2)\">Mesma pergunta, números de partida diferentes</text><circle cx=\"85\" cy=\"58\" r=\"26\" fill=\"none\" stroke=\"var(--key-ink-2)\"/><text x=\"85\" y=\"63\" text-anchor=\"middle\" font-size=\"15\" fill=\"var(--key-ink)\">10</text><circle cx=\"255\" cy=\"58\" r=\"26\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\"/><text x=\"255\" y=\"63\" text-anchor=\"middle\" font-size=\"15\" fill=\"var(--key-ink)\">65</text><text x=\"85\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">roda parou no 10</text><text x=\"255\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">roda parou no 65</text><text x=\"170\" y=\"124\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">«Que % dos países da ONU é africana?»</text><line x1=\"20\" y1=\"184\" x2=\"320\" y2=\"184\" stroke=\"var(--key-rule)\"/><text x=\"20\" y=\"200\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">0%</text><text x=\"320\" y=\"200\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">100%</text><line x1=\"85\" y1=\"136\" x2=\"95\" y2=\"176\" stroke=\"var(--key-ink-2)\" marker-end=\"url(#chave-seta)\"/><line x1=\"255\" y1=\"136\" x2=\"155\" y2=\"176\" stroke=\"var(--key-acc)\" marker-end=\"url(#chave-seta2)\"/><circle cx=\"95\" cy=\"184\" r=\"5\" fill=\"var(--key-ink-2)\"/><circle cx=\"155\" cy=\"184\" r=\"5\" fill=\"var(--key-acc)\"/><text x=\"95\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">25%</text><text x=\"155\" y=\"218\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">45%</text><text x=\"250\" y=\"218\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">respostas medianas</text><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker><marker id=\"chave-seta2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-acc)\"/></marker></defs></svg>",
+     "caption": "Os números da roda (10 e 65) e as respostas medianas (25% e 45%) são os do artigo de Tversky e Kahneman (1974). As posições na escala são proporcionais."
     },
-    {
-      "axis": "pensamento",
-      "tema": "A navalha de Hanlon",
-      "ressalva": "Máxima, não lei empírica; atribuição de autoria incerta."
+    "aside": "Num estudo publicado em 2006 por Birte Englich, Thomas Mussweiler e Fritz Strack, juristas alemães com experiência leram o processo de um furto numa loja e lançaram dados viciados; o resultado servia de pedido de pena do Ministério Público, em meses. Os que receberam o pedido mais alto propuseram, em média, cerca de oito meses de prisão; os outros, cerca de cinco.",
+    "application": "A ancoragem aparece nas negociações de salários e de preços, em que a primeira proposta pesa no resultado, nos saldos com o preço antigo riscado, nas avaliações de casas a partir do valor pedido, nas previsões económicas que partem do valor do ano anterior e nas sondagens ou questionários em que a pergunta sugere um número.",
+    "motto": "O primeiro número a chegar costuma ficar mais tempo do que merece.",
+    "sources": [
+     {
+      "name": "Tversky, A. e Kahneman, D. (1974), «Judgment under Uncertainty: Heuristics and Biases», Science, 185(4157), 1124–1131",
+      "url": "https://doi.org/10.1126/science.185.4157.1124",
+      "accessed": "2026-12-17"
+     },
+     {
+      "name": "Klein, R. A. et al. (2014), «Investigating Variation in Replicability: A «Many Labs» Replication Project», Social Psychology, 45(3), 142–152",
+      "url": "https://doi.org/10.1027/1864-9335/a000178",
+      "accessed": "2026-12-17"
+     },
+     {
+      "name": "Englich, B., Mussweiler, T. e Strack, F. (2006), «Playing Dice With Criminal Sentences», Personality and Social Psychology Bulletin, 32(2), 188–200",
+      "url": "https://doi.org/10.1177/0146167205282152",
+      "accessed": "2026-12-17"
+     }
+    ],
+    "notes": [
+     "Grau de certeza: o efeito de ancoragem em tarefas de estimativa está entre os resultados mais replicados da psicologia (Many Labs, 2014: 13 efeitos, 36 amostras). A ressalva diz respeito à dimensão do efeito em decisões reais, com especialistas e informação abundante, que varia muito entre estudos.",
+     "A experiência da roda da sorte é descrita no artigo de 1974 com os números citados (10 e 65; medianas de 25 e 45). Os valores do estudo com juristas são médias arredondadas ao mês (cerca de 7,8 e 5,3 meses), confirmados em fontes secundárias; os artigos originais não puderam ser abertos neste ambiente. A imagem do barco fundeado é uma analogia para explicar, não uma demonstração."
+    ],
+    "verification": {
+     "status": "pendente",
+     "by": "",
+     "date": "",
+     "note": ""
     }
-  ]
+   }
+  }
+ ]
 }

@@ -1,0 +1,4 @@
+eurostat_sts_copi_m_COST_I21_2026-12-17.json — Eurostat, «Construction producer prices or costs, new residential buildings - monthly data» (sts_copi_m), indic_bt=COST, unit=I21, todos os países, atualizado a 2026-12-16, descarregado a 2026-12-17 de
+  https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_copi_m?format=JSON&lang=EN&indic_bt=COST&unit=I21
+eurostat_prc_hicp_minr_PT_2026-12-17.json — IHPC de Portugal (prc_hicp_minr, TOTAL, I25 e RCH_A, desde 2020-12), atualizado a 2026-12-01.
+Licença: Eurostat, reutilização permitida com atribuição. Metadados: https://ec.europa.eu/eurostat/cache/metadata/en/sts_esms.htm

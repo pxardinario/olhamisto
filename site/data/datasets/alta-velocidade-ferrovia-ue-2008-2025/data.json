@@ -1,0 +1,294 @@
+{
+ "rows": [
+  {
+   "label": "Bélgica",
+   "code": "BE",
+   "highlight": false,
+   "ded": 211,
+   "hs": 211,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Bulgária",
+   "code": "BG",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Chéquia",
+   "code": "CZ",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Dinamarca",
+   "code": "DK",
+   "highlight": false,
+   "ded": 57,
+   "hs": 57,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Alemanha",
+   "code": "DE",
+   "highlight": false,
+   "ded": 1165,
+   "hs": 2790,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Estónia",
+   "code": "EE",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Irlanda",
+   "code": "IE",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Grécia",
+   "code": "EL",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Espanha",
+   "code": "ES",
+   "highlight": false,
+   "ded": 3192.2,
+   "hs": 3964.6,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "França",
+   "code": "FR",
+   "highlight": false,
+   "ded": 2387.7,
+   "hs": 3730,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Croácia",
+   "code": "HR",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Itália",
+   "code": "IT",
+   "highlight": false,
+   "ded": 1097,
+   "hs": 1097,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Letónia",
+   "code": "LV",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Lituânia",
+   "code": "LT",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Luxemburgo",
+   "code": "LU",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Hungria",
+   "code": "HU",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Países Baixos",
+   "code": "NL",
+   "highlight": false,
+   "ded": 90,
+   "hs": 90,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Áustria",
+   "code": "AT",
+   "highlight": false,
+   "ded": 0,
+   "hs": 254,
+   "year": 2024,
+   "upYear": 2023,
+   "note": "Linhas dedicadas: último ano publicado 2024; Linhas adaptadas: último ano publicado 2023"
+  },
+  {
+   "label": "Polónia",
+   "code": "PL",
+   "highlight": false,
+   "ded": 0,
+   "hs": 459,
+   "year": 2024,
+   "upYear": 2024,
+   "note": "Linhas dedicadas: último ano publicado 2024; Linhas adaptadas: último ano publicado 2024"
+  },
+  {
+   "label": "Portugal",
+   "code": "PT",
+   "highlight": true,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Roménia",
+   "code": "RO",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Eslovénia",
+   "code": "SI",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Eslováquia",
+   "code": "SK",
+   "highlight": false,
+   "ded": 0,
+   "hs": 0,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Finlândia",
+   "code": "FI",
+   "highlight": false,
+   "ded": 0,
+   "hs": 1176,
+   "year": 2025,
+   "upYear": 2025
+  },
+  {
+   "label": "Suécia",
+   "code": "SE",
+   "highlight": false,
+   "ded": 0,
+   "hs": 1731,
+   "year": 2025,
+   "upYear": 2025
+  }
+ ],
+ "config": {
+  "views": [
+   {
+    "id": "ded",
+    "label": "Dedicadas",
+    "key": "ded",
+    "axisLabel": "Linhas construídas para 250 km/h ou mais (km)",
+    "axisShort": "Linhas para 250 km/h ou mais (km)"
+   },
+   {
+    "id": "hs",
+    "label": "Dedicadas e adaptadas",
+    "key": "hs",
+    "axisLabel": "Linhas dedicadas e adaptadas para cerca de 200 km/h (km)",
+    "axisShort": "Dedicadas e adaptadas (km)"
+   }
+  ],
+  "unit": "",
+  "decimals": 0,
+  "signed": false,
+  "posLabel": "Outros países",
+  "highlightLabel": "Portugal",
+  "howToRead": "Cada barra mostra os quilómetros de linhas de alta velocidade em 2025 (último ano publicado na Áustria e na Polónia: 2024 nas dedicadas, 2023 nas adaptadas austríacas). As dedicadas foram construídas para 250 km/h ou mais; as adaptadas são linhas convencionais melhoradas para cerca de 200 km/h. Portugal declara zero nas duas categorias."
+ },
+ "summary": {
+  "updated": "2026-12-15T23:00:00+0100",
+  "nCountries": 25,
+  "noRail": "CY,MT",
+  "es08": 1244,
+  "es25": 3192.154,
+  "esAdd": 1948.2,
+  "fr25": 2387.657,
+  "de25": 1165,
+  "it25": 1097,
+  "eu24": 8193.476,
+  "esShareEU24": 39,
+  "eu08": 4734,
+  "ptAllZero": true,
+  "withDed": "BE,DK,DE,ES,FR,IT,NL",
+  "nWithDed": 7,
+  "withAny": "BE,DK,DE,ES,FR,IT,NL,AT,PL,FI,SE",
+  "nWithAny": 11,
+  "pt90": 3126,
+  "pt25": 2525,
+  "ptTotCh": -19.2,
+  "es90": 14460,
+  "es25tot": 16305.838,
+  "esTotCh": 12.8,
+  "fr90": 34411,
+  "fr25tot": 27369.661,
+  "frTotCh": -20.5,
+  "pt11": 2793.9,
+  "pt12": 2541.2,
+  "esDed25Flag": null,
+  "frDed25Flag": "e",
+  "se25up": 1731,
+  "fi25up": 1176,
+  "de25up": 1625,
+  "fr25up": 1342.366,
+  "es25up": 772.49,
+  "esHS25": 3964.6,
+  "y2024": "AT,PL"
+ }
+}

@@ -1,0 +1,9 @@
+Fonte primária: Federico, G. & Tena-Junguito, A. (2019). World trade, 1800-1938: a new synthesis. Revista de Historia Económica / Journal of Iberian and Latin American Economic History, 37(1), 9–41. https://doi.org/10.1017/S0212610918000216
+Base de dados: Federico-Tena World Trade Historical Database, e-cienciaDatos (Consorcio Madroño), doi:10.21950/JKZFDP, licença por confirmar (ver abaixo).
+Cópia secundária usada (o repositório primário edatos.consorciomadrono.es foi recusado pelo proxy a 2026-12-17):
+  Our World in Data, catálogo de dados, garden/trade/2025-09-22/historic_trade/historic_trade (ficheiro .feather convertido para CSV sem alterar valores; metadados em owid_historic_trade.meta.json).
+  Descarregado a 2026-12-17 de https://catalog.ourworldindata.org/garden/trade/2025-09-22/historic_trade/historic_trade.feather
+Unidade: índice de volume do comércio mundial, 1913 = 100 (média dos volumes de exportação e importação, segundo os metadados da OWID).
+Atenção: a tabela da OWID prolonga a série de 1950 a 2023 com dados da OMC («© World Trade Organization»), que não se republicam; o CSV aqui guardado foi cortado em 1938 (linhas 1800–1938, valores sem alteração), o período da base Federico-Tena.
+Licença: a página de metodologia do projeto na UC3M indica CC BY 4.0; um registo no repositório Rebiun (20.500.11967/218) indica CC BY-NC-ND 3.0 Espanha. Não foi possível abrir o registo DOI original (edatos.consorciomadrono.es recusado pelo proxy).
+Definição: os metadados da OWID descrevem o índice como média dos volumes de exportação e importação (campo volume_index) e, na origem, como soma das exportações a preços constantes.

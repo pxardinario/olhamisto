@@ -1,8 +1,78 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-16T07:31:52.322Z",
- "latest": "2026-12-16",
+ "updated": "2026-12-17T07:43:13.031Z",
+ "latest": "2026-12-17",
  "editions": [
+  {
+   "date": "2026-12-17",
+   "number": 33,
+   "lead": "alta-velocidade-ferrovia-ue-2025",
+   "opening": "Três histórias para quinta-feira: os quilómetros de alta velocidade que a Espanha acrescentou enquanto Portugal ficou no zero, os custos de construir casas novas a subir ao ritmo mais rápido desde 2023, e o comércio mundial que levou onze anos a recuperar da Primeira Guerra e que, em 1938, ainda não tinha voltado ao nível de 1929.",
+   "pieces": [
+    {
+     "id": "alta-velocidade-ferrovia-ue-2025",
+     "title": "Desde 2008, as linhas de alta velocidade em Espanha cresceram quase 2 000 km. Portugal continua sem um quilómetro",
+     "kind": "atualidade",
+     "theme": "portugal",
+     "themeLabel": "Portugal e transportes",
+     "vizType": "barras",
+     "vizLabel": "Barras horizontais com duas vistas",
+     "interactive": true,
+     "question": "Onde está Portugal na alta velocidade ferroviária europeia, agora que começou a construção da primeira linha?",
+     "finding": "Segundo o Eurostat, a Espanha tinha 3 192 km de linhas construídas para 250 km/h ou mais em 2025, contra 1 244 km em 2008; em 2024, eram 39% das linhas deste tipo na UE. Portugal declara zero quilómetros, dedicados ou adaptados, em todos os anos da série. A rede ferroviária portuguesa tem hoje 2 525 km, menos 19,2% do que em 1990.",
+     "period": "2025",
+     "dataset": "alta-velocidade-ferrovia-ue-2008-2025",
+     "sourceNames": [
+      "Eurostat — Length of railway lines by maximum permitted speed (rail_if_line_sp), atualizado a 15-12-2026",
+      "Eurostat — glossário, «High-speed rail» (definição das linhas dedicadas e adaptadas)",
+      "Eurostat — metadados das estatísticas de infraestrutura ferroviária (rail_if_esms)",
+      "Governo de Portugal, Ministério das Infraestruturas e Habitação — «Governo arranca com Alta Velocidade Porto-Oiã», comunicado de 11-10-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "custos-construcao-habitacao-portugal-2026",
+     "title": "Construir uma casa nova em Portugal custa mais 7,6% do que há um ano, a subida mais rápida desde o início de 2023",
+     "kind": "atualidade",
+     "theme": "economia",
+     "themeLabel": "Economia e habitação",
+     "vizType": "linha",
+     "vizLabel": "Linhas mensais com cursor · 2000–2026",
+     "interactive": true,
+     "question": "A que ritmo estão a subir os custos de construir habitação nova em Portugal, e como se compara com os anos anteriores?",
+     "finding": "Em outubro, o índice dos custos de construção de edifícios residenciais novos estava 7,6% acima de outubro de 2025, a maior subida homóloga desde fevereiro de 2023 e quase o dobro da inflação (3,9%). Desde dezembro de 2020, os custos subiram 43,4%, quase tanto como nos 21 anos anteriores (45,5%).",
+     "period": "janeiro de 2000 – outubro de 2026",
+     "dataset": "custos-construcao-habitacao-portugal-2000-2026",
+     "sourceNames": [
+      "Eurostat — Construction producer prices or costs, new residential buildings, monthly data (sts_copi_m), atualizado a 16-12-2026",
+      "Eurostat — Harmonised index of consumer prices, ECOICOP ver. 2, monthly data (prc_hicp_minr), atualizado a 01-12-2026",
+      "Eurostat — metadados das estatísticas conjunturais das empresas (sts_esms)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "comercio-mundial-1800-1938",
+     "title": "Entre 1929 e 1933, o comércio mundial encolheu 28%. Em 1938, ainda estava 14% abaixo",
+     "kind": "descoberta",
+     "theme": "historia",
+     "themeLabel": "História e economia",
+     "vizType": "linha",
+     "vizLabel": "Linha com escala logarítmica ⇄ linear · 1800–1938",
+     "interactive": true,
+     "question": "Como é que o comércio mundial reagiu aos choques da primeira metade do século XX, depois de um século de crescimento?",
+     "finding": "Segundo a reconstrução de Federico e Tena-Junguito (2019), o volume do comércio mundial multiplicou-se por 41,8 entre 1800 e 1913, cerca de 3,4% ao ano. A Primeira Guerra cortou-o 26,4% em dois anos, e só em 1924 voltou ao nível de 1913. Entre 1929 e 1933 caiu 28,3%, e em 1938 ainda estava 13,8% abaixo de 1929.",
+     "period": "1800–1938",
+     "dataset": "comercio-mundial-1800-1938",
+     "sourceNames": [
+      "Federico e Tena-Junguito (2019) — «World trade, 1800-1938: a new synthesis», Revista de Historia Económica, 37(1), 9–41",
+      "Federico e Tena-Junguito — Federico-Tena World Trade Historical Database (e-cienciaDatos), CC BY 4.0",
+      "Federico e Tena-Junguito — página de metodologia e fontes da base de dados (Universidade Carlos III de Madrid)",
+      "Our World in Data — catálogo de dados, historic_trade (cópia secundária)"
+     ],
+     "verification": "parcial"
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "number": 32,

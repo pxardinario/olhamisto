@@ -7,8 +7,8 @@
    "ideia": "29 equipas de investigadores, os mesmos dados (cartões vermelhos e cor da pele dos futebolistas), respostas diferentes: Silberzahn et al. (2018), «Many Analysts, One Data Set»",
    "fonte": "Silberzahn et al. (2018), Advances in Methods and Practices in Psychological Science; dados no OSF (osf.io/gvm2z)",
    "licenca": "CC0 1.0 (projeto OSF gvm2z, confirmado pela API a 2026-12-08)",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-13: osf.io responde, mas os ficheiros estão em files.osf.io e api.osf.io, que o proxy recusa (403). Procurar uma cópia no GitHub dos resultados por equipa (tabela do artigo) ou pedir ao Pedro para autorizar files.osf.io. 2026-12-04: o Pedro desbloqueou files.osf.io; o domínio responde pela linha de comandos. Tentar de novo (confirmar a licença). 2026-12-07: api.osf.io voltou a ser recusado pelo proxy (403), e sem a API não se listam os ficheiros do projeto. Pedir ao Pedro para autorizar api.osf.io. 2026-12-08: api.osf.io continua recusado pelo proxy (403). Terceira tentativa falhada: descartada até o Pedro autorizar api.osf.io. 2026-12-08 (tarde): o Pedro desbloqueou api.osf.io; a API responde e lista os subprojetos (47tnc «Dataset», c9mkx «Results: Data»). Licença CC0. Pronta para produzir. 2026-12-09: a API lista os ficheiros (subprojeto c9mkx, p. ex. «Crowdsourcing Effects in OR.csv»), mas a descarga (osf.io/download/… e files.osf.io) redireciona para o armazenamento do OSF em idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com, recusado pelo proxy (403). Pedir ao Pedro para autorizar esse domínio; não se encontrou cópia no GitHub.",
+   "estado": "descartada",
+   "bloqueio": "2026-11-13: osf.io responde, mas os ficheiros estão em files.osf.io e api.osf.io, que o proxy recusa (403). Procurar uma cópia no GitHub dos resultados por equipa (tabela do artigo) ou pedir ao Pedro para autorizar files.osf.io. 2026-12-04: o Pedro desbloqueou files.osf.io; o domínio responde pela linha de comandos. Tentar de novo (confirmar a licença). 2026-12-07: api.osf.io voltou a ser recusado pelo proxy (403), e sem a API não se listam os ficheiros do projeto. Pedir ao Pedro para autorizar api.osf.io. 2026-12-08: api.osf.io continua recusado pelo proxy (403). Terceira tentativa falhada: descartada até o Pedro autorizar api.osf.io. 2026-12-08 (tarde): o Pedro desbloqueou api.osf.io; a API responde e lista os subprojetos (47tnc «Dataset», c9mkx «Results: Data»). Licença CC0. Pronta para produzir. 2026-12-09: a API lista os ficheiros (subprojeto c9mkx, p. ex. «Crowdsourcing Effects in OR.csv»), mas a descarga (osf.io/download/… e files.osf.io) redireciona para o armazenamento do OSF em idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com, recusado pelo proxy (403). Pedir ao Pedro para autorizar esse domínio; não se encontrou cópia no GitHub. 2026-12-17: descartada para manter a lista com até 30 entradas ativas (três ou mais tentativas sem solução).",
    "registada": "2026-11-13",
    "tentativas": 4
   },
@@ -21,17 +21,6 @@
    "estado": "bloqueada",
    "bloqueio": "2026-11-13: dados acessíveis pela API; adiada por haver muitas peças de demografia nas edições de 9 a 12 de novembro. Substitui em parte a candidata revisao-populacao-ine-2026. 2026-11-16: a série 0006050 vai de 2008 a 2025 e salta de 25 886 (2020) para 120 806 (2021); provável mudança de método na revisão de 2026 (inclui estrangeiros?). Confirmar nos metadados do INE (MetaInfUrl) e separar por nacionalidade (0006052) antes de publicar.",
    "registada": "2026-11-13",
-   "tentativas": 1
-  },
-  {
-   "id": "compras-vendedores-fora-ue",
-   "tema": "marketing",
-   "ideia": "Compras online a vendedores de fora da UE (plataformas asiáticas) e a taxa sobre pequenas encomendas",
-   "fonte": "Eurostat isoc_ec_ibos",
-   "licenca": "Eurostat, CC BY 4.0",
-   "estado": "descartada",
-   "bloqueio": "2026-11-16: o conjunto só vai de 2020 a 2023; procurar um conjunto do Eurostat com 2024–2025 ou dados aduaneiros de pequenas encomendas. 2026-11-27: descartada para manter a lista com 30 entradas ativas; bloqueio sem solução à vista.",
-   "registada": "2026-11-16",
    "tentativas": 1
   },
   {
@@ -129,9 +118,9 @@
    "fonte": "Carter Center (cópia owid-datasets «Guinea Worm Cases - The Carter Center (2022)», 1989–2021)",
    "licenca": "Por confirmar: licença dos dados do Carter Center não indicada",
    "estado": "bloqueada",
-   "bloqueio": "2026-11-20: a cópia da OWID termina em 2021 e a licença da fonte primária não está clara; procurar os números anuais da OMS (Weekly Epidemiological Record) até 2025.",
+   "bloqueio": "2026-11-20: a cópia da OWID termina em 2021 e a licença da fonte primária não está clara; procurar os números anuais da OMS (Weekly Epidemiological Record) até 2025. 2026-12-17: o catálogo da OWID tem garden/who/2026-03-17/guinea_worm, mas a licença da OMS é CC BY-NC-SA 3.0 IGO (excluir); falta uma fonte aberta (p. ex. Carter Center com licença explícita).",
    "registada": "2026-11-20",
-   "tentativas": 1
+   "tentativas": 2
   },
   {
    "id": "buraco-ozono-2026",
@@ -161,8 +150,8 @@
    "ideia": "Produção de azeite em Portugal desde 2004 e o peso do Alentejo",
    "fonte": "INE 0013162 (NUTS 2024, 2004–2025) e 0000709 (região agrária)",
    "licenca": "CC BY 4.0 (INE)",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-25: muitos valores sob segredo estatístico («…»), 2022 em falta no total e o indicador por região agrária mistura dimensões (tipo de lagar, acidez, sistema de extração). Tentar o Eurostat apro_cpsh1 (azeitona para azeite) ou o total por NUTS II.",
+   "estado": "descartada",
+   "bloqueio": "2026-11-25: muitos valores sob segredo estatístico («…»), 2022 em falta no total e o indicador por região agrária mistura dimensões (tipo de lagar, acidez, sistema de extração). Tentar o Eurostat apro_cpsh1 (azeitona para azeite) ou o total por NUTS II. 2026-12-17: descartada para manter a lista com até 30 entradas ativas; bloqueio metodológico sem solução à vista.",
    "registada": "2026-11-25",
    "tentativas": 1
   },
@@ -183,8 +172,8 @@
    "ideia": "Sacos de plástico leves por habitante face à meta europeia de 40 por pessoa até ao fim de 2025",
    "fonte": "Eurostat env_waspcb (até 2024)",
    "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-26: muitos países com marca «d» (definição diferente) e Portugal só com o total abaixo de 50 mícrones (10,5 em 2024, contra 135 em Itália); comparar exige confirmar nos metadados se se excluem os sacos muito leves.",
+   "estado": "descartada",
+   "bloqueio": "2026-11-26: muitos países com marca «d» (definição diferente) e Portugal só com o total abaixo de 50 mícrones (10,5 em 2024, contra 135 em Itália); comparar exige confirmar nos metadados se se excluem os sacos muito leves. 2026-12-17: descartada para manter a lista com até 30 entradas ativas; bloqueio metodológico sem solução à vista.",
    "registada": "2026-11-26",
    "tentativas": 1
   },
@@ -451,6 +440,39 @@
    "bloqueio": "2026-12-16: os dados estão acessíveis, mas a despesa é no conceito interno (inclui o que os turistas gastam em Portugal): restaurantes e alojamento chegam a 15,5% em 2025. Procurar o conceito nacional (só residentes) ou os itens de ajustamento (compras de não residentes) antes de usar.",
    "registada": "2026-12-16",
    "tentativas": 1
+  },
+  {
+   "id": "ajuda-recetores-2025",
+   "tema": "geopolitica",
+   "ideia": "Quem perdeu com a queda da ajuda ao desenvolvimento em 2025: APD por país recetor (Ucrânia, Afeganistão, Etiópia, África subsariana)",
+   "fonte": "OCDE DAC2A (OECD.DCD.FSD,DSD_DAC2@DF_DAC2A,1.7), atualizado a 15-12-2026",
+   "licenca": "CC BY 4.0 (OCDE)",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-17: 2025 só existe para parte dos doadores (agregado DAC_EC com valores ínfimos, sem os EUA); o total de doadores (ALLD) acaba em 2024. Tentar quando a OCDE publicar 2025 completo por recetor.",
+   "registada": "2026-12-17",
+   "tentativas": 1
+  },
+  {
+   "id": "ondas-gravitacionais-detecoes",
+   "tema": "ciencia",
+   "ideia": "Deteções de ondas gravitacionais por ano e por campanha de observação desde 2015 (LIGO-Virgo-KAGRA)",
+   "fonte": "GWOSC, via catálogo da OWID garden/space/2026-01-08/gravitational_wave_events (CC BY 4.0)",
+   "licenca": "CC BY 4.0",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-17: a cópia da OWID só tem 219 eventos (até 2024, campanha O4 incompleta) e gwosc.org é recusado pelo proxy. Pedir o domínio ao Pedro ou esperar pela atualização do catálogo GWTC.",
+   "registada": "2026-12-17",
+   "tentativas": 1
+  },
+  {
+   "id": "habitacao-qualidade-500-anos",
+   "tema": "historia",
+   "ideia": "Qualidade da habitação ao longo de séculos (área por ocupante, casa de banho, aquecimento) em Amsterdão, Paris, Londres e cidades belgas",
+   "fonte": "Eichholtz, Korevaar e Lindenthal (2019), via catálogo da OWID garden/housing/2025-07-11/korevaar (CC BY 4.0)",
+   "licenca": "CC BY 4.0",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-17: explorada só por alto; as séries de área por ocupante começam em 1982 em Amsterdão; confirmar a cobertura das outras cidades e variáveis antes de investir.",
+   "registada": "2026-12-17",
+   "tentativas": 0
   }
  ]
 }
