@@ -1,0 +1,210 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-18",
+ "number": 34,
+ "status": "publicada",
+ "opening": "Quatro histórias para sexta-feira: o pior ano da série para o rendimento dos agricultores europeus, em que Portugal ficou entre os cinco países que subiram, um buraco do ozono grande mas pouco fundo, as quase quinhentas fusões cósmicas ouvidas pelos detetores de ondas gravitacionais e a explosão do número de satélites lançados desde 2020.",
+ "lead": "satelites-lancados-orbita-1957-2026",
+ "generatedAt": "2026-12-18T09:30:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. A quinta, sobre a altura dos portugueses nascidos entre 1896 e 1996 (NCD-RisC, eLife 2016), foi produzida e retirada antes da publicação: a página de dados do NCD-RisC indica «All Rights Reserved», sem licença aberta explícita para os ficheiros, e o artigo na eLife não abriu neste ambiente para confirmar a licença; além disso, a verificação apanhou um erro (nas gerações de 1946 a 1984, Malta tem homens ligeiramente mais baixos do que Portugal).",
+  "Chave do Dia: «A ancoragem» foi de novo conferida e ficou só parcialmente verificada (Many Labs confirmado no OSF quanto a 13 efeitos e 36 amostras; o artigo de Tversky e Kahneman de 1974, o de Englich, Mussweiler e Strack de 2006 e o manuscrito do Many Labs não abriram em nenhuma cópia acessível); a edição sai sem Chave e o rascunho continua guardado.",
+  "Mistura da edição: 2 peças de atualidade (rendimento agrícola de 2026, Eurostat de 16-12; temporada de 2026 do buraco do ozono, que terminou no início de dezembro) e 2 de descoberta. Comparações oficiais «Portugal e a Europa»: uma (rendimento agrícola). Fontes fora da estatística oficial: catálogo GCAT de Jonathan McDowell, catálogo GWTC do LIGO, Virgo e KAGRA e dados da NASA Ozone Watch. Sem Portugal como ângulo principal: ozono, ondas gravitacionais e satélites. Tipos de gráfico: duas colunas e duas barras.",
+  "Verificação independente: as quatro peças ficaram verificadas depois de uma correção obrigatória (a nota de 1994 no gráfico do ozono mostrava o mínimo diário, 73, em vez da média do período, 92,3) e de recomendações de redação (título e contexto do rendimento agrícola, estação do ano no ozono, critério de confirmação da O3b).",
+  "Candidatas rejeitadas ou adiadas: custos do trabalho do 3.º trimestre de 2026 (Eurostat, Portugal a meio da tabela, série ruidosa); idade de saída de casa dos pais (Eurostat yth_demo_030, salto de 2021 sem marca de quebra); lançamentos orbitais de 2026 (GCAT: 296 até 17-12 contra 325 em 2025; esperar pelo fim do ano); comunicado da NASA e da NOAA sobre o buraco do ozono (não abriu; usaram-se os dados da NASA Ozone Watch).",
+  "Acesso: no net-check falharam a API do INE (403) e a do Banco Mundial (tempo esgotado). Dos domínios acrescentados a 17-12, passaram a responder gwosc.org, ozonewatch.gsfc.nasa.gov, planet4589.org, ourworldindata.org, retractionwatch.com e outros; continuam recusados ou sem resposta doi.org, www.science.org, journals.sagepub.com, patentsview.org e irn.justica.gov.pt. Domínios recusados que fizeram falta hoje: elifesciences.org (licença e texto do artigo da altura), science.nasa.gov (comunicado do ozono) e, para a Chave, sites.stat.washington.edu, apps.dtic.mil, edisciplinas.usp.br, pubmed.ncbi.nlm.nih.gov, www.hf.uni-koeln.de e o armazenamento dos ficheiros do OSF (idvyorynw6xy.compat.objectstorage.us-ashburn-1.oraclecloud.com)."
+ ],
+ "pieces": [
+  {
+   "id": "satelites-lancados-orbita-1957-2026",
+   "slug": "satelites-lancados-starlink-orbita",
+   "kind": "descoberta",
+   "theme": "tecnologia",
+   "themeLabel": "Tecnologia",
+   "vizType": "colunas",
+   "vizLabel": "Colunas empilhadas por ano · duas vistas",
+   "interactive": true,
+   "title": "Desde 2020, lançaram-se mais satélites do que nos 63 anos anteriores. A maioria dos que estão em órbita é da Starlink",
+   "question": "Quantos satélites se lançam hoje, comparado com o resto da história do espaço, e de quem são?",
+   "finding": "Entre 2020 e 2025 foram lançados 15 747 satélites, contra 9 531 de 1957 a 2019. O ano de 2025 bateu o recorde, com 4 511, dos quais 70,3% da Starlink. Dos 18 585 satélites que continuam em órbita, ativos ou não, 10 542 (56,7%) pertencem à rede da SpaceX e 79,5% foram lançados desde 2020.",
+   "context": "O catálogo GCAT, mantido pelo astrofísico Jonathan McDowell, regista todos os objetos lançados para o espaço desde o Sputnik, em 1957, e foi atualizado a 17 de dezembro de 2026. Aqui contam-se só as cargas úteis, isto é, satélites e sondas, sem andares de foguetões nem destroços. A Starlink, a rede de internet por satélite da SpaceX, começou a ser lançada em 2019.",
+   "interpretation": "A mudança é de escala: em 2019 lançaram-se 478 satélites; em 2025, quase dez vezes mais. «Em órbita» inclui satélites desativados, e dos 9 531 lançados até 2019 só 3 819 continuam lá em cima. Sem a Starlink, a subida também é forte: de 358 satélites em 2019 para 1 342 em 2025. Para 2026, o catálogo regista para já 2 574, um número incompleto que fica fora do gráfico.",
+   "chart": {
+    "type": "columns",
+    "dataset": "satelites-lancados-orbita-1957-2026"
+   },
+   "period": "1957–2025",
+   "unit": "número de satélites",
+   "chartTitle": "Satélites (cargas úteis) lançados por ano e ainda em órbita, Starlink e outros (número)",
+   "sources": [
+    {
+     "name": "GCAT — General Catalog of Artificial Space Objects, Jonathan C. McDowell (satcat, atualizado a 17-12-2026), CC BY",
+     "url": "https://planet4589.org/space/gcat/",
+     "accessed": "2026-12-18"
+    },
+    {
+     "name": "GCAT — descrição das colunas do catálogo (tipos de objeto e estado)",
+     "url": "https://planet4589.org/space/gcat/web/cat/cols.html",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "method": [
+    "Do ficheiro satcat.tsv do GCAT (69 999 objetos) contam-se as 27 852 cargas úteis (campo Type a começar por «P»), por ano de lançamento (LDate). «Starlink» são as cargas úteis cujo nome começa por «Starlink». «Em órbita» são as cargas úteis com estado «O» (fase não terminada, em órbita), ativas ou desativadas; os 18 585 incluem as lançadas em 2026. O ano de 2026 (2 574 até 17 de dezembro) fica fora do gráfico por estar incompleto.",
+    "O catálogo principal não inclui objetos do catálogo auxiliar (auxcat) nem lançamentos falhados (ftocat). As cargas úteis incluem sondas que saíram da órbita da Terra. O bruto completo está em raw/satelites-gcat/; no conjunto publicado vai um extrato das cargas úteis com as colunas usadas. Dados com licença CC BY; citação: «data from GCAT (J. McDowell, planet4589.org/space/gcat)»."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-18",
+    "note": "Satcat do GCAT descarregado de novo e idêntico ao bruto; contagens por ano, Starlink, estado em órbita (todas com Primary = Earth) e percentagens recalculadas; licença CC BY confirmada."
+   }
+  },
+  {
+   "id": "rendimento-agricola-ue-2026",
+   "slug": "rendimento-agricola-trabalhador-ue-2026",
+   "kind": "atualidade",
+   "theme": "agricultura",
+   "themeLabel": "Agricultura",
+   "vizType": "barras",
+   "vizLabel": "Barras por país · dois anos · ordenação",
+   "interactive": true,
+   "title": "Em 2026, o rendimento agrícola por trabalhador caiu 14,8% na UE, a maior queda da série, iniciada em 2006. Em Portugal, subiu 0,8%",
+   "question": "Como correu 2026 para o rendimento de quem trabalha na agricultura europeia, e onde fica Portugal?",
+   "finding": "Segundo as primeiras estimativas, o rendimento real dos fatores agrícolas por unidade de trabalho desceu 14,8% na UE em 2026, a maior queda desde o início da série, em 2006 (a anterior foi −11,5%, em 2009). Só cinco Estados-membros registaram subidas: Bulgária, Chipre, Portugal (+0,8%), Finlândia e Suécia. Na Eslovénia e na Hungria, o indicador caiu quase para metade.",
+   "context": "O Eurostat publicou a 16 de dezembro as primeiras estimativas das contas económicas da agricultura de 2026. No dia seguinte, os índices de preços ajudaram a explicá-la: os produtos vendidos pelos agricultores ficaram 3% mais baratos na UE, com quedas no leite (−14%) e nos porcos (−16%), enquanto os bens e serviços que compram subiram 5%, com a energia e os lubrificantes a +17% e os adubos a +12%.",
+   "interpretation": "As maiores quedas aparecem em países onde o preço do leite mais desceu, como a Hungria, a Eslovénia, a Lituânia e a Alemanha, que perdeu um terço. Em Portugal, a subida de 0,8% vem depois de uma descida de 4,8% em 2025. O indicador mede o rendimento gerado pela atividade agrícola, não o das famílias de agricultores, e as estimativas ainda serão revistas.",
+   "chart": {
+    "type": "bars",
+    "dataset": "rendimento-agricola-ue-2026"
+   },
+   "period": "2025–2026",
+   "unit": "%",
+   "chartTitle": "Variação anual do rendimento agrícola real por unidade de trabalho, por país da UE (%)",
+   "sources": [
+    {
+     "name": "Eurostat — Economic accounts for agriculture, agricultural income indicators (aact_eaa06), indicador A, atualizado a 16-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/aact_eaa06/default/table",
+     "accessed": "2026-12-18"
+    },
+    {
+     "name": "Eurostat — «Agricultural prices down 3% in 2026» (notícia de 17-12-2026; índices apri_pi_outa e apri_pi_ina)",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-1",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "method": [
+    "Indicador A do Eurostat: rendimento real dos fatores agrícolas (valor acrescentado líquido a custo dos fatores, deflacionado pelo deflator do PIB) por unidade de trabalho anual, isto é, por trabalhador equivalente a tempo inteiro. Variação calculada como índice do ano anterior (= 100) menos 100. Todos os valores de 2026 (27 países e UE) estão marcados como estimativas («e»): são as primeiras estimativas enviadas pelos países em novembro e dezembro.",
+    "A série da UE a 27 começa em 2006; a maior queda anterior foi a de 2009 (−11,5%). Em 2026, o rendimento por trabalhador a preços de 2020 foi de 20 230 euros na UE e de 18 846 euros em Portugal. As variações de preços citadas no contexto são as publicadas pelo Eurostat para a UE; a relação com o preço do leite é uma coincidência observada entre países, não uma decomposição da queda."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-18",
+    "note": "Índices do Eurostat (aact_eaa06, 16-12-2026) idênticos ao bruto; variações, ranking, série desde 2006, marcas «e» e níveis recalculados; preços da notícia de 17-12 conferidos. Título e contexto reformulados por recomendação."
+   }
+  },
+  {
+   "id": "buraco-ozono-antartida-1979-2026",
+   "slug": "buraco-ozono-2026-area-profundidade",
+   "kind": "atualidade",
+   "theme": "ambiente",
+   "themeLabel": "Ambiente",
+   "vizType": "colunas",
+   "vizLabel": "Colunas por ano · área e profundidade",
+   "interactive": true,
+   "title": "O buraco do ozono de 2026 foi o sétimo maior desde 1979. Dos dez maiores, foi o menos fundo",
+   "question": "Um buraco do ozono grande quer dizer que a camada de ozono deixou de recuperar?",
+   "finding": "Entre 7 de setembro e 13 de outubro, o buraco do ozono sobre a Antártida ocupou em média 24,9 milhões de km², o sétimo maior valor desde 1979 e o maior desde 2015. Mas o ozono mínimo, em média 123,2 unidades Dobson, ficou acima do registado nos outros nove maiores buracos da série: grande em área, menos fundo do que os anteriores.",
+   "context": "A temporada de 2026 terminou: nos dados diários da NASA, a zona com menos de 220 unidades Dobson sobre a Antártida chegou a 27,1 milhões de km² a 18 de setembro e desapareceu no início de dezembro. O buraco forma-se todos os anos no início da primavera austral, quando o cloro e o bromo de compostos como os CFC, controlados pelo Protocolo de Montreal, destroem ozono na estratosfera.",
+   "interpretation": "A área diz até onde chega a fronteira das 220 unidades Dobson; a profundidade diz quanto ozono resta no centro. Segundo a NASA, o cloro e o bromo efetivos na estratosfera atingiram o máximo em 2000 e já fizeram cerca de 30% da descida até ao nível de 1980. Um buraco grande mas menos fundo é compatível com essa descida lenta; a série, sozinha, não prova a causa.",
+   "chart": {
+    "type": "columns",
+    "dataset": "buraco-ozono-antartida-1979-2026"
+   },
+   "period": "1979–2026",
+   "unit": "milhões de km² · unidades Dobson",
+   "chartTitle": "Buraco do ozono da Antártida: área média e ozono mínimo médio na época de maior destruição, por ano (milhões de km² e unidades Dobson)",
+   "sources": [
+    {
+     "name": "NASA Ozone Watch — Annual Records (área média de 7 set. a 13 out. e mínimo médio de 21 set. a 16 out., 1979–2025)",
+     "url": "https://ozonewatch.gsfc.nasa.gov/meteorology/annual_data.html",
+     "accessed": "2026-12-18"
+    },
+    {
+     "name": "NASA Ozone Watch — valores diários de 2026 (área do buraco e ozono mínimo, TOMS+OMI+OMPS)",
+     "url": "https://ozonewatch.gsfc.nasa.gov/meteorology/figures/ozone/to3areas_2026_toms+omi+omps.txt",
+     "accessed": "2026-12-18"
+    },
+    {
+     "name": "NASA Ozone Watch — valores diários de 2026 do ozono mínimo no hemisfério sul (TOMS+OMI+OMPS)",
+     "url": "https://ozonewatch.gsfc.nasa.gov/meteorology/figures/ozone/to3mins_2026_toms+omi+omps.txt",
+     "accessed": "2026-12-18"
+    },
+    {
+     "name": "NASA Ozone Watch — «What is the Ozone Hole?» (limite de 220 unidades Dobson)",
+     "url": "https://ozonewatch.gsfc.nasa.gov/facts/hole_SH.html",
+     "accessed": "2026-12-18"
+    },
+    {
+     "name": "NASA Ozone Watch — «What is EESC?» (máximo em 2000; descida de cerca de 30% face ao nível de 1980)",
+     "url": "https://ozonewatch.gsfc.nasa.gov/facts/eesc_SH.html",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "method": [
+    "Valores de 1979 a 2025 transcritos da tabela anual da NASA Ozone Watch (sem dados em 1995, deixado em branco). O valor de 2026 ainda não consta da tabela e foi calculado com o mesmo método a partir dos ficheiros diários: média da área de 7 de setembro a 13 de outubro (37 dias) e média do mínimo diário de ozono do hemisfério sul de 21 de setembro a 16 de outubro (26 dias). O mesmo cálculo reproduz os valores publicados de 2024 (19,6 e 121,0) e 2025 (18,7 e 138,3).",
+    "Os dados diários de 2026 são da NASA e podem ser revistos. A área é a da região com ozono total igual ou inferior a 220 unidades Dobson. O ranking compara médias do período de maior destruição; os máximos diários, noutra tabela da NASA, ordenam os anos de forma diferente. O «fim» da temporada é o último dia com área acima de zero (4 de dezembro). A relação com o cloro estratosférico é a descrita pela NASA, não um cálculo desta peça."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-18",
+    "note": "Tabela anual e ficheiros diários da NASA idênticos aos brutos; 2026 recalculado (24,92 e 123,15) com o método que reproduz 2024 e 2025; ranking e comparação com os dez maiores conferidos. Corrigida a nota de 1994 no gráfico (92,3, não o mínimo diário de 73)."
+   }
+  },
+  {
+   "id": "ondas-gravitacionais-deteccoes-2015-2025",
+   "slug": "ondas-gravitacionais-deteccoes-campanhas",
+   "kind": "descoberta",
+   "theme": "ciencia",
+   "themeLabel": "Ciência",
+   "vizType": "barras",
+   "vizLabel": "Barras por campanha · total e ritmo",
+   "interactive": true,
+   "title": "Os detetores de ondas gravitacionais confirmaram 492 fusões cósmicas em dez anos. Mais de oito em cada dez vieram da última campanha",
+   "question": "A que ritmo se detetam hoje as fusões de buracos negros que em 2015 foram uma estreia histórica?",
+   "finding": "O catálogo GWTC conta 492 deteções confirmadas de fusões de buracos negros e estrelas de neutrões desde setembro de 2015. As duas primeiras campanhas de observação (2015–2017) deram 11; a terceira (2019–2020), 79; a quarta (2023–2025), 402, ou 81,7% do total. Em O1 e O2 houve uma deteção a cada 36 dias de campanha; na O4, uma a cada 2,1 dias.",
+   "context": "A 14 de setembro de 2015, os dois detetores LIGO, nos EUA, registaram pela primeira vez ondas gravitacionais, produzidas pela fusão de dois buracos negros a cerca de 1,5 mil milhões de anos-luz. A quarta campanha de observação do LIGO e do Virgo, em Itália, terminou a 18 de novembro de 2025, e o catálogo público já inclui as deteções confirmadas dessa campanha, a última a 17 de novembro.",
+   "interpretation": "Cada melhoria de sensibilidade alarga a distância a que os detetores ouvem uma fusão, e o volume de universo observado cresce com o cubo dessa distância. As campanhas não são inteiramente comparáveis: têm durações diferentes, os detetores param para manutenção e, na O4c, como na O3b, a confirmação exige apenas probabilidade astrofísica acima de 50%, sem o critério alternativo da taxa de falsos alarmes usado na O4a e na O4b.",
+   "chart": {
+    "type": "bars",
+    "dataset": "ondas-gravitacionais-deteccoes-2015-2025"
+   },
+   "period": "2015–2025",
+   "unit": "deteções",
+   "chartTitle": "Deteções confirmadas de ondas gravitacionais por campanha de observação do LIGO e do Virgo (número e deteções por semana)",
+   "sources": [
+    {
+     "name": "LIGO, Virgo e KAGRA — Gravitational Wave Open Science Center, catálogo cumulativo GWTC (492 eventos), CC BY 4.0",
+     "url": "https://gwosc.org/eventapi/html/GWTC/",
+     "accessed": "2026-12-18"
+    },
+    {
+     "name": "Gravitational Wave Open Science Center — datas das campanhas de observação (API v2, runs)",
+     "url": "https://gwosc.org/api/v2/runs?format=json",
+     "accessed": "2026-12-18"
+    }
+   ],
+   "method": [
+    "Cada deteção do catálogo cumulativo GWTC é atribuída à campanha em cujo intervalo (início e fim em tempo GPS, segundo o GWOSC) cai o seu instante; as 492 caem todas dentro de uma campanha. O ritmo por semana divide as deteções pela duração de calendário da campanha, incluindo paragens e dias com um só detetor; a O3 está dividida em O3a e O3b, como no GWOSC, e a O4 em O4a, O4b e O4c.",
+    "O catálogo inclui eventos com probabilidade de origem astrofísica acima de 50%; na O4a e na O4b também os que têm taxa de falsos alarmes abaixo de um por ano. Os eventos marginais e os candidatos públicos em tempo real que não foram confirmados ficam de fora. A distância de GW150914 é a distância de luminosidade do catálogo (470 megaparsecs). Dados com licença CC BY 4.0."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-18",
+    "note": "Catálogo GWTC e datas das campanhas do GWOSC idênticos aos brutos; atribuição das 492 deteções, ritmos e critérios de cada catálogo conferidos."
+   }
+  }
+ ]
+}

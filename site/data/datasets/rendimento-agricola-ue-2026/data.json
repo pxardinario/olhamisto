@@ -1,0 +1,317 @@
+{
+ "rows": [
+  {
+   "label": "Bélgica",
+   "code": "BE",
+   "highlight": false,
+   "total": false,
+   "v26": -39.2,
+   "v25": 6.1,
+   "lvl26": 43194
+  },
+  {
+   "label": "Bulgária",
+   "code": "BG",
+   "highlight": false,
+   "total": false,
+   "v26": 17.1,
+   "v25": -6.1,
+   "lvl26": 12552
+  },
+  {
+   "label": "Chéquia",
+   "code": "CZ",
+   "highlight": false,
+   "total": false,
+   "v26": -26.9,
+   "v25": 13.9,
+   "lvl26": 16087
+  },
+  {
+   "label": "Dinamarca",
+   "code": "DK",
+   "highlight": false,
+   "total": false,
+   "v26": -39.1,
+   "v25": 22.3,
+   "lvl26": 53304
+  },
+  {
+   "label": "Alemanha",
+   "code": "DE",
+   "highlight": false,
+   "total": false,
+   "v26": -33.1,
+   "v25": -0.1,
+   "lvl26": 28204
+  },
+  {
+   "label": "Estónia",
+   "code": "EE",
+   "highlight": false,
+   "total": false,
+   "v26": -19.4,
+   "v25": 30.8,
+   "lvl26": 14900
+  },
+  {
+   "label": "Irlanda",
+   "code": "IE",
+   "highlight": false,
+   "total": false,
+   "v26": -22.8,
+   "v25": 19.8,
+   "lvl26": 25921
+  },
+  {
+   "label": "Grécia",
+   "code": "EL",
+   "highlight": false,
+   "total": false,
+   "v26": -3,
+   "v25": -5,
+   "lvl26": 20267
+  },
+  {
+   "label": "Espanha",
+   "code": "ES",
+   "highlight": false,
+   "total": false,
+   "v26": -7.7,
+   "v25": 1.7,
+   "lvl26": 35366
+  },
+  {
+   "label": "França",
+   "code": "FR",
+   "highlight": false,
+   "total": false,
+   "v26": -12,
+   "v25": 17,
+   "lvl26": 33752
+  },
+  {
+   "label": "Croácia",
+   "code": "HR",
+   "highlight": false,
+   "total": false,
+   "v26": -18.1,
+   "v25": -1,
+   "lvl26": 6732
+  },
+  {
+   "label": "Itália",
+   "code": "IT",
+   "highlight": false,
+   "total": false,
+   "v26": -4.7,
+   "v25": 6.6,
+   "lvl26": 29230
+  },
+  {
+   "label": "Chipre",
+   "code": "CY",
+   "highlight": false,
+   "total": false,
+   "v26": 5,
+   "v25": -1.7,
+   "lvl26": 21140
+  },
+  {
+   "label": "Letónia",
+   "code": "LV",
+   "highlight": false,
+   "total": false,
+   "v26": -7.5,
+   "v25": 15.5,
+   "lvl26": 10798
+  },
+  {
+   "label": "Lituânia",
+   "code": "LT",
+   "highlight": false,
+   "total": false,
+   "v26": -43.9,
+   "v25": 39.2,
+   "lvl26": 5282
+  },
+  {
+   "label": "Luxemburgo",
+   "code": "LU",
+   "highlight": false,
+   "total": false,
+   "v26": -31.8,
+   "v25": 8.5,
+   "lvl26": 26087
+  },
+  {
+   "label": "Hungria",
+   "code": "HU",
+   "highlight": false,
+   "total": false,
+   "v26": -48.7,
+   "v25": 15.7,
+   "lvl26": 6642
+  },
+  {
+   "label": "Malta",
+   "code": "MT",
+   "highlight": false,
+   "total": false,
+   "v26": -0.4,
+   "v25": -1.9,
+   "lvl26": 8895
+  },
+  {
+   "label": "Países Baixos",
+   "code": "NL",
+   "highlight": false,
+   "total": false,
+   "v26": -33.7,
+   "v25": -5,
+   "lvl26": 36833
+  },
+  {
+   "label": "Áustria",
+   "code": "AT",
+   "highlight": false,
+   "total": false,
+   "v26": -36.5,
+   "v25": 13.4,
+   "lvl26": 15716
+  },
+  {
+   "label": "Polónia",
+   "code": "PL",
+   "highlight": false,
+   "total": false,
+   "v26": -15.5,
+   "v25": 6.7,
+   "lvl26": 7658
+  },
+  {
+   "label": "Portugal",
+   "code": "PT",
+   "highlight": true,
+   "total": false,
+   "v26": 0.8,
+   "v25": -4.8,
+   "lvl26": 18846
+  },
+  {
+   "label": "Roménia",
+   "code": "RO",
+   "highlight": false,
+   "total": false,
+   "v26": -3.2,
+   "v25": 18.6,
+   "lvl26": 4854
+  },
+  {
+   "label": "Eslovénia",
+   "code": "SI",
+   "highlight": false,
+   "total": false,
+   "v26": -49.8,
+   "v25": 6.6,
+   "lvl26": 3625
+  },
+  {
+   "label": "Eslováquia",
+   "code": "SK",
+   "highlight": false,
+   "total": false,
+   "v26": -8.6,
+   "v25": -4.5,
+   "lvl26": 22273
+  },
+  {
+   "label": "Finlândia",
+   "code": "FI",
+   "highlight": false,
+   "total": false,
+   "v26": 1.1,
+   "v25": 10.6,
+   "lvl26": 33329
+  },
+  {
+   "label": "Suécia",
+   "code": "SE",
+   "highlight": false,
+   "total": false,
+   "v26": 2.1,
+   "v25": 22.4,
+   "lvl26": 41241
+  },
+  {
+   "label": "UE",
+   "code": "EU27_2020",
+   "highlight": false,
+   "total": true,
+   "v26": -14.8,
+   "v25": 8.1,
+   "lvl26": 20230
+  }
+ ],
+ "config": {
+  "views": [
+   {
+    "id": "v26",
+    "label": "2026",
+    "key": "v26",
+    "axisLabel": "Variação do rendimento agrícola real por trabalhador em 2026, face a 2025 (%)",
+    "axisShort": "Variação em 2026 (%)",
+    "ref": 0
+   },
+   {
+    "id": "v25",
+    "label": "2025",
+    "key": "v25",
+    "axisLabel": "Variação do rendimento agrícola real por trabalhador em 2025, face a 2024 (%)",
+    "axisShort": "Variação em 2025 (%)",
+    "ref": 0
+   }
+  ],
+  "unit": "%",
+  "decimals": 1,
+  "pinned": [
+   "UE"
+  ],
+  "highlightLabel": "Portugal",
+  "posLabel": "Subida",
+  "negLabel": "Descida",
+  "howToRead": "Cada barra mostra quanto variou, num ano, o rendimento real dos fatores agrícolas por unidade de trabalho a tempo inteiro (o indicador A do Eurostat), já descontada a inflação. Os valores de 2026 são as primeiras estimativas dos países, publicadas em dezembro, e serão revistos.",
+  "sorts": [
+   [
+    "value",
+    "Por variação"
+   ],
+   [
+    "label",
+    "Por nome"
+   ]
+  ]
+ },
+ "summary": {
+  "updated": "2026-12-16T11:00:00+0100",
+  "firstEU": 2006,
+  "eu26": -14.8,
+  "eu25": 8.1,
+  "pt26": 0.8,
+  "pt25": -4.8,
+  "prevMinEU": "2009:-11.5",
+  "nCountries": 27,
+  "up": "BG,CY,PT,FI,SE",
+  "nUp": 5,
+  "worst": "SI:-49.8,HU:-48.7,LT:-43.9",
+  "euLvl26": 20230,
+  "euLvl25": 23739,
+  "ptLvl26": 18846,
+  "ptLvl25": 18697,
+  "flags26": 28,
+  "es26": -7.7,
+  "fr26": -12,
+  "de26": -33.1,
+  "it26": -4.7
+ }
+}

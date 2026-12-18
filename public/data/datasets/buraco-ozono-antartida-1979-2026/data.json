@@ -1,0 +1,404 @@
+{
+ "rows": [
+  {
+   "cat": "1979",
+   "area": 0.1,
+   "min": 225,
+   "alt": false
+  },
+  {
+   "cat": "1980",
+   "area": 1.4,
+   "min": 203,
+   "alt": false
+  },
+  {
+   "cat": "1981",
+   "area": 0.6,
+   "min": 209.5,
+   "alt": false
+  },
+  {
+   "cat": "1982",
+   "area": 4.8,
+   "min": 185,
+   "alt": false
+  },
+  {
+   "cat": "1983",
+   "area": 7.9,
+   "min": 172.9,
+   "alt": false
+  },
+  {
+   "cat": "1984",
+   "area": 10.1,
+   "min": 163.6,
+   "alt": false
+  },
+  {
+   "cat": "1985",
+   "area": 14.2,
+   "min": 146.5,
+   "alt": false
+  },
+  {
+   "cat": "1986",
+   "area": 11.3,
+   "min": 157.8,
+   "alt": false
+  },
+  {
+   "cat": "1987",
+   "area": 19.3,
+   "min": 123,
+   "alt": false
+  },
+  {
+   "cat": "1988",
+   "area": 10,
+   "min": 171,
+   "alt": false
+  },
+  {
+   "cat": "1989",
+   "area": 18.7,
+   "min": 127,
+   "alt": false
+  },
+  {
+   "cat": "1990",
+   "area": 19.2,
+   "min": 124.2,
+   "alt": false
+  },
+  {
+   "cat": "1991",
+   "area": 18.8,
+   "min": 119,
+   "alt": false
+  },
+  {
+   "cat": "1992",
+   "area": 22.3,
+   "min": 114.3,
+   "alt": false
+  },
+  {
+   "cat": "1993",
+   "area": 24.2,
+   "min": 112.6,
+   "alt": false
+  },
+  {
+   "cat": "1994",
+   "area": 23.6,
+   "min": 92.3,
+   "alt": false
+  },
+  {
+   "cat": "1995",
+   "area": null,
+   "min": null,
+   "alt": false
+  },
+  {
+   "cat": "1996",
+   "area": 22.8,
+   "min": 108.8,
+   "alt": false
+  },
+  {
+   "cat": "1997",
+   "area": 22.1,
+   "min": 108.8,
+   "alt": false
+  },
+  {
+   "cat": "1998",
+   "area": 25.9,
+   "min": 98.8,
+   "alt": false
+  },
+  {
+   "cat": "1999",
+   "area": 23.3,
+   "min": 102.9,
+   "alt": false
+  },
+  {
+   "cat": "2000",
+   "area": 24.8,
+   "min": 98.7,
+   "alt": false
+  },
+  {
+   "cat": "2001",
+   "area": 25,
+   "min": 100.9,
+   "alt": false
+  },
+  {
+   "cat": "2002",
+   "area": 12,
+   "min": 157.4,
+   "alt": false
+  },
+  {
+   "cat": "2003",
+   "area": 25.8,
+   "min": 108.7,
+   "alt": false
+  },
+  {
+   "cat": "2004",
+   "area": 19.5,
+   "min": 123.5,
+   "alt": false
+  },
+  {
+   "cat": "2005",
+   "area": 24.4,
+   "min": 113.8,
+   "alt": false
+  },
+  {
+   "cat": "2006",
+   "area": 26.6,
+   "min": 98.4,
+   "alt": false
+  },
+  {
+   "cat": "2007",
+   "area": 22,
+   "min": 116.2,
+   "alt": false
+  },
+  {
+   "cat": "2008",
+   "area": 25.2,
+   "min": 114,
+   "alt": false
+  },
+  {
+   "cat": "2009",
+   "area": 22,
+   "min": 107.9,
+   "alt": false
+  },
+  {
+   "cat": "2010",
+   "area": 19.4,
+   "min": 128.5,
+   "alt": false
+  },
+  {
+   "cat": "2011",
+   "area": 24.7,
+   "min": 106.5,
+   "alt": false
+  },
+  {
+   "cat": "2012",
+   "area": 17.8,
+   "min": 139.3,
+   "alt": false
+  },
+  {
+   "cat": "2013",
+   "area": 21,
+   "min": 132.7,
+   "alt": false
+  },
+  {
+   "cat": "2014",
+   "area": 20.9,
+   "min": 128.6,
+   "alt": false
+  },
+  {
+   "cat": "2015",
+   "area": 25.6,
+   "min": 117.2,
+   "alt": false
+  },
+  {
+   "cat": "2016",
+   "area": 20.7,
+   "min": 123.2,
+   "alt": false
+  },
+  {
+   "cat": "2017",
+   "area": 17.4,
+   "min": 141.8,
+   "alt": false
+  },
+  {
+   "cat": "2018",
+   "area": 22.9,
+   "min": 111.8,
+   "alt": false
+  },
+  {
+   "cat": "2019",
+   "area": 9.3,
+   "min": 167,
+   "alt": false
+  },
+  {
+   "cat": "2020",
+   "area": 23.5,
+   "min": 102.6,
+   "alt": false
+  },
+  {
+   "cat": "2021",
+   "area": 23.3,
+   "min": 103.3,
+   "alt": false
+  },
+  {
+   "cat": "2022",
+   "area": 23.2,
+   "min": 112.5,
+   "alt": false
+  },
+  {
+   "cat": "2023",
+   "area": 23.1,
+   "min": 115.2,
+   "alt": false
+  },
+  {
+   "cat": "2024",
+   "area": 19.6,
+   "min": 121,
+   "alt": false
+  },
+  {
+   "cat": "2025",
+   "area": 18.7,
+   "min": 138.3,
+   "alt": false
+  },
+  {
+   "cat": "2026",
+   "area": 24.9,
+   "min": 123.2,
+   "alt": true
+  }
+ ],
+ "views": [
+  {
+   "id": "area",
+   "label": "Área",
+   "yLabel": "Área média do buraco do ozono entre 7 de setembro e 13 de outubro (milhões de km²)",
+   "unit": " milhões de km²",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "valueLabels": false,
+   "labelEvery": 5,
+   "labelEveryNarrow": 10,
+   "series": [
+    {
+     "key": "area",
+     "label": "Área média",
+     "color": "--ink-3",
+     "altColor": "--accent-2",
+     "altLabel": "2026"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2006",
+     "text": "2006: 26,6",
+     "short": "26,6"
+    },
+    {
+     "cat": "2015",
+     "text": "2015: 25,6",
+     "short": "25,6"
+    },
+    {
+     "cat": "2026",
+     "text": "2026: 24,9",
+     "short": "24,9"
+    }
+   ]
+  },
+  {
+   "id": "min",
+   "label": "Ozono mínimo",
+   "yLabel": "Mínimo diário de ozono total no hemisfério sul, média de 21 de setembro a 16 de outubro (unidades Dobson; menos é um buraco mais fundo)",
+   "unit": " DU",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "valueLabels": false,
+   "labelEvery": 5,
+   "labelEveryNarrow": 10,
+   "series": [
+    {
+     "key": "min",
+     "label": "Ozono mínimo",
+     "color": "--ink-3",
+     "altColor": "--accent-2",
+     "altLabel": "2026"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "1994",
+     "text": "1994: 92,3",
+     "short": "92,3"
+    },
+    {
+     "cat": "2006",
+     "text": "2006: 98,4",
+     "short": "98,4"
+    },
+    {
+     "cat": "2026",
+     "text": "2026: 123,2",
+     "short": "123,2"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "first": 1979,
+  "last": 2026,
+  "missing": "1995",
+  "n": 47,
+  "a26": 24.9,
+  "m26": 123.2,
+  "nArea26": 37,
+  "nMin26": 26,
+  "rank": 7,
+  "larger": "1998,2001,2003,2006,2008,2015",
+  "since": 2015,
+  "top10": "2006,1998,2003,2015,2008,2001,2026,2000,2011,2005",
+  "deeperTop": 9,
+  "a25": 18.7,
+  "m25": 138.3,
+  "a2000": 24.8,
+  "a2006": 26.6,
+  "m2006": 98.4,
+  "a2015": 25.6,
+  "m2015": 117.2,
+  "m1994": 92.3,
+  "minOfMins": 1994,
+  "max26": "2026-09-18:27.06",
+  "a2019": 9.3,
+  "a1979": 0.1,
+  "m1979": 225,
+  "lastPos26": "2026-12-04",
+  "lastValid26": "2026-12-15"
+ }
+}

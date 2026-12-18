@@ -1,8 +1,95 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-17T07:43:13.031Z",
- "latest": "2026-12-17",
+ "updated": "2026-12-18T07:37:39.656Z",
+ "latest": "2026-12-18",
  "editions": [
+  {
+   "date": "2026-12-18",
+   "number": 34,
+   "lead": "satelites-lancados-orbita-1957-2026",
+   "opening": "Quatro histórias para sexta-feira: o pior ano da série para o rendimento dos agricultores europeus, em que Portugal ficou entre os cinco países que subiram, um buraco do ozono grande mas pouco fundo, as quase quinhentas fusões cósmicas ouvidas pelos detetores de ondas gravitacionais e a explosão do número de satélites lançados desde 2020.",
+   "pieces": [
+    {
+     "id": "satelites-lancados-orbita-1957-2026",
+     "title": "Desde 2020, lançaram-se mais satélites do que nos 63 anos anteriores. A maioria dos que estão em órbita é da Starlink",
+     "kind": "descoberta",
+     "theme": "tecnologia",
+     "themeLabel": "Tecnologia",
+     "vizType": "colunas",
+     "vizLabel": "Colunas empilhadas por ano · duas vistas",
+     "interactive": true,
+     "question": "Quantos satélites se lançam hoje, comparado com o resto da história do espaço, e de quem são?",
+     "finding": "Entre 2020 e 2025 foram lançados 15 747 satélites, contra 9 531 de 1957 a 2019. O ano de 2025 bateu o recorde, com 4 511, dos quais 70,3% da Starlink. Dos 18 585 satélites que continuam em órbita, ativos ou não, 10 542 (56,7%) pertencem à rede da SpaceX e 79,5% foram lançados desde 2020.",
+     "period": "1957–2025",
+     "dataset": "satelites-lancados-orbita-1957-2026",
+     "sourceNames": [
+      "GCAT — General Catalog of Artificial Space Objects, Jonathan C. McDowell (satcat, atualizado a 17-12-2026), CC BY",
+      "GCAT — descrição das colunas do catálogo (tipos de objeto e estado)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "rendimento-agricola-ue-2026",
+     "title": "Em 2026, o rendimento agrícola por trabalhador caiu 14,8% na UE, a maior queda da série, iniciada em 2006. Em Portugal, subiu 0,8%",
+     "kind": "atualidade",
+     "theme": "agricultura",
+     "themeLabel": "Agricultura",
+     "vizType": "barras",
+     "vizLabel": "Barras por país · dois anos · ordenação",
+     "interactive": true,
+     "question": "Como correu 2026 para o rendimento de quem trabalha na agricultura europeia, e onde fica Portugal?",
+     "finding": "Segundo as primeiras estimativas, o rendimento real dos fatores agrícolas por unidade de trabalho desceu 14,8% na UE em 2026, a maior queda desde o início da série, em 2006 (a anterior foi −11,5%, em 2009). Só cinco Estados-membros registaram subidas: Bulgária, Chipre, Portugal (+0,8%), Finlândia e Suécia. Na Eslovénia e na Hungria, o indicador caiu quase para metade.",
+     "period": "2025–2026",
+     "dataset": "rendimento-agricola-ue-2026",
+     "sourceNames": [
+      "Eurostat — Economic accounts for agriculture, agricultural income indicators (aact_eaa06), indicador A, atualizado a 16-12-2026",
+      "Eurostat — «Agricultural prices down 3% in 2026» (notícia de 17-12-2026; índices apri_pi_outa e apri_pi_ina)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "buraco-ozono-antartida-1979-2026",
+     "title": "O buraco do ozono de 2026 foi o sétimo maior desde 1979. Dos dez maiores, foi o menos fundo",
+     "kind": "atualidade",
+     "theme": "ambiente",
+     "themeLabel": "Ambiente",
+     "vizType": "colunas",
+     "vizLabel": "Colunas por ano · área e profundidade",
+     "interactive": true,
+     "question": "Um buraco do ozono grande quer dizer que a camada de ozono deixou de recuperar?",
+     "finding": "Entre 7 de setembro e 13 de outubro, o buraco do ozono sobre a Antártida ocupou em média 24,9 milhões de km², o sétimo maior valor desde 1979 e o maior desde 2015. Mas o ozono mínimo, em média 123,2 unidades Dobson, ficou acima do registado nos outros nove maiores buracos da série: grande em área, menos fundo do que os anteriores.",
+     "period": "1979–2026",
+     "dataset": "buraco-ozono-antartida-1979-2026",
+     "sourceNames": [
+      "NASA Ozone Watch — Annual Records (área média de 7 set. a 13 out. e mínimo médio de 21 set. a 16 out., 1979–2025)",
+      "NASA Ozone Watch — valores diários de 2026 (área do buraco e ozono mínimo, TOMS+OMI+OMPS)",
+      "NASA Ozone Watch — valores diários de 2026 do ozono mínimo no hemisfério sul (TOMS+OMI+OMPS)",
+      "NASA Ozone Watch — «What is the Ozone Hole?» (limite de 220 unidades Dobson)",
+      "NASA Ozone Watch — «What is EESC?» (máximo em 2000; descida de cerca de 30% face ao nível de 1980)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "ondas-gravitacionais-deteccoes-2015-2025",
+     "title": "Os detetores de ondas gravitacionais confirmaram 492 fusões cósmicas em dez anos. Mais de oito em cada dez vieram da última campanha",
+     "kind": "descoberta",
+     "theme": "ciencia",
+     "themeLabel": "Ciência",
+     "vizType": "barras",
+     "vizLabel": "Barras por campanha · total e ritmo",
+     "interactive": true,
+     "question": "A que ritmo se detetam hoje as fusões de buracos negros que em 2015 foram uma estreia histórica?",
+     "finding": "O catálogo GWTC conta 492 deteções confirmadas de fusões de buracos negros e estrelas de neutrões desde setembro de 2015. As duas primeiras campanhas de observação (2015–2017) deram 11; a terceira (2019–2020), 79; a quarta (2023–2025), 402, ou 81,7% do total. Em O1 e O2 houve uma deteção a cada 36 dias de campanha; na O4, uma a cada 2,1 dias.",
+     "period": "2015–2025",
+     "dataset": "ondas-gravitacionais-deteccoes-2015-2025",
+     "sourceNames": [
+      "LIGO, Virgo e KAGRA — Gravitational Wave Open Science Center, catálogo cumulativo GWTC (492 eventos), CC BY 4.0",
+      "Gravitational Wave Open Science Center — datas das campanhas de observação (API v2, runs)"
+     ],
+     "verification": "verificada"
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "number": 33,

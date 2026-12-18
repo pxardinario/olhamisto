@@ -1,0 +1,126 @@
+{
+ "rows": [
+  {
+   "label": "O1 (2015–16)",
+   "run": "O1",
+   "start": "2015-09-11",
+   "end": "2016-01-19",
+   "weeks": 18.5,
+   "n": 3,
+   "perWeek": 0.16,
+   "highlight": false
+  },
+  {
+   "label": "O2 (2016–17)",
+   "run": "O2",
+   "start": "2016-11-30",
+   "end": "2017-08-25",
+   "weeks": 38.3,
+   "n": 8,
+   "perWeek": 0.21,
+   "highlight": false
+  },
+  {
+   "label": "O3a (2019)",
+   "run": "O3a",
+   "start": "2019-04-01",
+   "end": "2019-10-01",
+   "weeks": 26.1,
+   "n": 44,
+   "perWeek": 1.68,
+   "highlight": false
+  },
+  {
+   "label": "O3b (2019–20)",
+   "run": "O3b",
+   "start": "2019-11-01",
+   "end": "2020-03-27",
+   "weeks": 21,
+   "n": 35,
+   "perWeek": 1.67,
+   "highlight": false
+  },
+  {
+   "label": "O4a (2023–24)",
+   "run": "O4a",
+   "start": "2023-05-15",
+   "end": "2024-01-16",
+   "weeks": 35.2,
+   "n": 140,
+   "perWeek": 3.98,
+   "highlight": false
+  },
+  {
+   "label": "O4b (2024–25)",
+   "run": "O4b",
+   "start": "2024-04-06",
+   "end": "2025-01-28",
+   "weeks": 42.5,
+   "n": 161,
+   "perWeek": 3.79,
+   "highlight": false
+  },
+  {
+   "label": "O4c (2025)",
+   "run": "O4c",
+   "start": "2025-01-28",
+   "end": "2025-11-18",
+   "weeks": 42,
+   "n": 101,
+   "perWeek": 2.41,
+   "highlight": false
+  }
+ ],
+ "config": {
+  "views": [
+   {
+    "id": "perWeek",
+    "label": "Por semana",
+    "key": "perWeek",
+    "axisLabel": "Deteções confirmadas por semana de campanha",
+    "axisShort": "Deteções por semana"
+   },
+   {
+    "id": "n",
+    "label": "Total",
+    "key": "n",
+    "axisLabel": "Deteções confirmadas em cada campanha",
+    "axisShort": "Deteções por campanha"
+   }
+  ],
+  "unit": "",
+  "decimals": 2,
+  "signed": false,
+  "independentScale": true,
+  "posLabel": "Campanha de observação",
+  "sorts": [
+   [
+    "label",
+    "Por ordem"
+   ],
+   [
+    "value",
+    "Por valor"
+   ]
+  ],
+  "howToRead": "Cada barra é uma campanha de observação dos detetores LIGO e Virgo (com o KAGRA em parte da O3 e da O4). «Por semana» divide as deteções confirmadas pela duração da campanha em semanas de calendário, incluindo os dias em que os detetores estiveram parados. Entre campanhas, os detetores foram melhorados e não observaram."
+ },
+ "summary": {
+  "nEvents": 492,
+  "assigned": 492,
+  "o12": 11,
+  "o3": 79,
+  "o4": 402,
+  "o4share": 81.7,
+  "o12perWeek": 0.19,
+  "o4perWeek": 3.36,
+  "o4days": 2.1,
+  "o12days": 36.1,
+  "first": "GW150914",
+  "lastEvent": "GW251117_213833",
+  "o4cEnd": "2025-11-18",
+  "o1Start": "2015-09-11",
+  "heaviest": "GW231123_135430:236",
+  "catalogs": "GWTC-1-confident,GWTC-2.1-confident,GWTC-3-confident,GWTC-4.1,GWTC-5.0,GWTC-6.0"
+ }
+}

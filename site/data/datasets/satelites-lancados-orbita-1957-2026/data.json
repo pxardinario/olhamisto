@@ -1,0 +1,649 @@
+{
+ "rows": [
+  {
+   "cat": "1957",
+   "sl": 0,
+   "other": 2,
+   "total": 2,
+   "slOrb": 0,
+   "otherOrb": 0
+  },
+  {
+   "cat": "1958",
+   "sl": 0,
+   "other": 8,
+   "total": 8,
+   "slOrb": 0,
+   "otherOrb": 1
+  },
+  {
+   "cat": "1959",
+   "sl": 0,
+   "other": 15,
+   "total": 15,
+   "slOrb": 0,
+   "otherOrb": 2
+  },
+  {
+   "cat": "1960",
+   "sl": 0,
+   "other": 21,
+   "total": 21,
+   "slOrb": 0,
+   "otherOrb": 3
+  },
+  {
+   "cat": "1961",
+   "sl": 0,
+   "other": 43,
+   "total": 43,
+   "slOrb": 0,
+   "otherOrb": 6
+  },
+  {
+   "cat": "1962",
+   "sl": 0,
+   "other": 82,
+   "total": 82,
+   "slOrb": 0,
+   "otherOrb": 9
+  },
+  {
+   "cat": "1963",
+   "sl": 0,
+   "other": 75,
+   "total": 75,
+   "slOrb": 0,
+   "otherOrb": 13
+  },
+  {
+   "cat": "1964",
+   "sl": 0,
+   "other": 107,
+   "total": 107,
+   "slOrb": 0,
+   "otherOrb": 22
+  },
+  {
+   "cat": "1965",
+   "sl": 0,
+   "other": 161,
+   "total": 161,
+   "slOrb": 0,
+   "otherOrb": 42
+  },
+  {
+   "cat": "1966",
+   "sl": 0,
+   "other": 141,
+   "total": 141,
+   "slOrb": 0,
+   "otherOrb": 31
+  },
+  {
+   "cat": "1967",
+   "sl": 0,
+   "other": 156,
+   "total": 156,
+   "slOrb": 0,
+   "otherOrb": 38
+  },
+  {
+   "cat": "1968",
+   "sl": 0,
+   "other": 142,
+   "total": 142,
+   "slOrb": 0,
+   "otherOrb": 27
+  },
+  {
+   "cat": "1969",
+   "sl": 0,
+   "other": 136,
+   "total": 136,
+   "slOrb": 0,
+   "otherOrb": 24
+  },
+  {
+   "cat": "1970",
+   "sl": 0,
+   "other": 133,
+   "total": 133,
+   "slOrb": 0,
+   "otherOrb": 28
+  },
+  {
+   "cat": "1971",
+   "sl": 0,
+   "other": 158,
+   "total": 158,
+   "slOrb": 0,
+   "otherOrb": 47
+  },
+  {
+   "cat": "1972",
+   "sl": 0,
+   "other": 136,
+   "total": 136,
+   "slOrb": 0,
+   "otherOrb": 41
+  },
+  {
+   "cat": "1973",
+   "sl": 0,
+   "other": 138,
+   "total": 138,
+   "slOrb": 0,
+   "otherOrb": 44
+  },
+  {
+   "cat": "1974",
+   "sl": 0,
+   "other": 127,
+   "total": 127,
+   "slOrb": 0,
+   "otherOrb": 48
+  },
+  {
+   "cat": "1975",
+   "sl": 0,
+   "other": 163,
+   "total": 163,
+   "slOrb": 0,
+   "otherOrb": 58
+  },
+  {
+   "cat": "1976",
+   "sl": 0,
+   "other": 203,
+   "total": 203,
+   "slOrb": 0,
+   "otherOrb": 68
+  },
+  {
+   "cat": "1977",
+   "sl": 0,
+   "other": 183,
+   "total": 183,
+   "slOrb": 0,
+   "otherOrb": 52
+  },
+  {
+   "cat": "1978",
+   "sl": 0,
+   "other": 176,
+   "total": 176,
+   "slOrb": 0,
+   "otherOrb": 74
+  },
+  {
+   "cat": "1979",
+   "sl": 0,
+   "other": 152,
+   "total": 152,
+   "slOrb": 0,
+   "otherOrb": 43
+  },
+  {
+   "cat": "1980",
+   "sl": 0,
+   "other": 176,
+   "total": 176,
+   "slOrb": 0,
+   "otherOrb": 52
+  },
+  {
+   "cat": "1981",
+   "sl": 0,
+   "other": 183,
+   "total": 183,
+   "slOrb": 0,
+   "otherOrb": 74
+  },
+  {
+   "cat": "1982",
+   "sl": 0,
+   "other": 212,
+   "total": 212,
+   "slOrb": 0,
+   "otherOrb": 61
+  },
+  {
+   "cat": "1983",
+   "sl": 0,
+   "other": 233,
+   "total": 233,
+   "slOrb": 0,
+   "otherOrb": 70
+  },
+  {
+   "cat": "1984",
+   "sl": 0,
+   "other": 194,
+   "total": 194,
+   "slOrb": 0,
+   "otherOrb": 79
+  },
+  {
+   "cat": "1985",
+   "sl": 0,
+   "other": 189,
+   "total": 189,
+   "slOrb": 0,
+   "otherOrb": 72
+  },
+  {
+   "cat": "1986",
+   "sl": 0,
+   "other": 160,
+   "total": 160,
+   "slOrb": 0,
+   "otherOrb": 73
+  },
+  {
+   "cat": "1987",
+   "sl": 0,
+   "other": 138,
+   "total": 138,
+   "slOrb": 0,
+   "otherOrb": 66
+  },
+  {
+   "cat": "1988",
+   "sl": 0,
+   "other": 206,
+   "total": 206,
+   "slOrb": 0,
+   "otherOrb": 68
+  },
+  {
+   "cat": "1989",
+   "sl": 0,
+   "other": 183,
+   "total": 183,
+   "slOrb": 0,
+   "otherOrb": 69
+  },
+  {
+   "cat": "1990",
+   "sl": 0,
+   "other": 218,
+   "total": 218,
+   "slOrb": 0,
+   "otherOrb": 91
+  },
+  {
+   "cat": "1991",
+   "sl": 0,
+   "other": 141,
+   "total": 141,
+   "slOrb": 0,
+   "otherOrb": 79
+  },
+  {
+   "cat": "1992",
+   "sl": 0,
+   "other": 130,
+   "total": 130,
+   "slOrb": 0,
+   "otherOrb": 67
+  },
+  {
+   "cat": "1993",
+   "sl": 0,
+   "other": 110,
+   "total": 110,
+   "slOrb": 0,
+   "otherOrb": 61
+  },
+  {
+   "cat": "1994",
+   "sl": 0,
+   "other": 124,
+   "total": 124,
+   "slOrb": 0,
+   "otherOrb": 65
+  },
+  {
+   "cat": "1995",
+   "sl": 0,
+   "other": 120,
+   "total": 120,
+   "slOrb": 0,
+   "otherOrb": 46
+  },
+  {
+   "cat": "1996",
+   "sl": 0,
+   "other": 98,
+   "total": 98,
+   "slOrb": 0,
+   "otherOrb": 40
+  },
+  {
+   "cat": "1997",
+   "sl": 0,
+   "other": 151,
+   "total": 151,
+   "slOrb": 0,
+   "otherOrb": 71
+  },
+  {
+   "cat": "1998",
+   "sl": 0,
+   "other": 157,
+   "total": 157,
+   "slOrb": 0,
+   "otherOrb": 70
+  },
+  {
+   "cat": "1999",
+   "sl": 0,
+   "other": 127,
+   "total": 127,
+   "slOrb": 0,
+   "otherOrb": 90
+  },
+  {
+   "cat": "2000",
+   "sl": 0,
+   "other": 118,
+   "total": 118,
+   "slOrb": 0,
+   "otherOrb": 68
+  },
+  {
+   "cat": "2001",
+   "sl": 0,
+   "other": 86,
+   "total": 86,
+   "slOrb": 0,
+   "otherOrb": 41
+  },
+  {
+   "cat": "2002",
+   "sl": 0,
+   "other": 90,
+   "total": 90,
+   "slOrb": 0,
+   "otherOrb": 47
+  },
+  {
+   "cat": "2003",
+   "sl": 0,
+   "other": 88,
+   "total": 88,
+   "slOrb": 0,
+   "otherOrb": 57
+  },
+  {
+   "cat": "2004",
+   "sl": 0,
+   "other": 72,
+   "total": 72,
+   "slOrb": 0,
+   "otherOrb": 53
+  },
+  {
+   "cat": "2005",
+   "sl": 0,
+   "other": 71,
+   "total": 71,
+   "slOrb": 0,
+   "otherOrb": 41
+  },
+  {
+   "cat": "2006",
+   "sl": 0,
+   "other": 93,
+   "total": 93,
+   "slOrb": 0,
+   "otherOrb": 48
+  },
+  {
+   "cat": "2007",
+   "sl": 0,
+   "other": 110,
+   "total": 110,
+   "slOrb": 0,
+   "otherOrb": 69
+  },
+  {
+   "cat": "2008",
+   "sl": 0,
+   "other": 101,
+   "total": 101,
+   "slOrb": 0,
+   "otherOrb": 67
+  },
+  {
+   "cat": "2009",
+   "sl": 0,
+   "other": 123,
+   "total": 123,
+   "slOrb": 0,
+   "otherOrb": 69
+  },
+  {
+   "cat": "2010",
+   "sl": 0,
+   "other": 120,
+   "total": 120,
+   "slOrb": 0,
+   "otherOrb": 78
+  },
+  {
+   "cat": "2011",
+   "sl": 0,
+   "other": 127,
+   "total": 127,
+   "slOrb": 0,
+   "otherOrb": 80
+  },
+  {
+   "cat": "2012",
+   "sl": 0,
+   "other": 134,
+   "total": 134,
+   "slOrb": 0,
+   "otherOrb": 78
+  },
+  {
+   "cat": "2013",
+   "sl": 0,
+   "other": 208,
+   "total": 208,
+   "slOrb": 0,
+   "otherOrb": 110
+  },
+  {
+   "cat": "2014",
+   "sl": 0,
+   "other": 254,
+   "total": 254,
+   "slOrb": 0,
+   "otherOrb": 120
+  },
+  {
+   "cat": "2015",
+   "sl": 0,
+   "other": 232,
+   "total": 232,
+   "slOrb": 0,
+   "otherOrb": 108
+  },
+  {
+   "cat": "2016",
+   "sl": 0,
+   "other": 215,
+   "total": 215,
+   "slOrb": 0,
+   "otherOrb": 97
+  },
+  {
+   "cat": "2017",
+   "sl": 0,
+   "other": 443,
+   "total": 443,
+   "slOrb": 0,
+   "otherOrb": 154
+  },
+  {
+   "cat": "2018",
+   "sl": 0,
+   "other": 460,
+   "total": 460,
+   "slOrb": 0,
+   "otherOrb": 206
+  },
+  {
+   "cat": "2019",
+   "sl": 120,
+   "other": 358,
+   "total": 478,
+   "slOrb": 10,
+   "otherOrb": 133
+  },
+  {
+   "cat": "2020",
+   "sl": 833,
+   "other": 415,
+   "total": 1248,
+   "slOrb": 128,
+   "otherOrb": 203
+  },
+  {
+   "cat": "2021",
+   "sl": 989,
+   "other": 824,
+   "total": 1813,
+   "slOrb": 543,
+   "otherOrb": 440
+  },
+  {
+   "cat": "2022",
+   "sl": 1690,
+   "other": 758,
+   "total": 2448,
+   "slOrb": 1407,
+   "otherOrb": 316
+  },
+  {
+   "cat": "2023",
+   "sl": 1984,
+   "other": 916,
+   "total": 2900,
+   "slOrb": 1779,
+   "otherOrb": 484
+  },
+  {
+   "cat": "2024",
+   "sl": 1964,
+   "other": 863,
+   "total": 2827,
+   "slOrb": 1849,
+   "otherOrb": 686
+  },
+  {
+   "cat": "2025",
+   "sl": 3169,
+   "other": 1342,
+   "total": 4511,
+   "slOrb": 3136,
+   "otherOrb": 1247
+  }
+ ],
+ "views": [
+  {
+   "id": "launched",
+   "label": "Lançados",
+   "yLabel": "Satélites (cargas úteis) lançados por ano (número)",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    36,
+    44
+   ],
+   "valueLabels": false,
+   "labelEvery": 7,
+   "labelEveryNarrow": 14,
+   "series": [
+    {
+     "key": "other",
+     "label": "Outros satélites",
+     "color": "--ink-3"
+    },
+    {
+     "key": "sl",
+     "label": "Starlink (SpaceX)",
+     "color": "--accent-2"
+    }
+   ],
+   "line": null,
+   "tipExtra": [
+    {
+     "key": "total",
+     "label": "Total",
+     "suffix": ""
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2025",
+     "text": "2025: 4 511",
+     "short": "4 511"
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "label": "Ainda em órbita",
+   "yLabel": "Satélites ainda em órbita, por ano de lançamento (número)",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    36,
+    44
+   ],
+   "valueLabels": false,
+   "labelEvery": 7,
+   "labelEveryNarrow": 14,
+   "series": [
+    {
+     "key": "otherOrb",
+     "label": "Outros satélites",
+     "color": "--ink-3"
+    },
+    {
+     "key": "slOrb",
+     "label": "Starlink (SpaceX)",
+     "color": "--accent-2"
+    }
+   ],
+   "line": null,
+   "tipExtra": []
+  }
+ ],
+ "summary": {
+  "updated": "2026 Dec 17 2248:55",
+  "nRecords": 69999,
+  "nPayloads": 27852,
+  "pre2020": 9531,
+  "y2025": 4511,
+  "sl2025": 3169,
+  "y2020_25": 15747,
+  "sl2020_25": 10629,
+  "y2019": 478,
+  "y2015": 232,
+  "y2026": 2574,
+  "inOrbit": 18585,
+  "inOrbitSL": 10542,
+  "slShareOrbit": 56.7,
+  "inOrbitSince2020": 14766,
+  "maxYear": "2025",
+  "pre2020Orbit": 3819,
+  "firstYear": 1957,
+  "share2025SL": 70.3,
+  "shareSince2020Orbit": 79.5
+ }
+}

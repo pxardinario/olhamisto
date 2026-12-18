@@ -508,7 +508,7 @@ function columns(host, data) {
 }
 
 /* lines: séries temporais com escala log ⇄ linear, cursor, rótulos diretos.
-   data.rows[{x, key...}], data.config{x{min,max,ticks,tableLabel}, y{label,suffix,decimals,logDefault,logMin,logMax,linMin,linMax}; rows podem ter label (texto do cursor/tabela, p. ex. meses), series[{key,label,color,width,dash (linha tracejada),dotsOnly (só pontos, sem linha)}], y.logTicks/y.linTicks (marcas explícitas), scaleToggle, dots, gaps (anos sem valor ficam em branco, sem ligar os pontos), annotations[], shade[{from,to,label,short,exact,labelOnly,top}], refLine{value,label,short,at}, x.tickLabels {valor: texto} (rótulos do eixo horizontal, p. ex. datas), labelAtLastX (rótulo direto no último ponto de cada série, não no fim do eixo)} */
+   data.rows[{x, key...}], data.config{x{min,max,ticks,tableLabel}, y{label,suffix,decimals,logDefault,logMin,logMax,linMin,linMax}; rows podem ter label (texto do cursor/tabela, p. ex. meses), series[{key,label,color,width,dash (linha tracejada),dotsOnly (só pontos, sem linha),noEndLabel (sem rótulo direto no fim, p. ex. linhas cinzentas de contexto)}], y.logTicks/y.linTicks (marcas explícitas), scaleToggle, dots, gaps (anos sem valor ficam em branco, sem ligar os pontos), annotations[], shade[{from,to,label,short,exact,labelOnly,top}], refLine{value,label,short,at}, x.tickLabels {valor: texto} (rótulos do eixo horizontal, p. ex. datas), labelAtLastX (rótulo direto no último ponto de cada série, não no fim do eixo)} */
 function lines(host, data) {
   const C = data.config, rows = data.rows;
   let log = !!C.y.logDefault;
@@ -553,7 +553,7 @@ function lines(host, data) {
     if (C.series.length > 1) {
       const L = rows.at(-1);
       const lastOf = (k) => [...rows].reverse().find((q) => q[k] != null) || L;
-      const labs = C.series.map((s) => ({ s, y: y(lastOf(s.key)[s.key]), v: lastOf(s.key)[s.key], lx: C.labelAtLastX ? lastOf(s.key).x : L.x })).sort((a, b) => a.y - b.y);
+      const labs = C.series.filter((s) => !s.noEndLabel).map((s) => ({ s, y: y(lastOf(s.key)[s.key]), v: lastOf(s.key)[s.key], lx: C.labelAtLastX ? lastOf(s.key).x : L.x })).sort((a, b) => a.y - b.y);
       const gap = narrow ? 12 : 13;
       for (let i = 1; i < labs.length; i++) if (labs[i].y - labs[i - 1].y < gap) labs[i].y = labs[i - 1].y + gap;
       const over = labs.at(-1).y - (H - m.b); if (over > 0) labs.forEach((l) => (l.y -= over));
