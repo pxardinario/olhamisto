@@ -1,8 +1,102 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-18T07:37:39.656Z",
- "latest": "2026-12-18",
+ "updated": "2026-12-21T07:39:47.657Z",
+ "latest": "2026-12-21",
  "editions": [
+  {
+   "date": "2026-12-21",
+   "number": 35,
+   "lead": "credito-habitacao-taxa-variavel-2026",
+   "opening": "Quatro histórias para segunda-feira: a Euribor voltou a subir, mas já só apanha menos de metade do crédito à habitação; em Portugal, os alimentos custam mais do que em Espanha e os restaurantes menos; o gelo que a Gronelândia e a Antártida perderam em três décadas; e as primeiras 24 horas de vida, as mais perigosas do primeiro ano.",
+   "pieces": [
+    {
+     "id": "credito-habitacao-taxa-variavel-2026",
+     "title": "A Euribor a 12 meses subiu mais de um ponto em 2026. Hoje, menos de metade do crédito à habitação está a taxa variável",
+     "kind": "atualidade",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "linha",
+     "vizLabel": "Linhas mensais · duas séries, com cursor",
+     "interactive": true,
+     "question": "Quanto do crédito à habitação em Portugal ainda acompanha a Euribor, agora que ela voltou a subir?",
+     "finding": "Em outubro de 2026, 44,7% do montante em dívida dos empréstimos para habitação própria permanente estava a taxa variável, contra 93,3% em dezembro de 2018. Nos contratos novos de cada mês, a taxa variável caiu de 86,5% para 11,0%. Entretanto, a Euribor a 12 meses subiu de 2,22% em fevereiro para 3,31% em novembro de 2026, o valor mais alto desde julho de 2024.",
+     "period": "dez. 2018–out. 2026",
+     "dataset": "credito-habitacao-taxa-variavel-2018-2026",
+     "sourceNames": [
+      "Banco de Portugal, BPstat — série 12710774, montante de empréstimos à habitação própria permanente a taxa variável, saldos (%), atualizada a 02-12-2026",
+      "Banco de Portugal, BPstat — série 12710767, montante de novas operações de empréstimos à habitação própria permanente a taxa variável (%)",
+      "Banco de Portugal, BPstat — série 12710779, taxa de juro média das novas operações de habitação própria permanente a taxa variável",
+      "Eurostat — Money market interest rates, monthly data (irt_st_m), Euribor da zona euro, atualizado a 17-12-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "precos-portugal-espanha-2025",
+     "title": "Em 2025, os alimentos custaram em Portugal mais 6,7% do que em Espanha. Restaurantes e hotéis, menos 14%",
+     "kind": "atualidade",
+     "theme": "portugal",
+     "themeLabel": "Portugal",
+     "vizType": "halteres",
+     "vizLabel": "Halteres Espanha ↔ Portugal · 15 tipos de despesa, ordenação alternável",
+     "interactive": true,
+     "question": "Em que é que Portugal é mais caro, e mais barato, do que a Espanha e a média da UE?",
+     "finding": "Em 2025, o nível de preços do consumo das famílias em Portugal ficou em 85,9, com a média da UE a valer 100 (Espanha: 89,0). Mas os alimentos ficaram acima da média, em 101,3 (Espanha: 94,9), tal como as bebidas não alcoólicas (108,6) e as alcoólicas (107,3). Restaurantes e alojamento ficaram em 74,0 (Espanha: 86,0). Portugal foi mais caro do que Espanha em 12 das 14 categorias detalhadas; só a saúde e os restaurantes e alojamento foram mais baratos.",
+     "period": "2025",
+     "dataset": "niveis-precos-portugal-espanha-2025",
+     "sourceNames": [
+      "Eurostat — Purchasing power parities, price level indices and real expenditures (prc_ppp_ind_1), atualizado a 17-12-2026",
+      "Eurostat — metadados das paridades de poder de compra (prc_ppp_esms)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "gelo-gronelandia-antartida-1992-2020",
+     "title": "Em 29 anos, a Gronelândia e a Antártida perderam 7 563 mil milhões de toneladas de gelo. Mais de metade desde 2010",
+     "kind": "descoberta",
+     "theme": "ciencia",
+     "themeLabel": "Ciência",
+     "vizType": "linha",
+     "vizLabel": "Linhas mensais acumuladas · três séries, com cursor",
+     "interactive": true,
+     "question": "Quanto gelo perderam os dois grandes mantos de gelo do planeta desde que há medições por satélite, e a perda está a acelerar?",
+     "finding": "Entre janeiro de 1992 e dezembro de 2020, o manto de gelo da Gronelândia perdeu 4 892 mil milhões de toneladas e o da Antártida 2 671, num total de 7 563. Mais de metade (58%) desapareceu nos últimos onze anos da série, de 2010 a 2020. O ritmo médio passou de 105 mil milhões de toneladas por ano em 1992–1996 para 372 em 2016–2020, três vezes e meia o ritmo inicial.",
+     "period": "jan. 1992–dez. 2020",
+     "dataset": "gelo-gronelandia-antartida-1992-2020",
+     "sourceNames": [
+      "IMBIE (Ice Sheet Mass Balance Inter-comparison Exercise) — Antarctic and Greenland Ice Sheet mass balance 1992–2020 for IPCC AR6, UK Polar Data Centre (2021), Open Government Licence v3.0",
+      "Otosaka, I. N. et al. (2023), «Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020», Earth System Science Data 15, 1597–1616",
+      "Our World in Data — catálogo de dados, tabela imbie/ice_sheet_mass_balance (cópia)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "mortes-infantis-primeiro-dia-eua",
+     "title": "Nos EUA, quase quatro em cada dez mortes de bebés no primeiro ano de vida acontecem nas primeiras 24 horas",
+     "kind": "descoberta",
+     "theme": "saude",
+     "themeLabel": "Saúde",
+     "vizType": "colunas",
+     "vizLabel": "Colunas por dia de vida · duas vistas (por dia e acumulado)",
+     "interactive": true,
+     "question": "Em que momento do primeiro ano de vida morrem os bebés que não chegam a fazer um ano?",
+     "finding": "Entre 2019 e 2024, morreram nos EUA 121 185 crianças antes de fazerem um ano, 5,53 por mil nascimentos. Destas, 47 189 (38,9%) morreram nas primeiras 24 horas de vida; na primeira semana (dias 0 a 6) já tinham acontecido 51,6% das mortes do primeiro ano e, nos primeiros 28 dias, 65,2%. Nas primeiras 24 horas morrem 377 vezes mais bebés do que, em média, em cada dia depois do primeiro mês.",
+     "period": "2019–2024 (soma dos seis anos)",
+     "dataset": "mortes-infantis-dia-de-vida-eua-2019-2024",
+     "sourceNames": [
+      "CDC, National Center for Health Statistics — Linked Birth / Infant Death Records 2019–2024, CDC WONDER (domínio público)",
+      "Our World in Data — catálogo de dados, tabela cdc/infant_deaths_by_day_of_life (cópia, soma de 2019–2024)",
+      "Eurostat — Infant mortality rates (demo_minfind), Portugal, atualizado a 26-11-2026"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "lei-dos-pequenos-numeros",
+    "title": "A lei dos pequenos números",
+    "axis": "pensamento",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-18",
    "number": 34,

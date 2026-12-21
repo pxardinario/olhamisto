@@ -582,7 +582,7 @@ function lines(host, data) {
 }
 
 /* dumbbell: dois valores por categoria (a → b), terceiro marcador opcional (c), linha de referência e faixa; ordenação alternável.
-   data.rows[{label,short (rótulo opcional para ecrãs estreitos),a,b,c,highlight}], data.config{aLabel,bLabel,cLabel,ref (opcional),refLabel,sorts [["b"|"delta"|"ratio" (b ÷ a), rótulo]],labelWidth/labelWidthNarrow (margem dos rótulos),tableHeader (cabeçalho da 1.ª coluna da tabela; por omissão «País»),band,bandLabel,unit,decimals,domain,sorts} */
+   data.rows[{label,short (rótulo opcional para ecrãs estreitos),a,b,c,highlight}], data.config{aLabel,bLabel,cLabel,ref (opcional),refLabel,sorts [["b"|"delta"|"ratio" (b ÷ a), rótulo]],labelWidth/labelWidthNarrow (margem dos rótulos),hlNamed+aShort/bShort (rótulo do destaque com os nomes),tableHeader (cabeçalho da 1.ª coluna da tabela; por omissão «País»),band,bandLabel,unit,decimals,domain,sorts} */
 function dumbbell(host, data) {
   const C = data.config; const d = C.decimals ?? 1;
   let sortKey = C.sorts?.[0]?.[0] || "b";
@@ -622,10 +622,13 @@ function dumbbell(host, data) {
     g.filter((q) => q.c != null).append("circle").attr("cx", (q) => x(q.c)).attr("r", 5).attr("fill", "none").attr("stroke", css("--ink")).attr("stroke-width", 2);
     g.filter((q) => q.b == null).append("text").attr("class", "ann-muted").attr("x", (q) => x(q.a) + 8).attr("y", 4).text("2025: sem dados");
     // rótulo do destaque: à direita ou à esquerda do haltere; se não couber em nenhum lado (ecrãs estreitos), fica só na dica
-    const fitsHl = (q) => x(Math.max(q.a, q.b)) + 84 <= W || x(Math.min(q.a, q.b)) - 92 >= m.l;
+    // C.hlNamed: o rótulo nomeia os dois valores («PT 85,9 · ES 89,0») em vez de «a → b» (para comparações que não são no tempo)
+    const hlW = C.hlNamed ? 132 : 84;
+    const hlText = (q) => (C.hlNamed ? `${C.bShort || C.bLabel} ${fmtN(q.b, d)}${C.unit} · ${C.aShort || C.aLabel} ${fmtN(q.a, d)}${C.unit}` : `${fmtN(q.a, d)} → ${fmtN(q.b, d)}${C.unit}`);
+    const fitsHl = (q) => x(Math.max(q.a, q.b)) + hlW <= W || x(Math.min(q.a, q.b)) - hlW - 8 >= m.l;
     g.filter((q) => q.highlight && q.b != null && fitsHl(q)).append("text").attr("class", "ann").style("font-size", "11px").style("font-weight", 700)
-      .attr("x", (q) => (x(Math.max(q.a, q.b)) + 84 > W ? x(Math.min(q.a, q.b)) - 8 : x(Math.max(q.a, q.b)) + 8)).attr("text-anchor", (q) => (x(Math.max(q.a, q.b)) + 84 > W ? "end" : "start"))
-      .attr("y", 4).text((q) => `${fmtN(q.a, d)} → ${fmtN(q.b, d)}${C.unit}`);
+      .attr("x", (q) => (x(Math.max(q.a, q.b)) + hlW > W ? x(Math.min(q.a, q.b)) - 8 : x(Math.max(q.a, q.b)) + 8)).attr("text-anchor", (q) => (x(Math.max(q.a, q.b)) + hlW > W ? "end" : "start"))
+      .attr("y", 4).text(hlText);
   });
   return r;
 }

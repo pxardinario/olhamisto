@@ -1,0 +1,5 @@
+# Fonte — Crédito à habitação a taxa variável e Euribor
+
+- Banco de Portugal, BPstat, domínio 186 (Crédito à habitação), dataset a4ba0b28e9b7c20d9a971bb61bd96c49, atualizado a 2026-12-02. Séries 12710774 (montante de empréstimos à habitação própria permanente contratados a taxa variável, em % — saldos), 12710767 (o mesmo para as novas operações do mês) e 12710779 (taxa de juro média das novas operações a taxa variável). Pedido: `https://bpstat.bportugal.pt/data/v1/domains/186/datasets/a4ba0b28e9b7c20d9a971bb61bd96c49/?lang=PT&series_ids=<série>`. Descarregado a 2026-12-21, sem alterações.
+- Eurostat, Money market interest rates — monthly data (irt_st_m), zona euro (`geo=EA`), Euribor a 1, 3, 6 e 12 meses, médias mensais; atualizado a 2026-12-17. Pedido: `https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_st_m?format=JSON&lang=EN&geo=EA`. A Euribor é administrada pelo European Money Markets Institute (EMMI); o Eurostat difunde as médias mensais.
+- Reutilização: BPstat, citando a fonte e sem alterar a informação; Eurostat, CC BY 4.0.

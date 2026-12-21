@@ -46,35 +46,13 @@
    "tentativas": 1
   },
   {
-   "id": "rendimento-disponivel-ajustado-ue-2025",
-   "tema": "economia",
-   "ideia": "Rendimento disponível bruto ajustado das famílias por habitante, em PPC, 2014–2025: Portugal passou de 80% para 86% da média da UE; Polónia e Lituânia quase alcançaram",
-   "fonte": "Eurostat tec00113",
-   "licenca": "Eurostat: reutilização com atribuição",
-   "estado": "descartada",
-   "bloqueio": "2026-11-19: dados acessíveis (atualizados a 16/11/2026), mas sem descoberta forte e seria mais uma comparação Portugal–UE. Usar só com um ângulo novo (p. ex. regiões ou contraste com o PIB por habitante). 2026-12-15: descartada para manter a lista com 30 entradas ativas (sem ângulo novo).",
-   "registada": "2026-11-19",
-   "tentativas": 1
-  },
-  {
    "id": "salario-minimo-ocde",
    "tema": "economia",
    "ideia": "Salário mínimo real e em relação ao mediano, OCDE, 2000–2025",
    "fonte": "OCDE, DSD_EARNINGS@RMW e @MIN2AVE (SDMX)",
    "licenca": "CC BY 4.0",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-19: Portugal fica a meio da tabela (salário mínimo real +44,7% de 2014 a 2025 em dólares PPC; 58,9% do salário mediano em 2025); sem surpresa. Pode servir quando for fixado o salário mínimo de 2027. 2026-11-30: o OE2027 prevê 970 euros em 2027, mas o valor ainda não tinha sido aprovado em Conselho de Ministros; tentar quando for fixado (habitualmente em dezembro).",
-   "registada": "2026-11-19",
-   "tentativas": 1
-  },
-  {
-   "id": "temperatura-estacoes-2025",
-   "tema": "ambiente",
-   "ideia": "Desvio da temperatura média de 2025 face à normal 1981–2010, por estação meteorológica",
-   "fonte": "INE 0014122 (dados do IPMA)",
-   "licenca": "INE, CC BY 4.0",
    "estado": "descartada",
-   "bloqueio": "2026-11-19: o indicador só tem 2023–2025; sem série longa. O IPMA continua fora do alcance. 2026-11-25: descartada para manter a lista com 30 entradas ativas; o indicador do INE só tem 2023–2025 e o IPMA está fora do alcance.",
+   "bloqueio": "2026-11-19: Portugal fica a meio da tabela (salário mínimo real +44,7% de 2014 a 2025 em dólares PPC; 58,9% do salário mediano em 2025); sem surpresa. Pode servir quando for fixado o salário mínimo de 2027. 2026-11-30: o OE2027 prevê 970 euros em 2027, mas o valor ainda não tinha sido aprovado em Conselho de Ministros; tentar quando for fixado (habitualmente em dezembro). 2026-12-21: descartada para manter a lista com 30 entradas ativas (sem descoberta forte).",
    "registada": "2026-11-19",
    "tentativas": 1
   },
@@ -150,8 +128,8 @@
    "ideia": "Disparidade salarial entre homens e mulheres por idade (Portugal e UE, 2024): a diferença cresce com a idade?",
    "fonte": "Eurostat earn_gr_gpgr2ag (atualizado a 26-11-2026)",
    "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-27: os valores de 2023 e 2024 são provisórios ou estimados e repetem-se em vários países (Espanha, Bélgica, Roménia: 2024 igual a 2023); a série portuguesa dos 65 ou mais anos cai de 42,8% (2014) para 6,9% (2024), sem explicação; a UE não tem agregado por idade. Esperar pelo inquérito à estrutura dos ganhos de 2026 ou confirmar nos metadados.",
+   "estado": "descartada",
+   "bloqueio": "2026-11-27: os valores de 2023 e 2024 são provisórios ou estimados e repetem-se em vários países (Espanha, Bélgica, Roménia: 2024 igual a 2023); a série portuguesa dos 65 ou mais anos cai de 42,8% (2014) para 6,9% (2024), sem explicação; a UE não tem agregado por idade. Esperar pelo inquérito à estrutura dos ganhos de 2026 ou confirmar nos metadados. 2026-12-21: descartada para manter a lista com 30 entradas ativas (sem descoberta forte).",
    "registada": "2026-11-27",
    "tentativas": 1
   },
@@ -304,8 +282,8 @@
    "ideia": "Disparidade das pensões entre homens e mulheres (65–79 anos) na UE, EU-SILC 2025",
    "fonte": "Eurostat ilc_pnp13 (atualizado a 08-12-2026; também ilc_pnp14, cobertura)",
    "licenca": "Eurostat: reutilização com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-09: dados acessíveis; Portugal 22,6% contra 24,2% na UE em 2025 (27,1% em 2019), a meio da tabela, e a série portuguesa é ruidosa (27,7% em 2023, 23,8% em 2024). Usar só com um ângulo novo (p. ex. cobertura por pensão, ilc_pnp14, ou idades).",
+   "estado": "descartada",
+   "bloqueio": "2026-12-09: dados acessíveis; Portugal 22,6% contra 24,2% na UE em 2025 (27,1% em 2019), a meio da tabela, e a série portuguesa é ruidosa (27,7% em 2023, 23,8% em 2024). Usar só com um ângulo novo (p. ex. cobertura por pensão, ilc_pnp14, ou idades). 2026-12-21: descartada para manter a lista com 30 entradas ativas (sem descoberta forte).",
    "registada": "2026-12-09",
    "tentativas": 1
   },
@@ -381,8 +359,8 @@
    "ideia": "Dependência energética: Portugal importava 88,6% da energia em 2005 e 65,4% em 2025; abaixo de Espanha desde 2020",
    "fonte": "Eurostat nrg_ind_id (atualizado a 11-12-2026, até 2025)",
    "licenca": "Eurostat, reutilização com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-15: dados acessíveis e limpos, mas sem mínimo novo em 2025 (64,5% em 2024) e muitas peças de energia nas últimas semanas; voltar com um ângulo novo (p. ex. por produto ou com a autossuficiência nrg_ind_esr).",
+   "estado": "descartada",
+   "bloqueio": "2026-12-15: dados acessíveis e limpos, mas sem mínimo novo em 2025 (64,5% em 2024) e muitas peças de energia nas últimas semanas; voltar com um ângulo novo (p. ex. por produto ou com a autossuficiência nrg_ind_esr). 2026-12-21: descartada para manter a lista com 30 entradas ativas (sem descoberta forte).",
    "registada": "2026-12-15",
    "tentativas": 1
   },
@@ -461,6 +439,50 @@
    "estado": "descartada",
    "bloqueio": "2026-12-18: peça produzida e retirada por licença (a página de dados do NCD-RisC diz «All Rights Reserved»; elifesciences.org recusado). Só voltar se se confirmar que os ficheiros são suplementos CC BY do artigo da eLife. Atenção: nas gerações de 1946 a 1984, Malta fica ligeiramente abaixo de Portugal.",
    "registada": "2026-12-18",
+   "tentativas": 1
+  },
+  {
+   "id": "capacetes-azuis-onu-2010-2026",
+   "tema": "geopolitica",
+   "ideia": "Militares e polícias nas missões da ONU: de cerca de 107 mil (jan. 2016) para cerca de 45 mil (out. 2026); queda de 16 mil entre out. 2025 e jan. 2026; Portugal com 163",
+   "fonte": "ONU, Peace and Security Data Hub, conjunto DPO-UCHISTORICAL (https://api.psdata.un.org/public/data/DPO-UCHISTORICAL/csv, mensal desde 2010, atualizado a 31-10-2026)",
+   "licenca": "por confirmar",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-21: os dados descarregam-se completos pela API (184 mil linhas, 202 meses), mas o Data Hub não indica licença; o espelho no HDX (data.humdata.org, onde cada conjunto tem licença) foi recusado pelo proxy. Pedir ao Pedro para desbloquear data.humdata.org e confirmar a licença; a série inclui missões políticas especiais além das operações de paz.",
+   "registada": "2026-12-21",
+   "tentativas": 1
+  },
+  {
+   "id": "baterias-armazenamento-ue",
+   "tema": "tecnologia",
+   "ideia": "Capacidade de armazenamento em baterias na rede elétrica da UE (Eurostat nrg_inf_bt, novo, até 2025)",
+   "fonte": "Eurostat nrg_inf_bt (atualizado a 17-12-2026)",
+   "licenca": "CC BY 4.0",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-21: recolha nova e incompleta: agregado da UE sem 2025, Alemanha com 759 MWh em 2024 (muito abaixo das estimativas do setor), zeros que parecem ausência de dados (Suécia antes de 2024). Voltar quando o Eurostat publicar 2025 para a maioria dos países e confirmar nos metadados o que os zeros significam.",
+   "registada": "2026-12-21",
+   "tentativas": 1
+  },
+  {
+   "id": "litio-producao-2020-2025",
+   "tema": "economia",
+   "ideia": "A produção mundial de lítio passou de 82 500 t (2020) para 290 000 t (2025); Zimbabué de 417 para 28 000 t; Portugal 380 t e 60 mil t de reservas",
+   "fonte": "USGS, Mineral Commodity Summaries (CC0), via catálogo da OWID (usgs/2026-11-09/mineral_commodity_summaries)",
+   "licenca": "CC0 1.0",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-21: dados limpos, mas usaria o mesmo conjunto da peça minerais-criticos-concentracao-2025 (23-11-2026); a série longa da OWID (minerals) mistura dados da BGS (© NERC). Voltar com o MCS 2027 (janeiro) ou com a série histórica só do USGS.",
+   "registada": "2026-12-21",
+   "tentativas": 1
+  },
+  {
+   "id": "diplomados-tic-ue-2025",
+   "tema": "sociedade",
+   "ideia": "Diplomados do ensino superior em TIC: Portugal 1,2% (2015) → 3,3% (2024) do total, UE 5,0%; mulheres 18% dos diplomados em TIC",
+   "fonte": "Eurostat educ_uoe_grad02 (atualizado a 18-12-2026)",
+   "licenca": "CC BY 4.0",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-21: Portugal e a UE ainda sem 2025; seria mais uma comparação Portugal–UE e houve peças de tecnologia/IA nas últimas semanas. Voltar quando sair 2025 para Portugal.",
+   "registada": "2026-12-21",
    "tentativas": 1
   }
  ]

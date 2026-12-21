@@ -1,0 +1,251 @@
+{
+  "short_name": "infant_deaths_by_day_of_life",
+  "title": "Infant deaths by day of life in the United States",
+  "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cLinked Birth / Infant Death Records\u201d cover deaths of children under one year old in the United States whose mothers lived in the country. Each death certificate is linked to the child\u2019s birth certificate, which shows how old the child was and details about the birth and the mother. The data comes from the National Center for Health Statistics (NCHS), which compiles the birth and death records of all 50 states and the District of Columbia.\n\nIn 2024, 1.2% of infant deaths could not be linked to a birth certificate. NCHS gives the linked deaths a slightly higher weight to make up for them, so the totals include them too. Deaths of children born outside the 50 states and the District of Columbia are not included.\n\nFrom 2019 onward, NCHS calculates the age at death from the date and time of birth on the birth certificate. Before that, it used the age in the death records, based on the date of birth on the death certificate. The change moved some deaths from \u201c1 day\u201d to \u201c0 days\u201d, so NCHS says that these two ages are not fully comparable before and after 2019.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "cdc",
+    "short_name": "infant_deaths_by_day_of_life",
+    "title": "Linked Birth / Infant Death Records (CDC WONDER)",
+    "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cLinked Birth / Infant Death Records\u201d cover deaths of children under one year old in the United States whose mothers lived in the country. Each death certificate is linked to the child\u2019s birth certificate, which shows how old the child was and details about the birth and the mother. The data comes from the National Center for Health Statistics (NCHS), which compiles the birth and death records of all 50 states and the District of Columbia.\n\nIn 2024, 1.2% of infant deaths could not be linked to a birth certificate. NCHS gives the linked deaths a slightly higher weight to make up for them, so the totals include them too. Deaths of children born outside the 50 states and the District of Columbia are not included.\n\nFrom 2019 onward, NCHS calculates the age at death from the date and time of birth on the birth certificate. Before that, it used the age in the death records, based on the date of birth on the death certificate. The change moved some deaths from \u201c1 day\u201d to \u201c0 days\u201d, so NCHS says that these two ages are not fully comparable before and after 2019.",
+    "is_public": true,
+    "version": "2026-12-15",
+    "update_period_days": 365,
+    "non_redistributable": false,
+    "dataset_page": false,
+    "owners": [
+      "Pablo Arriagada"
+    ],
+    "source_checksum": "9842c049827aea44a6d1a77deb9e4731"
+  },
+  "primary_key": [
+    "country",
+    "years",
+    "days_since_birth"
+  ],
+  "dimensions": [
+    {
+      "name": "country",
+      "slug": "country"
+    },
+    {
+      "name": "years",
+      "slug": "years"
+    },
+    {
+      "name": "days_since_birth",
+      "slug": "days_since_birth"
+    }
+  ],
+  "fields": {
+    "country": {},
+    "years": {
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Linked Birth / Infant Death Records (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cLinked Birth / Infant Death Records\u201d cover deaths of children under one year old in the United States whose mothers lived in the country. Each death certificate is linked to the child\u2019s birth certificate, which shows how old the child was and details about the birth and the mother. The data comes from the National Center for Health Statistics (NCHS), which compiles the birth and death records of all 50 states and the District of Columbia.\n\nIn 2024, 1.2% of infant deaths could not be linked to a birth certificate. NCHS gives the linked deaths a slightly higher weight to make up for them, so the totals include them too. Deaths of children born outside the 50 states and the District of Columbia are not included.\n\nFrom 2019 onward, NCHS calculates the age at death from the date and time of birth on the birth certificate. Before that, it used the age in the death records, based on the date of birth on the death certificate. The change moved some deaths from \u201c1 day\u201d to \u201c0 days\u201d, so NCHS says that these two ages are not fully comparable before and after 2019.",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics System, Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records 2017-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/lbd-current-expanded.html",
+          "date_accessed": "2026-12-15",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ]
+    },
+    "days_since_birth": {
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Linked Birth / Infant Death Records (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cLinked Birth / Infant Death Records\u201d cover deaths of children under one year old in the United States whose mothers lived in the country. Each death certificate is linked to the child\u2019s birth certificate, which shows how old the child was and details about the birth and the mother. The data comes from the National Center for Health Statistics (NCHS), which compiles the birth and death records of all 50 states and the District of Columbia.\n\nIn 2024, 1.2% of infant deaths could not be linked to a birth certificate. NCHS gives the linked deaths a slightly higher weight to make up for them, so the totals include them too. Deaths of children born outside the 50 states and the District of Columbia are not included.\n\nFrom 2019 onward, NCHS calculates the age at death from the date and time of birth on the birth certificate. Before that, it used the age in the death records, based on the date of birth on the death certificate. The change moved some deaths from \u201c1 day\u201d to \u201c0 days\u201d, so NCHS says that these two ages are not fully comparable before and after 2019.",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics System, Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records 2017-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/lbd-current-expanded.html",
+          "date_accessed": "2026-12-15",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ]
+    },
+    "deaths": {
+      "title": "Infant deaths by day of life",
+      "description_short": "Number of infants who died on each day of their first year of life.",
+      "description_key": "- This data covers children under one year old who died in the United States between 2019 and 2024, and whose mothers lived in the country.\n- In this data, day 0 is the first 24 hours after birth, and day 364 is the last day of the first year of life. Later days appear to follow the calendar, so day 1 only runs from 24 hours after birth to the end of the next calendar day: about half a day on average. This is why it has fewer deaths than day 2.\n- We combine six years because few infants die on any single day late in the first year. Over a single year, some days have fewer than 10 deaths, and the source hides numbers that small to protect privacy.\n- The data starts in 2019 because the source changed how it calculates a child\u2019s age at death that year. That year alone, the change moved 550 deaths from day 1 to day 0, so these two days are not fully comparable with earlier years.",
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Linked Birth / Infant Death Records (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cLinked Birth / Infant Death Records\u201d cover deaths of children under one year old in the United States whose mothers lived in the country. Each death certificate is linked to the child\u2019s birth certificate, which shows how old the child was and details about the birth and the mother. The data comes from the National Center for Health Statistics (NCHS), which compiles the birth and death records of all 50 states and the District of Columbia.\n\nIn 2024, 1.2% of infant deaths could not be linked to a birth certificate. NCHS gives the linked deaths a slightly higher weight to make up for them, so the totals include them too. Deaths of children born outside the 50 states and the District of Columbia are not included.\n\nFrom 2019 onward, NCHS calculates the age at death from the date and time of birth on the birth certificate. Before that, it used the age in the death records, based on the date of birth on the death certificate. The change moved some deaths from \u201c1 day\u201d to \u201c0 days\u201d, so NCHS says that these two ages are not fully comparable before and after 2019.",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics System, Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records 2017-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/lbd-current-expanded.html",
+          "date_accessed": "2026-12-15",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ],
+      "unit": "deaths",
+      "short_unit": "",
+      "display": {
+        "name": "Infant deaths",
+        "numDecimalPlaces": 0
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "attribution_short": "NCHS",
+        "topic_tags": [
+          "Child & Infant Mortality"
+        ]
+      }
+    },
+    "births": {
+      "title": "Live births",
+      "description_short": "Number of live births in the years the data covers.",
+      "description_key": "- This data covers children under one year old who died in the United States between 2019 and 2024, and whose mothers lived in the country.\n- In this data, day 0 is the first 24 hours after birth, and day 364 is the last day of the first year of life. Later days appear to follow the calendar, so day 1 only runs from 24 hours after birth to the end of the next calendar day: about half a day on average. This is why it has fewer deaths than day 2.\n- We combine six years because few infants die on any single day late in the first year. Over a single year, some days have fewer than 10 deaths, and the source hides numbers that small to protect privacy.\n- The data starts in 2019 because the source changed how it calculates a child\u2019s age at death that year. That year alone, the change moved 550 deaths from day 1 to day 0, so these two days are not fully comparable with earlier years.",
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Linked Birth / Infant Death Records (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cLinked Birth / Infant Death Records\u201d cover deaths of children under one year old in the United States whose mothers lived in the country. Each death certificate is linked to the child\u2019s birth certificate, which shows how old the child was and details about the birth and the mother. The data comes from the National Center for Health Statistics (NCHS), which compiles the birth and death records of all 50 states and the District of Columbia.\n\nIn 2024, 1.2% of infant deaths could not be linked to a birth certificate. NCHS gives the linked deaths a slightly higher weight to make up for them, so the totals include them too. Deaths of children born outside the 50 states and the District of Columbia are not included.\n\nFrom 2019 onward, NCHS calculates the age at death from the date and time of birth on the birth certificate. Before that, it used the age in the death records, based on the date of birth on the death certificate. The change moved some deaths from \u201c1 day\u201d to \u201c0 days\u201d, so NCHS says that these two ages are not fully comparable before and after 2019.",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics System, Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records 2017-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/lbd-current-expanded.html",
+          "date_accessed": "2026-12-15",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ],
+      "unit": "births",
+      "short_unit": "",
+      "display": {
+        "name": "Live births",
+        "numDecimalPlaces": 0
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "attribution_short": "NCHS",
+        "topic_tags": [
+          "Child & Infant Mortality"
+        ]
+      }
+    },
+    "death_rate": {
+      "title": "Infant death rate by day of life",
+      "description_short": "Number of infants who died on each day of their first year of life, per 1,000 live births.",
+      "description_key": "- This data covers children under one year old who died in the United States between 2019 and 2024, and whose mothers lived in the country.\n- In this data, day 0 is the first 24 hours after birth, and day 364 is the last day of the first year of life. Later days appear to follow the calendar, so day 1 only runs from 24 hours after birth to the end of the next calendar day: about half a day on average. This is why it has fewer deaths than day 2.\n- We combine six years because few infants die on any single day late in the first year. Over a single year, some days have fewer than 10 deaths, and the source hides numbers that small to protect privacy.\n- The data starts in 2019 because the source changed how it calculates a child\u2019s age at death that year. That year alone, the change moved 550 deaths from day 1 to day 0, so these two days are not fully comparable with earlier years.",
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Linked Birth / Infant Death Records (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cLinked Birth / Infant Death Records\u201d cover deaths of children under one year old in the United States whose mothers lived in the country. Each death certificate is linked to the child\u2019s birth certificate, which shows how old the child was and details about the birth and the mother. The data comes from the National Center for Health Statistics (NCHS), which compiles the birth and death records of all 50 states and the District of Columbia.\n\nIn 2024, 1.2% of infant deaths could not be linked to a birth certificate. NCHS gives the linked deaths a slightly higher weight to make up for them, so the totals include them too. Deaths of children born outside the 50 states and the District of Columbia are not included.\n\nFrom 2019 onward, NCHS calculates the age at death from the date and time of birth on the birth certificate. Before that, it used the age in the death records, based on the date of birth on the death certificate. The change moved some deaths from \u201c1 day\u201d to \u201c0 days\u201d, so NCHS says that these two ages are not fully comparable before and after 2019.",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics System, Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records 2017-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/lbd-current-expanded.html",
+          "date_accessed": "2026-12-15",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ],
+      "unit": "deaths per 1,000 live births",
+      "short_unit": "",
+      "display": {
+        "name": "Infant death rate",
+        "numDecimalPlaces": 3
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "attribution_short": "NCHS",
+        "topic_tags": [
+          "Child & Infant Mortality"
+        ]
+      }
+    },
+    "cumulative_share_of_births": {
+      "title": "Cumulative share of infants who have died, by day of life",
+      "description_short": "Share of infants who died on or before each day of their first year of life.",
+      "description_key": "- This data covers children under one year old who died in the United States between 2019 and 2024, and whose mothers lived in the country.\n- In this data, day 0 is the first 24 hours after birth, and day 364 is the last day of the first year of life. Later days appear to follow the calendar, so day 1 only runs from 24 hours after birth to the end of the next calendar day: about half a day on average. This is why it has fewer deaths than day 2.\n- We combine six years because few infants die on any single day late in the first year. Over a single year, some days have fewer than 10 deaths, and the source hides numbers that small to protect privacy.\n- The data starts in 2019 because the source changed how it calculates a child\u2019s age at death that year. That year alone, the change moved 550 deaths from day 1 to day 0, so these two days are not fully comparable with earlier years.",
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Linked Birth / Infant Death Records (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cLinked Birth / Infant Death Records\u201d cover deaths of children under one year old in the United States whose mothers lived in the country. Each death certificate is linked to the child\u2019s birth certificate, which shows how old the child was and details about the birth and the mother. The data comes from the National Center for Health Statistics (NCHS), which compiles the birth and death records of all 50 states and the District of Columbia.\n\nIn 2024, 1.2% of infant deaths could not be linked to a birth certificate. NCHS gives the linked deaths a slightly higher weight to make up for them, so the totals include them too. Deaths of children born outside the 50 states and the District of Columbia are not included.\n\nFrom 2019 onward, NCHS calculates the age at death from the date and time of birth on the birth certificate. Before that, it used the age in the death records, based on the date of birth on the death certificate. The change moved some deaths from \u201c1 day\u201d to \u201c0 days\u201d, so NCHS says that these two ages are not fully comparable before and after 2019.",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics System, Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records 2017-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/lbd-current-expanded.html",
+          "date_accessed": "2026-12-15",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ],
+      "unit": "% of live births",
+      "short_unit": "%",
+      "display": {
+        "name": "Cumulative share of infants who have died",
+        "numDecimalPlaces": 2
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "attribution_short": "NCHS",
+        "topic_tags": [
+          "Child & Infant Mortality"
+        ]
+      },
+      "description_processing": "We add up the deaths on each day since birth and divide them by the number of live births in the same years."
+    },
+    "cumulative_share_of_infant_deaths": {
+      "title": "Cumulative share of infant deaths, by day of life",
+      "description_short": "Share of all deaths in the first year of life that happened on or before each day.",
+      "description_key": "- This data covers children under one year old who died in the United States between 2019 and 2024, and whose mothers lived in the country.\n- In this data, day 0 is the first 24 hours after birth, and day 364 is the last day of the first year of life. Later days appear to follow the calendar, so day 1 only runs from 24 hours after birth to the end of the next calendar day: about half a day on average. This is why it has fewer deaths than day 2.\n- We combine six years because few infants die on any single day late in the first year. Over a single year, some days have fewer than 10 deaths, and the source hides numbers that small to protect privacy.\n- The data starts in 2019 because the source changed how it calculates a child\u2019s age at death that year. That year alone, the change moved 550 deaths from day 1 to day 0, so these two days are not fully comparable with earlier years.",
+      "origins": [
+        {
+          "producer": "National Center for Health Statistics",
+          "title": "Linked Birth / Infant Death Records (CDC WONDER)",
+          "description": "CDC WONDER is the online database of the Centers for Disease Control and Prevention (CDC). Its \u201cLinked Birth / Infant Death Records\u201d cover deaths of children under one year old in the United States whose mothers lived in the country. Each death certificate is linked to the child\u2019s birth certificate, which shows how old the child was and details about the birth and the mother. The data comes from the National Center for Health Statistics (NCHS), which compiles the birth and death records of all 50 states and the District of Columbia.\n\nIn 2024, 1.2% of infant deaths could not be linked to a birth certificate. NCHS gives the linked deaths a slightly higher weight to make up for them, so the totals include them too. Deaths of children born outside the 50 states and the District of Columbia are not included.\n\nFrom 2019 onward, NCHS calculates the age at death from the date and time of birth on the birth certificate. Before that, it used the age in the death records, based on the date of birth on the death certificate. The change moved some deaths from \u201c1 day\u201d to \u201c0 days\u201d, so NCHS says that these two ages are not fully comparable before and after 2019.",
+          "citation_full": "Centers for Disease Control and Prevention, National Center for Health Statistics. National Vital Statistics System, Linked Birth / Infant Deaths on CDC WONDER Online Database. Data are from the Linked Birth / Infant Deaths Records 2017-2024, as compiled from data provided by the 57 vital statistics jurisdictions through the Vital Statistics Cooperative Program.",
+          "attribution_short": "NCHS",
+          "url_main": "https://wonder.cdc.gov/lbd-current-expanded.html",
+          "date_accessed": "2026-12-15",
+          "date_published": "2026",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.cdc.gov/other/agencymaterials.html"
+          }
+        }
+      ],
+      "unit": "% of infant deaths",
+      "short_unit": "%",
+      "display": {
+        "name": "Cumulative share of infant deaths",
+        "numDecimalPlaces": 1
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "attribution_short": "NCHS",
+        "topic_tags": [
+          "Child & Infant Mortality"
+        ]
+      },
+      "description_processing": "We add up the deaths on each day since birth and divide them by all deaths in the first year of life."
+    }
+  }
+}

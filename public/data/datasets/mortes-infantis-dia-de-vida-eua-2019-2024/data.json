@@ -1,0 +1,268 @@
+{
+ "rows": [
+  {
+   "cat": "0",
+   "rate": 215.3,
+   "cum": 38.9,
+   "alt": true
+  },
+  {
+   "cat": "1",
+   "rate": 12.5,
+   "cum": 41.2,
+   "alt": false
+  },
+  {
+   "cat": "2",
+   "rate": 19.9,
+   "cum": 44.8,
+   "alt": false
+  },
+  {
+   "cat": "3",
+   "rate": 12.5,
+   "cum": 47.1,
+   "alt": false
+  },
+  {
+   "cat": "4",
+   "rate": 9.4,
+   "cum": 48.8,
+   "alt": false
+  },
+  {
+   "cat": "5",
+   "rate": 7.9,
+   "cum": 50.2,
+   "alt": false
+  },
+  {
+   "cat": "6",
+   "rate": 7.5,
+   "cum": 51.6,
+   "alt": false
+  },
+  {
+   "cat": "7",
+   "rate": 6.8,
+   "cum": 52.8,
+   "alt": false
+  },
+  {
+   "cat": "8",
+   "rate": 6.1,
+   "cum": 53.9,
+   "alt": false
+  },
+  {
+   "cat": "9",
+   "rate": 5.9,
+   "cum": 55,
+   "alt": false
+  },
+  {
+   "cat": "10",
+   "rate": 5.6,
+   "cum": 56,
+   "alt": false
+  },
+  {
+   "cat": "11",
+   "rate": 4.9,
+   "cum": 56.9,
+   "alt": false
+  },
+  {
+   "cat": "12",
+   "rate": 4.4,
+   "cum": 57.6,
+   "alt": false
+  },
+  {
+   "cat": "13",
+   "rate": 4,
+   "cum": 58.4,
+   "alt": false
+  },
+  {
+   "cat": "14",
+   "rate": 3.7,
+   "cum": 59,
+   "alt": false
+  },
+  {
+   "cat": "15",
+   "rate": 3.5,
+   "cum": 59.7,
+   "alt": false
+  },
+  {
+   "cat": "16",
+   "rate": 3.1,
+   "cum": 60.2,
+   "alt": false
+  },
+  {
+   "cat": "17",
+   "rate": 3.1,
+   "cum": 60.8,
+   "alt": false
+  },
+  {
+   "cat": "18",
+   "rate": 2.8,
+   "cum": 61.3,
+   "alt": false
+  },
+  {
+   "cat": "19",
+   "rate": 2.7,
+   "cum": 61.8,
+   "alt": false
+  },
+  {
+   "cat": "20",
+   "rate": 2.6,
+   "cum": 62.3,
+   "alt": false
+  },
+  {
+   "cat": "21",
+   "rate": 2.5,
+   "cum": 62.7,
+   "alt": false
+  },
+  {
+   "cat": "22",
+   "rate": 2.3,
+   "cum": 63.2,
+   "alt": false
+  },
+  {
+   "cat": "23",
+   "rate": 2.5,
+   "cum": 63.6,
+   "alt": false
+  },
+  {
+   "cat": "24",
+   "rate": 2.4,
+   "cum": 64,
+   "alt": false
+  },
+  {
+   "cat": "25",
+   "rate": 2.1,
+   "cum": 64.4,
+   "alt": false
+  },
+  {
+   "cat": "26",
+   "rate": 2.3,
+   "cum": 64.8,
+   "alt": false
+  },
+  {
+   "cat": "27",
+   "rate": 2.1,
+   "cum": 65.2,
+   "alt": false
+  }
+ ],
+ "views": [
+  {
+   "id": "rate",
+   "label": "Por dia",
+   "yLabel": "Mortes em cada dia de vida, por 100 mil nascimentos (EUA, 2019–2024)",
+   "unit": "",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "valueLabels": false,
+   "labelEvery": 1,
+   "labelEveryNarrow": 3,
+   "series": [
+    {
+     "key": "rate",
+     "label": "Mortes por 100 mil nascimentos",
+     "color": "--ink-3",
+     "altColor": "--accent-2",
+     "altLabel": "Dia do nascimento (primeiras 24 horas)"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "0",
+     "text": "Dia 0 (primeiras 24 horas): 215,3",
+     "short": "Dia 0: 215,3"
+    }
+   ]
+  },
+  {
+   "id": "cum",
+   "label": "Acumulado",
+   "yLabel": "Mortes até esse dia, em % de todas as mortes no primeiro ano de vida (EUA, 2019–2024)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "valueLabels": false,
+   "labelEvery": 1,
+   "labelEveryNarrow": 3,
+   "series": [
+    {
+     "key": "cum",
+     "label": "% acumulada das mortes no primeiro ano",
+     "color": "--ink-3",
+     "altColor": "--accent-2",
+     "altLabel": "Dia do nascimento (primeiras 24 horas)"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "0",
+     "text": "Dia 0: 38,9%",
+     "short": "38,9%"
+    },
+    {
+     "cat": "6",
+     "text": "1.ª semana: 51,6%",
+     "short": "51,6%"
+    },
+    {
+     "cat": "27",
+     "text": "28 dias: 65,2%",
+     "short": "65,2%"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "n": 365,
+  "births": 21918188,
+  "total": 121185,
+  "imr": 5.53,
+  "day0": 47189,
+  "day0share": 38.9,
+  "day0rate": 2.15,
+  "week1share": 51.6,
+  "month1share": 65.2,
+  "halfDay": 5,
+  "day0VsRestYear": 377.3,
+  "day0VsAfter": 377,
+  "after28": 42144,
+  "owidCum0": 38.939636,
+  "ptInf": "2.8,2.4,2.4,2.6,2.5,3",
+  "ptEneo": "1.2,1.1,1.2,1,1,1.2",
+  "ptNeo": "1.9,1.7,1.7,1.6,1.6,1.8",
+  "ptInfAvg": 2.6,
+  "ptEneoShare": 43,
+  "ptNeoShare": 66,
+  "ptInf24": 3,
+  "euInf24": 3.5
+ }
+}

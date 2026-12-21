@@ -1,0 +1,61 @@
+{
+  "short_name": "ice_sheet_mass_balance",
+  "title": "IMBIE 2021 Greenland and Antarctica dataset",
+  "description": "This dataset contains rates of mass change and cumulative mass change and their associated uncertainty for the Antarctic Ice Sheet and the Greenland Ice Sheet between 1992 and 2020. The data are reconciled estimates of mass balance from three independent satellite-based techniques: altimetry, gravimetry and input-output method.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "imbie",
+    "short_name": "ice_sheet_mass_balance",
+    "title": "IMBIE 2021 Greenland and Antarctica dataset",
+    "description": "This dataset contains rates of mass change and cumulative mass change and their associated uncertainty for the Antarctic Ice Sheet and the Greenland Ice Sheet between 1992 and 2020. The data are reconciled estimates of mass balance from three independent satellite-based techniques: altimetry, gravimetry and input-output method.",
+    "is_public": true,
+    "version": "2024-01-02",
+    "non_redistributable": false,
+    "source_checksum": "a7a7f1798c506e8dcdb5c9cd513af180"
+  },
+  "primary_key": [
+    "location",
+    "date"
+  ],
+  "fields": {
+    "location": {},
+    "date": {},
+    "cumulative_ice_sheet_mass_balance": {
+      "title": "Cumulative mass balance (Gt)",
+      "origins": [
+        {
+          "producer": "Ice sheet Mass Balance Inter-comparison Exercise team",
+          "title": "IMBIE 2021 Greenland and Antarctica dataset",
+          "description": "This dataset contains rates of mass change and cumulative mass change and their associated uncertainty for the Antarctic Ice Sheet and the Greenland Ice Sheet between 1992 and 2020. The data are reconciled estimates of mass balance from three independent satellite-based techniques: altimetry, gravimetry and input-output method.",
+          "title_snapshot": "IMBIE 2021 Greenland and Antarctica dataset - Antarctica",
+          "citation_full": "Ice sheet Mass Balance Inter-comparison Exercise team (IMBIE) - Antarctic and Greenland Ice Sheet mass balance 1992-2020 for IPCC AR6 (2021).\n\nShepherd, A., Ivins, E., Rignot, E., Smith, B., van den Broeke, M., Velicogna, I., Whitehouse, P., Briggs, K., Joughin, I., Krinner, G., Nowicki, S., Payne, A., Scambos, T., Schlegel, N., A, G., Agosta, C., Ahlstr\u00f8m, A., Babonis, G., Barletta, V., \u2026 Wuite, J. (2021). Antarctic and Greenland Ice Sheet mass balance 1992-2020 for IPCC AR6 (Version 1.0) [Data set]. UK Polar Data Centre, Natural Environment Research Council, UK Research & Innovation. https://doi.org/10.5285/77B64C55-7166-4A06-9DEF-2E400398E452\n\nThis work is an outcome of the Ice Sheet Mass Balance Inter-Comparison Exercise (IMBIE) supported by the ESA Climate Change Initiative and the NASA Cryosphere Program. Andrew Shepherd was additionally supported by a Royal Society Wolfson Research Merit Award and the UK Natural Environment Research Council Centre for Polar Observation and Modelling (cpom30001).",
+          "attribution_short": "IMBIE",
+          "url_main": "http://imbie.org/",
+          "url_download": "https://ramadda.data.bas.ac.uk/repository/entry/get/imbie_antarctica_2021_Gt.csv?entryid=synth%3A77b64c55-7166-4a06-9def-2e400398e452%3AL2ltYmllX2FudGFyY3RpY2FfMjAyMV9HdC5jc3Y%3D",
+          "date_accessed": "2024-01-02",
+          "date_published": "2021-03-15",
+          "license": {
+            "name": "Open Government Licence v3.0",
+            "url": "https://data.bas.ac.uk/full-record.php?id=GB/NERC/BAS/PDC/01477"
+          }
+        },
+        {
+          "producer": "Ice sheet Mass Balance Inter-comparison Exercise team",
+          "title": "IMBIE 2021 Greenland and Antarctica dataset",
+          "description": "This dataset contains rates of mass change and cumulative mass change and their associated uncertainty for the Antarctic Ice Sheet and the Greenland Ice Sheet between 1992 and 2020. The data are reconciled estimates of mass balance from three independent satellite-based techniques: altimetry, gravimetry and input-output method.",
+          "title_snapshot": "IMBIE 2021 Greenland and Antarctica dataset - Greenland",
+          "citation_full": "Ice sheet Mass Balance Inter-comparison Exercise team (IMBIE) - Antarctic and Greenland Ice Sheet mass balance 1992-2020 for IPCC AR6 (2021).\n\nShepherd, A., Ivins, E., Rignot, E., Smith, B., van den Broeke, M., Velicogna, I., Whitehouse, P., Briggs, K., Joughin, I., Krinner, G., Nowicki, S., Payne, A., Scambos, T., Schlegel, N., A, G., Agosta, C., Ahlstr\u00f8m, A., Babonis, G., Barletta, V., \u2026 Wuite, J. (2021). Antarctic and Greenland Ice Sheet mass balance 1992-2020 for IPCC AR6 (Version 1.0) [Data set]. UK Polar Data Centre, Natural Environment Research Council, UK Research & Innovation. https://doi.org/10.5285/77B64C55-7166-4A06-9DEF-2E400398E452\n\nThis work is an outcome of the Ice Sheet Mass Balance Inter-Comparison Exercise (IMBIE) supported by the ESA Climate Change Initiative and the NASA Cryosphere Program. Andrew Shepherd was additionally supported by a Royal Society Wolfson Research Merit Award and the UK Natural Environment Research Council Centre for Polar Observation and Modelling (cpom30001).",
+          "attribution_short": "IMBIE",
+          "url_main": "http://imbie.org/",
+          "url_download": "https://ramadda.data.bas.ac.uk/repository/entry/get/imbie_greenland_2021_Gt.csv?entryid=synth%3A77b64c55-7166-4a06-9def-2e400398e452%3AL2ltYmllX2dyZWVubGFuZF8yMDIxX0d0LmNzdg%3D%3D",
+          "date_accessed": "2024-01-02",
+          "date_published": "2021-03-15",
+          "license": {
+            "name": "Open Government Licence v3.0",
+            "url": "https://data.bas.ac.uk/full-record.php?id=GB/NERC/BAS/PDC/01477"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-21",
+ "number": 35,
+ "status": "publicada",
+ "opening": "Quatro histórias para segunda-feira: a Euribor voltou a subir, mas já só apanha menos de metade do crédito à habitação; em Portugal, os alimentos custam mais do que em Espanha e os restaurantes menos; o gelo que a Gronelândia e a Antártida perderam em três décadas; e as primeiras 24 horas de vida, as mais perigosas do primeiro ano.",
+ "lead": "credito-habitacao-taxa-variavel-2026",
+ "generatedAt": "2026-12-21T09:00:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. A API do INE não respondeu (ligação reiniciada no net-check), o que afastou as candidatas portuguesas que dependiam dele (emigração permanente, salários reais); das cerca de 15 candidatas avaliadas, as restantes tinham licença por confirmar, dados incompletos ou repetiam conjuntos já publicados (ver abaixo). Preferiu-se publicar menos a enfraquecer a seleção.",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas depois de correções obrigatórias (renegociações para taxa mista na peça do crédito, ano de início do detalhe dos preços, incerteza e rácio de aceleração no gelo, frase sobre metade das mortes infantis, posição de um rótulo no esquema da Chave). Na peça do gelo, os valores vêm da cópia da Our World in Data da série do IMBIE, porque o repositório original não abriu.",
+  "Mistura da edição: 2 peças de atualidade (Euribor e crédito à habitação, Eurostat de 17-12 e BPstat de 02-12; níveis de preços de 2025, Eurostat de 17-12) e 2 de descoberta. Comparações oficiais «Portugal e a Europa»: uma (preços). Fonte fora da estatística oficial: IMBIE (exercício científico sobre os mantos de gelo). Sem Portugal como ângulo principal: gelo e mortes infantis nos EUA (peça dos EUA desta semana). Tipos de gráfico: duas linhas, halteres e colunas.",
+  "Candidatas rejeitadas ou adiadas: militares e polícias nas missões da ONU (dados completos da ONU, mas sem licença indicada; o espelho no HDX foi recusado pelo proxy); capacidade de baterias na UE (Eurostat nrg_inf_bt, recolha nova e incompleta); produção de lítio 2020–2025 (repetiria o conjunto do USGS da peça de 23-11); diplomados em TIC (Portugal ainda sem 2025); robotáxis na Califórnia (já publicado a 30-11); remessas dos emigrantes (publicado a 07-12); custo de sequenciar um genoma e supercomputadores TOP500 (série parada ou licença ©); Nvidia (dados ©).",
+  "Acesso: no net-check falhou só a API do INE; o grapher da OWID respondeu. Domínios recusados que fizeram falta: ramadda.data.bas.ac.uk e data.bas.ac.uk (série original do IMBIE), essd.copernicus.org, orbit.dtu.dk e climate.esa.int (artigo e notícia do IMBIE), data.humdata.org (licença dos dados de capacetes azuis da ONU), www.americanscientist.org, sites.stat.washington.edu e statlit.org (texto de Wainer, para a Chave), www.cpuc.ca.gov, www.usgs.gov e www.sciencebase.gov."
+ ],
+ "pieces": [
+  {
+   "id": "credito-habitacao-taxa-variavel-2026",
+   "slug": "credito-habitacao-taxa-variavel-euribor-2018-2026",
+   "kind": "atualidade",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "linha",
+   "vizLabel": "Linhas mensais · duas séries, com cursor",
+   "interactive": true,
+   "title": "A Euribor a 12 meses subiu mais de um ponto em 2026. Hoje, menos de metade do crédito à habitação está a taxa variável",
+   "question": "Quanto do crédito à habitação em Portugal ainda acompanha a Euribor, agora que ela voltou a subir?",
+   "finding": "Em outubro de 2026, 44,7% do montante em dívida dos empréstimos para habitação própria permanente estava a taxa variável, contra 93,3% em dezembro de 2018. Nos contratos novos de cada mês, a taxa variável caiu de 86,5% para 11,0%. Entretanto, a Euribor a 12 meses subiu de 2,22% em fevereiro para 3,31% em novembro de 2026, o valor mais alto desde julho de 2024.",
+   "context": "Em Portugal, o crédito à habitação foi durante décadas quase todo a taxa variável, indexado à Euribor. Em 2026, os juros voltaram a subir: a média mensal da Euribor a 12 meses passou de 2,22% em fevereiro para 3,31% em novembro, segundo o Eurostat. Nos contratos novos a taxa variável, o juro médio subiu de 2,82% em março para 3,46% em outubro.",
+   "interpretation": "A viragem começou com a subida dos juros de 2022: em dezembro desse ano, 71,0% do montante dos contratos novos ainda era a taxa variável; em 2026, em média, 15,6%. Como os contratos antigos se amortizam, muitos foram renegociados para taxa mista e os novos são sobretudo a taxa fixa ou mista, a Euribor pesa hoje numa parte menor do crédito, que ainda ronda metade.",
+   "chart": {
+    "type": "lines",
+    "dataset": "credito-habitacao-taxa-variavel-2018-2026"
+   },
+   "period": "dez. 2018–out. 2026",
+   "unit": "% do montante",
+   "chartTitle": "Crédito à habitação própria permanente a taxa variável em Portugal (% do montante)",
+   "sources": [
+    {
+     "name": "Banco de Portugal, BPstat — série 12710774, montante de empréstimos à habitação própria permanente a taxa variável, saldos (%), atualizada a 02-12-2026",
+     "url": "https://bpstat.bportugal.pt/serie/12710774",
+     "accessed": "2026-12-21"
+    },
+    {
+     "name": "Banco de Portugal, BPstat — série 12710767, montante de novas operações de empréstimos à habitação própria permanente a taxa variável (%)",
+     "url": "https://bpstat.bportugal.pt/serie/12710767",
+     "accessed": "2026-12-21"
+    },
+    {
+     "name": "Banco de Portugal, BPstat — série 12710779, taxa de juro média das novas operações de habitação própria permanente a taxa variável",
+     "url": "https://bpstat.bportugal.pt/serie/12710779",
+     "accessed": "2026-12-21"
+    },
+    {
+     "name": "Eurostat — Money market interest rates, monthly data (irt_st_m), Euribor da zona euro, atualizado a 17-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/irt_st_m/default/table",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "method": [
+    "Percentagem do montante de empréstimos para habitação própria permanente contratados a taxa variável, segundo a classificação do Banco de Portugal: nos saldos (todos os contratos ainda por pagar, no fim de cada mês) e nas novas operações do mês. O restante montante está a taxa fixa ou mista. Os contratos a taxa mista passam a taxa variável no fim do período fixo, pelo que parte do crédito que hoje não acompanha a Euribor voltará a acompanhá-la. Mede-se o montante, não o número de famílias.",
+    "A Euribor é a média mensal publicada pelo Eurostat (administrada pelo European Money Markets Institute); o último mês disponível é novembro de 2026, enquanto as séries do Banco de Portugal terminam em outubro. A média de 2026 das novas operações é a média simples dos dez meses. Brutos em raw/credito-taxa-variavel/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-21",
+    "note": "Valores conferidos contra novas descargas do BPstat (séries 12710774, 12710767, 12710779) e do Eurostat irt_st_m, idênticas aos brutos; cálculos e o «máximo desde julho de 2024» confirmados; acrescentadas as renegociações para taxa mista à explicação da queda."
+   }
+  },
+  {
+   "id": "precos-portugal-espanha-2025",
+   "slug": "niveis-precos-portugal-espanha-ue-2025",
+   "kind": "atualidade",
+   "theme": "portugal",
+   "themeLabel": "Portugal",
+   "vizType": "halteres",
+   "vizLabel": "Halteres Espanha ↔ Portugal · 15 tipos de despesa, ordenação alternável",
+   "interactive": true,
+   "title": "Em 2025, os alimentos custaram em Portugal mais 6,7% do que em Espanha. Restaurantes e hotéis, menos 14%",
+   "question": "Em que é que Portugal é mais caro, e mais barato, do que a Espanha e a média da UE?",
+   "finding": "Em 2025, o nível de preços do consumo das famílias em Portugal ficou em 85,9, com a média da UE a valer 100 (Espanha: 89,0). Mas os alimentos ficaram acima da média, em 101,3 (Espanha: 94,9), tal como as bebidas não alcoólicas (108,6) e as alcoólicas (107,3). Restaurantes e alojamento ficaram em 74,0 (Espanha: 86,0). Portugal foi mais caro do que Espanha em 12 das 14 categorias detalhadas; só a saúde e os restaurantes e alojamento foram mais baratos.",
+   "context": "O Eurostat publicou a 17 de dezembro os níveis de preços de 2025, que comparam o custo de um mesmo cabaz de bens e serviços entre países, com a média da UE a valer 100. Em Portugal, o nível geral do consumo das famílias ficou nos 85,9, abaixo do espanhol. A média esconde, porém, diferenças grandes entre o que se compra numa loja e o que se paga por serviços.",
+   "interpretation": "Os bens que circulam no mercado único, como alimentos, combustíveis, carros ou computadores, tendem a ter preços próximos da média europeia; os serviços, feitos com trabalho local, ficam mais baratos onde os salários são mais baixos. Em Portugal, os bens ficaram em 91,1 e os serviços em 76,7. Nos alimentos, Portugal foi o 16.º mais caro dos 27; o Luxemburgo, o mais caro, chegou a 123,0.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "niveis-precos-portugal-espanha-2025"
+   },
+   "period": "2025",
+   "unit": "índice, UE27 = 100",
+   "chartTitle": "Níveis de preços de Portugal e de Espanha por tipo de despesa (média da UE = 100)",
+   "sources": [
+    {
+     "name": "Eurostat — Purchasing power parities, price level indices and real expenditures (prc_ppp_ind_1), atualizado a 17-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table",
+     "accessed": "2026-12-21"
+    },
+    {
+     "name": "Eurostat — metadados das paridades de poder de compra (prc_ppp_esms)",
+     "url": "https://ec.europa.eu/eurostat/cache/metadata/en/prc_ppp_esms.htm",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "method": [
+    "Índices de nível de preços (PLI) em relação à média da UE27, calculados pelo programa Eurostat-OCDE de paridades de poder de compra a partir de inquéritos de preços a produtos comparáveis. As categorias seguem a classificação COICOP 2018, que só tem detalhe a partir de 2022; «consumo das famílias» é a despesa de consumo final das famílias. Escolheram-se 14 categorias detalhadas que cobrem os principais tipos de despesa; ficaram de fora a habitação (que inclui rendas imputadas), a informação e comunicação no seu conjunto (que em Portugal passa de 108,5 em 2024 para 90,2 em 2025) e os bens e serviços diversos.",
+    "Os níveis de preços não medem o custo de vida de uma família concreta nem a inflação: comparam preços entre países num mesmo ano. O Eurostat avisa que os índices têm margens de erro e que diferenças pequenas entre países devem ser lidas com cautela. A escala do gráfico começa em 60. Brutos em raw/niveis-precos-2025/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-21",
+    "note": "Índices de nível de preços conferidos contra nova descarga do Eurostat prc_ppp_ind_1 (idêntica ao bruto); diferenças, contagem de 12 em 14 categorias e 16.º mais caro em 27 recalculados; corrigido o início do detalhe COICOP 2018 (2022)."
+   }
+  },
+  {
+   "id": "gelo-gronelandia-antartida-1992-2020",
+   "slug": "perda-gelo-gronelandia-antartida-imbie-1992-2020",
+   "kind": "descoberta",
+   "theme": "ciencia",
+   "themeLabel": "Ciência",
+   "vizType": "linha",
+   "vizLabel": "Linhas mensais acumuladas · três séries, com cursor",
+   "interactive": true,
+   "title": "Em 29 anos, a Gronelândia e a Antártida perderam 7 563 mil milhões de toneladas de gelo. Mais de metade desde 2010",
+   "question": "Quanto gelo perderam os dois grandes mantos de gelo do planeta desde que há medições por satélite, e a perda está a acelerar?",
+   "finding": "Entre janeiro de 1992 e dezembro de 2020, o manto de gelo da Gronelândia perdeu 4 892 mil milhões de toneladas e o da Antártida 2 671, num total de 7 563. Mais de metade (58%) desapareceu nos últimos onze anos da série, de 2010 a 2020. O ritmo médio passou de 105 mil milhões de toneladas por ano em 1992–1996 para 372 em 2016–2020, três vezes e meia o ritmo inicial.",
+   "context": "A Gronelândia e a Antártida têm as maiores massas de gelo do planeta; o que perdem acaba no oceano. O IMBIE, exercício científico apoiado pela Agência Espacial Europeia e pela NASA, junta as estimativas de três técnicas de satélite (altimetria, gravimetria e o balanço entre a neve acumulada e o gelo descarregado no mar) numa única série mensal, que termina em 2020 e foi usada no sexto relatório do IPCC.",
+   "interpretation": "A Gronelândia explica 65% da perda total. Segundo os autores do IMBIE, os 29 anos de perda subiram o nível médio do mar em cerca de 21 milímetros. Parece pouco, mas cada milímetro exige 360 mil milhões de toneladas de gelo, e o ritmo do fim da série é mais do triplo do ritmo do início. A série atualizada, quando sair, dirá se a aceleração continuou depois de 2020.",
+   "chart": {
+    "type": "lines",
+    "dataset": "gelo-gronelandia-antartida-1992-2020"
+   },
+   "period": "jan. 1992–dez. 2020",
+   "unit": "mil milhões de toneladas (Gt)",
+   "chartTitle": "Variação acumulada da massa de gelo da Gronelândia e da Antártida desde 1992 (mil milhões de toneladas)",
+   "sources": [
+    {
+     "name": "IMBIE (Ice Sheet Mass Balance Inter-comparison Exercise) — Antarctic and Greenland Ice Sheet mass balance 1992–2020 for IPCC AR6, UK Polar Data Centre (2021), Open Government Licence v3.0",
+     "url": "https://doi.org/10.5285/77B64C55-7166-4A06-9DEF-2E400398E452",
+     "accessed": "2026-12-21"
+    },
+    {
+     "name": "Otosaka, I. N. et al. (2023), «Mass balance of the Greenland and Antarctic ice sheets from 1992 to 2020», Earth System Science Data 15, 1597–1616",
+     "url": "https://essd.copernicus.org/articles/15/1597/2023/",
+     "accessed": "2026-12-21"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, tabela imbie/ice_sheet_mass_balance (cópia)",
+     "url": "https://catalog.ourworldindata.org/garden/imbie/2024-01-02/ice_sheet_mass_balance/ice_sheet_mass_balance.meta.json",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "method": [
+    "Variação acumulada da massa de cada manto de gelo desde janeiro de 1992, em gigatoneladas (mil milhões de toneladas), estimativa conciliada do IMBIE a partir de altimetria, gravimetria e do método de entradas e saídas. O total é a soma das duas séries. A parte desde 2010 compara a perda acumulada entre dezembro de 2009 e dezembro de 2020 com a perda de 1992–2020; os ritmos de 1992–1996 e 2016–2020 são a perda acumulada em cada período de cinco anos a dividir por cinco. As estimativas têm incertezas (no artigo, 21,0 ± 1,9 mm de subida do mar, cerca de 9%) que o gráfico não mostra.",
+    "A subida do nível do mar (cerca de 21 mm) e a equivalência de cerca de 360 Gt por milímetro são as do artigo de Otosaka et al. (2023), não foram recalculadas. A série termina em 2020; dados de um exercício que ainda não publicou atualização servem aqui como série histórica. Os valores foram tirados da cópia da Our World in Data, porque o repositório do UK Polar Data Centre não abriu nesta sessão. Brutos em raw/gelo-imbie/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-21",
+    "note": "Série conferida contra a cópia atual da OWID (idêntica ao bruto) e cálculos refeitos; 21 mm e 105/372 Gt por ano confirmados por pesquisa no resumo do artigo; corrigida a incerteza (cerca de 9%). O repositório original do UK Polar Data Centre e o artigo não abriram nesta sessão."
+   }
+  },
+  {
+   "id": "mortes-infantis-primeiro-dia-eua",
+   "slug": "mortes-bebes-dia-de-vida-eua-2019-2024",
+   "kind": "descoberta",
+   "theme": "saude",
+   "themeLabel": "Saúde",
+   "vizType": "colunas",
+   "vizLabel": "Colunas por dia de vida · duas vistas (por dia e acumulado)",
+   "interactive": true,
+   "title": "Nos EUA, quase quatro em cada dez mortes de bebés no primeiro ano de vida acontecem nas primeiras 24 horas",
+   "question": "Em que momento do primeiro ano de vida morrem os bebés que não chegam a fazer um ano?",
+   "finding": "Entre 2019 e 2024, morreram nos EUA 121 185 crianças antes de fazerem um ano, 5,53 por mil nascimentos. Destas, 47 189 (38,9%) morreram nas primeiras 24 horas de vida; na primeira semana (dias 0 a 6) já tinham acontecido 51,6% das mortes do primeiro ano e, nos primeiros 28 dias, 65,2%. Nas primeiras 24 horas morrem 377 vezes mais bebés do que, em média, em cada dia depois do primeiro mês.",
+   "context": "O registo que liga as certidões de nascimento às de óbito nos EUA, mantido pelo Centro Nacional de Estatísticas de Saúde (NCHS), permite saber com quantos dias de vida morreu cada bebé. A Our World in Data somou os anos de 2019 a 2024, porque nos dias mais tardios do primeiro ano há tão poucas mortes que os números de um só ano ficam ocultos por razões de privacidade.",
+   "interpretation": "O padrão não é só americano: em Portugal, entre 2019 e 2024, cerca de dois terços da mortalidade infantil corresponderam ao primeiro mês de vida, segundo cálculos a partir do Eurostat, embora a taxa portuguesa (entre 2,4 e 3,0 por mil) seja cerca de metade da dos EUA. A mortalidade infantil, indicador clássico de desenvolvimento, depende sobretudo do parto e dos primeiros dias.",
+   "chart": {
+    "type": "columns",
+    "dataset": "mortes-infantis-dia-de-vida-eua-2019-2024"
+   },
+   "period": "2019–2024 (soma dos seis anos)",
+   "unit": "mortes por 100 mil nascimentos",
+   "chartTitle": "Mortes de bebés nos primeiros 28 dias de vida, por dia, nos EUA (por 100 mil nascimentos)",
+   "sources": [
+    {
+     "name": "CDC, National Center for Health Statistics — Linked Birth / Infant Death Records 2019–2024, CDC WONDER (domínio público)",
+     "url": "https://wonder.cdc.gov/lbd-current-expanded.html",
+     "accessed": "2026-12-21"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, tabela cdc/infant_deaths_by_day_of_life (cópia, soma de 2019–2024)",
+     "url": "https://catalog.ourworldindata.org/garden/cdc/2026-12-15/infant_deaths_by_day_of_life/infant_deaths_by_day_of_life.meta.json",
+     "accessed": "2026-12-21"
+    },
+    {
+     "name": "Eurostat — Infant mortality rates (demo_minfind), Portugal, atualizado a 26-11-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_minfind/default/table",
+     "accessed": "2026-12-21"
+    }
+   ],
+   "method": [
+    "Mortes de crianças com menos de um ano, filhos de mães residentes nos EUA, por idade em dias, somadas de 2019 a 2024, a dividir pelos 21 918 188 nascimentos do mesmo período. O dia 0 são as primeiras 24 horas depois do nascimento; a partir daí os dias seguem o calendário, pelo que o dia 1 dura, em média, cerca de meio dia, o que explica ter menos mortes do que o dia 2. A comparação com «depois do primeiro mês» usa a média diária dos dias 28 a 364.",
+    "Portugal: taxas de mortalidade infantil (menos de um ano), neonatal (menos de 28 dias) e neonatal precoce (menos de 7 dias) por mil nados-vivos, do Eurostat; a parte do primeiro mês é a soma das taxas neonatais de 2019 a 2024 a dividir pela soma das taxas infantis (66%), uma aproximação, porque as taxas vêm arredondadas a uma casa decimal. As definições de idade em dias não são idênticas às do NCHS. Brutos em raw/mortes-infantis-dia/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-21",
+    "note": "Contagens conferidas contra a cópia atual da OWID dos dados CDC WONDER (idêntica ao bruto) e taxas de Portugal contra nova descarga do Eurostat demo_minfind; percentagens e rácio de 377 recalculados; corrigida a frase sobre metade das mortes. wonder.cdc.gov não foi consultado diretamente."
+   }
+  }
+ ],
+ "chave": {
+  "id": "lei-dos-pequenos-numeros",
+  "axis": "pensamento",
+  "axisLabel": "Pensamento crítico e modelos mentais",
+  "certainty": "Consenso estatístico",
+  "title": "A lei dos pequenos números",
+  "concept": "A lei dos pequenos números é a tendência para esperar que uma amostra pequena se pareça com a população de onde vem tanto como uma grande. Na prática, os grupos pequenos produzem, só por acaso, resultados mais extremos, nos dois sentidos.",
+  "lesson": [
+   "Nos EUA, os condados com a taxa de cancro do rim mais baixa são sobretudo rurais, pouco povoados e situados no Midwest, no Sul e no Oeste. Apetece explicar: ar limpo, vida calma. O problema é que os condados com a taxa mais alta têm exatamente o mesmo perfil. O caso, analisado por Howard Wainer em 2007, mostra que a explicação não estava na vida rural.",
+   "Estava na dimensão. Num condado pequeno, um ou dois casos a mais mudam muito a taxa; numa cidade grande, quase nada. Abraham de Moivre descreveu em 1730 a regra por trás disto: a variação de uma média encolhe na proporção da raiz quadrada do tamanho da amostra. Dez lançamentos de uma moeda dão sete ou mais caras cerca de uma vez em seis; mil lançamentos quase nunca dão setecentas.",
+   "Amos Tversky e Daniel Kahneman deram nome ao fenómeno em 1971, ao mostrar que até psicólogos com formação em estatística confiavam demasiado em amostras pequenas. A ressalva honesta é que nem todo o resultado extremo de um grupo pequeno é acaso: a dimensão aumenta o ruído, mas não exclui uma causa real. Separar as duas coisas exige comparar com o que o acaso, sozinho, produziria num grupo daquele tamanho."
+  ],
+  "diagram": {
+   "title": "O funil do acaso",
+   "svg": "<svg viewBox=\"0 0 340 250\" role=\"img\" aria-label=\"Esquema ilustrativo em forma de funil. O eixo horizontal representa a dimensão de cada grupo, de pequeno à esquerda a grande à direita; o eixo vertical representa a taxa observada em cada grupo. Uma linha horizontal tracejada ao meio marca a taxa média verdadeira. Os pontos dos grupos pequenos, à esquerda, espalham-se muito acima e muito abaixo da média, e por isso ocupam tanto os lugares mais altos como os mais baixos. Os pontos dos grupos grandes, à direita, ficam encostados à média. Duas linhas curvas, que se aproximam da média da esquerda para a direita, desenham o funil do que o acaso produz sozinho.\"><defs><marker id=\"chave-seta-pn\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><text x=\"10\" y=\"16\" font-size=\"11\" fill=\"var(--key-ink-2)\">Taxa observada em cada grupo</text><line x1=\"30\" y1=\"26\" x2=\"30\" y2=\"200\" stroke=\"var(--key-rule)\"/><line x1=\"30\" y1=\"200\" x2=\"330\" y2=\"200\" stroke=\"var(--key-rule)\" marker-end=\"url(#chave-seta-pn)\"/><path d=\"M34,32 C80,80 160,100 326,104\" fill=\"none\" stroke=\"var(--key-acc)\"/><path d=\"M34,188 C80,140 160,120 326,116\" fill=\"none\" stroke=\"var(--key-acc)\"/><line x1=\"30\" y1=\"110\" x2=\"326\" y2=\"110\" stroke=\"var(--key-ink)\" stroke-dasharray=\"4 3\"/><text x=\"326\" y=\"138\" text-anchor=\"end\" font-size=\"10.5\" fill=\"var(--key-ink)\">média verdadeira</text><g fill=\"var(--key-ink-2)\"><circle cx=\"44\" cy=\"40\" r=\"3.5\"/><circle cx=\"50\" cy=\"178\" r=\"3.5\"/><circle cx=\"58\" cy=\"62\" r=\"3.5\"/><circle cx=\"62\" cy=\"160\" r=\"3.5\"/><circle cx=\"70\" cy=\"92\" r=\"3.5\"/><circle cx=\"76\" cy=\"140\" r=\"3.5\"/><circle cx=\"90\" cy=\"80\" r=\"3.5\"/><circle cx=\"98\" cy=\"134\" r=\"3.5\"/><circle cx=\"120\" cy=\"96\" r=\"3.5\"/><circle cx=\"130\" cy=\"124\" r=\"3.5\"/><circle cx=\"160\" cy=\"102\" r=\"3.5\"/><circle cx=\"176\" cy=\"117\" r=\"3.5\"/><circle cx=\"210\" cy=\"106\" r=\"3.5\"/><circle cx=\"240\" cy=\"113\" r=\"3.5\"/><circle cx=\"270\" cy=\"108\" r=\"3.5\"/><circle cx=\"300\" cy=\"111\" r=\"3.5\"/></g><rect x=\"36\" y=\"30\" width=\"44\" height=\"18\" fill=\"rgba(200,144,42,.16)\"/><text x=\"86\" y=\"43\" font-size=\"10.5\" fill=\"var(--key-ink)\">os «melhores»</text><rect x=\"36\" y=\"168\" width=\"44\" height=\"18\" fill=\"rgba(200,144,42,.16)\"/><text x=\"86\" y=\"181\" font-size=\"10.5\" fill=\"var(--key-ink)\">os «piores»</text><text x=\"34\" y=\"218\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">grupos pequenos</text><text x=\"326\" y=\"218\" text-anchor=\"end\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">grupos grandes</text><text x=\"170\" y=\"240\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">Dimensão do grupo (habitantes, alunos, doentes…)</text></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais. Quanto mais pequeno o grupo, mais a sua taxa se afasta da média só por acaso, para cima ou para baixo."
+  },
+  "aside": "Nos anos 2000, a Fundação Bill e Melinda Gates investiu em escolas pequenas nos EUA, em parte porque muitas das escolas com melhores resultados eram pequenas. Howard Wainer mostrou que as escolas pequenas também abundavam entre as piores e escreveu, em 2007, que se tinham gasto, somando a fundação e outros financiadores, «mais de mil milhões de dólares» numa teoria baseada na ignorância da equação de De Moivre.",
+  "application": "O efeito aparece nos rankings de escolas, de hospitais e de concelhos, em que os primeiros e os últimos lugares tendem a ser ocupados por unidades pequenas; nas classificações de restaurantes ou de produtos com poucas avaliações; nos estudos com poucos participantes que anunciam efeitos grandes; e nas taxas de doença ou de criminalidade de freguesias com poucos habitantes, que oscilam muito de ano para ano.",
+  "motto": "Nos grupos pequenos, o acaso fala mais alto.",
+  "sources": [
+   {
+    "name": "Wainer, H. (2007), «The Most Dangerous Equation», American Scientist 95 (3): 249–256",
+    "url": "https://www.americanscientist.org/article/the-most-dangerous-equation",
+    "accessed": "2026-12-21"
+   },
+   {
+    "name": "Tversky, A. e Kahneman, D. (1971), «Belief in the law of small numbers», Psychological Bulletin 76 (2): 105–110",
+    "url": "https://doi.org/10.1037/h0031322",
+    "accessed": "2026-12-21"
+   },
+   {
+    "name": "Kahneman, D. (2011), «Thinking, Fast and Slow», capítulo 10, «The Law of Small Numbers» (Farrar, Straus and Giroux)",
+    "url": "https://us.macmillan.com/books/9780374533557/thinkingfastandslow",
+    "accessed": "2026-12-21"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: a regra estatística (o erro-padrão de uma média é o desvio-padrão a dividir pela raiz quadrada do tamanho da amostra) é matemática consensual; a tendência para a ignorar foi documentada por Tversky e Kahneman (1971) e repetidamente depois. O exemplo do cancro do rim é o de Wainer (2007), retomado por Kahneman (2011); a probabilidade de sete ou mais caras em dez lançamentos (176 em 1 024, 17,2%) foi calculada para esta rubrica.",
+   "Os textos originais não abriram neste ambiente (americanscientist.org e doi.org recusados pelo proxy); os factos foram conferidos por pesquisa. A frase sobre a Fundação Gates cita a avaliação de Wainer, não uma contabilidade da fundação."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-21",
+   "note": "Factos (Wainer 2007, De Moivre 1730, Tversky e Kahneman 1971, citação sobre as escolas pequenas) confirmados por pesquisa em fontes secundárias e excertos, porque os textos originais não abriram; probabilidade da moeda recalculada; rotação de eixos e regras do esquema conferidas; corrigida a posição de um rótulo do esquema."
+  }
+ }
+}
