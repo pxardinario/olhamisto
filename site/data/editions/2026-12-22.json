@@ -1,0 +1,247 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-22",
+ "number": 36,
+ "status": "publicada",
+ "opening": "Quatro histórias para terça-feira: em nenhum país da UE se bebe álcool todos os dias tanto como em Portugal; os autocarros elétricos já são quase um quarto dos novos na UE; a pobreza extrema do mundo concentra-se cada vez mais na África subsariana; e o país que em 1960 produzia um terço de Portugal e hoje produz mais.",
+ "lead": "alcool-diario-portugal-ue-2025",
+ "generatedAt": "2026-12-22T09:00:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. Das cerca de 15 candidatas avaliadas, a quinta prevista, sobre o rendimento do trigo em Inglaterra desde 1275, foi retirada antes da produção: os valores de 1275 a 1855 vêm de Broadberry et al. (2015), «British Economic Growth, 1270–1870», e os metadados da Our World in Data indicam direitos reservados dos autores e da Cambridge University Press, sem licença aberta. As restantes repetiam temas recentes ou tinham dados frágeis (ver abaixo). Preferiu-se publicar menos a enfraquecer a seleção.",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas depois de correções obrigatórias (ano em que a Coreia do Sul passou Portugal: primeiro em 1996, de vez em 2001; período da frase sobre a pobreza fora da África subsariana; nota sobre 2014 e definição de autocarro elétrico; lema da Chave). Na peça do PIB, os valores vêm da cópia da Our World in Data do Maddison Project, porque o ficheiro original não abriu; conferidos contra nova descarga e com licença confirmada nos metadados.",
+  "Mistura da edição: 2 peças de atualidade (consumo diário de álcool, EU-SILC 2025, e autocarros elétricos, ambos do Eurostat atualizados a 17-12) e 2 de descoberta (pobreza extrema por região, Banco Mundial PIP de setembro de 2026; PIB por habitante de Portugal e da Coreia do Sul desde 1950). Comparações oficiais «Portugal e a Europa»: duas (álcool e autocarros). Fonte fora da estatística oficial: Maddison Project Database (base académica da Universidade de Groningen). Sem Portugal como ângulo principal: pobreza extrema. Tipos de gráfico: barras (2), colunas (1), linhas (1).",
+  "Candidatas rejeitadas ou adiadas: rendimento do trigo em Inglaterra desde 1275 (licença, ver acima); importações de gás russo pela UE até outubro de 2026 (nrg_ti_gasm: o agregado da UE inclui comércio intra-UE e tem meses sem todos os países, o mesmo bloqueio de 20-11); uso de IA generativa em 2026 (isoc_ai_iaiu: tema já publicado a 13-11 e 02-12); licenças de construção em novembro (sts_cobp_m: muitas peças de habitação nas últimas semanas); balanços energéticos de 2025 (nrg_bal_s: muitas peças de energia); pessoas que nunca usaram a Internet em 2026 (isoc_ci_ifp_iu: seria a terceira comparação Portugal–UE); desemprego jovem de novembro (une_rt_m: idem); diplomados estrangeiros (educ_uoe_mobg: tema publicado a 20-11); preços de importação nos EUA em novembro (tema interno dos EUA, já com uma peça dos EUA esta semana).",
+  "Acesso: no net-check falharam a API do INE (ligação reiniciada) e o Zenodo (tempo esgotado); o grapher e o catálogo da OWID e a API do Banco Mundial (PIP) responderam. Domínios recusados que fizeram falta: dataverse.nl e www.rug.nl (ficheiro original do Maddison Project; usou-se a cópia da OWID), warwick.ac.uk (dados de Broadberry et al., candidata do trigo), news.gallup.com (fontes de uma Chave alternativa sobre o efeito de união em torno da bandeira, abandonada), theicct.org (pormenor das alterações de 2026 às regras de CO₂ dos pesados; usou-se a página da Comissão Europeia). O PDF da resolução 76/262 em digitallibrary.un.org não descarregou (resposta vazia); a Chave cita a notícia da UN News."
+ ],
+ "pieces": [
+  {
+   "id": "alcool-diario-portugal-ue-2025",
+   "slug": "alcool-todos-os-dias-portugal-ue-2025",
+   "kind": "atualidade",
+   "theme": "saude",
+   "themeLabel": "Saúde",
+   "vizType": "barras",
+   "vizLabel": "Barras horizontais · quatro grupos, ordenação alternável",
+   "interactive": true,
+   "title": "Em Portugal, 16% das pessoas bebem álcool todos os dias, mais do triplo da média da UE. Entre os homens dos 65 aos 74 anos, metade",
+   "question": "Com que frequência se bebe álcool em Portugal, comparado com o resto da UE?",
+   "finding": "Em 2025, 16,0% das pessoas com 16 ou mais anos em Portugal disseram beber álcool todos os dias, o valor mais alto da UE, contra 4,8% na média europeia e 7,9% em Itália, o segundo país. Entre os homens dos 65 aos 74 anos, a percentagem chega a 50,4%.",
+   "context": "O inquérito europeu às condições de vida (EU-SILC) perguntou em 2022 e em 2025 com que frequência cada pessoa bebe bebidas alcoólicas. Nos resultados de 2025, atualizados pelo Eurostat a 17 de dezembro, Portugal volta a estar no topo da UE: 16,0% bebem todos os dias, mais do triplo da média europeia (4,8%) e o dobro de Itália (7,9%), o segundo país da lista.",
+   "interpretation": "O hábito diário é sobretudo masculino e das idades mais altas: bebem todos os dias 26,4% dos homens e 6,7% das mulheres, 0,6% dos jovens dos 16 aos 24 anos e 30,3% de quem tem entre 65 e 74 anos. Face a 2022, a percentagem desceu de 19,3% para 16,0%. E 37,0% das pessoas em Portugal não beberam nos últimos 12 meses, contra 33,5% na UE.",
+   "chart": {
+    "type": "bars",
+    "dataset": "alcool-diario-ue-2025"
+   },
+   "period": "2025",
+   "unit": "% da população",
+   "chartTitle": "Pessoas que bebem álcool todos os dias, por país da UE (% da população com 16 ou mais anos)",
+   "sources": [
+    {
+     "name": "Eurostat — Person distribution by frequency of alcohol consumption, sex, age and risk of poverty or social exclusion situation (ilc_hch23), EU-SILC 2022 e 2025, atualizado a 17-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/ilc_hch23/default/table",
+     "accessed": "2026-12-22"
+    }
+   ],
+   "method": [
+    "Percentagem de pessoas que, no inquérito EU-SILC, disseram beber bebidas alcoólicas «todos os dias» (frequência «Every day»), entre cinco respostas possíveis (todos os dias, todas as semanas, todos os meses, menos de uma vez por mês, nunca ou não nos últimos 12 meses). Mede a frequência declarada pelos próprios, não a quantidade bebida, e não permite medir o consumo excessivo. População com 16 ou mais anos; nos grupos etários, as idades do Eurostat.",
+    "Valores de 2025 sem marcas para Portugal; a Chéquia e a Polónia têm marca «u» (baixa fiabilidade) e a Lituânia «p» (provisório). O valor da UE de 2022 (6,7%) é uma estimativa do Eurostat (marca «e»). A comparação 2022–2025 usa o mesmo inquérito e a mesma pergunta. Brutos em raw/alcool-diario-ue/; transformação em tools/prepare-2026-12-22.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-22",
+    "note": "Valores conferidos contra nova descarga do Eurostat ilc_hch23 (idêntica ao bruto): os 27 países e a UE nas quatro vistas, rácios, marcas e comparação com 2022. Sem correções."
+   }
+  },
+  {
+   "id": "autocarros-eletricos-ue-2025",
+   "slug": "autocarros-novos-eletricos-ue-2025",
+   "kind": "atualidade",
+   "theme": "tecnologia",
+   "themeLabel": "Tecnologia",
+   "vizType": "barras",
+   "vizLabel": "Barras horizontais · duas vistas, ordenação alternável",
+   "interactive": true,
+   "title": "Quase um em cada quatro autocarros novos na UE já é elétrico. Em 2019, nem um em 25",
+   "question": "A que ritmo os autocarros elétricos estão a substituir os a gasóleo na UE, e onde fica Portugal?",
+   "finding": "Em 2025, 24,2% dos autocarros novos registados na UE (10 011 de 41 356) eram elétricos, contra 3,9% em 2019. Nos Países Baixos e na Dinamarca, mais de sete em cada dez; em Portugal, 20,8% (232 de 1 113), 14.º lugar entre os 27.",
+   "context": "A UE fixou metas próprias para os autocarros: segundo a Comissão Europeia, as regras de emissões de CO₂ dos veículos pesados revistas em 2024 exigem que 90% dos autocarros urbanos novos sejam de emissões zero a partir de 2030, e todos a partir de 2035. Os registos de 2025, atualizados pelo Eurostat a 17 de dezembro, mostram como vai a transição em cada país.",
+   "interpretation": "A subida é rápida, mas desigual: Países Baixos (71,9%), Dinamarca (71,5%) e Roménia (56,7%) já passaram metade, enquanto Espanha (11,0%) e França (10,7%) ficam perto de um em dez. Em Portugal, com cerca de mil autocarros novos por ano, a percentagem oscila muito: 38,8% em 2023, 9,2% em 2024 e 20,8% em 2025. Somados os três anos, 23,5%, acima da UE (19,0%).",
+   "chart": {
+    "type": "bars",
+    "dataset": "autocarros-eletricos-ue-2025"
+   },
+   "period": "2025 (e 2023–2025)",
+   "unit": "% dos autocarros novos",
+   "chartTitle": "Autocarros novos elétricos, por país da UE (% dos autocarros novos registados)",
+   "sources": [
+    {
+     "name": "Eurostat — New motor coaches, buses and trolley buses by type of motor energy (road_eqr_busmot), 2013–2025, atualizado a 17-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqr_busmot/default/table",
+     "accessed": "2026-12-22"
+    },
+    {
+     "name": "Comissão Europeia, DG Ação Climática — «Reducing CO₂ emissions from heavy-duty vehicles» (metas para autocarros urbanos novos, Regulamento (UE) 2019/1242 alterado pelo Regulamento (UE) 2024/1610)",
+     "url": "https://climate.ec.europa.eu/areas-action/transport-decarbonisation/road-transport/lorries-buses-and-coaches_en",
+     "accessed": "2026-12-22"
+    }
+   ],
+   "method": [
+    "Percentagem de autocarros novos registados com motor elétrico («Electricity») no total de autocarros novos («Motor coaches, buses and trolley buses»), que junta autocarros urbanos, interurbanos e de turismo; o total inclui troleicarros, e o Eurostat não indica em que categoria de energia são contados. A meta europeia citada aplica-se só aos autocarros urbanos e conta todas as tecnologias de emissões zero (incluindo hidrogénio), pelo que a percentagem do gráfico não é diretamente comparável com ela. Híbridos e híbridos recarregáveis não contam como elétricos.",
+    "Portugal e França têm marca «b» (quebra de série) em 2025; vários países têm marca «i» (ver metadados). A UE não tem valor de autocarros elétricos em 2014. Como em muitos países se registam poucas centenas de autocarros por ano, uma encomenda muda muito a percentagem; a vista 2023–2025 é a soma dos elétricos dos três anos a dividir pela soma do total. Brutos em raw/autocarros-eletricos-ue/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-22",
+    "note": "Valores conferidos contra nova descarga do Eurostat road_eqr_busmot (a soma dos 27 países é igual ao agregado da UE) e meta europeia confirmada na página da Comissão. Corrigidas a nota sobre 2014 e a definição de «elétrico» (o Eurostat não indica onde conta os troleicarros)."
+   }
+  },
+  {
+   "id": "pobreza-extrema-africa-subsariana-1990-2026",
+   "slug": "pobreza-extrema-regioes-mundo-1990-2026",
+   "kind": "descoberta",
+   "theme": "sociedade",
+   "themeLabel": "Sociedade",
+   "vizType": "colunas",
+   "vizLabel": "Colunas empilhadas · duas vistas (milhões e % do total)",
+   "interactive": true,
+   "title": "Em 1990, um em cada sete pobres extremos do mundo vivia na África subsariana. Em 2026, mais de sete em cada dez",
+   "question": "Onde vivem hoje as pessoas em pobreza extrema, e como mudou o mapa desde 1990?",
+   "finding": "Segundo o Banco Mundial, o número de pessoas a viver com menos de 3 dólares por dia caiu de 2 300,6 milhões em 1990 para 810,9 milhões em 2026 (projeção). Na África subsariana, subiu de 320,6 para 586,2 milhões, e a região passou de 13,9% para 72,3% dos pobres extremos do mundo.",
+   "context": "Em junho de 2025, o Banco Mundial fixou a linha internacional de pobreza extrema em 3 dólares por pessoa e por dia, a preços e paridades de poder de compra de 2021. A atualização de setembro de 2026 da sua plataforma de pobreza (PIP) estima quantas pessoas vivem abaixo dessa linha em cada região, de 1990 a 2026; os dois últimos anos são projeções.",
+   "interpretation": "De 1990 a 2015, o número de pobres extremos no mundo caiu, em média, 52,1 milhões por ano, sobretudo na Ásia Oriental e na Ásia do Sul; de 2015 a 2026, 17,1 milhões. Fora da África subsariana, de 2015 a 2026, passou de 533,7 para 224,7 milhões. Na região, a percentagem de pobres desceu de 61,5% para 43,3%, mas a população cresceu tanto que o número aumentou.",
+   "chart": {
+    "type": "columns",
+    "dataset": "pobreza-extrema-regioes-1990-2026"
+   },
+   "period": "1990–2026",
+   "unit": "milhões de pessoas",
+   "chartTitle": "Pessoas a viver com menos de 3 dólares por dia, por região do mundo (milhões)",
+   "sources": [
+    {
+     "name": "Banco Mundial — Poverty and Inequality Platform (PIP), versão de 22-09-2026 (20260922, PPC de 2021), agregados regionais, linha de 3 dólares por dia (CC BY 4.0)",
+     "url": "https://pip.worldbank.org/",
+     "accessed": "2026-12-22"
+    },
+    {
+     "name": "Banco Mundial — «June 2025 Update to Global Poverty Lines» (ficha informativa de 05-06-2025)",
+     "url": "https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines",
+     "accessed": "2026-12-22"
+    }
+   ],
+   "method": [
+    "Pessoas que vivem em agregados com rendimento ou consumo por pessoa abaixo de 3 dólares por dia, em dólares internacionais a preços de 2021 (paridades de poder de compra), segundo os agregados regionais do Banco Mundial (API pip-grp, group_by=wb). As regiões somam o total mundial em todos os anos. «Resto do mundo» junta Europa e Ásia Central, América Latina e Caraíbas e América do Norte.",
+    "O Banco Mundial classifica 2025 e 2026 como «nowcast» (projeção a partir do crescimento económico) e vários anos de algumas regiões como estimativas com inquéritos de outros anos («projection»); o tipo do total mundial aparece na dica de cada coluna. A linha de 3 dólares substituiu em 2025 a de 2,15 dólares (PPC de 2017), pelo que estes números não são comparáveis com os publicados antes dessa data. Brutos em raw/pobreza-extrema-regioes/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-22",
+    "note": "Os 37 anos conferidos contra nova descarga da API PIP (versão 20260922); regiões somam o total mundial; linha de 3 dólares confirmada na ficha do Banco Mundial. Acrescentado o período (2015–2026) à frase sobre o resto do mundo."
+   }
+  },
+  {
+   "id": "pib-habitante-portugal-coreia-1950-2022",
+   "slug": "pib-por-habitante-portugal-coreia-do-sul-1950-2022",
+   "kind": "descoberta",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "linha",
+   "vizLabel": "Linhas anuais · escala logarítmica ⇄ linear, com cursor",
+   "interactive": true,
+   "title": "Em 1960, a Coreia do Sul produzia por habitante um terço do que Portugal. Em 2022, mais 42,5%",
+   "question": "Como é que um país mais pobre do que a média mundial em 1960 ultrapassou Portugal, e quando?",
+   "finding": "Segundo o Maddison Project, o PIB por habitante da Coreia do Sul era, em 1960, 32,8% do português (1 548 contra 4 712 dólares de 2011). A Coreia passou Portugal pela primeira vez em 1996, voltou a ficar abaixo de 1998 a 2000 e está à frente desde 2001; em 2022, produzia 41 321 dólares por habitante, mais 42,5% do que Portugal (28 992).",
+   "context": "Em 1960, sete anos depois do armistício que suspendeu a Guerra da Coreia, o PIB por habitante sul-coreano estava abaixo da média mundial; o português era 93,6% do espanhol. O Maddison Project Database, da Universidade de Groningen, reconstrói o PIB por habitante de cada país em dólares comparáveis no tempo e entre países, já descontadas a inflação e as diferenças de preços.",
+   "interpretation": "Entre 1950 e 2022, o PIB por habitante português multiplicou-se por 8,7 e o sul-coreano por 41,4. A diferença acentuou-se neste século: de 2000 a 2022, Portugal cresceu 24,0% e a Coreia 78,8%. Espanha, que a Coreia ultrapassou em 2011, também se afastou: o PIB por habitante português passou de 93,6% do espanhol em 1960 para 85,0% em 2022.",
+   "chart": {
+    "type": "lines",
+    "dataset": "pib-habitante-portugal-coreia-1950-2022"
+   },
+   "period": "1950–2022",
+   "unit": "dólares internacionais de 2011",
+   "chartTitle": "PIB por habitante em Portugal, na Coreia do Sul e em Espanha (dólares internacionais a preços de 2011)",
+   "sources": [
+    {
+     "name": "Maddison Project Database 2023, Universidade de Groningen — Bolt, J. e van Zanden, J. L. (2024), «Maddison style estimates of the evolution of the world economy: A new 2023 update», Journal of Economic Surveys (CC BY 4.0)",
+     "url": "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023",
+     "accessed": "2026-12-22"
+    },
+    {
+     "name": "Our World in Data — cópia: GDP per capita, Maddison Project Database (gráfico gdp-per-capita-maddison-project-database)",
+     "url": "https://ourworldindata.org/grapher/gdp-per-capita-maddison-project-database",
+     "accessed": "2026-12-22"
+    }
+   ],
+   "method": [
+    "PIB por habitante em dólares internacionais a preços de 2011, do Maddison Project Database 2023, que liga as paridades de poder de compra de 1990 e de 2011 para manter a série comparável no tempo. Os valores recentes podem diferir dos do FMI ou do Banco Mundial, que usam outras paridades. A série termina em 2022. «Coreia» é a Coreia do Sul. A média mundial de 1960 (4 404 dólares) é a do mesmo conjunto.",
+    "O ano em que a Coreia passa Portugal (2001) é o primeiro a partir do qual fica sempre à frente até 2022 (a Coreia já tinha estado à frente em 1996 e 1997); em 2000 estava ainda ligeiramente abaixo (23 108 contra 23 372). Usou-se a cópia da Our World in Data porque o repositório original (dataverse.nl) não abriu neste ambiente; a licença CC BY 4.0 da fonte consta dos metadados da OWID. Brutos em raw/pib-coreia-portugal/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-22",
+    "note": "Os 73 anos conferidos contra nova descarga da cópia da OWID e licença CC BY 4.0 confirmada nos metadados; o ficheiro original (dataverse.nl) não abriu. Corrigido o ano da ultrapassagem: a Coreia passou Portugal em 1996, voltou a ficar abaixo de 1998 a 2000 e está à frente desde 2001."
+   }
+  }
+ ],
+ "chave": {
+  "id": "direito-de-veto",
+  "axis": "geopolitica",
+  "axisLabel": "Geopolítica e história",
+  "certainty": "Consenso",
+  "title": "O direito de veto",
+  "concept": "No Conselho de Segurança da ONU, cada um dos cinco membros permanentes pode impedir sozinho a aprovação de uma decisão que não seja de procedimento, votando contra. É o direito de veto: basta um «não» de uma das cinco potências para que uma proposta caia, mesmo com o apoio de todos os outros.",
+  "lesson": [
+   "A 16 de fevereiro de 1946, a União Soviética votou contra uma proposta apresentada no Conselho de Segurança sobre uma carta das delegações do Líbano e da Síria, e a proposta caiu. Foi o primeiro veto da ONU. Até ao fim de outubro de 2026, os cinco membros permanentes, China, Estados Unidos, França, Reino Unido e Rússia (antes União Soviética), bloquearam assim 274 propostas.",
+   "A regra está no artigo 27.º da Carta: as decisões que não são de procedimento exigem nove votos em quinze, «incluindo os votos concordantes dos membros permanentes». Os redatores entenderam que as cinco potências, pelo papel na criação da ONU, continuariam decisivas para a paz e a segurança. Funciona como uma porta com cinco fechaduras, cada uma com a sua chave: basta uma ficar fechada.",
+   "Na prática, a regra é aplicada com mais folga do que o texto sugere: segundo a própria ONU, um membro permanente que se abstém não bloqueia a decisão. E o peso do veto é muito desigual: a Rússia, com a União Soviética, soma 164 vetos e os Estados Unidos 95, enquanto França e Reino Unido não vetam desde 1989. A contagem regista apenas as propostas que chegaram a votos."
+  ],
+  "diagram": {
+   "title": "Quando um «não» é um veto",
+   "svg": "<svg viewBox=\"0 0 340 262\" role=\"img\" aria-label=\"Esquema ilustrativo de duas votações no Conselho de Segurança, com quinze membros: cinco permanentes, desenhados como quadrados, e dez eleitos, desenhados como círculos. Na primeira votação, catorze membros votam a favor e um membro permanente vota contra: a proposta não é aprovada, porque esse voto contra é um veto. Na segunda votação, nove membros votam a favor, cinco membros eleitos abstêm-se e um membro permanente também se abstém: a proposta é aprovada, porque tem os nove votos necessários e a abstenção de um membro permanente não conta como veto. Uma legenda em baixo explica as formas e o preenchimento.\"><text x=\"170\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink-2)\">Quinze votos, nove necessários</text><text x=\"20\" y=\"44\" font-size=\"11\" fill=\"var(--key-ink)\">1. Catorze a favor, um permanente contra</text><rect x=\"32\" y=\"60\" width=\"12\" height=\"12\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><rect x=\"51\" y=\"60\" width=\"12\" height=\"12\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><rect x=\"70\" y=\"60\" width=\"12\" height=\"12\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><rect x=\"89\" y=\"60\" width=\"12\" height=\"12\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"60\" width=\"12\" height=\"12\" fill=\"var(--key-acc)\" stroke=\"var(--key-acc)\" stroke-width=\"1.4\"/><circle cx=\"133\" cy=\"66\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"152\" cy=\"66\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"171\" cy=\"66\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"190\" cy=\"66\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"209\" cy=\"66\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"228\" cy=\"66\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"247\" cy=\"66\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"266\" cy=\"66\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"285\" cy=\"66\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"304\" cy=\"66\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><text x=\"20\" y=\"98\" font-size=\"11\" fill=\"var(--key-acc)\">Não é aprovada: o voto contra é um veto</text><line x1=\"20\" y1=\"114\" x2=\"320\" y2=\"114\" stroke=\"var(--key-rule)\"/><text x=\"20\" y=\"136\" font-size=\"11\" fill=\"var(--key-ink)\">2. Nove a favor, um permanente abstém-se</text><rect x=\"32\" y=\"152\" width=\"12\" height=\"12\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><rect x=\"51\" y=\"152\" width=\"12\" height=\"12\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><rect x=\"70\" y=\"152\" width=\"12\" height=\"12\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><rect x=\"89\" y=\"152\" width=\"12\" height=\"12\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><rect x=\"108\" y=\"152\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"133\" cy=\"158\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"152\" cy=\"158\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"171\" cy=\"158\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"190\" cy=\"158\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"209\" cy=\"158\" r=\"6\" fill=\"var(--key-ink-2)\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"228\" cy=\"158\" r=\"6\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"247\" cy=\"158\" r=\"6\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"266\" cy=\"158\" r=\"6\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"285\" cy=\"158\" r=\"6\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><circle cx=\"304\" cy=\"158\" r=\"6\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><text x=\"20\" y=\"190\" font-size=\"11\" fill=\"var(--key-ink)\">É aprovada: a abstenção não conta como veto</text><rect x=\"20\" y=\"214\" width=\"10\" height=\"10\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><text x=\"36\" y=\"223\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">membro permanente</text><circle cx=\"180\" cy=\"219\" r=\"5\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><text x=\"191\" y=\"223\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">membro eleito</text><circle cx=\"25\" cy=\"244\" r=\"5\" fill=\"var(--key-ink-2)\"/><text x=\"36\" y=\"248\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">a favor</text><circle cx=\"100\" cy=\"244\" r=\"5\" fill=\"var(--key-acc)\"/><text x=\"111\" y=\"248\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">contra</text><circle cx=\"170\" cy=\"244\" r=\"5\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><text x=\"181\" y=\"248\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">abstenção</text></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais. Regra de votação do artigo 27.º da Carta das Nações Unidas e prática da abstenção descrita pelo Conselho de Segurança."
+  },
+  "aside": "Quando mais do que um membro permanente veta a mesma proposta, conta um veto por membro: as 274 propostas bloqueadas de 1946 a outubro de 2026 somam 332 vetos, e 45 delas tiveram mais de um. A 23 de dezembro de 1989, França e Reino Unido vetaram, com os Estados Unidos, uma proposta sobre a situação no Panamá; foi a última vez que qualquer dos dois usou o veto.",
+  "application": "O veto explica por que razão o Conselho de Segurança fica parado nos conflitos em que um membro permanente ou um aliado próximo está envolvido, como na Síria, na Ucrânia ou no Médio Oriente. Aparece também nos debates sobre a reforma do Conselho e na resolução de 2022 da Assembleia Geral que faz cada veto desencadear uma reunião e um debate da Assembleia.",
+  "motto": "Num conselho de quinze, basta um dos cinco para dizer não.",
+  "sources": [
+   {
+    "name": "Nações Unidas — Carta das Nações Unidas, capítulo V (artigos 23.º e 27.º)",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-5",
+    "accessed": "2026-12-22"
+   },
+   {
+    "name": "Nações Unidas, Conselho de Segurança — «Voting System» (direito de veto e abstenção)",
+    "url": "https://main.un.org/securitycouncil/en/content/voting-system",
+    "accessed": "2026-12-22"
+   },
+   {
+    "name": "Nações Unidas, DPPA — Security Council Vetoes (DPPA-SCVETOES), Peace and Security Data Hub, atualizado a 21-12-2026",
+    "url": "https://psdata.un.org/dataset/DPPA-SCVETOES",
+    "accessed": "2026-12-22"
+   },
+   {
+    "name": "Biblioteca Dag Hammarskjöld (ONU) — Security Council Meetings & Outcomes Tables: Vetoes",
+    "url": "https://research.un.org/en/docs/sc/quick/veto",
+    "accessed": "2026-12-22"
+   },
+   {
+    "name": "UN News — «General Assembly debates Security Council’s rising veto use» (23-04-2024)",
+    "url": "https://news.un.org/en/story/2024/04/1148896",
+    "accessed": "2026-12-22"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: a regra de votação está no texto da Carta e a prática da abstenção é descrita pelo próprio Conselho de Segurança; as contagens vêm da lista oficial de vetos da ONU. Não há controvérsia sobre os factos, mas há debate político sobre a legitimidade e a reforma do veto, que esta Chave não arbitra.",
+   "Contagens feitas a partir do conjunto DPPA-SCVETOES (raw/chave-veto/), com última atualização a 21-12-2026: 274 propostas vetadas entre 16-02-1946 e 30-10-2026 e 332 vetos individuais (Rússia/União Soviética 164, Estados Unidos 95, Reino Unido 32, China 23, França 18). Os vetos da China incluem um de 1955, quando o lugar era ocupado pela República da China. A analogia das fechaduras serve para explicar, não para demonstrar."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-22",
+   "note": "Contagens recalculadas a partir de nova descarga da lista oficial de vetos (DPPA-SCVETOES, 274 propostas e 332 vetos; 320 até abril de 2024, como na UN News); artigos 23.º e 27.º da Carta e prática da abstenção confirmados no sítio da ONU; esquema conferido. Corrigido o lema («basta um dos cinco»)."
+  }
+ }
+}

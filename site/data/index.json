@@ -1,8 +1,97 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-21T07:39:47.657Z",
- "latest": "2026-12-21",
+ "updated": "2026-12-22T07:40:17.256Z",
+ "latest": "2026-12-22",
  "editions": [
+  {
+   "date": "2026-12-22",
+   "number": 36,
+   "lead": "alcool-diario-portugal-ue-2025",
+   "opening": "Quatro histórias para terça-feira: em nenhum país da UE se bebe álcool todos os dias tanto como em Portugal; os autocarros elétricos já são quase um quarto dos novos na UE; a pobreza extrema do mundo concentra-se cada vez mais na África subsariana; e o país que em 1960 produzia um terço de Portugal e hoje produz mais.",
+   "pieces": [
+    {
+     "id": "alcool-diario-portugal-ue-2025",
+     "title": "Em Portugal, 16% das pessoas bebem álcool todos os dias, mais do triplo da média da UE. Entre os homens dos 65 aos 74 anos, metade",
+     "kind": "atualidade",
+     "theme": "saude",
+     "themeLabel": "Saúde",
+     "vizType": "barras",
+     "vizLabel": "Barras horizontais · quatro grupos, ordenação alternável",
+     "interactive": true,
+     "question": "Com que frequência se bebe álcool em Portugal, comparado com o resto da UE?",
+     "finding": "Em 2025, 16,0% das pessoas com 16 ou mais anos em Portugal disseram beber álcool todos os dias, o valor mais alto da UE, contra 4,8% na média europeia e 7,9% em Itália, o segundo país. Entre os homens dos 65 aos 74 anos, a percentagem chega a 50,4%.",
+     "period": "2025",
+     "dataset": "alcool-diario-ue-2025",
+     "sourceNames": [
+      "Eurostat — Person distribution by frequency of alcohol consumption, sex, age and risk of poverty or social exclusion situation (ilc_hch23), EU-SILC 2022 e 2025, atualizado a 17-12-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "autocarros-eletricos-ue-2025",
+     "title": "Quase um em cada quatro autocarros novos na UE já é elétrico. Em 2019, nem um em 25",
+     "kind": "atualidade",
+     "theme": "tecnologia",
+     "themeLabel": "Tecnologia",
+     "vizType": "barras",
+     "vizLabel": "Barras horizontais · duas vistas, ordenação alternável",
+     "interactive": true,
+     "question": "A que ritmo os autocarros elétricos estão a substituir os a gasóleo na UE, e onde fica Portugal?",
+     "finding": "Em 2025, 24,2% dos autocarros novos registados na UE (10 011 de 41 356) eram elétricos, contra 3,9% em 2019. Nos Países Baixos e na Dinamarca, mais de sete em cada dez; em Portugal, 20,8% (232 de 1 113), 14.º lugar entre os 27.",
+     "period": "2025 (e 2023–2025)",
+     "dataset": "autocarros-eletricos-ue-2025",
+     "sourceNames": [
+      "Eurostat — New motor coaches, buses and trolley buses by type of motor energy (road_eqr_busmot), 2013–2025, atualizado a 17-12-2026",
+      "Comissão Europeia, DG Ação Climática — «Reducing CO₂ emissions from heavy-duty vehicles» (metas para autocarros urbanos novos, Regulamento (UE) 2019/1242 alterado pelo Regulamento (UE) 2024/1610)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "pobreza-extrema-africa-subsariana-1990-2026",
+     "title": "Em 1990, um em cada sete pobres extremos do mundo vivia na África subsariana. Em 2026, mais de sete em cada dez",
+     "kind": "descoberta",
+     "theme": "sociedade",
+     "themeLabel": "Sociedade",
+     "vizType": "colunas",
+     "vizLabel": "Colunas empilhadas · duas vistas (milhões e % do total)",
+     "interactive": true,
+     "question": "Onde vivem hoje as pessoas em pobreza extrema, e como mudou o mapa desde 1990?",
+     "finding": "Segundo o Banco Mundial, o número de pessoas a viver com menos de 3 dólares por dia caiu de 2 300,6 milhões em 1990 para 810,9 milhões em 2026 (projeção). Na África subsariana, subiu de 320,6 para 586,2 milhões, e a região passou de 13,9% para 72,3% dos pobres extremos do mundo.",
+     "period": "1990–2026",
+     "dataset": "pobreza-extrema-regioes-1990-2026",
+     "sourceNames": [
+      "Banco Mundial — Poverty and Inequality Platform (PIP), versão de 22-09-2026 (20260922, PPC de 2021), agregados regionais, linha de 3 dólares por dia (CC BY 4.0)",
+      "Banco Mundial — «June 2025 Update to Global Poverty Lines» (ficha informativa de 05-06-2025)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "pib-habitante-portugal-coreia-1950-2022",
+     "title": "Em 1960, a Coreia do Sul produzia por habitante um terço do que Portugal. Em 2022, mais 42,5%",
+     "kind": "descoberta",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "linha",
+     "vizLabel": "Linhas anuais · escala logarítmica ⇄ linear, com cursor",
+     "interactive": true,
+     "question": "Como é que um país mais pobre do que a média mundial em 1960 ultrapassou Portugal, e quando?",
+     "finding": "Segundo o Maddison Project, o PIB por habitante da Coreia do Sul era, em 1960, 32,8% do português (1 548 contra 4 712 dólares de 2011). A Coreia passou Portugal pela primeira vez em 1996, voltou a ficar abaixo de 1998 a 2000 e está à frente desde 2001; em 2022, produzia 41 321 dólares por habitante, mais 42,5% do que Portugal (28 992).",
+     "period": "1950–2022",
+     "dataset": "pib-habitante-portugal-coreia-1950-2022",
+     "sourceNames": [
+      "Maddison Project Database 2023, Universidade de Groningen — Bolt, J. e van Zanden, J. L. (2024), «Maddison style estimates of the evolution of the world economy: A new 2023 update», Journal of Economic Surveys (CC BY 4.0)",
+      "Our World in Data — cópia: GDP per capita, Maddison Project Database (gráfico gdp-per-capita-maddison-project-database)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "direito-de-veto",
+    "title": "O direito de veto",
+    "axis": "geopolitica",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-21",
    "number": 35,

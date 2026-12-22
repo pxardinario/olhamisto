@@ -445,6 +445,8 @@ function columns(host, data) {
     const items = view.series.length > 1 || view.line || alt.length ? [...view.series].reverse().flatMap((s) => [{ color: css(s.color), label: s.label }, ...(s.altColor ? [{ color: css(s.altColor), label: s.altLabel }] : [])]) : [];
     if (view.line) items.push({ color: css("--ink"), label: view.line.label, line: true });
     if (items.length) legend(host.legend, items);
+    // frase «como ler» opcional (data.howToRead), por baixo da legenda
+    if (data.howToRead) { const p = document.createElement("p"); p.className = "how-to-read"; p.textContent = data.howToRead; host.legend.appendChild(p); }
   }
   drawLegend();
   const r = responsive(host.chart, (W) => {
