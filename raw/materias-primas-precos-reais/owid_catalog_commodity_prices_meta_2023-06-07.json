@@ -1,0 +1,856 @@
+{
+  "short_name": "commodity_prices",
+  "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+  "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "papers",
+    "short_name": "commodity_prices",
+    "title": "Real Commodity Price Index since 1850 - Jacks (2016)",
+    "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+    "is_public": true,
+    "version": "2023-06-07",
+    "non_redistributable": false,
+    "dataset_page": false,
+    "owners": [
+      "Pablo Rosado",
+      "Mojm\u00edr Vinkler"
+    ],
+    "source_checksum": "14218895216759d387e30fcd9c3ec0b9"
+  },
+  "primary_key": [
+    "country",
+    "year"
+  ],
+  "dimensions": [
+    {
+      "name": "country",
+      "slug": "country"
+    },
+    {
+      "name": "year",
+      "slug": "year"
+    }
+  ],
+  "fields": {
+    "country": {},
+    "year": {
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ]
+    },
+    "beef": {
+      "title": "Beef",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "hides": {
+      "title": "Hides",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "lamb": {
+      "title": "Lamb",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "pork": {
+      "title": "Pork",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "coal": {
+      "title": "Coal",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "natural_gas": {
+      "title": "Natural gas",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "petroleum": {
+      "title": "Petroleum",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "barley": {
+      "title": "Barley",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "corn": {
+      "title": "Corn",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "rice": {
+      "title": "Rice",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "rye": {
+      "title": "Rye",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "wheat": {
+      "title": "Wheat",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "aluminum": {
+      "title": "Aluminum",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "chromium": {
+      "title": "Chromium",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "copper": {
+      "title": "Copper",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "lead": {
+      "title": "Lead",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "manganese": {
+      "title": "Manganese",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "nickel": {
+      "title": "Nickel",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "steel": {
+      "title": "Steel",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "tin": {
+      "title": "Tin",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "zinc": {
+      "title": "Zinc",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "bauxite": {
+      "title": "Bauxite",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "iron_ore": {
+      "title": "Iron ore",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "phosphate": {
+      "title": "Phosphate",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "potash": {
+      "title": "Potash",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "sulfur": {
+      "title": "Sulfur",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "gold": {
+      "title": "Gold",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "platinum": {
+      "title": "Platinum",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "silver": {
+      "title": "Silver",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "cocoa": {
+      "title": "Cocoa",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "coffee": {
+      "title": "Coffee",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "cotton": {
+      "title": "Cotton",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "cottonseed": {
+      "title": "Cottonseed",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "palm_oil": {
+      "title": "Palm oil",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "peanuts": {
+      "title": "Peanuts",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "rubber": {
+      "title": "Rubber",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "sugar": {
+      "title": "Sugar",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "tea": {
+      "title": "Tea",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "tobacco": {
+      "title": "Tobacco",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    },
+    "wool": {
+      "title": "Wool",
+      "origins": [
+        {
+          "producer": "Jacks",
+          "title": "From Boom to Bust: A Typology of Real Commodity Prices in the Long Run",
+          "description": "Commodity prices are given as a price index relative to real prices in 1900, where 1900 = 100.",
+          "citation_full": "Jacks, D. S. (2019). From Boom to Bust: A Typology of Real Commodity Prices in the Long Run. Cliometrica, 13(2), 202\u2013220.",
+          "url_main": "http://www.sfu.ca/~djacks/data/boombust/index.html",
+          "url_download": "http://www.sfu.ca/~djacks/data/boombust/Real%20commodity%20prices,%201850-2020.xlsx",
+          "date_accessed": "2023-06-07",
+          "date_published": "2020",
+          "license": {
+            "name": "Public domain",
+            "url": "https://www.sfu.ca/~djacks/data/boombust/index.html"
+          }
+        }
+      ],
+      "unit": ""
+    }
+  }
+}

@@ -1,0 +1,299 @@
+{
+ "rows": [
+  {
+   "label": "Carne de vaca",
+   "code": "beef",
+   "group": "Animais",
+   "a": 93.2,
+   "b": 199.2,
+   "chg": 113.8,
+   "short": "C. vaca"
+  },
+  {
+   "label": "Couros",
+   "code": "hides",
+   "group": "Animais",
+   "a": 106.5,
+   "b": 32.4,
+   "chg": -69.5,
+   "short": "Couros"
+  },
+  {
+   "label": "Carne de borrego",
+   "code": "lamb",
+   "group": "Animais",
+   "a": 87.6,
+   "b": 175.7,
+   "chg": 100.7,
+   "short": "C. borrego"
+  },
+  {
+   "label": "Carne de porco",
+   "code": "pork",
+   "group": "Animais",
+   "a": 81.5,
+   "b": 14.9,
+   "chg": -81.7,
+   "short": "C. porco"
+  },
+  {
+   "label": "Carvão",
+   "code": "coal",
+   "group": "Energia",
+   "a": 118,
+   "b": 190.5,
+   "chg": 61.5,
+   "short": "Carvão"
+  },
+  {
+   "label": "Cevada",
+   "code": "barley",
+   "group": "Cereais",
+   "a": 157.4,
+   "b": 51.5,
+   "chg": -67.3,
+   "short": "Cevada"
+  },
+  {
+   "label": "Milho",
+   "code": "corn",
+   "group": "Cereais",
+   "a": 110.7,
+   "b": 38.2,
+   "chg": -65.5,
+   "short": "Milho"
+  },
+  {
+   "label": "Arroz",
+   "code": "rice",
+   "group": "Cereais",
+   "a": 136.3,
+   "b": 24.3,
+   "chg": -82.1,
+   "short": "Arroz"
+  },
+  {
+   "label": "Centeio",
+   "code": "rye",
+   "group": "Cereais",
+   "a": 185.6,
+   "b": 44.5,
+   "chg": -76,
+   "short": "Centeio"
+  },
+  {
+   "label": "Trigo",
+   "code": "wheat",
+   "group": "Cereais",
+   "a": 116.6,
+   "b": 28.9,
+   "chg": -75.2,
+   "short": "Trigo"
+  },
+  {
+   "label": "Cobre",
+   "code": "copper",
+   "group": "Metais",
+   "a": 141.2,
+   "b": 65.1,
+   "chg": -53.9,
+   "short": "Cobre"
+  },
+  {
+   "label": "Chumbo",
+   "code": "lead",
+   "group": "Metais",
+   "a": 162.6,
+   "b": 75.3,
+   "chg": -53.7,
+   "short": "Chumbo"
+  },
+  {
+   "label": "Níquel",
+   "code": "nickel",
+   "group": "Metais",
+   "a": 321,
+   "b": 42.9,
+   "chg": -86.6,
+   "short": "Níquel"
+  },
+  {
+   "label": "Aço",
+   "code": "steel",
+   "group": "Metais",
+   "a": 53.1,
+   "b": 98.7,
+   "chg": 86,
+   "short": "Aço"
+  },
+  {
+   "label": "Estanho",
+   "code": "tin",
+   "group": "Metais",
+   "a": 83.4,
+   "b": 115.3,
+   "chg": 38.3,
+   "short": "Estanho"
+  },
+  {
+   "label": "Zinco",
+   "code": "zinc",
+   "group": "Metais",
+   "a": 130.5,
+   "b": 86.2,
+   "chg": -33.9,
+   "short": "Zinco"
+  },
+  {
+   "label": "Ouro",
+   "code": "gold",
+   "group": "Metais preciosos",
+   "a": 103,
+   "b": 229.4,
+   "chg": 122.7,
+   "short": "Ouro"
+  },
+  {
+   "label": "Prata",
+   "code": "silver",
+   "group": "Metais preciosos",
+   "a": 205.4,
+   "b": 111.4,
+   "chg": -45.8,
+   "short": "Prata"
+  },
+  {
+   "label": "Cacau",
+   "code": "cocoa",
+   "group": "Culturas tropicais e outras",
+   "a": 84.7,
+   "b": 25.2,
+   "chg": -70.2,
+   "short": "Cacau"
+  },
+  {
+   "label": "Café",
+   "code": "coffee",
+   "group": "Culturas tropicais e outras",
+   "a": 125.2,
+   "b": 61.3,
+   "chg": -51.1,
+   "short": "Café"
+  },
+  {
+   "label": "Algodão",
+   "code": "cotton",
+   "group": "Culturas tropicais e outras",
+   "a": 113.6,
+   "b": 32,
+   "chg": -71.9,
+   "short": "Algodão"
+  },
+  {
+   "label": "Óleo de palma",
+   "code": "palm_oil",
+   "group": "Culturas tropicais e outras",
+   "a": 143.9,
+   "b": 30.6,
+   "chg": -78.7,
+   "short": "Óleo de palma"
+  },
+  {
+   "label": "Açúcar",
+   "code": "sugar",
+   "group": "Culturas tropicais e outras",
+   "a": 234.5,
+   "b": 21.2,
+   "chg": -91,
+   "short": "Açúcar"
+  },
+  {
+   "label": "Chá",
+   "code": "tea",
+   "group": "Culturas tropicais e outras",
+   "a": 185.2,
+   "b": 29.8,
+   "chg": -83.9,
+   "short": "Chá"
+  },
+  {
+   "label": "Tabaco",
+   "code": "tobacco",
+   "group": "Culturas tropicais e outras",
+   "a": 177.3,
+   "b": 79,
+   "chg": -55.4,
+   "short": "Tabaco"
+  },
+  {
+   "label": "Lã",
+   "code": "wool",
+   "group": "Animais",
+   "a": 147.1,
+   "b": 28.9,
+   "chg": -80.3,
+   "short": "Lã"
+  }
+ ],
+ "config": {
+  "views": [
+   {
+    "id": "chg",
+    "label": "Variação do preço real",
+    "key": "chg",
+    "axisLabel": "Variação do preço real, média de 2011–2020 face a 1850–1859 (%)",
+    "axisShort": "Variação do preço real (%)"
+   }
+  ],
+  "unit": "%",
+  "decimals": 0,
+  "posLabel": "Mais cara",
+  "negLabel": "Mais barata",
+  "sorts": [
+   [
+    "value",
+    "Por variação"
+   ],
+   [
+    "label",
+    "Por nome"
+   ]
+  ],
+  "howToRead": "Cada barra compara o preço de uma matéria-prima, já descontada a inflação, na média de 2011 a 2020 com a média de 1850 a 1859. Barras para a esquerda: ficou mais barata em termos reais; para a direita: mais cara. −50% quer dizer metade do preço real; +100%, o dobro."
+ },
+ "summary": {
+  "n": 26,
+  "down": 20,
+  "up": 6,
+  "upList": [
+   "beef",
+   "coal",
+   "gold",
+   "lamb",
+   "steel",
+   "tin"
+  ],
+  "sugar": -91,
+  "wheat": -75.2,
+  "rice": -82.1,
+  "tea": -83.9,
+  "nickel": -86.6,
+  "gold": 122.7,
+  "beef": 113.8,
+  "coal": 61.5,
+  "steel": 86,
+  "tin": 38.3,
+  "lamb": 100.7,
+  "copper": -53.9,
+  "coffee": -51.1,
+  "median": -66.4,
+  "years": [
+   "1850",
+   "2020"
+  ],
+  "petroleum1900": 100,
+  "petroleum2011_2020": 427.4,
+  "nCols": 40,
+  "petroRatio": 4.3
+ }
+}

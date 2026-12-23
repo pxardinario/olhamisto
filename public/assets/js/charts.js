@@ -431,6 +431,8 @@ function forgetting(host, data) {
 /* GENÉRICOS (2026-11-04): columns, lines, dumbbell — parametrizados pelo JSON do dataset */
 const fmtN = (x, d = 1) => (x == null || Number.isNaN(x) ? "—" : x.toLocaleString("pt-PT", { minimumFractionDigits: d, maximumFractionDigits: d }).replace("-", "−"));
 const fmtS = (x, d = 1) => (x > 0 ? "+" : "") + fmtN(x, d);
+// y.format "hm": valores em horas decimais mostrados como «17h15» (horas do dia ou durações)
+const fmtY = (y, v, d) => { if (v == null || Number.isNaN(v)) return "—"; if (y.format !== "hm") return fmtN(v, d); const m = Math.round(v * 60); return `${Math.floor(m / 60)}h${String(m % 60).padStart(2, "0")}`; };
 
 /* columns: colunas (simples ou empilhadas, com valores negativos) + linha opcional do total; várias vistas alternáveis.
    data.rows[{cat,...}], data.views[{id,label,yLabel,unit,decimals,marginLeft[estreito,largo] (margem esquerda para números longos no eixo),series[{key,label,color,negColor,altColor,altLabel (cor alternativa nas linhas com alt: true)}],line{key,label},valueLabels,tipExtra[],notes[{cat,text}]}] */
@@ -512,14 +514,21 @@ function columns(host, data) {
 /* lines: séries temporais com escala log ⇄ linear, cursor, rótulos diretos.
    data.rows[{x, key...}], data.config{x{min,max,ticks,tableLabel}, y{label,suffix,decimals,logDefault,logMin,logMax,linMin,linMax}; rows podem ter label (texto do cursor/tabela, p. ex. meses), series[{key,label,color,width,dash (linha tracejada),dotsOnly (só pontos, sem linha),noEndLabel (sem rótulo direto no fim, p. ex. linhas cinzentas de contexto)}], y.logTicks/y.linTicks (marcas explícitas), scaleToggle, dots, gaps (anos sem valor ficam em branco, sem ligar os pontos), annotations[], shade[{from,to,label,short,exact,labelOnly,top}], refLine{value,label,short,at}, x.tickLabels {valor: texto} (rótulos do eixo horizontal, p. ex. datas), labelAtLastX (rótulo direto no último ponto de cada série, não no fim do eixo)} */
 function lines(host, data) {
-  const C = data.config, rows = data.rows;
+  // views (opcional): [{id,label,y,series,annotations,refLine}] — cada vista substitui estes campos de config; o botão alterna-as
+  const base = data.config, rows = data.rows;
+  let C = base.views ? { ...base, ...base.views[0] } : base;
   let log = !!C.y.logDefault;
   const tip = tooltip(host.chart);
+  if (base.views?.length > 1) segmented(host.controls, base.views.map((v) => [v.id, v.label]), base.views[0].id, (id) => { C = { ...base, ...base.views.find((v) => v.id === id) }; drawLegend(); r.redraw(); }, "Vista");
   if (C.scaleToggle) segmented(host.controls, [["log", "Escala logarítmica"], ["lin", "Escala linear"]], log ? "log" : "lin", (v) => { log = v === "log"; r.redraw(); }, "Escala do eixo vertical");
-  if (C.howToRead) { const p = document.createElement("p"); p.className = "how-to-read"; p.textContent = C.howToRead; host.legend.appendChild(p); }
-  if (C.series.length > 1) legend(host.legend, C.series.filter((s, i, a) => a.findIndex((q) => q.color === s.color) === i || s.color !== "--muted").map((s) => (s.dotsOnly ? { color: css(s.color), label: s.label, shape: "dot" } : { color: css(s.color), label: s.color === "--muted" ? "Outros países" : s.label, line: true, dash: !!s.dash })));
-  const d = C.y.decimals ?? 1;
+  function drawLegend() {
+    host.legend.innerHTML = "";
+    if (C.howToRead) { const p = document.createElement("p"); p.className = "how-to-read"; p.textContent = C.howToRead; host.legend.appendChild(p); }
+    if (C.series.length > 1) legend(host.legend, C.series.filter((s, i, a) => a.findIndex((q) => q.color === s.color) === i || s.color !== "--muted").map((s) => (s.dotsOnly ? { color: css(s.color), label: s.label, shape: "dot" } : { color: css(s.color), label: s.color === "--muted" ? "Outros países" : s.label, line: true, dash: !!s.dash })));
+  }
+  drawLegend();
   const r = responsive(host.chart, (W) => {
+    const d = C.y.decimals ?? 1, fy = (v) => fmtY(C.y, v, d);
     const narrow = W < 560;
     const H = narrow ? 340 : 400, m = { t: 34, r: C.series.length > 1 ? (C.labelMargin ? C.labelMargin[narrow ? 0 : 1] : narrow ? 64 : 92) : 16, b: 32, l: narrow ? 40 : 48 };
     const svg = svgIn(host.chart, W, H, C.y.label);
@@ -540,7 +549,7 @@ function lines(host, data) {
     // logTicks / linTicks: marcas explícitas no eixo vertical (opcional)
     const yt = log ? (C.y.logTicks || y.ticks(10).filter((t) => [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200].some((k) => Math.abs(t - k) < 1e-9))) : (C.y.linTicks || y.ticks(6));
     svg.append("g").attr("class", "grid").selectAll("line").data(yt).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y);
-    svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(yt).tickFormat((t) => fmtN(t, Number.isInteger(t) ? 0 : Math.abs(t * 10 - Math.round(t * 10)) < 1e-9 ? 1 : 2)).tickSize(0)).call((g) => g.select(".domain").remove());
+    svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(yt).tickFormat((t) => (C.y.format === "hm" ? fy(t) : fmtN(t, Number.isInteger(t) ? 0 : Math.abs(t * 10 - Math.round(t * 10)) < 1e-9 ? 1 : 2))).tickSize(0)).call((g) => g.select(".domain").remove());
     svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(narrow ? C.x.ticks.filter((_, i) => i % 2 === 0 || i === C.x.ticks.length - 1) : C.x.ticks).tickFormat((t) => (C.x.tickLabels && C.x.tickLabels[t] != null ? C.x.tickLabels[t] : d3.format("d")(t))).tickSizeOuter(0));
     halo(svg.append("text").attr("class", "ann-muted").attr("x", m.l - (narrow ? 36 : 44)).attr("y", 14).text((narrow ? C.y.label.replace(/ \(.*\)$/, "") : C.y.label) + (log ? " — escala log." : "")));
     const order = [...C.series].sort((a, b) => (a.color === "--muted" ? -1 : 0) - (b.color === "--muted" ? -1 : 0));
@@ -560,7 +569,7 @@ function lines(host, data) {
       for (let i = 1; i < labs.length; i++) if (labs[i].y - labs[i - 1].y < gap) labs[i].y = labs[i - 1].y + gap;
       const over = labs.at(-1).y - (H - m.b); if (over > 0) labs.forEach((l) => (l.y -= over));
       for (const l of labs) halo(svg.append("text").attr("class", "ann").style("font-size", narrow ? "10.5px" : "11.5px").style("font-weight", l.s.color === "--muted" ? 400 : 700)
-        .style("fill", l.s.color === "--muted" ? css("--ink-3") : css(l.s.color)).attr("x", x(l.lx) + 6).attr("y", l.y + 4).text(`${narrow || C.shortEndLabels ? l.s.short || l.s.label.slice(0, 3) + "." : l.s.label} ${fmtN(l.v, d)}`));
+        .style("fill", l.s.color === "--muted" ? css("--ink-3") : css(l.s.color)).attr("x", x(l.lx) + 6).attr("y", l.y + 4).text(`${narrow || C.shortEndLabels ? l.s.short || l.s.label.slice(0, 3) + "." : l.s.label} ${fy(l.v)}`));
     }
     for (const a of C.annotations || []) {
       if ((a.logOnly && !log) || (a.linOnly && log)) continue;
@@ -572,7 +581,7 @@ function lines(host, data) {
     const cursor = svg.append("g").style("display", "none").style("pointer-events", "none");
     cursor.append("line").attr("y1", m.t).attr("y2", H - m.b).attr("stroke", css("--ink")).attr("stroke-width", 1).attr("opacity", 0.6);
     const bis = d3.bisector((q) => q.x).center;
-    const html = (q) => `<b>${q.label ?? q.x}</b>` + C.series.map((s) => `<br>${s.label}: ${q[s.key] == null ? "—" : fmtN(q[s.key], d) + (C.y.suffix || "")}`).join("");
+    const html = (q) => `<b>${q.label ?? q.x}</b>` + C.series.map((s) => `<br>${s.label}: ${q[s.key] == null ? "—" : fy(q[s.key]) + (C.y.suffix || "")}`).join("");
     const show = (q, px, py) => { cursor.style("display", null).attr("transform", `translate(${x(q.x)},0)`); tip.show(html(q), px, py); };
     svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", W - m.l - m.r).attr("height", H - m.t - m.b).attr("fill", "transparent").attr("tabindex", 0)
       .attr("aria-label", `Gráfico de linhas; use as setas para percorrer os anos`)
@@ -778,7 +787,8 @@ export function dataTable(type, data) {
     case "columns": { const v = data.views; const cols = [...new Set(v.flatMap((w) => [...w.series.map((s) => s.key), ...(w.line ? [w.line.key] : []), ...(w.tipExtra || []).map((t) => t.key)]))];
       const lab = (k) => { for (const w of v) { const s = w.series.find((q) => q.key === k) || (w.line?.key === k ? w.line : null) || (w.tipExtra || []).find((q) => q.key === k); if (s) return s.label; } return k; };
       return T(["", ...cols.map(lab)], data.rows.map((r) => [r.cat, ...cols.map((k) => (typeof r[k] === "number" ? fmtN(r[k], Number.isInteger(r[k]) ? 0 : 2) : r[k] ?? "—"))])); }
-    case "lines": return T([data.config.x.tableLabel || "Ano", ...data.config.series.map((s) => s.label)], data.rows.map((r) => [r.label ?? r.x, ...data.config.series.map((s) => (r[s.key] == null ? "—" : fmtN(r[s.key], data.config.y.decimals ?? 1)))]));
+    case "lines": { const C = data.config, cols = C.views ? C.views.flatMap((v) => v.series.map((s) => ({ s, y: v.y }))) : C.series.map((s) => ({ s, y: C.y }));
+      return T([C.x.tableLabel || "Ano", ...cols.map((c) => c.s.label)], data.rows.map((r) => [r.label ?? r.x, ...cols.map((c) => (r[c.s.key] == null ? "—" : fmtY(c.y, r[c.s.key], c.y.decimals ?? 1)))])); }
     case "dumbbell": { const C = data.config; return T([C.tableHeader || "País", C.aLabel, C.bLabel, ...(C.cLabel ? [C.cLabel] : [])], [...data.rows].sort((a, b) => (b.b ?? -9) - (a.b ?? -9)).map((r) => [r.label, fmtN(r.a, C.decimals), r.b == null ? "—" : fmtN(r.b, C.decimals), ...(C.cLabel ? [r.c == null ? "" : fmtN(r.c, C.decimals)] : [])])); }
     case "scatter": { const C = data.config; if (C.views) return T([C.x.tipLabel || C.x.label, "", ...C.views.map((v) => v.y.tipLabel || v.y.label)], data.rows.map((r) => [fmtN(r.x, C.x.tipDecimals ?? 2), r.label, ...C.views.map((v) => (r[v.key] == null ? "—" : fmtN(r[v.key], v.y.tipDecimals ?? 2)))])); return T(["", ...(C.facets ? [C.facets.label || "Grupo"] : []), C.x.tipLabel || C.x.label, C.y.tipLabel || C.y.label, "Resultado"], data.rows.map((r) => [r.label, ...(C.facets ? [(C.facets.options.find((o) => o[0] === r[C.facets.key]) || [, r[C.facets.key]])[1]] : []), r.xLabel ?? fmtN(r.x, C.x.tipDecimals ?? 2), C.y.sci ? fmtSci(r.y) : fmtN(r.y, C.y.tipDecimals ?? 2), (C.groups.find((g) => g.key === r.group) || {}).label || ""])); }
     case "bars": { const C = data.config; return T(["", ...C.views.map((w) => w.label + (C.unit ? ` (${C.unit.trim()})` : ""))], data.rows.map((r) => [r.label, ...C.views.map((w) => fmtN(r[w.key], C.decimals ?? 1))])); }

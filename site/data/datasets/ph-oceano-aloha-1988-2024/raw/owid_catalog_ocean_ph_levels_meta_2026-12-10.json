@@ -1,0 +1,93 @@
+{
+  "short_name": "ocean_ph_levels",
+  "title": "Ocean pH levels",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "climate",
+    "short_name": "ocean_ph_levels",
+    "title": "Ocean pH Levels",
+    "is_public": true,
+    "version": "2026-12-10",
+    "update_period_days": 60,
+    "non_redistributable": false,
+    "dataset_page": false,
+    "owners": [
+      "Pablo Rosado"
+    ],
+    "source_checksum": "56157c4660c464f609499f7254883625"
+  },
+  "primary_key": [
+    "location",
+    "date"
+  ],
+  "dimensions": [
+    {
+      "name": "location",
+      "slug": "location"
+    },
+    {
+      "name": "date",
+      "slug": "date"
+    }
+  ],
+  "fields": {
+    "location": {},
+    "date": {},
+    "ocean_ph": {
+      "title": "Monthly measurement of ocean pH levels",
+      "origins": [
+        {
+          "producer": "School of Ocean & Earth Science & Technology",
+          "title": "Hawaii Ocean Time-series",
+          "citation_full": "School of Ocean and Earth Science and Technology at the University of Hawai'i at Manoa \u2013 Hawaii Ocean Time-series (HOT).\n\nDore, J.E., R. Lukas, D.W. Sadler, M.J. Church, and D.M. Karl. 2009. Physical and biogeochemical modulation of ocean acidification in the central North Pacific. Proc Natl Acad Sci USA 106:12235-12240.\n\nHOT observations are supported by the U.S. National Science Foundation under Award #1756517.\n\nMore details can be found at [the HOT Carbon Dioxide page](https://hahana.soest.hawaii.edu/hot/hotco2/hotco2.html), specifically in [this technical document](https://hahana.soest.hawaii.edu/hot/hotco2/HOT_surface_CO2_readme.pdf).",
+          "attribution": "School of Ocean & Earth Science & Technology \u2013 Hawaii Ocean Time-series (2026)",
+          "attribution_short": "SOEST/Hawaii",
+          "url_main": "https://hahana.soest.hawaii.edu/hot/",
+          "url_download": "https://hahana.soest.hawaii.edu/hot/hotco2/HOT_surface_CO2.txt",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-01-01",
+          "license": {
+            "name": "Public domain",
+            "url": "https://hahana.soest.hawaii.edu/hot/dataaccess.html"
+          }
+        }
+      ],
+      "unit": "pH",
+      "short_unit": "pH",
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change"
+        ]
+      }
+    },
+    "ocean_ph_yearly_average": {
+      "title": "Rolling yearly average of ocean pH levels",
+      "origins": [
+        {
+          "producer": "School of Ocean & Earth Science & Technology",
+          "title": "Hawaii Ocean Time-series",
+          "citation_full": "School of Ocean and Earth Science and Technology at the University of Hawai'i at Manoa \u2013 Hawaii Ocean Time-series (HOT).\n\nDore, J.E., R. Lukas, D.W. Sadler, M.J. Church, and D.M. Karl. 2009. Physical and biogeochemical modulation of ocean acidification in the central North Pacific. Proc Natl Acad Sci USA 106:12235-12240.\n\nHOT observations are supported by the U.S. National Science Foundation under Award #1756517.\n\nMore details can be found at [the HOT Carbon Dioxide page](https://hahana.soest.hawaii.edu/hot/hotco2/hotco2.html), specifically in [this technical document](https://hahana.soest.hawaii.edu/hot/hotco2/HOT_surface_CO2_readme.pdf).",
+          "attribution": "School of Ocean & Earth Science & Technology \u2013 Hawaii Ocean Time-series (2026)",
+          "attribution_short": "SOEST/Hawaii",
+          "url_main": "https://hahana.soest.hawaii.edu/hot/",
+          "url_download": "https://hahana.soest.hawaii.edu/hot/hotco2/HOT_surface_CO2.txt",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-01-01",
+          "license": {
+            "name": "Public domain",
+            "url": "https://hahana.soest.hawaii.edu/hot/dataaccess.html"
+          }
+        }
+      ],
+      "unit": "pH",
+      "short_unit": "pH",
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change"
+        ]
+      }
+    }
+  }
+}

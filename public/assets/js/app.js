@@ -1,5 +1,5 @@
 // Olhamisto — aplicação (sem compilação; módulos ES nativos).
-import { CHARTS, dataTable, toCSV } from "./charts.js?v=cc2bf2a052";
+import { CHARTS, dataTable, toCSV } from "./charts.js?v=5981edc635";
 import { chaveHTML } from "./chave.js?v=98a2bedc36";
 
 const $ = (s, el = document) => el.querySelector(s);

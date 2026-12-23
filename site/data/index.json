@@ -1,8 +1,97 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-22T07:40:17.256Z",
- "latest": "2026-12-22",
+ "updated": "2026-12-23T07:36:12.133Z",
+ "latest": "2026-12-23",
  "editions": [
+  {
+   "date": "2026-12-23",
+   "number": 37,
+   "lead": "receitas-turismo-pib-ue-2025",
+   "opening": "Quatro histórias para quarta-feira: o peso dos visitantes estrangeiros na economia portuguesa, já entre os cinco maiores da UE; porque é que, em Lisboa, as tardes começam a crescer antes do dia mais curto; a água do Pacífico que ficou mais ácida em três décadas; e os 170 anos em que quase todas as matérias-primas ficaram mais baratas.",
+   "pieces": [
+    {
+     "id": "receitas-turismo-pib-ue-2025",
+     "title": "Os visitantes vindos do estrangeiro gastaram em Portugal o equivalente a 9,4% do PIB em 2025. Em 2013, 5,4%",
+     "kind": "atualidade",
+     "theme": "turismo",
+     "themeLabel": "Turismo",
+     "vizType": "halteres",
+     "vizLabel": "Halteres 2013 → 2025, com 2019 · ordenação alternável",
+     "interactive": true,
+     "question": "Que peso tem o que os visitantes estrangeiros gastam em Portugal na economia do país, comparado com o resto da UE?",
+     "finding": "Em 2025, as exportações de viagens e turismo de Portugal somaram 29 120 milhões de euros, 9,4% do PIB, contra 5,4% em 2013. É o quinto valor mais alto da UE, quase empatado com a Grécia (9,5%) e atrás da Croácia (16,3%), de Malta (11,7%) e de Chipre (11,2%). Em 2013, Portugal era o nono. O conjunto da UE fica em 2,6%.",
+     "period": "2013–2025",
+     "dataset": "receitas-turismo-pib-ue-2013-2025",
+     "sourceNames": [
+      "Eurostat — International trade in services (since 2010) (BPM6), bop_its6_det, rubrica «Travel», crédito com o resto do mundo, atualizado a 18-12-2026",
+      "Eurostat — GDP and main components, nama_10_gdp (PIB a preços correntes), atualizado a 22-12-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "por-do-sol-lisboa-solsticio-2026",
+     "title": "Em Lisboa, o Sol pôs-se mais cedo a 7 de dezembro, duas semanas antes do dia mais curto. E vai nascer mais tarde só a 5 de janeiro",
+     "kind": "atualidade",
+     "theme": "ciencia",
+     "themeLabel": "Ciência",
+     "vizType": "linha",
+     "vizLabel": "Linha diária · pôr do Sol ⇄ nascer do Sol ⇄ horas de Sol, com cursor",
+     "interactive": true,
+     "question": "Se 21 de dezembro é o dia com menos luz, porque é que as tardes já tinham começado a crescer?",
+     "finding": "Em Lisboa, o pôr do Sol mais cedo deste inverno foi a 7 de dezembro, às 17h15, hora que se repete, arredondada ao minuto, de 1 a 13 de dezembro; no solstício, a 21, já foi às 17h18. O nascer do Sol continua a atrasar-se até 5 de janeiro (7h55, mais 4 minutos do que no solstício). O dia mais curto, com 9h27 entre o nascer e o pôr do Sol, foi mesmo o 21 de dezembro.",
+     "period": "1 nov. 2026 – 28 fev. 2027",
+     "dataset": "sol-lisboa-inverno-2026-2027",
+     "sourceNames": [
+      "NOAA, Global Monitoring Laboratory — Solar Calculator: equações de cálculo («General Solar Position Calculations» e folha de cálculo NOAA_Solar_Calculations_day), baseadas em J. Meeus, «Astronomical Algorithms» (domínio público; não consultado diretamente: domínio recusado neste ambiente, equações aplicadas a partir da descrição publicada)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "ph-oceano-havai-1988-2024",
+     "title": "No Pacífico, ao largo do Havai, a água do mar tem mais 18% de acidez do que no início dos anos 1990",
+     "kind": "descoberta",
+     "theme": "ambiente",
+     "themeLabel": "Ambiente",
+     "vizType": "linha",
+     "vizLabel": "Pontos de cada cruzeiro e média anual, com cursor",
+     "interactive": true,
+     "question": "O dióxido de carbono que o oceano absorve está a mudar a química da água do mar?",
+     "finding": "Na estação ALOHA, a norte da ilha de Oahu, o pH da água à superfície desceu de 8,112 (média de 1989 a 1991) para 8,040 (média de 2022 a 2024). Como a escala do pH é logarítmica, essa descida de 0,072 corresponde a mais 18% de iões de hidrogénio, a medida da acidez. A tendência é de −0,019 por década e a média anual mais baixa foi a de 2023.",
+     "period": "1988–2024",
+     "dataset": "ph-oceano-aloha-1988-2024",
+     "sourceNames": [
+      "Universidade do Havai em Manoa, School of Ocean and Earth Science and Technology — Hawaii Ocean Time-series (HOT), HOT_surface_CO2 (domínio público; não consultado diretamente: domínio recusado neste ambiente); Dore et al. (2009), PNAS 106:12235–12240",
+      "Our World in Data — cópia: catálogo de dados, climate/2026-12-10/ocean_ph_levels"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "materias-primas-precos-reais-1850-2020",
+     "title": "Desde a década de 1850, 20 de 26 matérias-primas ficaram mais baratas em termos reais. O açúcar custa menos 91%",
+     "kind": "descoberta",
+     "theme": "historia",
+     "themeLabel": "História",
+     "vizType": "barras",
+     "vizLabel": "Barras divergentes · ordenação alternável",
+     "interactive": true,
+     "question": "Os recursos naturais ficaram mais caros à medida que o mundo enriqueceu e os foi consumindo?",
+     "finding": "Comparando a média de 2011–2020 com a de 1850–1859, já descontada a inflação, 20 das 26 matérias-primas com dados desde 1850 ficaram mais baratas: o açúcar caiu 91%, o níquel 87%, o chá 84%, o arroz 82% e o trigo 75%. Seis subiram: o ouro (+123%), a carne de vaca (+114%), a carne de borrego (+101%), o aço (+86%), o carvão (+62%) e o estanho (+38%).",
+     "period": "1850–1859 a 2011–2020",
+     "dataset": "materias-primas-precos-reais-1850-2020",
+     "sourceNames": [
+      "David S. Jacks (2019), «From Boom to Bust: A Typology of Real Commodity Prices in the Long Run», Cliometrica 13(2), 202–220 — dados «Real commodity prices, 1850–2020» (domínio público; não consultados diretamente: domínio recusado neste ambiente)",
+      "Our World in Data — cópia: catálogo de dados, papers/2023-06-07/commodity_prices"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "limiar-imunidade-de-grupo",
+    "title": "O limiar da imunidade de grupo",
+    "axis": "ciencia",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-22",
    "number": 36,

@@ -1,0 +1,289 @@
+{
+ "rows": [
+  {
+   "label": "Bélgica",
+   "code": "BE",
+   "a": 2.55,
+   "b": 1.41,
+   "c": 1.85,
+   "highlight": false
+  },
+  {
+   "label": "Bulgária",
+   "code": "BG",
+   "a": 6.87,
+   "b": 3.65,
+   "c": 6.24,
+   "highlight": false
+  },
+  {
+   "label": "Chéquia",
+   "code": "CZ",
+   "a": 3.31,
+   "b": 2.57,
+   "c": 2.98,
+   "highlight": false,
+   "flag2025": "p"
+  },
+  {
+   "label": "Dinamarca",
+   "code": "DK",
+   "a": 2.07,
+   "b": 2.62,
+   "c": 2.47,
+   "highlight": false
+  },
+  {
+   "label": "Alemanha",
+   "code": "DE",
+   "a": 1.08,
+   "b": 0.83,
+   "c": 1.05,
+   "highlight": false
+  },
+  {
+   "label": "Estónia",
+   "code": "EE",
+   "a": 6.55,
+   "b": 3.97,
+   "c": 5.45,
+   "highlight": false
+  },
+  {
+   "label": "Irlanda",
+   "code": "IE",
+   "a": 1.84,
+   "b": 1.16,
+   "c": 1.59,
+   "highlight": false
+  },
+  {
+   "label": "Grécia",
+   "code": "EL",
+   "a": 6.82,
+   "b": 9.46,
+   "c": 9.82,
+   "highlight": false
+  },
+  {
+   "label": "Espanha",
+   "code": "ES",
+   "a": 5.03,
+   "b": 6.22,
+   "c": 5.68,
+   "highlight": false
+  },
+  {
+   "label": "França",
+   "code": "FR",
+   "a": 2.01,
+   "b": 2.59,
+   "c": 2.33,
+   "highlight": false
+  },
+  {
+   "label": "Croácia",
+   "code": "HR",
+   "a": 13.73,
+   "b": 16.27,
+   "c": 18.81,
+   "highlight": false
+  },
+  {
+   "label": "Itália",
+   "code": "IT",
+   "a": 2.04,
+   "b": 2.5,
+   "c": 2.46,
+   "highlight": false
+  },
+  {
+   "label": "Chipre",
+   "code": "CY",
+   "a": 12.25,
+   "b": 11.18,
+   "c": 12.44,
+   "highlight": false
+  },
+  {
+   "label": "Letónia",
+   "code": "LV",
+   "a": 2.96,
+   "b": 3.22,
+   "c": 3.07,
+   "highlight": false
+  },
+  {
+   "label": "Lituânia",
+   "code": "LT",
+   "a": 2.97,
+   "b": 2.21,
+   "c": 2.69,
+   "highlight": false,
+   "flag2025": "p"
+  },
+  {
+   "label": "Luxemburgo",
+   "code": "LU",
+   "a": 10.97,
+   "b": 6.91,
+   "c": 7.63,
+   "highlight": false,
+   "flag2025": "p"
+  },
+  {
+   "label": "Hungria",
+   "code": "HU",
+   "a": 3.96,
+   "b": 3.72,
+   "c": 4.42,
+   "highlight": false
+  },
+  {
+   "label": "Malta",
+   "code": "MT",
+   "a": 13,
+   "b": 11.72,
+   "c": 11.63,
+   "highlight": false
+  },
+  {
+   "label": "Países Baixos",
+   "code": "NL",
+   "a": 1.81,
+   "b": 2,
+   "c": 2.12,
+   "highlight": false
+  },
+  {
+   "label": "Áustria",
+   "code": "AT",
+   "a": 4.74,
+   "b": 4.97,
+   "c": 5.18,
+   "highlight": false
+  },
+  {
+   "label": "Polónia",
+   "code": "PL",
+   "a": 2.16,
+   "b": 1.48,
+   "c": 2.33,
+   "highlight": false
+  },
+  {
+   "label": "Portugal",
+   "code": "PT",
+   "a": 5.37,
+   "b": 9.44,
+   "c": 8.55,
+   "highlight": true
+  },
+  {
+   "label": "Roménia",
+   "code": "RO",
+   "a": 0.97,
+   "b": 1.29,
+   "c": 1.44,
+   "highlight": false
+  },
+  {
+   "label": "Eslovénia",
+   "code": "SI",
+   "a": 5.81,
+   "b": 5.18,
+   "c": 5.9,
+   "highlight": false
+  },
+  {
+   "label": "Eslováquia",
+   "code": "SK",
+   "a": 2.58,
+   "b": 1.17,
+   "c": 3.03,
+   "highlight": false
+  },
+  {
+   "label": "Finlândia",
+   "code": "FI",
+   "a": 1.57,
+   "b": 1.33,
+   "c": 1.91,
+   "highlight": false
+  },
+  {
+   "label": "Suécia",
+   "code": "SE",
+   "a": 1.57,
+   "b": 1.83,
+   "c": 1.73,
+   "highlight": false
+  }
+ ],
+ "config": {
+  "aLabel": "2013",
+  "bLabel": "2025",
+  "cLabel": "2019",
+  "unit": "%",
+  "decimals": 1,
+  "domain": [
+   0,
+   20
+  ],
+  "ref": 2.6,
+  "refLabel": "UE 2025: 2,6%",
+  "labelWidth": 110,
+  "labelWidthNarrow": 84,
+  "sorts": [
+   [
+    "b",
+    "Valor em 2025"
+   ],
+   [
+    "delta",
+    "Subida desde 2013 (p.p.)"
+   ]
+  ],
+  "howToRead": "Cada linha é um país: o que os viajantes estrangeiros gastaram nele (exportações de serviços de viagens da balança de pagamentos), em percentagem do PIB do próprio país. O ponto cinzento é 2013, o anel 2019 e o ponto azul 2025. A linha tracejada é a UE em 2025. Portugal está a terracota."
+ },
+ "summary": {
+  "pt2010": 4.2,
+  "pt2013": 5.4,
+  "cre2013": 9157,
+  "pt2019": 8.5,
+  "pt2020": 3.9,
+  "pt2025": 9.4,
+  "pt2024": 9.5,
+  "ptCre2010": 7601,
+  "ptCre2025": 29120,
+  "ptGdp2025": 308538.2,
+  "eu2025": 2.6,
+  "eu2013": 2.4,
+  "es2025": 6.2,
+  "el2025": 9.46,
+  "pt2025_2": 9.44,
+  "hr2025": 16.3,
+  "mt2025": 11.7,
+  "cy2025": 11.2,
+  "de2025": 0.8,
+  "ptRank2025": 5,
+  "n": 27,
+  "top": [
+   "HR 16.27",
+   "MT 11.72",
+   "CY 11.18",
+   "EL 9.46",
+   "PT 9.44",
+   "LU 6.91"
+  ],
+  "ptRank2013": 9,
+  "ptMult": 3.2,
+  "ptGdpMult": 1.8,
+  "euCre2025": 499687.5,
+  "ptShareOfEu": 5.8,
+  "updatedBop": "2026-12-18T11:00:00+0100",
+  "updatedGdp": "2026-12-22T11:00:00+0100",
+  "pt2023": 9.4,
+  "ptGdpShareEU": 1.6
+ }
+}

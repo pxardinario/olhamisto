@@ -1,0 +1,238 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-23",
+ "number": 37,
+ "status": "publicada",
+ "opening": "Quatro histórias para quarta-feira: o peso dos visitantes estrangeiros na economia portuguesa, já entre os cinco maiores da UE; porque é que, em Lisboa, as tardes começam a crescer antes do dia mais curto; a água do Pacífico que ficou mais ácida em três décadas; e os 170 anos em que quase todas as matérias-primas ficaram mais baratas.",
+ "lead": "receitas-turismo-pib-ue-2025",
+ "generatedAt": "2026-12-23T09:00:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. Das cerca de 15 candidatas avaliadas, nenhuma quinta tinha ao mesmo tempo dados sólidos, licença aberta e um tema que não repetisse as últimas semanas (ver abaixo). Preferiu-se publicar menos a enfraquecer a seleção.",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas depois de correções obrigatórias (anos em falta e valores provisórios na peça do turismo; guia de leitura e horas arredondadas na peça do Sol; pH calculado e não medido na peça do oceano; duas afirmações sem fonte retiradas na peça das matérias-primas; razão entre os casos de sarampo de 2024 e 2023 na Chave). Nas peças do pH e das matérias-primas, os valores vêm de cópias da Our World in Data, porque os ficheiros originais não abriram; conferidos contra nova descarga, com licença de domínio público nos metadados. A peça do Sol é um cálculo próprio, conferido com duas bibliotecas astronómicas independentes.",
+  "Mistura da edição: 2 peças de atualidade (receitas de viagens, Eurostat atualizado a 18-12; nascer e pôr do Sol à volta do solstício) e 2 de descoberta (pH do oceano no Havai desde 1988; preços reais de matérias-primas desde 1850). Comparações oficiais «Portugal e a Europa»: uma (turismo). Fontes fora da estatística oficial: Hawaii Ocean Time-series e Jacks (2019). Sem Portugal como ângulo principal: pH do oceano e matérias-primas. Tipos de gráfico: halteres (1), linhas (2), barras (1).",
+  "Candidatas rejeitadas ou adiadas: desemprego de novembro (une_rt_m: Portugal e UE quase parados há meses); mortalidade infantil em 2025 (hlth_cd_ainfo: 2024 e 2025 só para poucos países); mortalidade em excesso até setembro de 2026 (demo_mexrt: a base de 2016–2019 não corrige o envelhecimento); emissões do setor das TIC (isoc_env_ict_aec: série nova, sem descoberta clara); receitas da Nvidia por segmento e supercomputadores TOP500 (licenças com direitos reservados); leis sobre touradas (27 países, sem potencial visual); câmbio euro-dólar em 2026 (variação pequena); importações de gás russo (descartada na lista de espera depois de três tentativas).",
+  "Chave do Dia: a ideia inicial, «A meia-vida» (datação por radiocarbono), foi abandonada porque nenhuma das fontes primárias abriu neste ambiente (nobelprize.org, www-nds.iaea.org, www.nndc.bnl.gov, journals.uair.arizona.edu); publicou-se «O limiar da imunidade de grupo», com fontes do ECDC.",
+  "Acesso: no net-check falharam a API do INE (ligação reiniciada) e o OSF (403). Domínios recusados que fizeram falta: hahana.soest.hawaii.edu (ficheiro original do pH; usou-se a cópia da OWID), www.sfu.ca, link.springer.com e www.nber.org (dados e artigo de Jacks; usou-se a cópia da OWID), gml.noaa.gov e aa.usno.navy.mil (calculador e efemérides solares; cálculo próprio conferido com bibliotecas), www.pnas.org e pmc.ncbi.nlm.nih.gov (Dore et al., 2009), www.imf.org (manual BPM6; usou-se o MSITS 2010 da ONU), além dos da Chave inicial."
+ ],
+ "pieces": [
+  {
+   "id": "receitas-turismo-pib-ue-2025",
+   "slug": "receitas-de-viagens-e-turismo-em-percentagem-do-pib-ue-2025",
+   "kind": "atualidade",
+   "theme": "turismo",
+   "themeLabel": "Turismo",
+   "vizType": "halteres",
+   "vizLabel": "Halteres 2013 → 2025, com 2019 · ordenação alternável",
+   "interactive": true,
+   "title": "Os visitantes vindos do estrangeiro gastaram em Portugal o equivalente a 9,4% do PIB em 2025. Em 2013, 5,4%",
+   "question": "Que peso tem o que os visitantes estrangeiros gastam em Portugal na economia do país, comparado com o resto da UE?",
+   "finding": "Em 2025, as exportações de viagens e turismo de Portugal somaram 29 120 milhões de euros, 9,4% do PIB, contra 5,4% em 2013. É o quinto valor mais alto da UE, quase empatado com a Grécia (9,5%) e atrás da Croácia (16,3%), de Malta (11,7%) e de Chipre (11,2%). Em 2013, Portugal era o nono. O conjunto da UE fica em 2,6%.",
+   "context": "Na balança de pagamentos, a rubrica «viagens» regista o que os não residentes gastam num país durante estadias de menos de um ano: alojamento, restauração, compras, transportes no país, propinas ou tratamentos médicos. Conta como exportação de serviços, mesmo sem mercadoria a sair do país. O Eurostat atualizou estes dados a 18 de dezembro e o PIB de 2025 a 22 de dezembro.",
+   "interpretation": "Entre 2013 e 2025, estas receitas multiplicaram-se por 3,2 em Portugal, e o PIB a preços correntes por 1,8. Com a pandemia, o peso caiu para 3,9% do PIB em 2020, mas em 2023 já estava acima do nível de 2019 (9,4% contra 8,5%); o máximo da série, iniciada em 2010, foi em 2024, com 9,5%. Portugal recebe 5,8% das receitas de viagens da UE, com 1,6% do PIB europeu.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "receitas-turismo-pib-ue-2013-2025"
+   },
+   "period": "2013–2025",
+   "unit": "% do PIB",
+   "chartTitle": "Exportações de viagens e turismo em percentagem do PIB, por país da UE (%)",
+   "sources": [
+    {
+     "name": "Eurostat — International trade in services (since 2010) (BPM6), bop_its6_det, rubrica «Travel», crédito com o resto do mundo, atualizado a 18-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/bop_its6_det/default/table",
+     "accessed": "2026-12-23"
+    },
+    {
+     "name": "Eurostat — GDP and main components, nama_10_gdp (PIB a preços correntes), atualizado a 22-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+     "accessed": "2026-12-23"
+    }
+   ],
+   "method": [
+    "Percentagem = crédito da rubrica «viagens» (SD) da balança de pagamentos com o resto do mundo, em milhões de euros, a dividir pelo PIB a preços correntes do mesmo país e ano (B1GQ, milhões de euros). São receitas brutas: não se descontam os gastos dos residentes em viagens ao estrangeiro. A rubrica inclui viagens de negócios, estudantes e doentes, além de turistas; o transporte internacional de passageiros (p. ex. bilhetes de avião) fica de fora.",
+    "Começa-se em 2013 porque é o primeiro ano com dados para os 27 países (faltam valores de 2010 para a Irlanda, Malta, Áustria, Roménia e Eslováquia, de 2011 para a Irlanda, a Áustria, a Roménia e a Eslováquia, e de 2012 para a Roménia e a Eslováquia). As receitas de 2025 da Chéquia, da Lituânia e do Luxemburgo e o PIB de 2025 de 11 países, entre os quais Portugal, são provisórios (marca «p»). Entram como não residentes também os emigrantes que visitam o país de origem; segundo o manual de estatísticas do comércio de serviços da ONU (MSITS 2010), estudantes e doentes contam em «viagens» mesmo em estadias mais longas, e as compras de trabalhadores fronteiriços também, o que ajuda a explicar o valor do Luxemburgo. Brutos em raw/receitas-turismo-ue/; cálculos e verificações em tools/prepare-2026-12-23.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-23",
+    "note": "Os 81 valores (27 países × 2013, 2019 e 2025) e todos os números do texto recalculados a partir de nova descarga do Eurostat, idêntica aos brutos. Definição de «viagens» confirmada no MSITS 2010 da ONU. Corrigidos os anos em falta por país e a nota sobre valores provisórios (PIB de 2025 de 11 países, incluindo Portugal)."
+   }
+  },
+  {
+   "id": "por-do-sol-lisboa-solsticio-2026",
+   "slug": "por-do-sol-mais-cedo-e-nascer-mais-tarde-lisboa-inverno-2026-2027",
+   "kind": "atualidade",
+   "theme": "ciencia",
+   "themeLabel": "Ciência",
+   "vizType": "linha",
+   "vizLabel": "Linha diária · pôr do Sol ⇄ nascer do Sol ⇄ horas de Sol, com cursor",
+   "interactive": true,
+   "title": "Em Lisboa, o Sol pôs-se mais cedo a 7 de dezembro, duas semanas antes do dia mais curto. E vai nascer mais tarde só a 5 de janeiro",
+   "question": "Se 21 de dezembro é o dia com menos luz, porque é que as tardes já tinham começado a crescer?",
+   "finding": "Em Lisboa, o pôr do Sol mais cedo deste inverno foi a 7 de dezembro, às 17h15, hora que se repete, arredondada ao minuto, de 1 a 13 de dezembro; no solstício, a 21, já foi às 17h18. O nascer do Sol continua a atrasar-se até 5 de janeiro (7h55, mais 4 minutos do que no solstício). O dia mais curto, com 9h27 entre o nascer e o pôr do Sol, foi mesmo o 21 de dezembro.",
+   "context": "O solstício de inverno foi a 21 de dezembro: é o dia com menos horas de Sol no hemisfério norte. Mas o dia mais curto não coincide com o pôr do Sol mais cedo nem com o nascer mais tardio. Os valores foram calculados para Lisboa com as equações do calculador solar da NOAA, a agência norte-americana do oceano e da atmosfera, em hora legal de inverno.",
+   "interpretation": "A assimetria vem do meio-dia solar, a hora a que o Sol está mais alto, que em dezembro se atrasa: em Lisboa, passa das 12h26 a 1 de dezembro para as 12h40 a 1 de janeiro. Por isso, entre 21 de dezembro e 31 de janeiro, o pôr do Sol passa das 17h18 para as 17h57 e o nascer só das 7h51 para as 7h44.",
+   "chart": {
+    "type": "lines",
+    "dataset": "sol-lisboa-inverno-2026-2027"
+   },
+   "period": "1 nov. 2026 – 28 fev. 2027",
+   "unit": "hora legal",
+   "chartTitle": "Hora do pôr e do nascer do Sol e duração do dia em Lisboa (hora legal de inverno; duração em horas e minutos)",
+   "sources": [
+    {
+     "name": "NOAA, Global Monitoring Laboratory — Solar Calculator: equações de cálculo («General Solar Position Calculations» e folha de cálculo NOAA_Solar_Calculations_day), baseadas em J. Meeus, «Astronomical Algorithms» (domínio público; não consultado diretamente: domínio recusado neste ambiente, equações aplicadas a partir da descrição publicada)",
+     "url": "https://gml.noaa.gov/grad/solcalc/calcdetails.html",
+     "accessed": "2026-12-23"
+    }
+   ],
+   "method": [
+    "Cálculo próprio, dia a dia, em tools/prepare-2026-12-23.mjs, com as equações do calculador solar da NOAA (declinação do Sol e equação do tempo), para Lisboa (38,7223° N, 9,1393° O). O nascer e o pôr correspondem ao centro do Sol 0,833° abaixo de um horizonte plano (refração atmosférica média e raio aparente do disco); relevo, prédios e altitude do observador não entram. Os valores mostram-se arredondados ao minuto; diferenças de um minuto face a outras efemérides são normais.",
+    "Hora legal de Portugal continental no inverno, igual ao tempo universal (UTC); a hora de verão só começa a 28 de março de 2027. Os mínimos e máximos são procurados nos valores antes do arredondamento; arredondado ao minuto, o pôr do Sol fica nas 17h15 vários dias seguidos à volta de 7 de dezembro, e o nascer nas 7h55 à volta de 5 de janeiro. O calculador da NOAA não abriu neste ambiente (gml.noaa.gov recusado); as equações foram aplicadas a partir da sua descrição publicada. Resultado em raw/sol-lisboa-inverno/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-23",
+    "note": "Os 120 dias recalculados com duas bibliotecas astronómicas independentes (ephem e astral): desvio máximo de 0,3 minutos; datas dos extremos, horas do solstício e meio-dia solar confirmadas. Corrigidos o guia de leitura, a frase sobre o pôr e o nascer até 31 de janeiro (horas arredondadas) e a nota de que o calculador da NOAA não foi consultado diretamente."
+   }
+  },
+  {
+   "id": "ph-oceano-havai-1988-2024",
+   "slug": "ph-da-agua-do-mar-estacao-aloha-havai-1988-2024",
+   "kind": "descoberta",
+   "theme": "ambiente",
+   "themeLabel": "Ambiente",
+   "vizType": "linha",
+   "vizLabel": "Pontos de cada cruzeiro e média anual, com cursor",
+   "interactive": true,
+   "title": "No Pacífico, ao largo do Havai, a água do mar tem mais 18% de acidez do que no início dos anos 1990",
+   "question": "O dióxido de carbono que o oceano absorve está a mudar a química da água do mar?",
+   "finding": "Na estação ALOHA, a norte da ilha de Oahu, o pH da água à superfície desceu de 8,112 (média de 1989 a 1991) para 8,040 (média de 2022 a 2024). Como a escala do pH é logarítmica, essa descida de 0,072 corresponde a mais 18% de iões de hidrogénio, a medida da acidez. A tendência é de −0,019 por década e a média anual mais baixa foi a de 2023.",
+   "context": "O oceano absorve parte do dióxido de carbono emitido para a atmosfera; dissolvido na água, forma ácido carbónico e baixa o pH. Desde outubro de 1988, o Hawaii Ocean Time-series, da Universidade do Havai, acompanha a química do mar na estação ALOHA, no Pacífico Norte, com cruzeiros de investigação quase mensais. Até dezembro de 2024, a série soma 346 valores de pH à superfície.",
+   "interpretation": "Um pH de 8,04 continua alcalino: «mais ácido» quer dizer que a água se afastou do lado básico da escala, não que o mar ficou ácido. De ano para ano há oscilações (2021 ficou acima de 2019 e de 2020), mas cada década tem uma média mais baixa do que a anterior: 8,104 nos anos 1990, 8,085 nos anos 2000, 8,068 nos anos 2010 e 8,046 de 2020 a 2024.",
+   "chart": {
+    "type": "lines",
+    "dataset": "ph-oceano-aloha-1988-2024"
+   },
+   "period": "1988–2024",
+   "unit": "pH",
+   "chartTitle": "pH da água do mar à superfície na estação ALOHA, Havai (pH; a escala começa em 8,00)",
+   "sources": [
+    {
+     "name": "Universidade do Havai em Manoa, School of Ocean and Earth Science and Technology — Hawaii Ocean Time-series (HOT), HOT_surface_CO2 (domínio público; não consultado diretamente: domínio recusado neste ambiente); Dore et al. (2009), PNAS 106:12235–12240",
+     "url": "https://hahana.soest.hawaii.edu/hot/hotco2/hotco2.html",
+     "accessed": "2026-12-23"
+    },
+    {
+     "name": "Our World in Data — cópia: catálogo de dados, climate/2026-12-10/ocean_ph_levels",
+     "url": "https://catalog.ourworldindata.org/garden/climate/2026-12-10/ocean_ph_levels/ocean_ph_levels.meta.json",
+     "accessed": "2026-12-23"
+    }
+   ],
+   "method": [
+    "Valores de pH à superfície de cada cruzeiro à estação ALOHA, calculados (coluna phcalc_insitu do ficheiro HOT, segundo o código público da OWID) à temperatura da água a partir de outras variáveis medidas do sistema de carbonatos, e não leituras diretas de pH; tal como na cópia da Our World in Data (versão de 10-12-2026, 346 valores de 31-10-1988 a 20-12-2024). A média anual é a média simples dos valores de cada ano civil (de 5 a 12 por ano; 2022 tem só 5); 1988 tem só dois e fica de fora das médias. As comparações usam médias de três anos (1989–1991 e 2022–2024) para não depender de um ano com poucos valores. A tendência é a regressão linear de todos os valores.",
+    "A variação da acidez calcula-se a partir do pH: a concentração de iões de hidrogénio é 10 elevado a −pH, por isso uma descida de 0,072 multiplica-a por 10^0,072 ≈ 1,18. É um único ponto do oceano aberto; não representa as águas costeiras, mais variáveis. O ficheiro original (hahana.soest.hawaii.edu) não abriu neste ambiente; usou-se a cópia da OWID, que indica a licença de domínio público. Brutos em raw/ph-oceano-aloha/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-23",
+    "note": "Os 346 valores, as médias anuais, por década e de três anos, a tendência e os +18% recalculados a partir de nova descarga da cópia da OWID (idêntica aos brutos); licença confirmada nos metadados. Corrigido: os valores são pH calculado (phcalc_insitu), não leituras diretas; o ficheiro original não abriu neste ambiente."
+   }
+  },
+  {
+   "id": "materias-primas-precos-reais-1850-2020",
+   "slug": "precos-reais-de-materias-primas-1850-2020",
+   "kind": "descoberta",
+   "theme": "historia",
+   "themeLabel": "História",
+   "vizType": "barras",
+   "vizLabel": "Barras divergentes · ordenação alternável",
+   "interactive": true,
+   "title": "Desde a década de 1850, 20 de 26 matérias-primas ficaram mais baratas em termos reais. O açúcar custa menos 91%",
+   "question": "Os recursos naturais ficaram mais caros à medida que o mundo enriqueceu e os foi consumindo?",
+   "finding": "Comparando a média de 2011–2020 com a de 1850–1859, já descontada a inflação, 20 das 26 matérias-primas com dados desde 1850 ficaram mais baratas: o açúcar caiu 91%, o níquel 87%, o chá 84%, o arroz 82% e o trigo 75%. Seis subiram: o ouro (+123%), a carne de vaca (+114%), a carne de borrego (+101%), o aço (+86%), o carvão (+62%) e o estanho (+38%).",
+   "context": "O economista David Jacks, da Universidade Simon Fraser, no Canadá, reconstruiu os preços internacionais de 40 matérias-primas desde 1850, em termos reais, num índice com base 100 em 1900. São preços internacionais de matérias-primas, não o que paga o consumidor final. Aqui comparam-se décadas inteiras, para que um ano de crise ou de euforia não decida o resultado; a série termina em 2020.",
+   "interpretation": "A variação mediana das 26 é de −66%. Os cereais, as culturas tropicais como o chá, o café e o cacau e a maioria dos metais industriais descem; as subidas concentram-se no ouro, nas carnes de vaca e de borrego e no carvão, no aço e no estanho. O petróleo, sem dados antes de 1860, custou em média, de 2011 a 2020, 4,3 vezes o preço real de 1900.",
+   "chart": {
+    "type": "bars",
+    "dataset": "materias-primas-precos-reais-1850-2020"
+   },
+   "period": "1850–1859 a 2011–2020",
+   "unit": "%",
+   "chartTitle": "Variação do preço real de 26 matérias-primas, média de 2011–2020 face à de 1850–1859 (%)",
+   "sources": [
+    {
+     "name": "David S. Jacks (2019), «From Boom to Bust: A Typology of Real Commodity Prices in the Long Run», Cliometrica 13(2), 202–220 — dados «Real commodity prices, 1850–2020» (domínio público; não consultados diretamente: domínio recusado neste ambiente)",
+     "url": "https://www.sfu.ca/~djacks/data/boombust/index.html",
+     "accessed": "2026-12-23"
+    },
+    {
+     "name": "Our World in Data — cópia: catálogo de dados, papers/2023-06-07/commodity_prices",
+     "url": "https://catalog.ourworldindata.org/garden/papers/2023-06-07/commodity_prices/commodity_prices.meta.json",
+     "accessed": "2026-12-23"
+    }
+   ],
+   "method": [
+    "Índice de preço real com 1900 = 100, tal como na cópia da Our World in Data (dados de 1850 a 2020, publicados em 2020). Para cada matéria-prima, compara-se a média simples de 2011–2020 com a de 1850–1859; entram só as 26 com os dez anos completos nos dois períodos (ficam de fora, por começarem mais tarde, o petróleo, o gás natural, o alumínio, o crómio, o manganês, a bauxite, o minério de ferro, os fosfatos, a potassa, o enxofre, a platina, a borracha, a semente de algodão e o amendoim).",
+    "O deflator e as séries de origem de cada preço são os do autor (ver o artigo); não se confirmou neste ambiente qual o índice de preços usado. O ficheiro original (www.sfu.ca) não abriu neste ambiente; usou-se a cópia da OWID, que indica a licença de domínio público. Brutos em raw/materias-primas-precos-reais/."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-23",
+    "note": "Os 78 valores (26 matérias-primas × duas médias e variação), as contagens, a mediana e o petróleo recalculados a partir de nova descarga da cópia da OWID; licença confirmada nos metadados. Retiradas duas afirmações sem fonte acessível sobre o tipo e a origem dos preços; o ficheiro original (www.sfu.ca) não abriu neste ambiente."
+   }
+  }
+ ],
+ "chave": {
+  "id": "limiar-imunidade-de-grupo",
+  "axis": "ciencia",
+  "axisLabel": "Ciência e tecnologia",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "O limiar da imunidade de grupo",
+  "concept": "Uma doença contagiosa deixa de se espalhar quando cada caso, em média, contagia menos de uma pessoa. Se uma parte suficiente da população estiver imune, as cadeias de contágio apagam-se sozinhas e até quem não está protegido fica mais seguro. A fração necessária chama-se limiar da imunidade de grupo.",
+  "lesson": [
+   "Em 2024, os países da UE e do Espaço Económico Europeu notificaram 35 212 casos de sarampo, quase nove vezes os 3 973 de 2023, segundo o Centro Europeu de Prevenção e Controlo das Doenças (ECDC). O sarampo é extremamente contagioso, segundo o ECDC: numa população sem imunidade, cada doente contagia em média 12 a 18 pessoas. A este número chama-se número básico de reprodução, R0.",
+   "A conta é simples. Se uma fração p das pessoas estiver imune, cada caso só contagia, em média, R0 × (1 − p). Para esse valor ficar abaixo de 1, p tem de passar 1 − 1/R0: com R0 entre 12 e 18, dá 92% a 94% de imunes. Funciona como os aceiros num pinhal: com clareiras suficientes, o fogo deixa de encontrar caminho.",
+   "A ressalva está na palavra «média». A fórmula supõe que todos se cruzam com todos ao acaso, e as populações não são assim: escolas, bairros ou comunidades com pouca vacinação podem ter surtos num país que, no conjunto, está acima do limiar. Além disso, nenhuma vacina protege toda a gente: o ECDC aponta para 95% de imunidade no sarampo, o que exige duas doses."
+  ],
+  "diagram": {
+   "title": "Um caso, três contactos: com e sem imunidade",
+   "svg": "<svg viewBox=\"0 0 340 236\" role=\"img\" aria-label=\"Esquema de duas cadeias de contágio de uma doença em que cada caso tem três contactos. À esquerda, ninguém está imune: um caso contagia três pessoas e estas contagiam nove, e a cadeia cresce de 1 para 3 e para 9. À direita, dois em cada três contactos estão imunes: o primeiro caso só contagia uma das três pessoas com quem se cruza, e essa também só contagia uma, e a cadeia fica em 1, 1, 1, sem crescer. Os casos estão a cheio e as pessoas imunes aparecem como anéis.\"><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><text x=\"82\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">Ninguém imune</text><text x=\"256\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">2 em cada 3 imunes</text><line x1=\"170\" y1=\"8\" x2=\"170\" y2=\"196\" stroke=\"var(--key-rule)\"/><circle cx=\"82\" cy=\"42\" r=\"9\" fill=\"var(--key-acc)\"/><line x1=\"78\" y1=\"51\" x2=\"44\" y2=\"86\" stroke=\"var(--key-ink-2)\" marker-end=\"url(#chave-seta)\"/><line x1=\"82\" y1=\"51\" x2=\"82\" y2=\"86\" stroke=\"var(--key-ink-2)\" marker-end=\"url(#chave-seta)\"/><line x1=\"86\" y1=\"51\" x2=\"120\" y2=\"86\" stroke=\"var(--key-ink-2)\" marker-end=\"url(#chave-seta)\"/><circle cx=\"40\" cy=\"96\" r=\"8\" fill=\"var(--key-acc)\"/><circle cx=\"82\" cy=\"96\" r=\"8\" fill=\"var(--key-acc)\"/><circle cx=\"124\" cy=\"96\" r=\"8\" fill=\"var(--key-acc)\"/><g fill=\"var(--key-acc)\"><circle cx=\"22\" cy=\"146\" r=\"6\"/><circle cx=\"38\" cy=\"146\" r=\"6\"/><circle cx=\"54\" cy=\"146\" r=\"6\"/><circle cx=\"68\" cy=\"146\" r=\"6\"/><circle cx=\"82\" cy=\"146\" r=\"6\"/><circle cx=\"96\" cy=\"146\" r=\"6\"/><circle cx=\"110\" cy=\"146\" r=\"6\"/><circle cx=\"126\" cy=\"146\" r=\"6\"/><circle cx=\"142\" cy=\"146\" r=\"6\"/></g><line x1=\"40\" y1=\"104\" x2=\"38\" y2=\"137\" stroke=\"var(--key-ink-2)\"/><line x1=\"82\" y1=\"104\" x2=\"82\" y2=\"137\" stroke=\"var(--key-ink-2)\"/><line x1=\"124\" y1=\"104\" x2=\"126\" y2=\"137\" stroke=\"var(--key-ink-2)\"/><text x=\"82\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--key-ink)\">1 → 3 → 9</text><text x=\"82\" y=\"193\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">a cadeia cresce</text><circle cx=\"256\" cy=\"42\" r=\"9\" fill=\"var(--key-acc)\"/><line x1=\"252\" y1=\"51\" x2=\"218\" y2=\"86\" stroke=\"var(--key-ink-2)\" marker-end=\"url(#chave-seta)\"/><line x1=\"256\" y1=\"51\" x2=\"256\" y2=\"86\" stroke=\"var(--key-ink-2)\" stroke-dasharray=\"3 3\"/><line x1=\"260\" y1=\"51\" x2=\"294\" y2=\"86\" stroke=\"var(--key-ink-2)\" stroke-dasharray=\"3 3\"/><circle cx=\"214\" cy=\"96\" r=\"8\" fill=\"var(--key-acc)\"/><circle cx=\"256\" cy=\"96\" r=\"8\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2\"/><circle cx=\"298\" cy=\"96\" r=\"8\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2\"/><line x1=\"210\" y1=\"104\" x2=\"196\" y2=\"137\" stroke=\"var(--key-ink-2)\"/><line x1=\"214\" y1=\"104\" x2=\"214\" y2=\"137\" stroke=\"var(--key-ink-2)\" stroke-dasharray=\"3 3\"/><line x1=\"218\" y1=\"104\" x2=\"232\" y2=\"137\" stroke=\"var(--key-ink-2)\" stroke-dasharray=\"3 3\"/><circle cx=\"196\" cy=\"146\" r=\"6\" fill=\"var(--key-acc)\"/><circle cx=\"214\" cy=\"146\" r=\"6\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2\"/><circle cx=\"232\" cy=\"146\" r=\"6\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2\"/><text x=\"256\" y=\"178\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--key-ink)\">1 → 1 → 1</text><text x=\"256\" y=\"193\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">a cadeia não cresce</text><circle cx=\"96\" cy=\"221\" r=\"6\" fill=\"var(--key-acc)\"/><text x=\"107\" y=\"225\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">caso</text><circle cx=\"170\" cy=\"221\" r=\"6\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2\"/><text x=\"181\" y=\"225\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">pessoa imune</text></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais. Com R0 = 3, o limiar é 1 − 1/3: basta que dois em cada três estejam imunes para que cada caso contagie, em média, só uma pessoa."
+  },
+  "aside": "Segundo o ECDC, 90% das pessoas sem imunidade expostas a um doente com sarampo apanham a doença. E a primeira dose da vacina, dada aos 12 meses ou mais tarde, falha em até 5% das crianças; 95% dessas ficam protegidas com a segunda dose, a razão de os calendários incluírem duas.",
+  "application": "O conceito está por trás das metas de cobertura vacinal das autoridades de saúde, dos alertas quando a vacinação desce numa região e da importância da segunda dose. Explica também por que razão a vacinação protege os bebés ainda novos para a vacina e as pessoas com o sistema imunitário enfraquecido, e por que razão não há imunidade de grupo contra o tétano, que não passa de pessoa para pessoa.",
+  "motto": "Uma epidemia apaga-se quando cada caso deixa menos de um.",
+  "sources": [
+   {
+    "name": "ECDC — «Factsheet for health professionals on measles» (número básico de reprodução, eficácia da vacina, duas doses e meta de 95% de imunidade)",
+    "url": "https://www.ecdc.europa.eu/en/measles/facts",
+    "accessed": "2026-12-23"
+   },
+   {
+    "name": "ECDC — «Measles – Annual Epidemiological Report for 2024» (35 212 casos na UE/EEE em 2024 e 3 973 em 2023)",
+    "url": "https://www.ecdc.europa.eu/en/publications-data/measles-annual-epidemiological-report-2024",
+    "accessed": "2026-12-23"
+   },
+   {
+    "name": "Portal Europeu de Informação sobre Vacinação (ECDC e Comissão Europeia) — «Benefits of vaccination» (imunidade de grupo, contágio por doença, tétano)",
+    "url": "https://vaccination-info.europa.eu/en/about-vaccines/benefits-vaccination",
+    "accessed": "2026-12-23"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: o mecanismo e os números de contágio do sarampo são consenso e vêm do ECDC. A fórmula 1 − 1/R0 é o resultado do modelo mais simples, em que todos se misturam ao acaso e a imunidade é total; na prática o limiar depende da estrutura dos contactos e da eficácia da vacina, e é essa a ressalva.",
+   "Contas: 1 − 1/12 = 91,7% e 1 − 1/18 = 94,4%, arredondados a 92% e 94%. O ECDC indica um R0 de 12 a 18 para o sarampo e 1 a 4 para a gripe (portal de vacinação). A analogia dos aceiros serve para explicar, não para demonstrar. Páginas guardadas em raw/chave-imunidade-grupo/."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-23",
+   "note": "Factos conferidos contra as páginas guardadas e ao vivo do ECDC e do Portal Europeu de Informação sobre Vacinação; contas do limiar confirmadas; SVG, rotação de eixos e regras da rubrica conferidos. Corrigidos a razão entre 2024 e 2023 (quase nove vezes, não dez) e a ligação entre a meta de 95% e a ressalva."
+  }
+ }
+}
