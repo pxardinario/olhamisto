@@ -1,8 +1,98 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-23T07:36:12.133Z",
- "latest": "2026-12-23",
+ "updated": "2026-12-24T07:41:30.960Z",
+ "latest": "2026-12-24",
  "editions": [
+  {
+   "date": "2026-12-24",
+   "number": 38,
+   "lead": "bacalhau-importado-preco-2012-2026",
+   "opening": "Quatro histórias para a véspera de Natal: o bacalhau que Portugal importa, três vezes mais caro por quilo do que em 2012; o gás liquefeito russo que ainda chega à UE, a uma semana da proibição; 44 anos de défices e o regresso dos excedentes orçamentais; e o genoma humano, que ficou mais barato muito mais depressa do que os chips.",
+   "pieces": [
+    {
+     "id": "bacalhau-importado-preco-2012-2026",
+     "title": "De janeiro a outubro de 2026, o bacalhau seco importado custou em média 16,51 euros por quilo, o triplo de 2012",
+     "kind": "atualidade",
+     "theme": "portugal",
+     "themeLabel": "Portugal",
+     "vizType": "linha",
+     "vizLabel": "Linhas anuais · duas vistas (euros por quilo e toneladas), com cursor",
+     "interactive": true,
+     "question": "Quanto mais caro ficou o bacalhau que chega a Portugal, e compra-se menos?",
+     "finding": "Entre janeiro e outubro de 2026, o bacalhau seco importado por Portugal custou em média 16,51 euros por quilo, mais 34,0% do que no mesmo período de 2025 e 3,03 vezes os 5,45 euros de 2012. O salgado verde passou de 4,48 para 11,66 euros e o congelado de 2,62 para 8,27. Entre 2012 e 2025, a quantidade importada nas quatro formas caiu 29,4%, e o valor pago subiu de 408,7 para 721,1 milhões de euros.",
+     "period": "2012–2025 e janeiro a outubro de 2026",
+     "dataset": "bacalhau-importacoes-portugal-2012-2026",
+     "sourceNames": [
+      "Eurostat — EU trade since 1988 by HS2-4-6 and CN8 (Comext, DS-045409), importações de Portugal com origem em todo o mundo, códigos SH 030551 (seco), 030562 (salgado), 030363 (congelado) e 030251 (fresco), anual 2012–2025 e mensal até outubro de 2026, atualizado a 16-12-2026",
+      "Eurostat — HICP, annual data (prc_hicp_aind), índice de preços no consumidor harmonizado de Portugal, 2012–2025"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "gnl-russia-importacoes-ue-2022-2026",
+     "title": "Em outubro, a UE importou da Rússia 136,5 mil toneladas de gás liquefeito, o valor mais baixo desde novembro de 2019. De janeiro a outubro, ainda mais do que um ano antes",
+     "kind": "atualidade",
+     "theme": "geopolitica",
+     "themeLabel": "Geopolítica",
+     "vizType": "colunas",
+     "vizLabel": "Colunas mensais · duas vistas (Rússia e todas as origens)",
+     "interactive": true,
+     "question": "A uma semana da proibição do gás liquefeito russo nos contratos de longo prazo, a UE já deixou de o comprar?",
+     "finding": "Em setembro e outubro de 2026, a UE importou da Rússia 166,4 e 136,5 mil toneladas de gás natural liquefeito (GNL), os valores mensais mais baixos desde novembro de 2019; em março tinham sido 1 534,5. Ainda assim, de janeiro a outubro entraram 7 561 mil toneladas, mais 13,1% do que no mesmo período de 2025. Os EUA forneceram 59,2% do GNL importado de fora da UE nesses dez meses.",
+     "period": "janeiro de 2022 – outubro de 2026",
+     "dataset": "gnl-russia-ue-2022-2026",
+     "sourceNames": [
+      "Eurostat — EU trade since 1988 by HS2-4-6 and CN8 (Comext, DS-045409), importações da UE27 (desde 2020) de fora da UE, código SH 271111 (gás natural liquefeito), por origem, mensal 2022–2026 e anual 2015–2025, atualizado a 16-12-2026",
+      "Comissão Europeia, DG Energia — «REPowerEU – phase out of Russian energy imports» (19.º pacote de sanções, Regulamento (UE) 2026/261, dependência do gás russo)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "saldo-orcamental-portugal-1953-2025",
+     "title": "Entre 1975 e 2018, Portugal teve défice orçamental em 44 anos seguidos. Desde 2023, só excedentes",
+     "kind": "descoberta",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "colunas",
+     "vizLabel": "Colunas anuais com valores negativos, com cursor",
+     "interactive": true,
+     "question": "Os excedentes orçamentais dos últimos anos são novidade na história das contas públicas portuguesas?",
+     "finding": "Desde 1953, as contas públicas portuguesas fecharam com excedente em 22 de 73 anos: de 1953 a 1960, de 1965 a 1974, em 2019 e de 2023 a 2025. Entre 1975 e 2018 houve défice todos os anos, com o máximo de 11,4% do PIB em 2010. Nos três primeiros trimestres de 2026, o excedente somou 5 061,4 milhões de euros, acima dos 4 548,1 milhões do mesmo período de 2025.",
+     "period": "1953–2025",
+     "dataset": "saldo-orcamental-portugal-1953-2025",
+     "sourceNames": [
+      "Banco de Portugal, BPstat — «Saldo das administrações públicas - anual - % do PIB» (série 12645777, fonte INE), «Despesas totais das administrações públicas - anual - % do PIB» (12645672) e «Saldo das administrações públicas» trimestral em milhões de euros (12645510), domínio 172, atualizado a 23-12-2026",
+      "Banco de Portugal e INE — «Séries Longas para a Economia Portuguesa» (SLEP 2020), nota metodológica"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "genoma-custo-sequenciacao-2001-2022",
+     "title": "Em 2001, sequenciar um genoma humano custava 95 milhões de dólares. Em 2022, 525 dólares",
+     "kind": "descoberta",
+     "theme": "ciencia",
+     "themeLabel": "Ciência",
+     "vizType": "linha",
+     "vizLabel": "Linhas anuais · escala logarítmica ⇄ linear, com cursor",
+     "interactive": true,
+     "question": "A genética ficou mais barata ao ritmo dos computadores, ou mais depressa?",
+     "finding": "Segundo o Instituto Nacional de Investigação do Genoma Humano dos EUA (NHGRI), o custo de sequenciar um genoma humano caiu de 95,3 milhões de dólares em 2001 para 525 dólares em 2022, 181 585 vezes menos. Se tivesse descido ao ritmo da lei de Moore, para metade a cada dois anos, estaria em 65 782 dólares, 125 vezes mais. Só de 2007 para 2008, ficou 20,9 vezes mais barato.",
+     "period": "2001–2022",
+     "dataset": "genoma-custo-sequenciacao-2001-2022",
+     "sourceNames": [
+      "NHGRI (National Human Genome Research Institute, EUA) — Wetterstrand, K. A., «DNA Sequencing Costs: Data from the NHGRI Genome Sequencing Program (GSP)», tabela de maio de 2022 (domínio público)",
+      "Our World in Data — «Cost of sequencing a full human genome» (cópia secundária da tabela do NHGRI, um valor por ano)"
+     ],
+     "verification": "parcial"
+    }
+   ],
+   "chave": {
+    "id": "opcao-por-defeito",
+    "title": "O poder da opção por defeito",
+    "axis": "sabedoria",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-23",
    "number": 37,

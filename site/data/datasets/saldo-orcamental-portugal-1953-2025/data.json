@@ -1,0 +1,440 @@
+{
+ "rows": [
+  {
+   "cat": "1953",
+   "saldo": 1.4,
+   "despesa": 13.9
+  },
+  {
+   "cat": "1954",
+   "saldo": 0.7,
+   "despesa": 14.3
+  },
+  {
+   "cat": "1955",
+   "saldo": 0.8,
+   "despesa": 14.6
+  },
+  {
+   "cat": "1956",
+   "saldo": 1.1,
+   "despesa": 14.6
+  },
+  {
+   "cat": "1957",
+   "saldo": 1.2,
+   "despesa": 14.7
+  },
+  {
+   "cat": "1958",
+   "saldo": 1.1,
+   "despesa": 14.7
+  },
+  {
+   "cat": "1959",
+   "saldo": 0.8,
+   "despesa": 15
+  },
+  {
+   "cat": "1960",
+   "saldo": 0.5,
+   "despesa": 15.5
+  },
+  {
+   "cat": "1961",
+   "saldo": -0.1,
+   "despesa": 17.5
+  },
+  {
+   "cat": "1962",
+   "saldo": -0.5,
+   "despesa": 17.5
+  },
+  {
+   "cat": "1963",
+   "saldo": -1,
+   "despesa": 18.5
+  },
+  {
+   "cat": "1964",
+   "saldo": -0.4,
+   "despesa": 18.2
+  },
+  {
+   "cat": "1965",
+   "saldo": 0.5,
+   "despesa": 17
+  },
+  {
+   "cat": "1966",
+   "saldo": 0.4,
+   "despesa": 17.7
+  },
+  {
+   "cat": "1967",
+   "saldo": 0.9,
+   "despesa": 18
+  },
+  {
+   "cat": "1968",
+   "saldo": 0.9,
+   "despesa": 18.6
+  },
+  {
+   "cat": "1969",
+   "saldo": 1.3,
+   "despesa": 19.2
+  },
+  {
+   "cat": "1970",
+   "saldo": 2.5,
+   "despesa": 19.4
+  },
+  {
+   "cat": "1971",
+   "saldo": 1.9,
+   "despesa": 18.5
+  },
+  {
+   "cat": "1972",
+   "saldo": 1.2,
+   "despesa": 18.9
+  },
+  {
+   "cat": "1973",
+   "saldo": 1.5,
+   "despesa": 19
+  },
+  {
+   "cat": "1974",
+   "saldo": 0.4,
+   "despesa": 20.4
+  },
+  {
+   "cat": "1975",
+   "saldo": -2.6,
+   "despesa": 24.7
+  },
+  {
+   "cat": "1976",
+   "saldo": -4.2,
+   "despesa": 29.4
+  },
+  {
+   "cat": "1977",
+   "saldo": -2.8,
+   "despesa": 29
+  },
+  {
+   "cat": "1978",
+   "saldo": -4.9,
+   "despesa": 30.8
+  },
+  {
+   "cat": "1979",
+   "saldo": -4.6,
+   "despesa": 30.8
+  },
+  {
+   "cat": "1980",
+   "saldo": -7.1,
+   "despesa": 33.8
+  },
+  {
+   "cat": "1981",
+   "saldo": -10.9,
+   "despesa": 39.2
+  },
+  {
+   "cat": "1982",
+   "saldo": -7.1,
+   "despesa": 37.7
+  },
+  {
+   "cat": "1983",
+   "saldo": -5.3,
+   "despesa": 37.7
+  },
+  {
+   "cat": "1984",
+   "saldo": -8.6,
+   "despesa": 40.2
+  },
+  {
+   "cat": "1985",
+   "saldo": -8.4,
+   "despesa": 39.9
+  },
+  {
+   "cat": "1986",
+   "saldo": -4.5,
+   "despesa": 37.7
+  },
+  {
+   "cat": "1987",
+   "saldo": -4.7,
+   "despesa": 37.1
+  },
+  {
+   "cat": "1988",
+   "saldo": -2.6,
+   "despesa": 35.8
+  },
+  {
+   "cat": "1989",
+   "saldo": -1.8,
+   "despesa": 35.8
+  },
+  {
+   "cat": "1990",
+   "saldo": -4.2,
+   "despesa": 37.8
+  },
+  {
+   "cat": "1991",
+   "saldo": -4.4,
+   "despesa": 39.9
+  },
+  {
+   "cat": "1992",
+   "saldo": -2.7,
+   "despesa": 41.7
+  },
+  {
+   "cat": "1993",
+   "saldo": -5.8,
+   "despesa": 43.6
+  },
+  {
+   "cat": "1994",
+   "saldo": -5.4,
+   "despesa": 42.1
+  },
+  {
+   "cat": "1995",
+   "saldo": -5.2,
+   "despesa": 42.6
+  },
+  {
+   "cat": "1996",
+   "saldo": -4.7,
+   "despesa": 43.1
+  },
+  {
+   "cat": "1997",
+   "saldo": -3.7,
+   "despesa": 42.5
+  },
+  {
+   "cat": "1998",
+   "saldo": -4.4,
+   "despesa": 42.7
+  },
+  {
+   "cat": "1999",
+   "saldo": -3,
+   "despesa": 42.6
+  },
+  {
+   "cat": "2000",
+   "saldo": -3.2,
+   "despesa": 42.7
+  },
+  {
+   "cat": "2001",
+   "saldo": -4.7,
+   "despesa": 44.1
+  },
+  {
+   "cat": "2002",
+   "saldo": -3.3,
+   "despesa": 43.7
+  },
+  {
+   "cat": "2003",
+   "saldo": -5.7,
+   "despesa": 45.4
+  },
+  {
+   "cat": "2004",
+   "saldo": -6.2,
+   "despesa": 46.3
+  },
+  {
+   "cat": "2005",
+   "saldo": -6.1,
+   "despesa": 46.8
+  },
+  {
+   "cat": "2006",
+   "saldo": -4.2,
+   "despesa": 45.2
+  },
+  {
+   "cat": "2007",
+   "saldo": -2.9,
+   "despesa": 44.5
+  },
+  {
+   "cat": "2008",
+   "saldo": -3.8,
+   "despesa": 45.5
+  },
+  {
+   "cat": "2009",
+   "saldo": -9.9,
+   "despesa": 50.3
+  },
+  {
+   "cat": "2010",
+   "saldo": -11.4,
+   "despesa": 51.9
+  },
+  {
+   "cat": "2011",
+   "saldo": -7.7,
+   "despesa": 50
+  },
+  {
+   "cat": "2012",
+   "saldo": -6.2,
+   "despesa": 48.8
+  },
+  {
+   "cat": "2013",
+   "saldo": -5.2,
+   "despesa": 50
+  },
+  {
+   "cat": "2014",
+   "saldo": -7.4,
+   "despesa": 51.7
+  },
+  {
+   "cat": "2015",
+   "saldo": -4.5,
+   "despesa": 48.3
+  },
+  {
+   "cat": "2016",
+   "saldo": -1.9,
+   "despesa": 44.9
+  },
+  {
+   "cat": "2017",
+   "saldo": -3,
+   "despesa": 45.5
+  },
+  {
+   "cat": "2018",
+   "saldo": -0.4,
+   "despesa": 43.3
+  },
+  {
+   "cat": "2019",
+   "saldo": 0.1,
+   "despesa": 42.5
+  },
+  {
+   "cat": "2020",
+   "saldo": -5.8,
+   "despesa": 49.1
+  },
+  {
+   "cat": "2021",
+   "saldo": -2.8,
+   "despesa": 47.3
+  },
+  {
+   "cat": "2022",
+   "saldo": -0.3,
+   "despesa": 43.9
+  },
+  {
+   "cat": "2023",
+   "saldo": 1.1,
+   "despesa": 42
+  },
+  {
+   "cat": "2024",
+   "saldo": 0.7,
+   "despesa": 42.2
+  },
+  {
+   "cat": "2025",
+   "saldo": 0.7,
+   "despesa": 42.3
+  }
+ ],
+ "views": [
+  {
+   "id": "saldo",
+   "label": "Saldo",
+   "yLabel": "Saldo das administrações públicas em Portugal (% do PIB)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    30,
+    40
+   ],
+   "labelEvery": 10,
+   "labelEveryNarrow": 20,
+   "series": [
+    {
+     "key": "saldo",
+     "label": "Saldo (excedente a terracota, défice a cinzento)",
+     "color": "--accent",
+     "negColor": "--ink-3"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "despesa",
+     "label": "Despesa pública",
+     "suffix": "% do PIB"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "1975",
+     "text": "1975–2018: 44 anos seguidos de défice",
+     "short": "44 anos de défice"
+    },
+    {
+     "cat": "2010",
+     "text": "2010: −11,4%",
+     "short": "−11,4%"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "first": "1953",
+  "last": "2025",
+  "n": 73,
+  "longestDeficitRun": 44,
+  "runEnd": "2018",
+  "runStart": "1975",
+  "nSurplus": 22,
+  "surplusYears": "1953,1954,1955,1956,1957,1958,1959,1960,1965,1966,1967,1968,1969,1970,1971,1972,1973,1974,2019,2023,2024,2025",
+  "worst": "2010",
+  "worstVal": -11.4,
+  "v1981": -10.9,
+  "v1970": 2.5,
+  "v2019": 0.1,
+  "v2023": 1.1,
+  "v2024": 0.7,
+  "v2025": 0.7,
+  "v2010": -11.4,
+  "q123_2026": 5061.4,
+  "q123_2025": 4548.07,
+  "q4_2025": -2502.62,
+  "q4_2024": -3741.88,
+  "q3_2026": 4113.79,
+  "desp1953": 13.9,
+  "desp2025": 42.3,
+  "desp1974": 20.4,
+  "desp2013": 50,
+  "zeroYears": ""
+ }
+}

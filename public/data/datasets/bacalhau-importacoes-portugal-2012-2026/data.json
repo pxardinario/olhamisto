@@ -1,0 +1,413 @@
+{
+ "rows": [
+  {
+   "x": 2012,
+   "label": "2012",
+   "seco": 5.45,
+   "salgado": 4.48,
+   "congelado": 2.62,
+   "fresco": 4.24,
+   "total": 103.2,
+   "seco_t": 30.7,
+   "salgado_t": 25.1,
+   "congelado_t": 44.5
+  },
+  {
+   "x": 2013,
+   "label": "2013",
+   "seco": 4.6,
+   "salgado": 3.48,
+   "congelado": 2,
+   "fresco": 3.13,
+   "total": 116.5,
+   "seco_t": 29.4,
+   "salgado_t": 32.1,
+   "congelado_t": 50.9
+  },
+  {
+   "x": 2014,
+   "label": "2014",
+   "seco": 5.01,
+   "salgado": 3.66,
+   "congelado": 2.15,
+   "fresco": 3.62,
+   "total": 110.8,
+   "seco_t": 27.4,
+   "salgado_t": 28.7,
+   "congelado_t": 50.3
+  },
+  {
+   "x": 2015,
+   "label": "2015",
+   "seco": 5.82,
+   "salgado": 4.69,
+   "congelado": 2.87,
+   "fresco": 4.52,
+   "total": 106.3,
+   "seco_t": 25.4,
+   "salgado_t": 26.7,
+   "congelado_t": 47.7
+  },
+  {
+   "x": 2016,
+   "label": "2016",
+   "seco": 6.15,
+   "salgado": 4.56,
+   "congelado": 2.83,
+   "fresco": 4.17,
+   "total": 107.5,
+   "seco_t": 28.3,
+   "salgado_t": 29.2,
+   "congelado_t": 47.7
+  },
+  {
+   "x": 2017,
+   "label": "2017",
+   "seco": 6.64,
+   "salgado": 5.07,
+   "congelado": 3.33,
+   "fresco": 3.75,
+   "total": 105.8,
+   "seco_t": 28.4,
+   "salgado_t": 24,
+   "congelado_t": 49.4
+  },
+  {
+   "x": 2018,
+   "label": "2018",
+   "seco": 7.39,
+   "salgado": 5.46,
+   "congelado": 3.81,
+   "fresco": 5.03,
+   "total": 100.8,
+   "seco_t": 26.2,
+   "salgado_t": 24.2,
+   "congelado_t": 46.8
+  },
+  {
+   "x": 2019,
+   "label": "2019",
+   "seco": 7.86,
+   "salgado": 5.96,
+   "congelado": 4.05,
+   "fresco": 5.84,
+   "total": 101,
+   "seco_t": 32.2,
+   "salgado_t": 20.1,
+   "congelado_t": 43.1
+  },
+  {
+   "x": 2020,
+   "label": "2020",
+   "seco": 7.57,
+   "salgado": 6.04,
+   "congelado": 3.73,
+   "fresco": 5.63,
+   "total": 88,
+   "seco_t": 26.7,
+   "salgado_t": 20.2,
+   "congelado_t": 34.2
+  },
+  {
+   "x": 2021,
+   "label": "2021",
+   "seco": 7.38,
+   "salgado": 5.15,
+   "congelado": 3.61,
+   "fresco": 4.55,
+   "total": 91.8,
+   "seco_t": 30.4,
+   "salgado_t": 20.1,
+   "congelado_t": 34.4
+  },
+  {
+   "x": 2022,
+   "label": "2022",
+   "seco": 9.74,
+   "salgado": 7.29,
+   "congelado": 5.21,
+   "fresco": 6.04,
+   "total": 92.8,
+   "seco_t": 26.7,
+   "salgado_t": 25.9,
+   "congelado_t": 29
+  },
+  {
+   "x": 2023,
+   "label": "2023",
+   "seco": 10.06,
+   "salgado": 7.52,
+   "congelado": 5.21,
+   "fresco": 6.5,
+   "total": 92.6,
+   "seco_t": 22.1,
+   "salgado_t": 28.8,
+   "congelado_t": 33.4
+  },
+  {
+   "x": 2024,
+   "label": "2024",
+   "seco": 10.58,
+   "salgado": 8.54,
+   "congelado": 5.73,
+   "fresco": 8.16,
+   "total": 81.5,
+   "seco_t": 21.9,
+   "salgado_t": 28.3,
+   "congelado_t": 26.6
+  },
+  {
+   "x": 2025,
+   "label": "2025",
+   "seco": 12.9,
+   "salgado": 10.13,
+   "congelado": 6.69,
+   "fresco": 10.65,
+   "total": 72.9,
+   "seco_t": 19.7,
+   "salgado_t": 29.7,
+   "congelado_t": 21.1
+  },
+  {
+   "x": 2026,
+   "label": "2026 (jan.–out.)",
+   "seco": 16.51,
+   "salgado": 11.66,
+   "congelado": 8.27,
+   "fresco": 11.14,
+   "total": null,
+   "seco_t": null,
+   "salgado_t": null,
+   "congelado_t": null
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 2012,
+   "max": 2026,
+   "ticks": [
+    2012,
+    2014,
+    2016,
+    2018,
+    2020,
+    2022,
+    2024,
+    2026
+   ],
+   "tickLabels": {
+    "2026": "2026*"
+   },
+   "tableLabel": "Ano"
+  },
+  "y": {
+   "label": "Valor médio do bacalhau importado por Portugal (euros por quilo)",
+   "suffix": " €/kg",
+   "decimals": 2,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 18,
+   "linTicks": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18
+   ]
+  },
+  "series": [
+   {
+    "key": "seco",
+    "label": "Seco (salgado)",
+    "short": "Seco",
+    "color": "--accent",
+    "width": 3
+   },
+   {
+    "key": "salgado",
+    "label": "Salgado verde",
+    "short": "Salg.",
+    "color": "--accent-2",
+    "width": 2
+   },
+   {
+    "key": "congelado",
+    "label": "Congelado",
+    "short": "Cong.",
+    "color": "--ink-3",
+    "width": 2
+   }
+  ],
+  "dots": true,
+  "labelMargin": [
+   92,
+   140
+  ],
+  "shortEndLabels": false,
+  "howToRead": "Cada linha é o valor das importações a dividir pela quantidade: quanto custou, em média, cada quilo de bacalhau que entrou em Portugal, à porta da fronteira e antes de margens e impostos. Não é o preço na loja. *2026: janeiro a outubro.",
+  "views": [
+   {
+    "id": "preco",
+    "label": "Euros por quilo",
+    "y": {
+     "label": "Valor médio do bacalhau importado por Portugal (euros por quilo)",
+     "suffix": " €/kg",
+     "decimals": 2,
+     "logDefault": false,
+     "linMin": 0,
+     "linMax": 18,
+     "linTicks": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18
+     ]
+    },
+    "series": [
+     {
+      "key": "seco",
+      "label": "Seco (salgado)",
+      "short": "Seco",
+      "color": "--accent",
+      "width": 3
+     },
+     {
+      "key": "salgado",
+      "label": "Salgado verde",
+      "short": "Salg.",
+      "color": "--accent-2",
+      "width": 2
+     },
+     {
+      "key": "congelado",
+      "label": "Congelado",
+      "short": "Cong.",
+      "color": "--ink-3",
+      "width": 2
+     }
+    ],
+    "labelAtLastX": true,
+    "howToRead": "Cada linha é o valor das importações a dividir pela quantidade: quanto custou, em média, cada quilo de bacalhau que entrou em Portugal, à porta da fronteira e antes de margens e impostos. Não é o preço na loja. *2026: janeiro a outubro.",
+    "annotations": [
+     {
+      "x": 2012,
+      "key": "seco",
+      "text": "2012: 5,45 €",
+      "short": "5,45 €",
+      "anchor": "start",
+      "dx": 6,
+      "dy": -12
+     }
+    ]
+   },
+   {
+    "id": "quantidade",
+    "label": "Toneladas",
+    "y": {
+     "label": "Bacalhau importado por Portugal (milhares de toneladas)",
+     "suffix": " mil t",
+     "decimals": 1,
+     "logDefault": false,
+     "linMin": 0,
+     "linMax": 120,
+     "linTicks": [
+      0,
+      20,
+      40,
+      60,
+      80,
+      100,
+      120
+     ]
+    },
+    "series": [
+     {
+      "key": "total",
+      "label": "Total (quatro formas)",
+      "short": "Total",
+      "color": "--ink",
+      "width": 2.6
+     },
+     {
+      "key": "salgado_t",
+      "label": "Salgado verde",
+      "short": "Salg.",
+      "color": "--accent-2",
+      "width": 2
+     },
+     {
+      "key": "congelado_t",
+      "label": "Congelado",
+      "short": "Cong.",
+      "color": "--ink-3",
+      "width": 2
+     },
+     {
+      "key": "seco_t",
+      "label": "Seco (salgado)",
+      "short": "Seco",
+      "color": "--accent",
+      "width": 2
+     }
+    ],
+    "labelAtLastX": true,
+    "howToRead": "Toneladas de bacalhau que entraram em Portugal em cada ano, por forma; o total soma o seco, o salgado verde, o congelado e o fresco. 2026 não aparece por o ano ainda estar incompleto.",
+    "annotations": [
+     {
+      "x": 2012,
+      "key": "total",
+      "text": "2012: 103,2 mil t",
+      "short": "103,2 mil t",
+      "anchor": "start",
+      "dx": 6,
+      "dy": 18
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "updated": "2026-12-16T11:00:00+0100",
+  "seco12": 5.45,
+  "seco21": 7.38,
+  "seco25": 12.9,
+  "seco26": 16.51,
+  "seco25ytd": 12.32,
+  "salgado12": 4.48,
+  "salgado25": 10.13,
+  "salgado26": 11.66,
+  "congelado12": 2.62,
+  "congelado25": 6.69,
+  "congelado26": 8.27,
+  "fresco12": 4.24,
+  "fresco25": 10.65,
+  "seco26vs25ytd": 34,
+  "seco26x12": 3.03,
+  "seco25vs12": 136.5,
+  "hicp12": 99.22,
+  "hicp25": 124.83,
+  "hicpVar": 25.8,
+  "seco25vs12real": 88,
+  "q12": 103187,
+  "q25": 72866,
+  "qVar": -29.4,
+  "v12": 408.7,
+  "v25": 721.1,
+  "seco_q12": 30659,
+  "seco_q25": 19654,
+  "cong_q12": 44516,
+  "cong_q25": 21103,
+  "salg_q12": 25092,
+  "salg_q25": 29669,
+  "q26ytd": 53105,
+  "q25ytd": 63285,
+  "v26ytd": 638,
+  "v25ytd": 611.5,
+  "q26vs25ytd": -16.1
+ }
+}

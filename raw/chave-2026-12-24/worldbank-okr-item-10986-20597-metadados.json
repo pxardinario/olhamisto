@@ -1,0 +1,458 @@
+{
+  "id" : "b5650982-1f49-5927-94ad-9f4dfcd83181",
+  "uuid" : "b5650982-1f49-5927-94ad-9f4dfcd83181",
+  "name" : "World Development Report 2015",
+  "handle" : "10986/20597",
+  "metadata" : {
+    "dc.contributor.author" : [ {
+      "value" : "World Bank Group",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.date.accessioned" : [ {
+      "value" : "2014-12-02T15:51:56Z",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.date.available" : [ {
+      "value" : "2014-12-02T15:51:56Z",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.date.issued" : [ {
+      "value" : "2015",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.description.abstract" : [ {
+      "value" : "Every policy relies on explicit or implicit assumptions about how people make choices. Those assumptions typically rest on an idealized model of how people think, rather than an understanding of how everyday thinking actually works. This year’s World Development Report argues that a more realistic account of decision-making and behavior will make development policy more effective. \r\n\r\nThe Report emphasizes what it calls 'the three marks of everyday thinking.' In everyday thinking, people use intuition much more than careful analysis. They employ concepts and tools that prior experience in their cultural world has made familiar. And social emotions and social norms motivate much of what they do. These insights together explain the extraordinary persistence of some social practices, and rapid change in others. \r\n\r\nThey also offer new targets for development policy. A richer understanding of why people save, use preventive health care, work hard, learn, and conserve energy provides a basis for innovative and inexpensive interventions. The insights reveal that poverty not only deprives people of resources but is an environment that shapes decision making, a fact that development projects across the board need to recognize. The insights show that the psychological foundations of decision making emerge at a young age and require social support. \r\n\r\nThe Report applies insights from modern behavioral and social sciences to development policies for addressing poverty, finance, productivity, health, children, and climate change. It demonstrates that new policy ideas based on a richer view of decision-making can yield high economic returns. These new policy targets include:  the choice architecture (for example, the default option); the scope for social rewards; frames that influence whether or not a norm is activated; information in the form of rules of thumb; opportunities for experiences that change mental models or social norms.\r\n\r\nFinally, the Report shows that small changes in context have large effects on behavior. As a result, discovering which interventions are most effective, and with which contexts and populations, inherently requires an experimental approach. Rigor is needed for testing the processes for delivering interventions, not just the products that are delivered.",
+      "language" : "en",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "Investigaciones recientes nos han permitido conocer mejor las influencias psicológicas, sociales y culturales a que están sujetas la toma de decisiones y la conducta de los seres humanos, demostrando que dichas influencias tienen un impacto significativo en los resultados en términos de desarrollo. El informe describe que las ideas sobre cómo las personas toman decisiones pueden llevar a diseñar nuevas intervenciones que ayuden a los hogares a ahorrar más, a las empresas a aumentar su productividad, a las comunidades a reducir la prevalencia de las enfermedades, a los padres a mejorar el desarrollo cognitivo de sus hijos, y a los consumidores a ahorrar energía. Este enfoque sobre la toma de decisiones y la conducta es muy promisorio, y su ámbito de aplicación es muy amplio. Los especialistas en el desarrollo deben centrarse no solo en determinar qué intervenciones son necesarias sino también en cómo se ponen en práctica. Los seres humanos están también sujetos a sesgos psicológicos. Gobiernos y las instituciones internacionales, deben aplicar medidas para mitigar estos sesgos, con un diagnóstico más riguroso de la mentalidad de las personas a las que se trata de ayudar y la introducción de procesos para reducir el efecto de los sesgos en las deliberaciones internas.",
+      "language" : "es",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    }, {
+      "value" : "Alors que la première génération de politiques de développement posait comme hypothèse que les décisions sont prises de façon délibérative et autonome, selon des préférences logiques et des intérêts personnels, de récents travaux s’appuyant sur les résultats de recherches actuelles dans de nombreuses disciplines dont les neurosciences, les sciences cognitives, la psychologie, l’économie comportementale, la sociologie, les sciences politiques et l’anthropologie montrent qu’il n’en est presque jamais ainsi. Le titre de ce Rapport sur le développement dans le monde 2015 : « Pensée, société et comportement »  renvoie à trois principes de la prise de décision : la pensée automatique, la pensée sociale et la pensée par modèles mentaux. En analysant la manière dont les êtres humains pensent (les processus de pensée) et dont l’histoire et le contexte influent sur la pensée (l’influence de la société), il est possible d’améliorer la conception et la mise en œuvre des interventions et des politiques de développement qui font appel à des choix et des actes individuels (comportement).   Le Rapport montre de façon concrète comment ces théories s’appliquent aux politiques de développement et peuvent aider à atteindre des objectifs dans des domaines tels que l’épargne, l’investissement, la consommation d’énergie, la santé, ou l’éducation des enfants. Le Rapport fait également valoir que la pauvreté ne désigne pas simplement un manque de ressources matérielles, mais impose aussi une « taxe » sur les ressources cognitives ayant une incidence sur la qualité de la prise de décision. Enfin, les constats dressés valent pour les habitants des pays en développement, mais aussi pour les professionnels du développement, eux-mêmes sujets à l’erreur dans des contextes décisionnels complexes.  Ce Rapport vise ainsi à motiver et guider les chercheurs et les praticiens qui peuvent contribuer à l’élaboration d’un nouvel ensemble d’approches du développement prenant en compte plus complètement les influences psychologiques et sociales, enrichissant ainsi la panoplie d’outils et de stratégies utilisables pour faire avancer le développement et lutter contre la pauvreté.",
+      "language" : "fr",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 2
+    } ],
+    "dc.identifier.doi" : [ {
+      "value" : "10.1596/978-1-4648-0342-0",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.identifier.isbn" : [ {
+      "value" : "978-1-4648-0342-0",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.identifier.issn" : [ {
+      "value" : "0163-5085",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.identifier.uri" : [ {
+      "value" : "https://hdl.handle.net/10986/20597",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.language.iso" : [ {
+      "value" : "en_US",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.publisher" : [ {
+      "value" : "Washington, DC:  World Bank",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.rights" : [ {
+      "value" : "CC BY 3.0 IGO",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.rights.uri" : [ {
+      "value" : "http://creativecommons.org/licenses/by/3.0/igo",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dc.subject" : [ {
+      "value" : "behavioral economics",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "civic innovation",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    }, {
+      "value" : "human factors design",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 2
+    }, {
+      "value" : "norms",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 3
+    }, {
+      "value" : "policy design",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 4
+    }, {
+      "value" : "psychological",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 5
+    }, {
+      "value" : "social policy",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 6
+    } ],
+    "dc.title" : [ {
+      "value" : "World Development Report 2015",
+      "language" : "en",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "Informe sobre el desarrollo mundial 2015 : mente, sociedad y conducta - panorama general",
+      "language" : "es",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    }, {
+      "value" : "Rapport sur le développement dans le monde 2015 : Pensée, société et comportement (Abrégé)",
+      "language" : "fr",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 2
+    } ],
+    "dc.title.alternative" : [ {
+      "value" : "世界開発報告 2015：心、社会、行動",
+      "language" : "es",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "世界開発報告 2015：心、社会、行動",
+      "language" : "fr",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    } ],
+    "dc.title.subtitle" : [ {
+      "value" : "Mind, Society, and Behavior",
+      "language" : "en",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "dspace.entity.type" : [ {
+      "value" : "Publication",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "okr.date.disclosure" : [ {
+      "value" : "2014-12-02",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "okr.doctype" : [ {
+      "value" : "Publications & Research::Publication",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "okr.externalurl" : [ {
+      "value" : "http://www.worldbank.org/en/publication/wdr2015",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "okr.globalpractice" : [ {
+      "value" : "Poverty",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "Social, Urban, Rural and Resilience",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    } ],
+    "okr.guid" : [ {
+      "value" : "367881468328822092",
+      "language" : "",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "570011468166145845",
+      "language" : "",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    }, {
+      "value" : "126291473335233501",
+      "language" : "",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 2
+    }, {
+      "value" : "580581468129269456",
+      "language" : "",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 3
+    }, {
+      "value" : "413391468143365841",
+      "language" : "",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 4
+    }, {
+      "value" : "660401468320947552",
+      "language" : "",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 5
+    }, {
+      "value" : "469141468128391061",
+      "language" : "",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 6
+    }, {
+      "value" : "645741468339541646",
+      "language" : "",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 7
+    }, {
+      "value" : "761921473335852912",
+      "language" : "",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 8
+    } ],
+    "okr.identifier.doi" : [ {
+      "value" : "10.1596/978-1-4648-0342-0",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "okr.identifier.report" : [ {
+      "value" : "92863",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "okr.itunes.appid" : [ {
+      "value" : "988886739",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "okr.itunes.url" : [ {
+      "value" : "https://itunes.apple.com/us/app/world-development-report-2015/id988886739?ls=1&mt=8",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "okr.language.supported" : [ {
+      "value" : "en",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "es",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    }, {
+      "value" : "fr",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 2
+    } ],
+    "okr.pdfurl" : [ {
+      "value" : "http://documents.worldbank.org/curated/en/570011468166145845/pdf/928630WDR0v20O00Box385381B00PUBLIC0.pdf",
+      "language" : "es",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "http://documents.worldbank.org/curated/en/660401468320947552/pdf/928630WDR0v20O00Box385381B00PUBLIC0.pdf",
+      "language" : "fr",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    } ],
+    "okr.topic" : [ {
+      "value" : "Culture and Development::Ethics & Belief Systems",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "Poverty Reduction::Development Patterns and Poverty",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    }, {
+      "value" : "Poverty Reduction::Poverty and Policy",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 2
+    }, {
+      "value" : "Poverty Reduction::Social Development & Poverty",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 3
+    } ],
+    "okr.txturl" : [ {
+      "value" : "http://documents.worldbank.org/curated/en/570011468166145845/text/928630WDR0v20O00Box385381B00PUBLIC0.txt",
+      "language" : "es",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    }, {
+      "value" : "http://documents.worldbank.org/curated/en/660401468320947552/text/928630WDR0v20O00Box385381B00PUBLIC0.txt",
+      "language" : "fr",
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 1
+    } ],
+    "okr.unit" : [ {
+      "value" : "DECWD",
+      "language" : null,
+      "authority" : null,
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "relation.isSeriesOfPublication" : [ {
+      "value" : "47018b9f-dbfb-4ab1-a531-6a598c79a597",
+      "language" : null,
+      "authority" : "virtual::9420",
+      "confidence" : -1,
+      "place" : 0
+    } ],
+    "relation.isSeriesOfPublication.latestForDiscovery" : [ {
+      "value" : "47018b9f-dbfb-4ab1-a531-6a598c79a597",
+      "language" : null,
+      "authority" : "virtual::9420",
+      "confidence" : -1,
+      "place" : -1
+    } ]
+  },
+  "inArchive" : true,
+  "discoverable" : true,
+  "withdrawn" : false,
+  "lastModified" : "2025-04-16T07:15:35.264+00:00",
+  "entityType" : "Publication",
+  "type" : "item",
+  "_links" : {
+    "accessStatus" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/accessStatus"
+    },
+    "bundles" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/bundles"
+    },
+    "identifiers" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/identifiers"
+    },
+    "mappedCollections" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/mappedCollections"
+    },
+    "owningCollection" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/owningCollection"
+    },
+    "relationships" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/relationships"
+    },
+    "version" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/version"
+    },
+    "templateItemOf" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/templateItemOf"
+    },
+    "thumbnail" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/thumbnail"
+    },
+    "accessConditions" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/accessConditions"
+    },
+    "citations" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/citations"
+    },
+    "doi" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/doi"
+    },
+    "relateditemlistconfigs" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181/relateditemlistconfigs"
+    },
+    "self" : {
+      "href" : "https://openknowledge.worldbank.org/server/api/core/items/b5650982-1f49-5927-94ad-9f4dfcd83181"
+    }
+  }
+}

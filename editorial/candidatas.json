@@ -495,6 +495,50 @@
    "bloqueio": "2026-12-23: licença da fonte com direitos reservados (termos de serviço da Nvidia). Não insistir.",
    "registada": "2026-12-23",
    "tentativas": 1
+  },
+  {
+   "id": "cota-bacalhau-barents-2026",
+   "tema": "portugal",
+   "ideia": "Quota de bacalhau do Ártico (Barents) para 2026, a mais baixa desde 1991 segundo a imprensa (285 000 t, −16%), e para 2027 (325 000 t): contexto para a subida do preço do bacalhau importado",
+   "fonte": "Governo da Noruega (regjeringen.no), comissão mista Noruega–Rússia; ICES",
+   "licenca": "por confirmar",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-24: regjeringen.no recusado (DNS) neste ambiente; sem fonte primária, não se citou a quota na peça do bacalhau. Pedir o domínio ou procurar a série de quotas no ICES (ices.dk).",
+   "registada": "2026-12-24",
+   "tentativas": 1
+  },
+  {
+   "id": "decoracoes-natal-importacoes-china",
+   "tema": "marketing",
+   "ideia": "Importações de artigos de Natal (SH 950510) pela UE, por origem; peso da China",
+   "fonte": "Eurostat Comext DS-045409",
+   "licenca": "Eurostat (reutilização livre com atribuição)",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-24: com reporter=EU a composição muda (Reino Unido até 2020) e o total de fora da UE (EXT_EU27_2020) não veio para esse declarante; refazer com reporter=EU27_2020 e ver se há história além da sazonalidade. Só faz sentido em dezembro.",
+   "registada": "2026-12-24",
+   "tentativas": 1
+  },
+  {
+   "id": "area-ardida-cobertura-arborea-gfw",
+   "tema": "ambiente",
+   "ideia": "Perda de cobertura arbórea no mundo e em Portugal desde 2001",
+   "fonte": "Global Forest Watch via OWID (grapher tree-cover-loss)",
+   "licenca": "CC BY 4.0 (OWID)",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-24: série só até 2024 e a própria fonte avisa que as mudanças de método entre 2011 e 2015 inflacionam os anos recentes; não comparar o início com o fim sem tratar a quebra. Próxima atualização prevista a 2027-01-24.",
+   "registada": "2026-12-24",
+   "tentativas": 1
+  },
+  {
+   "id": "sazonalidade-nascimentos-portugal",
+   "tema": "sociedade",
+   "ideia": "Nascimentos por mês em Portugal desde 1960 (demo_fmonth): perda da sazonalidade?",
+   "fonte": "Eurostat demo_fmonth",
+   "licenca": "Eurostat",
+   "estado": "descartada",
+   "bloqueio": "2026-12-24: sazonalidade pequena e sem padrão claro depois de corrigir pelo número de dias; sem descoberta.",
+   "registada": "2026-12-24",
+   "tentativas": 1
   }
  ]
 }

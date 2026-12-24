@@ -1,0 +1,232 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-24",
+ "number": 38,
+ "status": "publicada",
+ "opening": "Quatro histórias para a véspera de Natal: o bacalhau que Portugal importa, três vezes mais caro por quilo do que em 2012; o gás liquefeito russo que ainda chega à UE, a uma semana da proibição; 44 anos de défices e o regresso dos excedentes orçamentais; e o genoma humano, que ficou mais barato muito mais depressa do que os chips.",
+ "lead": "bacalhau-importado-preco-2012-2026",
+ "generatedAt": "2026-12-24T09:00:00+00:00",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. Das cerca de 15 candidatas avaliadas, nenhuma quinta juntava dados sólidos, licença aberta e um tema que não repetisse as últimas semanas; preferiu-se publicar menos.",
+  "Verificação independente: três peças verificadas depois de correções obrigatórias (títulos do bacalhau, do gás liquefeito e do genoma; contexto do bacalhau e do genoma; interpretação do saldo orçamental). A peça do genoma fica «parcial»: a fonte primária, www.genome.gov, foi recusada neste ambiente e os valores foram conferidos só contra a cópia da Our World in Data. A Chave do Dia («O poder da opção por defeito», eixo sabedoria) ficou verificada depois de duas correções, com uma única fonte, o Relatório sobre o Desenvolvimento Mundial de 2015 do Banco Mundial, por os artigos originais não abrirem neste ambiente.",
+  "Mistura da edição: 2 peças de atualidade (bacalhau importado, Comext atualizado a 16-12; gás liquefeito russo na UE, a uma semana da proibição) e 2 de descoberta (saldo orçamental desde 1953, BPstat atualizado a 23-12; custo de sequenciar um genoma desde 2001). Comparações oficiais «Portugal e a Europa»: nenhuma. Fonte fora da estatística oficial: programa de sequenciação do NHGRI. Sem Portugal como ângulo principal: gás liquefeito e genoma. Tipos de gráfico: linhas (2), colunas (2).",
+  "Candidatas rejeitadas ou adiadas: quota de bacalhau do Ártico para 2026 (regjeringen.no recusado; a peça do bacalhau não explica causas); artigos de Natal importados pela UE (composição do agregado); perda de cobertura arbórea (só até 2024, com quebra de método); nível médio do mar (série da OWID termina em 2020); nascimentos por mês em Portugal (sem padrão); refugiados (api.unhcr.org recusado); exoplanetas e computação de IA (já publicados). O gás russo, descartado a 22-12 com a série nrg_ti_gasm, foi retomado com o GNL das estatísticas aduaneiras (Comext), que não tem o problema dos totais.",
+  "Acesso: no net-check falharam a API do INE (ligação reiniciada) e o OSF (403). Domínios recusados que fizeram falta: www.genome.gov (peça do genoma, publicada como parcial), www.regjeringen.no (quotas de pesca), data.ssb.no, en.seafood.no e www.fiskeridir.no (exportações norueguesas de bacalhau), www.enerdata.net e consilium.europa.eu (texto das sanções; usou-se a página da Comissão Europeia), EUR-Lex (sem conteúdo), além de vários sítios académicos tentados para a Chave do Dia."
+ ],
+ "pieces": [
+  {
+   "id": "bacalhau-importado-preco-2012-2026",
+   "slug": "bacalhau-seco-importado-preco-por-quilo-2012-2026",
+   "kind": "atualidade",
+   "theme": "portugal",
+   "themeLabel": "Portugal",
+   "vizType": "linha",
+   "vizLabel": "Linhas anuais · duas vistas (euros por quilo e toneladas), com cursor",
+   "interactive": true,
+   "title": "De janeiro a outubro de 2026, o bacalhau seco importado custou em média 16,51 euros por quilo, o triplo de 2012",
+   "question": "Quanto mais caro ficou o bacalhau que chega a Portugal, e compra-se menos?",
+   "finding": "Entre janeiro e outubro de 2026, o bacalhau seco importado por Portugal custou em média 16,51 euros por quilo, mais 34,0% do que no mesmo período de 2025 e 3,03 vezes os 5,45 euros de 2012. O salgado verde passou de 4,48 para 11,66 euros e o congelado de 2,62 para 8,27. Entre 2012 e 2025, a quantidade importada nas quatro formas caiu 29,4%, e o valor pago subiu de 408,7 para 721,1 milhões de euros.",
+   "context": "O bacalhau que Portugal importa chega em quatro formas principais: seco, salgado verde (ainda por secar), congelado ou fresco. As estatísticas de comércio do Eurostat registam, para cada importação, a quantidade e o valor declarados. Dividir um pelo outro dá o valor médio por quilo, o custo à entrada no país, antes da transformação, das margens do comércio e do IVA.",
+   "interpretation": "A subida vai muito além da inflação: entre 2012 e 2025, os preços no consumidor em Portugal subiram 25,8% e o bacalhau seco importado 136,5%, o que, descontada a inflação, dá mais 88%. Paga-se mais e compra-se menos: de janeiro a outubro de 2026 entraram menos 16,1% de toneladas do que um ano antes, mas o valor pago subiu de 611,5 para 638,0 milhões de euros.",
+   "chart": {
+    "type": "lines",
+    "dataset": "bacalhau-importacoes-portugal-2012-2026"
+   },
+   "period": "2012–2025 e janeiro a outubro de 2026",
+   "unit": "euros por quilo; milhares de toneladas",
+   "chartTitle": "Valor médio por quilo do bacalhau importado por Portugal, por forma (euros por quilo)",
+   "sources": [
+    {
+     "name": "Eurostat — EU trade since 1988 by HS2-4-6 and CN8 (Comext, DS-045409), importações de Portugal com origem em todo o mundo, códigos SH 030551 (seco), 030562 (salgado), 030363 (congelado) e 030251 (fresco), anual 2012–2025 e mensal até outubro de 2026, atualizado a 16-12-2026",
+     "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409",
+     "accessed": "2026-12-24"
+    },
+    {
+     "name": "Eurostat — HICP, annual data (prc_hicp_aind), índice de preços no consumidor harmonizado de Portugal, 2012–2025",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "method": [
+    "Valor médio por quilo = valor das importações (euros) ÷ quantidade (quilos), por código do Sistema Harmonizado e por ano, com Portugal como país declarante e o mundo como origem (partner=WORLD). 2026 soma janeiro a outubro, o último mês publicado, e compara-se com janeiro a outubro de 2025; dados de 2026 provisórios. A vista de toneladas não mostra 2026, por o ano estar incompleto. O código 030251 (fresco) entra nos totais de quantidade e valor, mas não tem linha própria por ser pouco volume (2 440 toneladas em 2025). Ficam de fora os filetes (030471, 4 575 toneladas em 2025) e outras preparações. Em 2025, a média de janeiro a outubro (12,32 €/kg) ficou abaixo da do ano inteiro (12,90), pelo que o ponto de 2026 pode subestimar o ano completo.",
+    "Os valores das importações nas estatísticas de comércio incluem, em regra, o transporte e o seguro até à fronteira; não são preços de retalho. As importações incluem bacalhau que é depois seco e reexportado, pelo que não medem o consumo. A inflação usa o IHPC anual de Portugal (2012 = 99,22; 2025 = 124,83). As causas da subida (quotas de pesca, câmbio, procura) não estão nestes dados e não são analisadas aqui. Brutos em raw/bacalhau-importacoes/ e transformação em tools/prepare-2026-12-24.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-24",
+    "note": "116 valores conferidos contra nova descarga do Comext (DS-045409) e do IHPC (prc_hicp_aind); códigos SH e valorização CIF confirmados; todos os números do texto recalculados. Corrigidos o título (média de janeiro a outubro, «o triplo») e uma afirmação sem fonte no contexto; acrescentada a nota sobre a média parcial de 2026."
+   }
+  },
+  {
+   "id": "gnl-russia-importacoes-ue-2022-2026",
+   "slug": "gas-natural-liquefeito-russia-importacoes-ue-2022-2026",
+   "kind": "atualidade",
+   "theme": "geopolitica",
+   "themeLabel": "Geopolítica",
+   "vizType": "colunas",
+   "vizLabel": "Colunas mensais · duas vistas (Rússia e todas as origens)",
+   "interactive": true,
+   "title": "Em outubro, a UE importou da Rússia 136,5 mil toneladas de gás liquefeito, o valor mais baixo desde novembro de 2019. De janeiro a outubro, ainda mais do que um ano antes",
+   "question": "A uma semana da proibição do gás liquefeito russo nos contratos de longo prazo, a UE já deixou de o comprar?",
+   "finding": "Em setembro e outubro de 2026, a UE importou da Rússia 166,4 e 136,5 mil toneladas de gás natural liquefeito (GNL), os valores mensais mais baixos desde novembro de 2019; em março tinham sido 1 534,5. Ainda assim, de janeiro a outubro entraram 7 561 mil toneladas, mais 13,1% do que no mesmo período de 2025. Os EUA forneceram 59,2% do GNL importado de fora da UE nesses dez meses.",
+   "context": "O 19.º pacote de sanções contra a Rússia, adotado em outubro de 2025, proíbe a importação de GNL russo: nos contratos de curto prazo, no prazo de seis meses após a entrada em vigor; nos de longo prazo, a partir de 1 de janeiro de 2027. Um regulamento em vigor desde fevereiro de 2026 proíbe também, por fases, o gás russo por gasoduto. Os dados aduaneiros chegam a outubro.",
+   "interpretation": "O GNL russo não diminuiu com a guerra: a UE importou 6 969 mil toneladas em 2021 e 9 310 em 2024. Segundo a Comissão Europeia, o gás russo passou, desde o início da guerra, de 45% das importações de gás da UE para 13% em 2026, contando gasoduto e navio. Dois meses de quebra ainda não fazem tendência: a proibição dos contratos longos só começa em janeiro.",
+   "chart": {
+    "type": "columns",
+    "dataset": "gnl-russia-ue-2022-2026"
+   },
+   "period": "janeiro de 2022 – outubro de 2026",
+   "unit": "milhares de toneladas por mês",
+   "chartTitle": "Gás natural liquefeito importado pela UE com origem na Rússia, por mês (milhares de toneladas)",
+   "sources": [
+    {
+     "name": "Eurostat — EU trade since 1988 by HS2-4-6 and CN8 (Comext, DS-045409), importações da UE27 (desde 2020) de fora da UE, código SH 271111 (gás natural liquefeito), por origem, mensal 2022–2026 e anual 2015–2025, atualizado a 16-12-2026",
+     "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409",
+     "accessed": "2026-12-24"
+    },
+    {
+     "name": "Comissão Europeia, DG Energia — «REPowerEU – phase out of Russian energy imports» (19.º pacote de sanções, Regulamento (UE) 2026/261, dependência do gás russo)",
+     "url": "https://energy.ec.europa.eu/strategy/repowereu-roadmap_en",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "method": [
+    "Quantidades em centenas de quilos convertidas em milhares de toneladas, para a UE27 (composição desde 2020) como declarante, com origem na Rússia, nos EUA e no total de fora da UE (EXT_EU27_2020); «outras origens» é o total menos a Rússia e os EUA. A origem é a declarada na alfândega: carregamentos russos transbordados ou declarados com outra origem podem ficar mal atribuídos. Os dados de 2026 são provisórios e podem ser revistos. Para a comparação com os anos anteriores descarregou-se também a série mensal da Rússia de 2017 a 2021.",
+    "As datas das proibições e a percentagem de 13% vêm da página da Comissão Europeia guardada em raw/gnl-russia-ue/; a data exata de aplicação aos contratos de curto prazo («seis meses» depois da entrada em vigor das sanções) não foi confirmada no texto legal, que não abriu neste ambiente. Os 45% e os 13% da Comissão referem-se a todo o gás, incluindo o gasoduto, e não são comparáveis com as percentagens do GNL calculadas aqui. Transformação em tools/prepare-2026-12-24.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-24",
+    "note": "290 valores mensais e os anuais conferidos contra nova descarga do Comext; datas das proibições, Regulamento 2026/261 e 45% → 13% conferidos na página da Comissão Europeia. Corrigidos o título («mínimo desde novembro de 2019», confirmado com a série mensal de 2017–2021, e comparação com o mesmo período de 2025). A data exata da proibição nos contratos de curto prazo fica descrita como «no prazo de seis meses», como na fonte."
+   }
+  },
+  {
+   "id": "saldo-orcamental-portugal-1953-2025",
+   "slug": "saldo-orcamental-portugal-defices-excedentes-1953-2025",
+   "kind": "descoberta",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "colunas",
+   "vizLabel": "Colunas anuais com valores negativos, com cursor",
+   "interactive": true,
+   "title": "Entre 1975 e 2018, Portugal teve défice orçamental em 44 anos seguidos. Desde 2023, só excedentes",
+   "question": "Os excedentes orçamentais dos últimos anos são novidade na história das contas públicas portuguesas?",
+   "finding": "Desde 1953, as contas públicas portuguesas fecharam com excedente em 22 de 73 anos: de 1953 a 1960, de 1965 a 1974, em 2019 e de 2023 a 2025. Entre 1975 e 2018 houve défice todos os anos, com o máximo de 11,4% do PIB em 2010. Nos três primeiros trimestres de 2026, o excedente somou 5 061,4 milhões de euros, acima dos 4 548,1 milhões do mesmo período de 2025.",
+   "context": "O saldo das administrações públicas é a diferença entre o que o Estado, as autarquias e a Segurança Social recebem e o que gastam num ano, aqui em percentagem do PIB. O Banco de Portugal publica a série do INE desde 1995 e, para trás, a reconstrução das Séries Longas para a Economia Portuguesa, feita pelo Banco e pelo INE com os conceitos atuais.",
+   "interpretation": "Os excedentes anteriores a 1975 conviviam com um Estado muito mais pequeno: a despesa pública era 13,9% do PIB em 1953 e 20,4% em 1974, contra 42,3% em 2025. O último trimestre do ano costuma ser negativo, como em 2025, com um défice de 2 502,6 milhões de euros nesses três meses, pelo que o saldo de 2026 só se conhecerá em 2027.",
+   "chart": {
+    "type": "columns",
+    "dataset": "saldo-orcamental-portugal-1953-2025"
+   },
+   "period": "1953–2025",
+   "unit": "% do PIB",
+   "chartTitle": "Saldo das administrações públicas em Portugal (% do PIB)",
+   "sources": [
+    {
+     "name": "Banco de Portugal, BPstat — «Saldo das administrações públicas - anual - % do PIB» (série 12645777, fonte INE), «Despesas totais das administrações públicas - anual - % do PIB» (12645672) e «Saldo das administrações públicas» trimestral em milhões de euros (12645510), domínio 172, atualizado a 23-12-2026",
+     "url": "https://bpstat.bportugal.pt/data/v1/domains/172/datasets/55ead4192827e5e6e356bf0246b83467/?lang=PT&series_ids=12645777",
+     "accessed": "2026-12-24"
+    },
+    {
+     "name": "Banco de Portugal e INE — «Séries Longas para a Economia Portuguesa» (SLEP 2020), nota metodológica",
+     "url": "https://bpstat.bportugal.pt/api/media/files/conteudo/1498/SLEP2020.pdf",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "method": [
+    "Valores anuais em contas nacionais (ótica de compromissos, SEC 2010). Desde 1995 são as contas do INE; de 1953 a 1994 são retropolações das Séries Longas para a Economia Portuguesa (SLEP 2020), que estendem a série do INE para trás com os conceitos do SEC 2010 a partir das antigas séries do Banco de Portugal. São estimativas, menos precisas do que os dados recentes, e as décadas mais antigas devem ler-se como ordem de grandeza.",
+    "O valor de 2026 é a soma dos saldos trimestrais em milhões de euros do 1.º ao 3.º trimestre (−469,6; 1 417,2; 4 113,8), sem ajustamento sazonal; não é uma estimativa do ano. O gráfico não inclui 2026. Brutos em raw/saldo-orcamental/ e transformação em tools/prepare-2026-12-24.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-24",
+    "note": "73 anos de saldo e de despesa e os trimestres de 2025–2026 conferidos contra nova descarga do BPstat; retropolação das SLEP 2020 até 1953 com conceitos do SEC 2010 confirmada na nota metodológica. Corrigida a interpretação (excedentes anteriores a 1975, despesa de 1974 acrescentada, sem leitura causal)."
+   }
+  },
+  {
+   "id": "genoma-custo-sequenciacao-2001-2022",
+   "slug": "custo-sequenciar-genoma-humano-lei-de-moore-2001-2022",
+   "kind": "descoberta",
+   "theme": "ciencia",
+   "themeLabel": "Ciência",
+   "vizType": "linha",
+   "vizLabel": "Linhas anuais · escala logarítmica ⇄ linear, com cursor",
+   "interactive": true,
+   "title": "Em 2001, sequenciar um genoma humano custava 95 milhões de dólares. Em 2022, 525 dólares",
+   "question": "A genética ficou mais barata ao ritmo dos computadores, ou mais depressa?",
+   "finding": "Segundo o Instituto Nacional de Investigação do Genoma Humano dos EUA (NHGRI), o custo de sequenciar um genoma humano caiu de 95,3 milhões de dólares em 2001 para 525 dólares em 2022, 181 585 vezes menos. Se tivesse descido ao ritmo da lei de Moore, para metade a cada dois anos, estaria em 65 782 dólares, 125 vezes mais. Só de 2007 para 2008, ficou 20,9 vezes mais barato.",
+   "context": "Sequenciar um genoma é ler, uma a uma, as cerca de três mil milhões de letras do genoma humano. O NHGRI regista quanto custa essa leitura nos centros que financia e calcula o custo para um genoma do tamanho do humano. A série serve de referência para comparar a genómica com a lei de Moore, a duplicação regular dos transístores nos chips.",
+   "interpretation": "Até 2007, o custo caiu 13 vezes em seis anos, pouco mais do que as 8 vezes da lei de Moore; de 2007 para 2008, desceu 95% num só ano. A distância para a lei de Moore foi máxima em 2015, perto de 600 vezes. Desde então, o custo desceu muito mais devagar, de 1 245 para 525 dólares, e a diferença encolheu para 125 vezes.",
+   "chart": {
+    "type": "lines",
+    "dataset": "genoma-custo-sequenciacao-2001-2022"
+   },
+   "period": "2001–2022",
+   "unit": "milhares de dólares correntes (escala logarítmica)",
+   "chartTitle": "Custo de sequenciar um genoma humano, comparado com o ritmo da lei de Moore (milhares de dólares correntes)",
+   "sources": [
+    {
+     "name": "NHGRI (National Human Genome Research Institute, EUA) — Wetterstrand, K. A., «DNA Sequencing Costs: Data from the NHGRI Genome Sequencing Program (GSP)», tabela de maio de 2022 (domínio público)",
+     "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data",
+     "accessed": "2026-12-24"
+    },
+    {
+     "name": "Our World in Data — «Cost of sequencing a full human genome» (cópia secundária da tabela do NHGRI, um valor por ano)",
+     "url": "https://ourworldindata.org/grapher/cost-of-sequencing-a-full-human-genome",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "method": [
+    "Valores da cópia da Our World in Data, que publica um valor por ano (2001–2022) a partir da tabela do NHGRI, com vários registos por ano; o ficheiro original (genome.gov) não abriu neste ambiente. Dólares correntes, sem correção da inflação. O NHGRI mede o custo de produção nos centros que financia; outras entidades contam os custos de outra forma, e preços anunciados por fabricantes não são comparáveis.",
+    "A linha da lei de Moore é um cálculo próprio, não são dados: parte do valor de 2001 e divide-o por dois a cada dois anos (custo × 0,5^((ano − 2001)/2)), o que dá uma redução de 1 448 vezes até 2022. O mínimo da série é 2021 (454 dólares). Escala logarítmica por omissão, por os valores variarem mais de cinco ordens de grandeza. Brutos em raw/genoma-custo/ e transformação em tools/prepare-2026-12-24.mjs."
+   ],
+   "verification": {
+    "status": "parcial",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-24",
+    "note": "Fonte primária (www.genome.gov) inacessível neste ambiente; os 22 valores e a linha da lei de Moore foram conferidos só contra nova descarga da cópia da Our World in Data (licença de domínio público nos metadados), e todos os números do texto recalculados. Corrigidos o título («525 dólares») e o contexto (letras do genoma humano)."
+   }
+  }
+ ],
+ "chave": {
+  "id": "opcao-por-defeito",
+  "axis": "sabedoria",
+  "axisLabel": "Produtividade e sabedoria prática",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "O poder da opção por defeito",
+  "concept": "Quando uma escolha vem já feita e mudá-la exige um gesto, a maioria das pessoas fica com ela. A opção que se aplica a quem não decide nada, a opção por defeito, pesa nas decisões muito mais do que a diferença entre as alternativas faria esperar.",
+  "lesson": [
+   "No sul da Alemanha, a elétrica Energiedienst ofereceu três tarifas: uma «verde», aplicada a quem nada escolhesse e 8% mais barata do que a anterior, uma mais barata e menos verde, e outra mais verde e mais cara. Segundo o Banco Mundial, 94% ficaram com ela. Onde a energia verde não era a predefinida, a média alemã dos consumidores que a escolhiam ficou muito tempo abaixo de 1%.",
+   "O Banco Mundial aponta três razões. Mudar dá trabalho e adia-se; a opção já marcada parece uma recomendação de quem sabe; e passa a ser o ponto de referência a partir do qual se avaliam as outras. É como um trilho aberto num baldio: pode atravessar-se por onde se quiser, mas quase toda a gente segue o caminho que já está pisado.",
+   "O efeito tem limites. Pesa pouco em quem tem preferências firmes, e uma predefinição demasiado ambiciosa pode fazer sair mais gente: numa experiência com os termóstatos de funcionários da OCDE, baixar 1 °C a temperatura predefinida reduziu mais a temperatura média escolhida do que baixá-la 2 °C. E raramente há forma neutra de apresentar uma escolha: alguém fixa a predefinição e decide por quem não decide."
+  ],
+  "diagram": {
+   "title": "Dizer que sim ou não dizer nada",
+   "svg": "<svg viewBox=\"0 0 340 216\" role=\"img\" aria-label=\"Esquema do efeito da opção por defeito. Em cima, duas regras para a mesma decisão. Na adesão a pedido, quem não faz nada fica de fora e só entra quem diz que sim. Na adesão automática, quem não faz nada fica dentro e só sai quem diz que não. Em baixo, dados de programas de tarifas horárias de eletricidade nos Estados Unidos, segundo o Departamento de Energia norte-americano (2013), citado pelo Banco Mundial: quando os clientes foram recrutados com adesão automática e liberdade de sair, aderiram 84%; quando foram recrutados com adesão a pedido, aderiram 11%.\"><rect x=\"10\" y=\"12\" width=\"152\" height=\"76\" fill=\"none\" stroke=\"var(--key-rule)\" stroke-width=\"1.4\"/><text x=\"86\" y=\"32\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-ink)\" text-anchor=\"middle\">Adesão a pedido</text><text x=\"86\" y=\"52\" font-size=\"10.5\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\">quem não faz nada</text><text x=\"86\" y=\"66\" font-size=\"10.5\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\">fica de fora;</text><text x=\"86\" y=\"80\" font-size=\"10.5\" fill=\"var(--key-ink-2)\" text-anchor=\"middle\">entra quem diz sim</text><rect x=\"178\" y=\"12\" width=\"152\" height=\"76\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"1.4\"/><text x=\"254\" y=\"32\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-ink)\" text-anchor=\"middle\">Adesão automática</text><text x=\"254\" y=\"52\" font-size=\"10.5\" fill=\"var(--key-ink)\" text-anchor=\"middle\">quem não faz nada</text><text x=\"254\" y=\"66\" font-size=\"10.5\" fill=\"var(--key-ink)\" text-anchor=\"middle\">fica dentro;</text><text x=\"254\" y=\"80\" font-size=\"10.5\" fill=\"var(--key-ink)\" text-anchor=\"middle\">sai quem diz não</text><line x1=\"10\" y1=\"106\" x2=\"330\" y2=\"106\" stroke=\"var(--key-rule)\"/><text x=\"10\" y=\"126\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-ink)\">Tarifas horárias de eletricidade, EUA</text><text x=\"10\" y=\"142\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">Clientes que aderiram, consoante a regra</text><text x=\"10\" y=\"172\" font-size=\"10.5\" fill=\"var(--key-ink)\">Automática</text><rect x=\"82\" y=\"160\" width=\"193\" height=\"16\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"1.4\"/><text x=\"281\" y=\"172\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">84%</text><text x=\"10\" y=\"200\" font-size=\"10.5\" fill=\"var(--key-ink)\">A pedido</text><rect x=\"82\" y=\"188\" width=\"25\" height=\"16\" fill=\"none\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\"/><text x=\"113\" y=\"200\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">11%</text><line x1=\"82\" y1=\"154\" x2=\"82\" y2=\"210\" stroke=\"var(--key-rule)\"/></svg>",
+   "caption": "Parte de cima: esquema ilustrativo, não são dados reais. Parte de baixo: taxas de adesão a programas de tarifas horárias de eletricidade nos Estados Unidos, com recrutamento por adesão automática (84%) e por adesão a pedido (11%), segundo o Departamento de Energia dos EUA (2013), citado no Relatório sobre o Desenvolvimento Mundial de 2015 do Banco Mundial (p. 170)."
+  },
+  "aside": "Em 1998, o ACT, um exame de aptidão para o ensino superior muito usado nos Estados Unidos, passou de três para quatro os envios gratuitos de resultados às universidades; cada envio extra custava 6 dólares. A parte dos candidatos que enviava exatamente quatro saltou de 3% para 74%, e os alunos de baixos rendimentos passaram a candidatar-se a universidades mais seletivas e a frequentá-las, com um ganho estimado de cerca de 10 000 dólares no rendimento projetado ao longo da vida.",
+  "application": "Na adesão automática a planos de poupança para a reforma, em que, em grandes empresas dos Estados Unidos, a participação e o valor das contribuições acompanham de perto o que o empregador predefine; no plano «Save More Tomorrow», em que a taxa média de poupança dos aderentes passou de 3,5% para 13,6% em quatro aumentos salariais; nos testes de VIH feitos por regra, salvo recusa; nos formulários de consentimento cirúrgico que trazem a recomendação do médico já indicada; em tarifas de eletricidade e termóstatos com valores de origem.",
+  "motto": "Quem fixa a opção por defeito decide por todos os que não decidem.",
+  "sources": [
+   {
+    "name": "Banco Mundial — «World Development Report 2015: Mind, Society, and Behavior» (2015), CC BY 3.0 IGO: definição e três mecanismos da opção por defeito, tarifa verde da Energiedienst e média alemã (pp. 34–35 e 170, a partir de Pichert e Katsikopoulos, 2008, e Sunstein e Reisch, 2013), tarifas horárias nos EUA (p. 170, Departamento de Energia dos EUA, 2013), termóstatos da OCDE (p. 171, Brown e outros, 2013), ausência de enquadramento neutro e pensões (pp. 118–119, Madrian e Shea, 2001; Thaler e Benartzi, 2004), testes de VIH e consentimento cirúrgico (pp. 149–150), exame ACT (pp. 34–35 e 89, Pallais)",
+    "url": "https://openknowledge.worldbank.org/handle/10986/20597",
+    "accessed": "2026-12-24"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: o Banco Mundial descreve o poder da opção por defeito como «um dos resultados mais bem estabelecidos» das finanças comportamentais, replicado em muitos domínios (pp. 34 e 118). A ressalva: o efeito varia com o contexto, é fraco em quem tem preferências firmes e perde força se a predefinição for exigente demais (termóstatos da OCDE); nos testes de VIH por regra, alguns estudos verificaram que o aumento dos testes não trouxe mais diagnósticos (p. 150).",
+   "Método e limitações: todos os factos foram lidos no relatório do Banco Mundial (PDF completo, original 9781464803420.pdf guardado como worldbank-wdr2015-mind-society-behavior.pdf, e metadados da licença guardados em raw/chave-2026-12-24/, com a visão geral em português do Brasil). Os estudos originais (Pichert e Katsikopoulos, 2008; Brown e outros, 2013; Pallais; Madrian e Shea, 2001; Thaler e Benartzi, 2004) não abriram neste ambiente e são citados através do relatório. O ano da mudança de tarifas da Energiedienst não vem no relatório, por isso não se indica; os 8% são a diferença face à tarifa anterior. A analogia do trilho explica, não prova."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-24",
+   "note": "Todos os factos, números e páginas conferidos no Relatório sobre o Desenvolvimento Mundial de 2015 (PDF descarregado de novo, MD5 idêntico; licença CC BY 3.0 IGO); rotação de eixos, contagem de palavras e SVG conferidos. Corrigidas duas afirmações mais fortes do que a fonte (contribuições na adesão automática; testes de VIH)."
+  }
+ }
+}

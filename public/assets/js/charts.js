@@ -484,7 +484,9 @@ function columns(host, data) {
     svg.append("line").attr("class", "zero").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y(0)).attr("y2", y(0));
     const every = narrow ? (v.labelEveryNarrow || (rows.length > 8 ? 2 : 1)) : (v.labelEvery || 1);
     svg.append("g").selectAll("text").data(rows.filter((_, i) => i % every === (rows.length - 1) % every)).join("text").attr("class", "ann-muted")
-      .attr("x", (row) => x(row.cat) + x.bandwidth() / 2).attr("y", H - m.b + 16).attr("text-anchor", "middle").text((row) => row.cat);
+      // rótulo junto à margem direita alinhado pelo fim, para não ser cortado
+      .attr("x", (row) => (x(row.cat) + x.bandwidth() / 2 > W - m.r - 24 ? x(row.cat) + x.bandwidth() : x(row.cat) + x.bandwidth() / 2)).attr("y", H - m.b + 16)
+      .attr("text-anchor", (row) => (x(row.cat) + x.bandwidth() / 2 > W - m.r - 24 ? "end" : "middle")).text((row) => row.cat);
     if (v.line) {
       const ln = d3.line().x((row) => x(row.cat) + x.bandwidth() / 2).y((row) => y(row[v.line.key]));
       svg.append("path").datum(rows).attr("d", ln).attr("fill", "none").attr("stroke", css("--ink")).attr("stroke-width", 2);

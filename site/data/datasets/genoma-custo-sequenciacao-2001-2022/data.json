@@ -1,0 +1,271 @@
+{
+ "rows": [
+  {
+   "x": 2001,
+   "label": "2001",
+   "cost": 95263.07,
+   "moore": 95263.07
+  },
+  {
+   "x": 2002,
+   "label": "2002",
+   "cost": 61448.42,
+   "moore": 67361.16
+  },
+  {
+   "x": 2003,
+   "label": "2003",
+   "cost": 40157.56,
+   "moore": 47631.54
+  },
+  {
+   "x": 2004,
+   "label": "2004",
+   "cost": 18519.31,
+   "moore": 33680.58
+  },
+  {
+   "x": 2005,
+   "label": "2005",
+   "cost": 13801.12,
+   "moore": 23815.77
+  },
+  {
+   "x": 2006,
+   "label": "2006",
+   "cost": 10474.56,
+   "moore": 16840.29
+  },
+  {
+   "x": 2007,
+   "label": "2007",
+   "cost": 7147.57,
+   "moore": 11907.88
+  },
+  {
+   "x": 2008,
+   "label": "2008",
+   "cost": 342.5,
+   "moore": 8420.15
+  },
+  {
+   "x": 2009,
+   "label": "2009",
+   "cost": 70.33,
+   "moore": 5953.94
+  },
+  {
+   "x": 2010,
+   "label": "2010",
+   "cost": 29.09,
+   "moore": 4210.07
+  },
+  {
+   "x": 2011,
+   "label": "2011",
+   "cost": 7.74,
+   "moore": 2976.97
+  },
+  {
+   "x": 2012,
+   "label": "2012",
+   "cost": 5.9,
+   "moore": 2105.04
+  },
+  {
+   "x": 2013,
+   "label": "2013",
+   "cost": 5.1,
+   "moore": 1488.49
+  },
+  {
+   "x": 2014,
+   "label": "2014",
+   "cost": 4.01,
+   "moore": 1052.52
+  },
+  {
+   "x": 2015,
+   "label": "2015",
+   "cost": 1.25,
+   "moore": 744.24
+  },
+  {
+   "x": 2016,
+   "label": "2016",
+   "cost": 1.18,
+   "moore": 526.26
+  },
+  {
+   "x": 2017,
+   "label": "2017",
+   "cost": 1.02,
+   "moore": 372.12
+  },
+  {
+   "x": 2018,
+   "label": "2018",
+   "cost": 1.23,
+   "moore": 263.13
+  },
+  {
+   "x": 2019,
+   "label": "2019",
+   "cost": 0.61,
+   "moore": 186.06
+  },
+  {
+   "x": 2020,
+   "label": "2020",
+   "cost": 0.51,
+   "moore": 131.56
+  },
+  {
+   "x": 2021,
+   "label": "2021",
+   "cost": 0.45,
+   "moore": 93.03
+  },
+  {
+   "x": 2022,
+   "label": "2022",
+   "cost": 0.52,
+   "moore": 65.78
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 2001,
+   "max": 2022,
+   "ticks": [
+    2001,
+    2004,
+    2007,
+    2010,
+    2013,
+    2016,
+    2019,
+    2022
+   ],
+   "tableLabel": "Ano"
+  },
+  "y": {
+   "label": "Custo de sequenciar um genoma humano (milhares de dólares)",
+   "suffix": " mil $",
+   "decimals": 2,
+   "logDefault": true,
+   "logMin": 0.1,
+   "logMax": 200000,
+   "logTicks": [
+    0.1,
+    1,
+    10,
+    100,
+    1000,
+    10000,
+    100000
+   ],
+   "linMin": 0,
+   "linMax": 100000,
+   "linTicks": [
+    0,
+    20000,
+    40000,
+    60000,
+    80000,
+    100000
+   ]
+  },
+  "scaleToggle": true,
+  "dots": true,
+  "labelMargin": [
+   78,
+   172
+  ],
+  "labelAtLastX": true,
+  "series": [
+   {
+    "key": "cost",
+    "label": "Custo real",
+    "short": "Real",
+    "color": "--accent-2",
+    "width": 3
+   },
+   {
+    "key": "moore",
+    "label": "Ritmo da lei de Moore",
+    "short": "Moore",
+    "color": "--ink-3",
+    "width": 1.6,
+    "dash": true
+   }
+  ],
+  "howToRead": "Na escala logarítmica, cada linha da grelha vale dez vezes a de baixo. A linha tracejada não são dados: mostra onde estaria o custo se, desde 2001, tivesse caído para metade a cada dois anos, o ritmo da lei de Moore nos chips.",
+  "annotations": [
+   {
+    "x": 2008,
+    "key": "cost",
+    "text": "De 2007 para 2008: 20,9 vezes mais barato",
+    "short": "2008: ÷20,9",
+    "anchor": "start",
+    "dx": 8,
+    "dy": 4,
+    "logOnly": true
+   },
+   {
+    "x": 2022,
+    "key": "cost",
+    "text": "2022: 525 $",
+    "short": "525 $",
+    "anchor": "end",
+    "dx": -8,
+    "dy": 18,
+    "logOnly": true
+   }
+  ]
+ },
+ "summary": {
+  "first": 2001,
+  "last": 2022,
+  "n": 22,
+  "c2001": 95263070,
+  "c2007": 7147571.5,
+  "c2008": 342502.06,
+  "c2015": 1245.31,
+  "c2022": 524.62,
+  "c2021": 454.05,
+  "fall": 181585,
+  "moore2022": 65782,
+  "mooreFactor": 1448,
+  "vsMoore": 125,
+  "drop0708": 95.2,
+  "x0708": 20.9,
+  "min": 2021,
+  "x0107": 13.3,
+  "gap": {
+   "2001": 1,
+   "2002": 1,
+   "2003": 1,
+   "2004": 2,
+   "2005": 2,
+   "2006": 2,
+   "2007": 2,
+   "2008": 25,
+   "2009": 85,
+   "2010": 145,
+   "2011": 384,
+   "2012": 357,
+   "2013": 292,
+   "2014": 263,
+   "2015": 598,
+   "2016": 448,
+   "2017": 366,
+   "2018": 214,
+   "2019": 307,
+   "2020": 257,
+   "2021": 205,
+   "2022": 125
+  },
+  "gapMax": 2015
+ }
+}

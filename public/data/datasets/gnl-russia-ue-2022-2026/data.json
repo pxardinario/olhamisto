@@ -1,0 +1,632 @@
+{
+ "rows": [
+  {
+   "cat": "jan. 2022",
+   "ru": 557.5,
+   "us": 1636.1,
+   "outros": 2065.1,
+   "total": 4258.7,
+   "ruShare": 13.1,
+   "alt": false
+  },
+  {
+   "cat": "fev. 2022",
+   "ru": 589.3,
+   "us": 1786.9,
+   "outros": 2059.5,
+   "total": 4435.6,
+   "ruShare": 13.3,
+   "alt": false
+  },
+  {
+   "cat": "mar. 2022",
+   "ru": 647.5,
+   "us": 2635.8,
+   "outros": 1521.2,
+   "total": 4804.5,
+   "ruShare": 13.5,
+   "alt": false
+  },
+  {
+   "cat": "abr. 2022",
+   "ru": 673.2,
+   "us": 2479,
+   "outros": 2325.6,
+   "total": 5477.8,
+   "ruShare": 12.3,
+   "alt": false
+  },
+  {
+   "cat": "maio 2022",
+   "ru": 716.6,
+   "us": 2301.2,
+   "outros": 2460.5,
+   "total": 5478.3,
+   "ruShare": 13.1,
+   "alt": false
+  },
+  {
+   "cat": "jun. 2022",
+   "ru": 832.9,
+   "us": 2371.2,
+   "outros": 2211.9,
+   "total": 5416,
+   "ruShare": 15.4,
+   "alt": false
+  },
+  {
+   "cat": "jul. 2022",
+   "ru": 722.1,
+   "us": 2223.3,
+   "outros": 2507.4,
+   "total": 5452.7,
+   "ruShare": 13.2,
+   "alt": false
+  },
+  {
+   "cat": "ago. 2022",
+   "ru": 739.3,
+   "us": 1905.3,
+   "outros": 2495.9,
+   "total": 5140.4,
+   "ruShare": 14.4,
+   "alt": false
+  },
+  {
+   "cat": "set. 2022",
+   "ru": 659.6,
+   "us": 1943,
+   "outros": 2579.1,
+   "total": 5181.6,
+   "ruShare": 12.7,
+   "alt": false
+  },
+  {
+   "cat": "out. 2022",
+   "ru": 456.3,
+   "us": 1925.2,
+   "outros": 2729.8,
+   "total": 5111.3,
+   "ruShare": 8.9,
+   "alt": false
+  },
+  {
+   "cat": "nov. 2022",
+   "ru": 592.2,
+   "us": 2013.5,
+   "outros": 2966.6,
+   "total": 5572.3,
+   "ruShare": 10.6,
+   "alt": false
+  },
+  {
+   "cat": "dez. 2022",
+   "ru": 681.5,
+   "us": 1822.1,
+   "outros": 2877.8,
+   "total": 5381.4,
+   "ruShare": 12.7,
+   "alt": false
+  },
+  {
+   "cat": "jan. 2023",
+   "ru": 914.2,
+   "us": 1945.6,
+   "outros": 2564.9,
+   "total": 5424.6,
+   "ruShare": 16.9,
+   "alt": false
+  },
+  {
+   "cat": "fev. 2023",
+   "ru": 527.8,
+   "us": 2082.7,
+   "outros": 2107,
+   "total": 4717.4,
+   "ruShare": 11.2,
+   "alt": false
+  },
+  {
+   "cat": "mar. 2023",
+   "ru": 670.4,
+   "us": 2270.1,
+   "outros": 2729.4,
+   "total": 5669.9,
+   "ruShare": 11.8,
+   "alt": false
+  },
+  {
+   "cat": "abr. 2023",
+   "ru": 1145.3,
+   "us": 2547.1,
+   "outros": 2451.6,
+   "total": 6143.9,
+   "ruShare": 18.6,
+   "alt": false
+  },
+  {
+   "cat": "maio 2023",
+   "ru": 896,
+   "us": 2306.4,
+   "outros": 2488.1,
+   "total": 5690.4,
+   "ruShare": 15.7,
+   "alt": false
+  },
+  {
+   "cat": "jun. 2023",
+   "ru": 746.4,
+   "us": 2019.2,
+   "outros": 2769.9,
+   "total": 5535.5,
+   "ruShare": 13.5,
+   "alt": false
+  },
+  {
+   "cat": "jul. 2023",
+   "ru": 779.8,
+   "us": 2241.1,
+   "outros": 2484.5,
+   "total": 5505.4,
+   "ruShare": 14.2,
+   "alt": false
+  },
+  {
+   "cat": "ago. 2023",
+   "ru": 471.2,
+   "us": 2621.8,
+   "outros": 2269.4,
+   "total": 5362.4,
+   "ruShare": 8.8,
+   "alt": false
+  },
+  {
+   "cat": "set. 2023",
+   "ru": 437.4,
+   "us": 2096.4,
+   "outros": 2181.4,
+   "total": 4715.1,
+   "ruShare": 9.3,
+   "alt": false
+  },
+  {
+   "cat": "out. 2023",
+   "ru": 770.2,
+   "us": 2373.4,
+   "outros": 2359.1,
+   "total": 5502.7,
+   "ruShare": 14,
+   "alt": false
+  },
+  {
+   "cat": "nov. 2023",
+   "ru": 630.6,
+   "us": 2665.7,
+   "outros": 1843.5,
+   "total": 5139.9,
+   "ruShare": 12.3,
+   "alt": false
+  },
+  {
+   "cat": "dez. 2023",
+   "ru": 692.9,
+   "us": 1860.9,
+   "outros": 2406.3,
+   "total": 4960.1,
+   "ruShare": 14,
+   "alt": false
+  },
+  {
+   "cat": "jan. 2024",
+   "ru": 815.4,
+   "us": 2459.3,
+   "outros": 1861,
+   "total": 5135.7,
+   "ruShare": 15.9,
+   "alt": false
+  },
+  {
+   "cat": "fev. 2024",
+   "ru": 723.1,
+   "us": 2948.9,
+   "outros": 1645.2,
+   "total": 5317.1,
+   "ruShare": 13.6,
+   "alt": false
+  },
+  {
+   "cat": "mar. 2024",
+   "ru": 1147.9,
+   "us": 1814.2,
+   "outros": 1958.9,
+   "total": 4921,
+   "ruShare": 23.3,
+   "alt": false
+  },
+  {
+   "cat": "abr. 2024",
+   "ru": 811.1,
+   "us": 2296.5,
+   "outros": 1905.3,
+   "total": 5012.9,
+   "ruShare": 16.2,
+   "alt": false
+  },
+  {
+   "cat": "maio 2024",
+   "ru": 820.1,
+   "us": 2087.6,
+   "outros": 1887.2,
+   "total": 4794.9,
+   "ruShare": 17.1,
+   "alt": false
+  },
+  {
+   "cat": "jun. 2024",
+   "ru": 684.1,
+   "us": 1652.4,
+   "outros": 1892.9,
+   "total": 4229.4,
+   "ruShare": 16.2,
+   "alt": false
+  },
+  {
+   "cat": "jul. 2024",
+   "ru": 840.2,
+   "us": 1379.9,
+   "outros": 1470.8,
+   "total": 3690.9,
+   "ruShare": 22.8,
+   "alt": false
+  },
+  {
+   "cat": "ago. 2024",
+   "ru": 566.9,
+   "us": 1381.4,
+   "outros": 1858.9,
+   "total": 3807.2,
+   "ruShare": 14.9,
+   "alt": false
+  },
+  {
+   "cat": "set. 2024",
+   "ru": 742.4,
+   "us": 1582.4,
+   "outros": 1455.3,
+   "total": 3780.1,
+   "ruShare": 19.6,
+   "alt": false
+  },
+  {
+   "cat": "out. 2024",
+   "ru": 643.3,
+   "us": 1606.5,
+   "outros": 1893.6,
+   "total": 4143.4,
+   "ruShare": 15.5,
+   "alt": false
+  },
+  {
+   "cat": "nov. 2024",
+   "ru": 630.4,
+   "us": 1683.1,
+   "outros": 2038.9,
+   "total": 4352.4,
+   "ruShare": 14.5,
+   "alt": false
+  },
+  {
+   "cat": "dez. 2024",
+   "ru": 885.8,
+   "us": 1273.9,
+   "outros": 2234.7,
+   "total": 4394.4,
+   "ruShare": 20.2,
+   "alt": false
+  },
+  {
+   "cat": "jan. 2025",
+   "ru": 996.3,
+   "us": 2415.7,
+   "outros": 1531.2,
+   "total": 4943.2,
+   "ruShare": 20.2,
+   "alt": false
+  },
+  {
+   "cat": "fev. 2025",
+   "ru": 679.4,
+   "us": 2181.3,
+   "outros": 2044.3,
+   "total": 4904.9,
+   "ruShare": 13.9,
+   "alt": false
+  },
+  {
+   "cat": "mar. 2025",
+   "ru": 603.2,
+   "us": 2842,
+   "outros": 2675.1,
+   "total": 6120.3,
+   "ruShare": 9.9,
+   "alt": false
+  },
+  {
+   "cat": "abr. 2025",
+   "ru": 506.7,
+   "us": 3069.1,
+   "outros": 1524.7,
+   "total": 5100.5,
+   "ruShare": 9.9,
+   "alt": false
+  },
+  {
+   "cat": "maio 2025",
+   "ru": 872.7,
+   "us": 2715.9,
+   "outros": 2342.5,
+   "total": 5931.1,
+   "ruShare": 14.7,
+   "alt": false
+  },
+  {
+   "cat": "jun. 2025",
+   "ru": 658.6,
+   "us": 3026.1,
+   "outros": 1826.8,
+   "total": 5511.5,
+   "ruShare": 11.9,
+   "alt": false
+  },
+  {
+   "cat": "jul. 2025",
+   "ru": 930,
+   "us": 3437.3,
+   "outros": 1939.3,
+   "total": 6306.7,
+   "ruShare": 14.7,
+   "alt": false
+  },
+  {
+   "cat": "ago. 2025",
+   "ru": 641.3,
+   "us": 3081.9,
+   "outros": 1263,
+   "total": 4986.2,
+   "ruShare": 12.9,
+   "alt": false
+  },
+  {
+   "cat": "set. 2025",
+   "ru": 295.8,
+   "us": 3171.3,
+   "outros": 1638.1,
+   "total": 5105.1,
+   "ruShare": 5.8,
+   "alt": false
+  },
+  {
+   "cat": "out. 2025",
+   "ru": 500,
+   "us": 3684.2,
+   "outros": 1954.8,
+   "total": 6139,
+   "ruShare": 8.1,
+   "alt": false
+  },
+  {
+   "cat": "nov. 2025",
+   "ru": 520.5,
+   "us": 2711.4,
+   "outros": 2012.5,
+   "total": 5244.5,
+   "ruShare": 9.9,
+   "alt": false
+  },
+  {
+   "cat": "dez. 2025",
+   "ru": 1075.3,
+   "us": 2696.1,
+   "outros": 1942.5,
+   "total": 5713.8,
+   "ruShare": 18.8,
+   "alt": false
+  },
+  {
+   "cat": "jan. 2026",
+   "ru": 1064.9,
+   "us": 3684.6,
+   "outros": 1316.8,
+   "total": 6066.3,
+   "ruShare": 17.6,
+   "alt": false
+  },
+  {
+   "cat": "fev. 2026",
+   "ru": 676.9,
+   "us": 2906.7,
+   "outros": 1870.9,
+   "total": 5454.5,
+   "ruShare": 12.4,
+   "alt": false
+  },
+  {
+   "cat": "mar. 2026",
+   "ru": 1534.5,
+   "us": 3353.2,
+   "outros": 1970.9,
+   "total": 6858.6,
+   "ruShare": 22.4,
+   "alt": false
+  },
+  {
+   "cat": "abr. 2026",
+   "ru": 869.3,
+   "us": 3620.2,
+   "outros": 1733.1,
+   "total": 6222.7,
+   "ruShare": 14,
+   "alt": false
+  },
+  {
+   "cat": "maio 2026",
+   "ru": 1153,
+   "us": 3277,
+   "outros": 1468.3,
+   "total": 5898.3,
+   "ruShare": 19.5,
+   "alt": false
+  },
+  {
+   "cat": "jun. 2026",
+   "ru": 1011.3,
+   "us": 2782.8,
+   "outros": 1145.6,
+   "total": 4939.7,
+   "ruShare": 20.5,
+   "alt": false
+  },
+  {
+   "cat": "jul. 2026",
+   "ru": 579.6,
+   "us": 2523.1,
+   "outros": 1615.6,
+   "total": 4718.3,
+   "ruShare": 12.3,
+   "alt": false
+  },
+  {
+   "cat": "ago. 2026",
+   "ru": 368.2,
+   "us": 2784.8,
+   "outros": 879.8,
+   "total": 4032.8,
+   "ruShare": 9.1,
+   "alt": false
+  },
+  {
+   "cat": "set. 2026",
+   "ru": 166.4,
+   "us": 3614.9,
+   "outros": 1339.4,
+   "total": 5120.7,
+   "ruShare": 3.3,
+   "alt": true
+  },
+  {
+   "cat": "out. 2026",
+   "ru": 136.5,
+   "us": 4601.9,
+   "outros": 1903.5,
+   "total": 6641.9,
+   "ruShare": 2.1,
+   "alt": true
+  }
+ ],
+ "howToRead": "Cada coluna é um mês: o gás natural liquefeito (GNL) que chegou de navio a portos da UE vindo de fora da UE, em milhares de toneladas, pelo país de origem indicado na declaração aduaneira. Não inclui o gás por gasoduto.",
+ "views": [
+  {
+   "id": "ru",
+   "label": "Da Rússia",
+   "yLabel": "GNL importado pela UE com origem na Rússia (milhares de toneladas por mês)",
+   "unit": " mil t",
+   "decimals": 1,
+   "marginLeft": [
+    34,
+    44
+   ],
+   "labelEvery": 12,
+   "labelEveryNarrow": 24,
+   "series": [
+    {
+     "key": "ru",
+     "label": "Rússia",
+     "color": "--accent-2",
+     "altColor": "--ink",
+     "altLabel": "Setembro e outubro de 2026"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "ruShare",
+     "label": "Parte do GNL importado",
+     "suffix": "%"
+    }
+   ],
+   "notes": [
+    {
+     "cat": "out. 2026",
+     "text": "out. 2026: 136,5 mil t",
+     "short": "out.: 136,5"
+    }
+   ]
+  },
+  {
+   "id": "origem",
+   "label": "Por origem",
+   "yLabel": "GNL importado pela UE de fora da UE, por origem (milhares de toneladas por mês)",
+   "unit": " mil t",
+   "decimals": 1,
+   "marginLeft": [
+    40,
+    48
+   ],
+   "labelEvery": 12,
+   "labelEveryNarrow": 24,
+   "series": [
+    {
+     "key": "ru",
+     "label": "Rússia",
+     "color": "--accent-2"
+    },
+    {
+     "key": "us",
+     "label": "EUA",
+     "color": "--ink-3"
+    },
+    {
+     "key": "outros",
+     "label": "Outras origens",
+     "color": "--muted"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "total",
+     "label": "Total",
+     "suffix": " mil t"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "updated": "2026-12-16T11:00:00+0100",
+  "first": "2022-01",
+  "last": "2026-10",
+  "n": 58,
+  "ru26ytd": 7561,
+  "ru25ytd": 6684,
+  "ru26vs25": 13.1,
+  "ru26share": 13.5,
+  "us26share": 59.2,
+  "tot26ytd": 55954,
+  "ruSep26": 166.4,
+  "ruOct26": 136.5,
+  "ruMar26": 1534.5,
+  "ruOctShare": 2.1,
+  "ruMinBefore": "2025-09",
+  "ru21": 6969,
+  "ru24": 9310,
+  "ru25": 8280,
+  "us21": 10257,
+  "us25": 35032,
+  "tot21": 40196,
+  "tot25": 66007,
+  "ru25share": 12.5,
+  "us25share": 53.1,
+  "ru21share": 17.3,
+  "ruMinBeforeVal": 295.8,
+  "lastBelowOct26": "2019-11",
+  "nov19": 134.9
+ }
+}
