@@ -1,0 +1,350 @@
+{
+ "rows": [
+  {
+   "x": 1990,
+   "label": "1990",
+   "all": 100,
+   "farm": 100,
+   "forest": 100
+  },
+  {
+   "x": 1991,
+   "label": "1991",
+   "all": 100.2,
+   "farm": 98.8,
+   "forest": 100.2
+  },
+  {
+   "x": 1992,
+   "label": "1992",
+   "all": 100.4,
+   "farm": 97.6,
+   "forest": 100.3
+  },
+  {
+   "x": 1993,
+   "label": "1993",
+   "all": 100.3,
+   "farm": 96.3,
+   "forest": 100.1
+  },
+  {
+   "x": 1994,
+   "label": "1994",
+   "all": 100.2,
+   "farm": 94.9,
+   "forest": 99.6
+  },
+  {
+   "x": 1995,
+   "label": "1995",
+   "all": 99.9,
+   "farm": 93.5,
+   "forest": 98.8
+  },
+  {
+   "x": 1996,
+   "label": "1996",
+   "all": 99.6,
+   "farm": 92.1,
+   "forest": 97.9
+  },
+  {
+   "x": 1997,
+   "label": "1997",
+   "all": 99.2,
+   "farm": 90.7,
+   "forest": 96.9
+  },
+  {
+   "x": 1998,
+   "label": "1998",
+   "all": 98.8,
+   "farm": 89.3,
+   "forest": 95.9
+  },
+  {
+   "x": 1999,
+   "label": "1999",
+   "all": 98.2,
+   "farm": 87.9,
+   "forest": 95
+  },
+  {
+   "x": 2000,
+   "label": "2000",
+   "all": 97.6,
+   "farm": 86.5,
+   "forest": 94.1
+  },
+  {
+   "x": 2001,
+   "label": "2001",
+   "all": 96.8,
+   "farm": 85.1,
+   "forest": 92.9
+  },
+  {
+   "x": 2002,
+   "label": "2002",
+   "all": 95.8,
+   "farm": 83.7,
+   "forest": 91.7
+  },
+  {
+   "x": 2003,
+   "label": "2003",
+   "all": 94.9,
+   "farm": 82.3,
+   "forest": 90.6
+  },
+  {
+   "x": 2004,
+   "label": "2004",
+   "all": 93.9,
+   "farm": 81,
+   "forest": 89.5
+  },
+  {
+   "x": 2005,
+   "label": "2005",
+   "all": 93,
+   "farm": 79.6,
+   "forest": 88.6
+  },
+  {
+   "x": 2006,
+   "label": "2006",
+   "all": 92.3,
+   "farm": 78.4,
+   "forest": 88
+  },
+  {
+   "x": 2007,
+   "label": "2007",
+   "all": 91.7,
+   "farm": 77.2,
+   "forest": 87.7
+  },
+  {
+   "x": 2008,
+   "label": "2008",
+   "all": 91.1,
+   "farm": 76,
+   "forest": 87.5
+  },
+  {
+   "x": 2009,
+   "label": "2009",
+   "all": 90.6,
+   "farm": 74.9,
+   "forest": 87.4
+  },
+  {
+   "x": 2010,
+   "label": "2010",
+   "all": 90,
+   "farm": 73.8,
+   "forest": 87.4
+  },
+  {
+   "x": 2011,
+   "label": "2011",
+   "all": 89.5,
+   "farm": 72.6,
+   "forest": 87.4
+  },
+  {
+   "x": 2012,
+   "label": "2012",
+   "all": 88.9,
+   "farm": 71.5,
+   "forest": 87.4
+  },
+  {
+   "x": 2013,
+   "label": "2013",
+   "all": 88.4,
+   "farm": 70.4,
+   "forest": 87.4
+  },
+  {
+   "x": 2014,
+   "label": "2014",
+   "all": 87.8,
+   "farm": 69.3,
+   "forest": 87.6
+  },
+  {
+   "x": 2015,
+   "label": "2015",
+   "all": 87.3,
+   "farm": 68.2,
+   "forest": 87.8
+  },
+  {
+   "x": 2016,
+   "label": "2016",
+   "all": 86.8,
+   "farm": 67.1,
+   "forest": 88.1
+  },
+  {
+   "x": 2017,
+   "label": "2017",
+   "all": 86.3,
+   "farm": 66,
+   "forest": 88.4
+  },
+  {
+   "x": 2018,
+   "label": "2018",
+   "all": 85.7,
+   "farm": 64.9,
+   "forest": 88.8
+  },
+  {
+   "x": 2019,
+   "label": "2019",
+   "all": 85.2,
+   "farm": 63.8,
+   "forest": 89.2
+  },
+  {
+   "x": 2020,
+   "label": "2020",
+   "all": 84.7,
+   "farm": 62.8,
+   "forest": 89.8
+  },
+  {
+   "x": 2021,
+   "label": "2021",
+   "all": 84.3,
+   "farm": 61.7,
+   "forest": 90.3
+  },
+  {
+   "x": 2022,
+   "label": "2022",
+   "all": 83.8,
+   "farm": 60.7,
+   "forest": 91
+  },
+  {
+   "x": 2023,
+   "label": "2023",
+   "all": 83.3,
+   "farm": 59.7,
+   "forest": 91.7
+  },
+  {
+   "x": 2024,
+   "label": "2024",
+   "all": 82.8,
+   "farm": 58.7,
+   "forest": 92.5
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 1990,
+   "max": 2024,
+   "ticks": [
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2024
+   ],
+   "tableLabel": "Ano"
+  },
+  "y": {
+   "label": "Índice das populações de aves comuns na UE (1990 = 100)",
+   "suffix": "",
+   "decimals": 1,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 110,
+   "linTicks": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100
+   ]
+  },
+  "dots": false,
+  "labelMargin": [
+   86,
+   170
+  ],
+  "shortEndLabels": true,
+  "series": [
+   {
+    "key": "forest",
+    "label": "Aves de florestas (34 espécies)",
+    "short": "Florestais",
+    "color": "--ink-3",
+    "width": 1.8
+   },
+   {
+    "key": "all",
+    "label": "Todas as aves comuns (168 espécies)",
+    "short": "Todas",
+    "color": "--ink-2",
+    "width": 1.8,
+    "dash": true
+   },
+   {
+    "key": "farm",
+    "label": "Aves de meios agrícolas (39 espécies)",
+    "short": "Agrícolas",
+    "color": "--accent-2",
+    "width": 3
+   }
+  ],
+  "refLine": {
+   "value": 100,
+   "label": "1990",
+   "short": "1990"
+  },
+  "annotations": [
+   {
+    "x": 2024,
+    "key": "farm",
+    "text": "2024: 58,7",
+    "short": "58,7",
+    "anchor": "end",
+    "dx": -8,
+    "dy": 16
+   }
+  ],
+  "howToRead": "Cada linha resume a evolução média das populações de um grupo de espécies, contadas todos os anos, sobretudo por observadores voluntários. O valor de 1990 vale 100: um índice de 60 quer dizer que a população média do grupo caiu 40% desde então. Não é o número de aves, é a variação."
+ },
+ "summary": {
+  "farm2024": 58.67,
+  "forest2024": 92.45,
+  "all2024": 82.84,
+  "farmFall": 41.3,
+  "forestFall": 7.5,
+  "allFall": 17.2,
+  "farm2000": 86.53,
+  "farm2010": 73.76,
+  "farm2020": 62.78,
+  "farmFall2010_24": 20.5,
+  "forestMin": "2010",
+  "forestMinV": 87.35,
+  "farmNsme2024": 60.45,
+  "farmSlope10": -1.06,
+  "updated": "2026-02-16T23:00:00+0100",
+  "ptFirst": 2004,
+  "ptLast": 2021,
+  "ptLastV": 99.3,
+  "ptFlag": "d"
+ }
+}

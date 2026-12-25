@@ -706,7 +706,7 @@ function bars(host, data) {
    zeroLines, facets{key,options[[id,label]]}, howToRead, notes[{x,y,text,short,anchor}],
    views[{id,label,key,y{label,short,min,max,ticks,decimals,log,tipLabel,tipDecimals},notes[]}] (opcional: alterna a variável do eixo vertical),
    y.sci (eixo e dicas em potências de 10: 10²⁰, 5,0 × 10²⁶ — para escalas log muito longas), trends[{x0,y0,x1,y1,text,short,anchor,dy,lx,ly}] (segmentos tracejados, p. ex. tendências calculadas na preparação),
-   rows[].xLabel (texto do eixo horizontal na dica, em vez do número)} */
+   rows[].xLabel (texto do eixo horizontal na dica, em vez do número), x.log/x.sci (eixo horizontal logarítmico, p. ex. curvas de aprendizagem log-log; desde 2026-12-25)} */
 const SUP = { "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹", "-": "⁻" };
 const pow10 = (e) => "10" + String(e).split("").map((c) => SUP[c] || c).join("");
 export function fmtSci(v) {
@@ -732,14 +732,14 @@ function scatter(host, data) {
     const m = { t: 30, r: 14, b: 46, l: narrow ? 44 : 52 };
     const H = Math.round(Math.min(Math.max(W * 0.78, 320), 500));
     const svg = svgIn(host.chart, W, H, `${Y.label} em função de ${C.x.label}`);
-    const x = d3.scaleLinear().domain([C.x.min, C.x.max]).range([m.l, W - m.r]);
+    const x = (C.x.log ? d3.scaleLog() : d3.scaleLinear()).domain([C.x.min, C.x.max]).range([m.l, W - m.r]);
     const y = (Y.log ? d3.scaleLog() : d3.scaleLinear()).domain([Y.min, Y.max]).range([H - m.b, m.t]);
     const xt = C.x.ticks || x.ticks(6), yt = Y.ticks || y.ticks(6);
     svg.append("g").attr("class", "grid").selectAll("line").data(yt).join("line").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y).attr("y2", y);
     svg.append("g").attr("class", "grid").selectAll("line").data(xt).join("line").attr("y1", m.t).attr("y2", H - m.b).attr("x1", x).attr("x2", x);
-    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(narrow ? xt.filter((_, i) => i % 2 === 0) : xt).tickFormat((t) => fmtN(t, C.x.decimals ?? 1)).tickSizeOuter(0));
+    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(narrow ? xt.filter((_, i) => i % 2 === 0) : xt).tickFormat((t) => (C.x.sci ? fmtSci(t) : fmtN(t, C.x.decimals ?? 1))).tickSizeOuter(0));
     svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues(yt).tickFormat((t) => (Y.sci ? fmtSci(t) : fmtN(t, Y.decimals ?? 1))).tickSize(0)).call((g) => g.select(".domain").remove());
-    halo(svg.append("text").attr("class", "ann-muted").attr("x", W - m.r).attr("y", H - 8).attr("text-anchor", "end").text(narrow && C.x.short ? C.x.short : C.x.label));
+    halo(svg.append("text").attr("class", "ann-muted").attr("x", W - m.r).attr("y", H - 8).attr("text-anchor", "end").text((narrow && C.x.short ? C.x.short : C.x.label) + (C.x.log ? " — escala log." : "")));
     halo(svg.append("text").attr("class", "ann-muted").attr("x", m.l - (narrow ? 40 : 48)).attr("y", 14).text((narrow && Y.short ? Y.short : Y.label) + (Y.log ? " — escala log." : "")));
     if (C.zeroLines) {
       if (Y.min < 0 && !Y.log) svg.append("line").attr("class", "zero").attr("x1", m.l).attr("x2", W - m.r).attr("y1", y(0)).attr("y2", y(0));

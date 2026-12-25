@@ -1,0 +1,258 @@
+{
+ "rows": [
+  {
+   "label": "Bélgica",
+   "code": "BE",
+   "highlight": false,
+   "pre": 18.6,
+   "rec": 21.1
+  },
+  {
+   "label": "Bulgária",
+   "code": "BG",
+   "highlight": false,
+   "pre": 17,
+   "rec": 11
+  },
+  {
+   "label": "Chéquia",
+   "code": "CZ",
+   "highlight": false,
+   "pre": 12.8,
+   "rec": null
+  },
+  {
+   "label": "Dinamarca",
+   "code": "DK",
+   "highlight": false,
+   "pre": 13.4,
+   "rec": 12.2
+  },
+  {
+   "label": "Alemanha",
+   "code": "DE",
+   "highlight": false,
+   "pre": null,
+   "rec": null,
+   "note": "Sem dados mensais completos em vários anos"
+  },
+  {
+   "label": "Estónia",
+   "code": "EE",
+   "highlight": false,
+   "pre": 14,
+   "rec": 13.8
+  },
+  {
+   "label": "Irlanda",
+   "code": "IE",
+   "highlight": false,
+   "pre": 19.1,
+   "rec": null
+  },
+  {
+   "label": "Grécia",
+   "code": "EL",
+   "highlight": false,
+   "pre": 14.4,
+   "rec": 13.1
+  },
+  {
+   "label": "Espanha",
+   "code": "ES",
+   "highlight": false,
+   "pre": 22.2,
+   "rec": 19.4
+  },
+  {
+   "label": "França",
+   "code": "FR",
+   "highlight": false,
+   "pre": 17,
+   "rec": 18.2
+  },
+  {
+   "label": "Croácia",
+   "code": "HR",
+   "highlight": false,
+   "pre": 14.8,
+   "rec": 15.3
+  },
+  {
+   "label": "Itália",
+   "code": "IT",
+   "highlight": false,
+   "pre": 18.2,
+   "rec": 16.4
+  },
+  {
+   "label": "Chipre",
+   "code": "CY",
+   "highlight": false,
+   "pre": 22.7,
+   "rec": null
+  },
+  {
+   "label": "Letónia",
+   "code": "LV",
+   "highlight": false,
+   "pre": 14.1,
+   "rec": 15.6
+  },
+  {
+   "label": "Lituânia",
+   "code": "LT",
+   "highlight": false,
+   "pre": 12.4,
+   "rec": 14.2
+  },
+  {
+   "label": "Luxemburgo",
+   "code": "LU",
+   "highlight": false,
+   "pre": 16.5,
+   "rec": 14.2
+  },
+  {
+   "label": "Hungria",
+   "code": "HU",
+   "highlight": false,
+   "pre": 16.1,
+   "rec": 16.2
+  },
+  {
+   "label": "Malta",
+   "code": "MT",
+   "highlight": false,
+   "pre": 33.5,
+   "rec": 19.1
+  },
+  {
+   "label": "Países Baixos",
+   "code": "NL",
+   "highlight": false,
+   "pre": 15,
+   "rec": 18.4
+  },
+  {
+   "label": "Áustria",
+   "code": "AT",
+   "highlight": false,
+   "pre": 15.1,
+   "rec": 15.5
+  },
+  {
+   "label": "Polónia",
+   "code": "PL",
+   "highlight": false,
+   "pre": 13,
+   "rec": 14.9
+  },
+  {
+   "label": "Portugal",
+   "code": "PT",
+   "highlight": true,
+   "pre": 28.6,
+   "rec": 22.3
+  },
+  {
+   "label": "Roménia",
+   "code": "RO",
+   "highlight": false,
+   "pre": 16.5,
+   "rec": 12.7
+  },
+  {
+   "label": "Eslovénia",
+   "code": "SI",
+   "highlight": false,
+   "pre": 17.1,
+   "rec": 17.5
+  },
+  {
+   "label": "Eslováquia",
+   "code": "SK",
+   "highlight": false,
+   "pre": 12,
+   "rec": 12.1
+  },
+  {
+   "label": "Finlândia",
+   "code": "FI",
+   "highlight": false,
+   "pre": 11.5,
+   "rec": 8
+  },
+  {
+   "label": "Suécia",
+   "code": "SE",
+   "highlight": false,
+   "pre": 15.4,
+   "rec": 15.3
+  }
+ ],
+ "config": {
+  "views": [
+   {
+    "id": "pre",
+    "label": "Invernos 2009/10–2018/19",
+    "key": "pre",
+    "axisLabel": "Mortes a mais por dia, de dezembro a março, face aos oito meses à volta (média de 10 invernos, %)",
+    "axisShort": "Mortes a mais no inverno, 2009–2019 (%)"
+   },
+   {
+    "id": "rec",
+    "label": "Invernos 2022/23–2024/25",
+    "key": "rec",
+    "axisLabel": "Mortes a mais por dia, de dezembro a março, face aos oito meses à volta (média de 3 invernos, %)",
+    "axisShort": "Mortes a mais no inverno, 2022–2025 (%)"
+   }
+  ],
+  "unit": "%",
+  "decimals": 1,
+  "signed": false,
+  "highlightLabel": "Portugal",
+  "posLabel": "Mortes a mais no inverno",
+  "howToRead": "Para cada inverno, compara-se a média de óbitos por dia de dezembro a março com a média dos quatro meses anteriores (agosto a novembro) e dos quatro seguintes (abril a julho). Um valor de 20% quer dizer que, no inverno, morreram por dia mais 20% de pessoas do que no resto do ano. Os botões mudam o período.",
+  "sorts": [
+   [
+    "value",
+    "Por percentagem"
+   ],
+   [
+    "label",
+    "Por nome"
+   ]
+  ]
+ },
+ "summary": {
+  "nPre": 26,
+  "nRec": 23,
+  "pre1": "MT",
+  "pre2": "PT",
+  "rec1": "PT",
+  "rec2": "BE",
+  "ptPre": 28.6,
+  "ptRec": 22.3,
+  "fiPre": 11.5,
+  "fiRec": 8,
+  "sePre": 15.4,
+  "esPre": 22.2,
+  "esRec": 19.4,
+  "mtPre": 33.5,
+  "mtRec": 19.1,
+  "ptWinters": "23.1 | 24.4 | 36.7 | 21.4 | 26 | 41.4 | 18.9 | 33.4 | 33 | 27.5",
+  "ptRecWinters": "25 | 21.8 | 20",
+  "ptMax": 41.4,
+  "ptMaxWinter": "2014/2015",
+  "ptWarm": 15.6,
+  "fiWarm": 2.6,
+  "euWarm": 8.8,
+  "esWarm": 15.9,
+  "mtWarm": 7.6,
+  "missingPre": "DE",
+  "missingRec": "CZ,DE,IE,CY",
+  "updated": "2026-11-26T11:00:00+0100",
+  "flag2025": "p"
+ }
+}

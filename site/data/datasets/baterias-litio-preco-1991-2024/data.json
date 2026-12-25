@@ -1,0 +1,336 @@
+{
+ "rows": [
+  {
+   "x": 0.00013,
+   "y": 9210.2,
+   "label": "1991",
+   "group": "ano",
+   "xLabel": "0,00013 GWh"
+  },
+  {
+   "x": 0.00168,
+   "y": 7388.1,
+   "label": "1992",
+   "group": "ano",
+   "xLabel": "0,0017 GWh"
+  },
+  {
+   "x": 0.01455,
+   "y": 5881.8,
+   "label": "1993",
+   "group": "ano",
+   "xLabel": "0,015 GWh"
+  },
+  {
+   "x": 0.05354857,
+   "y": 6714.4,
+   "label": "1994",
+   "group": "ano",
+   "xLabel": "0,054 GWh"
+  },
+  {
+   "x": 0.17667577,
+   "y": 6301.9,
+   "label": "1995",
+   "group": "ano",
+   "xLabel": "0,18 GWh"
+  },
+  {
+   "x": 0.67420655,
+   "y": 5307.8,
+   "label": "1996",
+   "group": "ano",
+   "xLabel": "0,67 GWh"
+  },
+  {
+   "x": 1.3907108,
+   "y": 4545.3,
+   "label": "1997",
+   "group": "ano",
+   "xLabel": "1,4 GWh"
+  },
+  {
+   "x": 2.3999145,
+   "y": 3656.9,
+   "label": "1998",
+   "group": "ano",
+   "xLabel": "2,4 GWh"
+  },
+  {
+   "x": 3.8941147,
+   "y": 2769.9,
+   "label": "1999",
+   "group": "ano",
+   "xLabel": "3,9 GWh"
+  },
+  {
+   "x": 6.1116147,
+   "y": 2690.6,
+   "label": "2000",
+   "group": "ano",
+   "xLabel": "6,1 GWh"
+  },
+  {
+   "x": 8.764615,
+   "y": 1878,
+   "label": "2001",
+   "group": "ano",
+   "xLabel": "8,8 GWh"
+  },
+  {
+   "x": 12.478815,
+   "y": 1345.5,
+   "label": "2002",
+   "group": "ano",
+   "xLabel": "12 GWh"
+  },
+  {
+   "x": 17.928314,
+   "y": 1040.4,
+   "label": "2003",
+   "group": "ano",
+   "xLabel": "18 GWh"
+  },
+  {
+   "x": 25.257515,
+   "y": 930.9,
+   "label": "2004",
+   "group": "ano",
+   "xLabel": "25 GWh"
+  },
+  {
+   "x": 34.225716,
+   "y": 802.5,
+   "label": "2005",
+   "group": "ano",
+   "xLabel": "34 GWh"
+  },
+  {
+   "x": 46.036415,
+   "y": 687.3,
+   "label": "2006",
+   "group": "ano",
+   "xLabel": "46 GWh"
+  },
+  {
+   "x": 60.063816,
+   "y": 655.8,
+   "label": "2007",
+   "group": "ano",
+   "xLabel": "60 GWh"
+  },
+  {
+   "x": 77.31892,
+   "y": 687.7,
+   "label": "2008",
+   "group": "ano",
+   "xLabel": "77 GWh"
+  },
+  {
+   "x": 95.635216,
+   "y": 612.6,
+   "label": "2009",
+   "group": "ano",
+   "xLabel": "96 GWh"
+  },
+  {
+   "x": 118.81602,
+   "y": 550.7,
+   "label": "2010",
+   "group": "ano",
+   "xLabel": "119 GWh"
+  },
+  {
+   "x": 147.86942,
+   "y": 524.6,
+   "label": "2011",
+   "group": "ano",
+   "xLabel": "148 GWh"
+  },
+  {
+   "x": 182.27672,
+   "y": 539.7,
+   "label": "2012",
+   "group": "ano",
+   "xLabel": "182 GWh"
+  },
+  {
+   "x": 224.90512,
+   "y": 490.9,
+   "label": "2013",
+   "group": "ano",
+   "xLabel": "225 GWh"
+  },
+  {
+   "x": 278.06042,
+   "y": 434.3,
+   "label": "2014",
+   "group": "ano",
+   "xLabel": "278 GWh"
+  },
+  {
+   "x": 361.55508,
+   "y": 331.9,
+   "label": "2015",
+   "group": "ano",
+   "xLabel": "362 GWh"
+  },
+  {
+   "x": 468.48975,
+   "y": 259,
+   "label": "2016",
+   "group": "ano",
+   "xLabel": "468 GWh"
+  },
+  {
+   "x": 599.8168,
+   "y": 187,
+   "label": "2017",
+   "group": "ano",
+   "xLabel": "600 GWh"
+  },
+  {
+   "x": 790.15704,
+   "y": 157,
+   "label": "2018",
+   "group": "ano",
+   "xLabel": "790 GWh"
+  },
+  {
+   "x": 1003.9874,
+   "y": 132,
+   "label": "2019",
+   "group": "ano",
+   "xLabel": "1 004 GWh"
+  },
+  {
+   "x": 1277.6542,
+   "y": 123,
+   "label": "2020",
+   "group": "ano",
+   "xLabel": "1 278 GWh"
+  },
+  {
+   "x": 1740.6592,
+   "y": 119,
+   "label": "2021",
+   "group": "ano",
+   "xLabel": "1 741 GWh"
+  },
+  {
+   "x": 2457.4656,
+   "y": 132,
+   "label": "2022",
+   "group": "ano",
+   "xLabel": "2 457 GWh"
+  },
+  {
+   "x": 3511.4656,
+   "y": 111,
+   "label": "2023",
+   "group": "ano",
+   "xLabel": "3 511 GWh"
+  }
+ ],
+ "config": {
+  "x": {
+   "label": "Produção mundial acumulada de baterias de iões de lítio (GWh)",
+   "short": "Produção acumulada (GWh)",
+   "tipLabel": "Produção acumulada até esse ano",
+   "min": 0.0001,
+   "max": 10000,
+   "log": true,
+   "sci": true,
+   "ticks": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10,
+    100,
+    1000,
+    10000
+   ],
+   "decimals": 0
+  },
+  "y": {
+   "label": "Preço das células ($ de 2024 por kWh)",
+   "short": "$/kWh (de 2024)",
+   "tipLabel": "Preço das células",
+   "min": 50,
+   "max": 12000,
+   "log": true,
+   "ticks": [
+    50,
+    100,
+    200,
+    500,
+    1000,
+    2000,
+    5000,
+    10000
+   ],
+   "decimals": 0,
+   "tipDecimals": 0
+  },
+  "groups": [
+   {
+    "key": "ano",
+    "label": "Um ponto por ano (1991–2023)",
+    "color": "--accent-2"
+   }
+  ],
+  "trends": [
+   {
+    "x0": 0.00469560004759201,
+    "y0": 12000,
+    "x1": 3511.4656,
+    "y1": 173.33971755570727,
+    "text": "Tendência: −19,5% por duplicação",
+    "short": "−20% por duplicação",
+    "anchor": "end",
+    "lx": 300,
+    "ly": 144.09478200483497
+   }
+  ],
+  "notes": [
+   {
+    "x": 0.000208,
+    "y": 9210.23,
+    "text": "1991: 9 210 $/kWh",
+    "short": "1991: 9 210 $",
+    "anchor": "start"
+   },
+   {
+    "x": 1755.3325714285716,
+    "y": 75.42857142857143,
+    "text": "2022: +10,9%",
+    "short": "2022: +10,9%",
+    "anchor": "end"
+   }
+  ],
+  "howToRead": "Cada ponto é um ano, de 1991 a 2023. Para a direita, mais baterias produzidas no mundo desde o início; para cima, preço mais alto. Os dois eixos estão em escala logarítmica: cada marca vale dez vezes (no eixo horizontal) a anterior. Numa escala assim, uma descida a ritmo constante por cada duplicação da produção aparece como uma linha reta, a tracejado."
+ },
+ "summary": {
+  "p1991": 9210.2,
+  "p2024": 78,
+  "p2023": 111,
+  "p2021": 119,
+  "p2022": 132,
+  "p2010": 550.7,
+  "fall": 99.2,
+  "times": 118,
+  "cum2023": 3511.5,
+  "cum2010": 118.8,
+  "doublings": 24.7,
+  "b": -0.313,
+  "learning": 19.5,
+  "r2": 0.86,
+  "rise2022": 10.9,
+  "fall2024": 29.7,
+  "lr1990s": 6.9,
+  "lr2010": 32.9,
+  "a": 7.713
+ }
+}

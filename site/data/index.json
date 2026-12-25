@@ -1,8 +1,101 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-24T07:41:30.960Z",
- "latest": "2026-12-24",
+ "updated": "2026-12-25T07:42:03.076Z",
+ "latest": "2026-12-25",
  "editions": [
+  {
+   "date": "2026-12-25",
+   "number": 39,
+   "lead": "mortalidade-inverno-portugal-ue-2009-2025",
+   "opening": "Quatro histórias para o dia de Natal: o inverno, que em Portugal mata proporcionalmente mais do que na Finlândia; o cacau, que caiu para metade sem levar o chocolate consigo; as baterias de lítio, 118 vezes mais baratas do que em 1991; e as aves dos campos agrícolas europeus, que perderam 41% desde 1990.",
+   "pieces": [
+    {
+     "id": "mortalidade-inverno-portugal-ue-2009-2025",
+     "title": "No inverno, em Portugal morre-se proporcionalmente mais do que na Finlândia",
+     "kind": "descoberta",
+     "theme": "saude",
+     "themeLabel": "Saúde",
+     "vizType": "barras",
+     "vizLabel": "Barras horizontais · dois períodos e duas ordenações",
+     "interactive": true,
+     "question": "O frio pesa mais na mortalidade dos países frios ou dos países amenos?",
+     "finding": "Nos dez invernos de 2009/10 a 2018/19, morreram em Portugal, por dia, mais 28,6% de pessoas de dezembro a março do que nos oito meses à volta, o segundo valor mais alto de 26 países da UE, depois de Malta (33,5%). Na Finlândia, 11,5%. Nos três invernos de 2022/23 a 2024/25, Portugal (22,3%) tem o valor mais alto dos 23 países com dados.",
+     "period": "Invernos de 2009/10 a 2018/19 e de 2022/23 a 2024/25",
+     "dataset": "mortalidade-inverno-portugal-ue-2009-2025",
+     "sourceNames": [
+      "Eurostat — óbitos por mês (demo_mmonth), atualizado a 26-11-2026; 2025 provisório em vários países",
+      "Eurostat — incapacidade de manter a casa adequadamente aquecida (ilc_mdes01), EU-SILC 2025"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "cacau-chocolate-precos-2019-2026",
+     "title": "O cacau caiu para metade desde janeiro de 2025. O chocolate quase não desceu",
+     "kind": "atualidade",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "linha",
+     "vizLabel": "Linhas mensais · escala linear ⇄ logarítmica, com cursor",
+     "interactive": true,
+     "question": "Quando a matéria-prima fica mais barata, o preço nas prateleiras acompanha?",
+     "finding": "O cacau atingiu 10,75 dólares por quilo em janeiro de 2025, o valor mensal mais alto, em dólares correntes, da série do Banco Mundial, que começa em 1960; em novembro de 2026 estava a 5,34 dólares, menos 53,5% em euros. O chocolate em Portugal está 5,8% abaixo do máximo de agosto de 2025; na zona euro, 1,1% abaixo do máximo de julho de 2026.",
+     "period": "Janeiro de 2019 a novembro de 2026 (mensal)",
+     "dataset": "cacau-chocolate-precos-2019-2026",
+     "sourceNames": [
+      "Banco Mundial — Commodity Price Data («Pink Sheet»), preços mensais, atualização de 2-12-2026 (cacau: preço diário da Organização Internacional do Cacau), CC BY 4.0",
+      "Eurostat — índice harmonizado de preços no consumidor, mensal (prc_hicp_minr, ECOICOP 2, «chocolate, cacau e produtos à base de cacau», CP01185), atualizado a 17-12-2026",
+      "Eurostat — taxas de câmbio do euro, médias mensais (ert_bil_eur_m)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "baterias-litio-preco-1991-2024",
+     "title": "Cada vez que a produção de baterias de lítio duplicou, o preço caiu, em média, cerca de 20%",
+     "kind": "descoberta",
+     "theme": "tecnologia",
+     "themeLabel": "Tecnologia",
+     "vizType": "dispersao",
+     "vizLabel": "Dispersão em escala log-log · um ponto por ano, com tendência",
+     "interactive": true,
+     "question": "As baterias ficaram mais baratas com o tempo ou com a quantidade produzida?",
+     "finding": "Em dólares de 2024, uma célula de bateria de iões de lítio custava 9 210 dólares por quilowatt-hora em 1991 e 78 dólares em 2024, 118 vezes menos. Entre 1991 e 2023, a produção mundial acumulada duplicou cerca de 25 vezes, e o preço caiu, em média, 19,5% a cada duplicação.",
+     "period": "1991–2024 (produção acumulada até 2023)",
+     "dataset": "baterias-litio-preco-1991-2024",
+     "sourceNames": [
+      "Rupert Way (Smith School, Universidade de Oxford) — «Historical battery costs and production» (em preparação, 2026), compilação a partir de Ziegler e Trancik (2021), BloombergNEF e Avicenne Energy, CC BY 4.0",
+      "Our World in Data — catálogo de dados, «historical_battery_costs» (cópia secundária, distribuidora da compilação de Rupert Way)",
+      "Our World in Data — Max Roser, «Learning curves: What does it mean for a technology to follow Wright’s Law?» (2023), secundária"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "aves-agricolas-ue-1990-2024",
+     "title": "As aves dos campos agrícolas da UE diminuíram 41% desde 1990; as das florestas, 7,5%",
+     "kind": "descoberta",
+     "theme": "ambiente",
+     "themeLabel": "Ambiente",
+     "vizType": "linha",
+     "vizLabel": "Linhas anuais · três grupos de espécies, com cursor",
+     "interactive": true,
+     "question": "As aves comuns da Europa estão a desaparecer por igual em todos os habitats?",
+     "finding": "Segundo o índice europeu de aves comuns, as populações das espécies de meios agrícolas da UE estavam, em 2024, 41,3% abaixo de 1990, e 20,5% abaixo de 2010. As das florestas estavam 7,5% abaixo de 1990, e recuperaram desde o mínimo de 2010. O conjunto das aves comuns caiu 17,2%.",
+     "period": "1990–2024",
+     "dataset": "aves-agricolas-ue-1990-2024",
+     "sourceNames": [
+      "Eurostat — índices de aves comuns por tipo de espécie, agregado da UE (env_bio3), atualizado a 16-02-2026; dados do PECBMS (European Bird Census Council, BirdLife International, RSPB, Czech Society for Ornithology)",
+      "Eurostat — índice de aves agrícolas comuns por país (env_bio2), atualizado a 24-02-2026",
+      "Eurostat — metadados do indicador «Common bird index by type of species» (sdg_15_60): número de espécies, cobertura de 26 Estados-membros e recolha sobretudo por voluntários"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "foguetes-e-penas",
+    "title": "Foguetes e penas",
+    "axis": "economia",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-24",
    "number": 38,

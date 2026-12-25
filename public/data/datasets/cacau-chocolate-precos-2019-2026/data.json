@@ -1,0 +1,974 @@
+{
+ "rows": [
+  {
+   "x": 2019,
+   "label": "jan. 2019",
+   "cacau": 94.6,
+   "pt": 102.9,
+   "ea": 99.7,
+   "cacauEur": 1.98,
+   "cacauUsd": 2.26
+  },
+  {
+   "x": 2019.0833333333333,
+   "label": "fev. 2019",
+   "cacau": 95.2,
+   "pt": 100.3,
+   "ea": 99.6,
+   "cacauEur": 1.99,
+   "cacauUsd": 2.26
+  },
+  {
+   "x": 2019.1666666666667,
+   "label": "mar. 2019",
+   "cacau": 93,
+   "pt": 99.2,
+   "ea": 100.1,
+   "cacauEur": 1.95,
+   "cacauUsd": 2.2
+  },
+  {
+   "x": 2019.25,
+   "label": "abr. 2019",
+   "cacau": 99.1,
+   "pt": 99.9,
+   "ea": 99.7,
+   "cacauEur": 2.07,
+   "cacauUsd": 2.33
+  },
+  {
+   "x": 2019.3333333333333,
+   "label": "maio 2019",
+   "cacau": 99.1,
+   "pt": 102.4,
+   "ea": 100.2,
+   "cacauEur": 2.07,
+   "cacauUsd": 2.32
+  },
+  {
+   "x": 2019.4166666666667,
+   "label": "jun. 2019",
+   "cacau": 102,
+   "pt": 101.2,
+   "ea": 100.2,
+   "cacauEur": 2.13,
+   "cacauUsd": 2.41
+  },
+  {
+   "x": 2019.5,
+   "label": "jul. 2019",
+   "cacau": 103.1,
+   "pt": 101.1,
+   "ea": 100.4,
+   "cacauEur": 2.16,
+   "cacauUsd": 2.42
+  },
+  {
+   "x": 2019.5833333333333,
+   "label": "ago. 2019",
+   "cacau": 94.1,
+   "pt": 101.7,
+   "ea": 100.5,
+   "cacauEur": 1.97,
+   "cacauUsd": 2.19
+  },
+  {
+   "x": 2019.6666666666667,
+   "label": "set. 2019",
+   "cacau": 100.3,
+   "pt": 99.4,
+   "ea": 100.2,
+   "cacauEur": 2.1,
+   "cacauUsd": 2.31
+  },
+  {
+   "x": 2019.75,
+   "label": "out. 2019",
+   "cacau": 105.5,
+   "pt": 98.9,
+   "ea": 99.9,
+   "cacauEur": 2.21,
+   "cacauUsd": 2.44
+  },
+  {
+   "x": 2019.8333333333333,
+   "label": "nov. 2019",
+   "cacau": 109,
+   "pt": 97.2,
+   "ea": 100,
+   "cacauEur": 2.28,
+   "cacauUsd": 2.52
+  },
+  {
+   "x": 2019.9166666666667,
+   "label": "dez. 2019",
+   "cacau": 104.9,
+   "pt": 95.8,
+   "ea": 99.5,
+   "cacauEur": 2.2,
+   "cacauUsd": 2.44
+  },
+  {
+   "x": 2020,
+   "label": "jan. 2020",
+   "cacau": 112,
+   "pt": 98.7,
+   "ea": 100.2,
+   "cacauEur": 2.34,
+   "cacauUsd": 2.6
+  },
+  {
+   "x": 2020.0833333333333,
+   "label": "fev. 2020",
+   "cacau": 119.2,
+   "pt": 97.6,
+   "ea": 100,
+   "cacauEur": 2.49,
+   "cacauUsd": 2.72
+  },
+  {
+   "x": 2020.1666666666667,
+   "label": "mar. 2020",
+   "cacau": 101.1,
+   "pt": 96.3,
+   "ea": 100.6,
+   "cacauEur": 2.12,
+   "cacauUsd": 2.34
+  },
+  {
+   "x": 2020.25,
+   "label": "abr. 2020",
+   "cacau": 99.9,
+   "pt": 91.5,
+   "ea": 100,
+   "cacauEur": 2.09,
+   "cacauUsd": 2.27
+  },
+  {
+   "x": 2020.3333333333333,
+   "label": "maio 2020",
+   "cacau": 101.7,
+   "pt": 97.6,
+   "ea": 100.6,
+   "cacauEur": 2.13,
+   "cacauUsd": 2.32
+  },
+  {
+   "x": 2020.4166666666667,
+   "label": "jun. 2020",
+   "cacau": 94.7,
+   "pt": 94.2,
+   "ea": 100.9,
+   "cacauEur": 1.98,
+   "cacauUsd": 2.23
+  },
+  {
+   "x": 2020.5,
+   "label": "jul. 2020",
+   "cacau": 87.6,
+   "pt": 98.6,
+   "ea": 100.3,
+   "cacauEur": 1.83,
+   "cacauUsd": 2.1
+  },
+  {
+   "x": 2020.5833333333333,
+   "label": "ago. 2020",
+   "cacau": 95,
+   "pt": 97.3,
+   "ea": 100.3,
+   "cacauEur": 1.99,
+   "cacauUsd": 2.35
+  },
+  {
+   "x": 2020.6666666666667,
+   "label": "set. 2020",
+   "cacau": 99.7,
+   "pt": 99,
+   "ea": 99.6,
+   "cacauEur": 2.09,
+   "cacauUsd": 2.46
+  },
+  {
+   "x": 2020.75,
+   "label": "out. 2020",
+   "cacau": 93,
+   "pt": 100,
+   "ea": 100,
+   "cacauEur": 1.94,
+   "cacauUsd": 2.29
+  },
+  {
+   "x": 2020.8333333333333,
+   "label": "nov. 2020",
+   "cacau": 95.3,
+   "pt": 97.5,
+   "ea": 100,
+   "cacauEur": 1.99,
+   "cacauUsd": 2.36
+  },
+  {
+   "x": 2020.9166666666667,
+   "label": "dez. 2020",
+   "cacau": 94.6,
+   "pt": 95.7,
+   "ea": 99.9,
+   "cacauEur": 1.98,
+   "cacauUsd": 2.41
+  },
+  {
+   "x": 2021,
+   "label": "jan. 2021",
+   "cacau": 93.9,
+   "pt": 98.3,
+   "ea": 100,
+   "cacauEur": 1.96,
+   "cacauUsd": 2.39
+  },
+  {
+   "x": 2021.0833333333333,
+   "label": "fev. 2021",
+   "cacau": 95.2,
+   "pt": 98.7,
+   "ea": 100.2,
+   "cacauEur": 1.99,
+   "cacauUsd": 2.41
+  },
+  {
+   "x": 2021.1666666666667,
+   "label": "mar. 2021",
+   "cacau": 98.8,
+   "pt": 99.5,
+   "ea": 100.7,
+   "cacauEur": 2.07,
+   "cacauUsd": 2.46
+  },
+  {
+   "x": 2021.25,
+   "label": "abr. 2021",
+   "cacau": 94.6,
+   "pt": 100.6,
+   "ea": 101.2,
+   "cacauEur": 1.98,
+   "cacauUsd": 2.37
+  },
+  {
+   "x": 2021.3333333333333,
+   "label": "maio 2021",
+   "cacau": 94.8,
+   "pt": 102.1,
+   "ea": 101,
+   "cacauEur": 1.98,
+   "cacauUsd": 2.41
+  },
+  {
+   "x": 2021.4166666666667,
+   "label": "jun. 2021",
+   "cacau": 94,
+   "pt": 100.1,
+   "ea": 101.3,
+   "cacauEur": 1.97,
+   "cacauUsd": 2.37
+  },
+  {
+   "x": 2021.5,
+   "label": "jul. 2021",
+   "cacau": 94.2,
+   "pt": 101.5,
+   "ea": 101.6,
+   "cacauEur": 1.97,
+   "cacauUsd": 2.33
+  },
+  {
+   "x": 2021.5833333333333,
+   "label": "ago. 2021",
+   "cacau": 100.7,
+   "pt": 102.2,
+   "ea": 101.2,
+   "cacauEur": 2.11,
+   "cacauUsd": 2.48
+  },
+  {
+   "x": 2021.6666666666667,
+   "label": "set. 2021",
+   "cacau": 104,
+   "pt": 100.8,
+   "ea": 100.9,
+   "cacauEur": 2.18,
+   "cacauUsd": 2.56
+  },
+  {
+   "x": 2021.75,
+   "label": "out. 2021",
+   "cacau": 105.9,
+   "pt": 101.3,
+   "ea": 101,
+   "cacauEur": 2.22,
+   "cacauUsd": 2.57
+  },
+  {
+   "x": 2021.8333333333333,
+   "label": "nov. 2021",
+   "cacau": 100.1,
+   "pt": 98.3,
+   "ea": 100.8,
+   "cacauEur": 2.09,
+   "cacauUsd": 2.39
+  },
+  {
+   "x": 2021.9166666666667,
+   "label": "dez. 2021",
+   "cacau": 100.6,
+   "pt": 94.2,
+   "ea": 100.9,
+   "cacauEur": 2.11,
+   "cacauUsd": 2.38
+  },
+  {
+   "x": 2022,
+   "label": "jan. 2022",
+   "cacau": 104.3,
+   "pt": 101,
+   "ea": 101.7,
+   "cacauEur": 2.18,
+   "cacauUsd": 2.47
+  },
+  {
+   "x": 2022.0833333333333,
+   "label": "fev. 2022",
+   "cacau": 107.5,
+   "pt": 99.5,
+   "ea": 101.5,
+   "cacauEur": 2.25,
+   "cacauUsd": 2.55
+  },
+  {
+   "x": 2022.1666666666667,
+   "label": "mar. 2022",
+   "cacau": 106.7,
+   "pt": 99,
+   "ea": 102.2,
+   "cacauEur": 2.23,
+   "cacauUsd": 2.46
+  },
+  {
+   "x": 2022.25,
+   "label": "abr. 2022",
+   "cacau": 108.7,
+   "pt": 99.9,
+   "ea": 102.1,
+   "cacauEur": 2.27,
+   "cacauUsd": 2.46
+  },
+  {
+   "x": 2022.3333333333333,
+   "label": "maio 2022",
+   "cacau": 107.1,
+   "pt": 103.8,
+   "ea": 103.4,
+   "cacauEur": 2.24,
+   "cacauUsd": 2.37
+  },
+  {
+   "x": 2022.4166666666667,
+   "label": "jun. 2022",
+   "cacau": 104.9,
+   "pt": 105.1,
+   "ea": 104.3,
+   "cacauEur": 2.2,
+   "cacauUsd": 2.32
+  },
+  {
+   "x": 2022.5,
+   "label": "jul. 2022",
+   "cacau": 105.2,
+   "pt": 104.6,
+   "ea": 105.1,
+   "cacauEur": 2.2,
+   "cacauUsd": 2.24
+  },
+  {
+   "x": 2022.5833333333333,
+   "label": "ago. 2022",
+   "cacau": 109.5,
+   "pt": 106.8,
+   "ea": 106.7,
+   "cacauEur": 2.29,
+   "cacauUsd": 2.32
+  },
+  {
+   "x": 2022.6666666666667,
+   "label": "set. 2022",
+   "cacau": 111,
+   "pt": 106,
+   "ea": 107.7,
+   "cacauEur": 2.32,
+   "cacauUsd": 2.3
+  },
+  {
+   "x": 2022.75,
+   "label": "out. 2022",
+   "cacau": 112.4,
+   "pt": 109.6,
+   "ea": 108.7,
+   "cacauEur": 2.35,
+   "cacauUsd": 2.31
+  },
+  {
+   "x": 2022.8333333333333,
+   "label": "nov. 2022",
+   "cacau": 112.9,
+   "pt": 102.8,
+   "ea": 108.6,
+   "cacauEur": 2.36,
+   "cacauUsd": 2.41
+  },
+  {
+   "x": 2022.9166666666667,
+   "label": "dez. 2022",
+   "cacau": 113.3,
+   "pt": 97.8,
+   "ea": 109.3,
+   "cacauEur": 2.37,
+   "cacauUsd": 2.51
+  },
+  {
+   "x": 2023,
+   "label": "jan. 2023",
+   "cacau": 116.3,
+   "pt": 110.5,
+   "ea": 110.9,
+   "cacauEur": 2.43,
+   "cacauUsd": 2.62
+  },
+  {
+   "x": 2023.0833333333333,
+   "label": "fev. 2023",
+   "cacau": 118.2,
+   "pt": 108.6,
+   "ea": 112.2,
+   "cacauEur": 2.47,
+   "cacauUsd": 2.65
+  },
+  {
+   "x": 2023.1666666666667,
+   "label": "mar. 2023",
+   "cacau": 122.8,
+   "pt": 109.9,
+   "ea": 115.1,
+   "cacauEur": 2.57,
+   "cacauUsd": 2.75
+  },
+  {
+   "x": 2023.25,
+   "label": "abr. 2023",
+   "cacau": 125.5,
+   "pt": 111.8,
+   "ea": 116.3,
+   "cacauEur": 2.63,
+   "cacauUsd": 2.88
+  },
+  {
+   "x": 2023.3333333333333,
+   "label": "maio 2023",
+   "cacau": 130.2,
+   "pt": 112.5,
+   "ea": 116.9,
+   "cacauEur": 2.72,
+   "cacauUsd": 2.96
+  },
+  {
+   "x": 2023.4166666666667,
+   "label": "jun. 2023",
+   "cacau": 139.8,
+   "pt": 115.9,
+   "ea": 118.4,
+   "cacauEur": 2.92,
+   "cacauUsd": 3.17
+  },
+  {
+   "x": 2023.5,
+   "label": "jul. 2023",
+   "cacau": 146.5,
+   "pt": 118.7,
+   "ea": 119.1,
+   "cacauEur": 3.07,
+   "cacauUsd": 3.39
+  },
+  {
+   "x": 2023.5833333333333,
+   "label": "ago. 2023",
+   "cacau": 151.6,
+   "pt": 119.3,
+   "ea": 119.4,
+   "cacauEur": 3.17,
+   "cacauUsd": 3.46
+  },
+  {
+   "x": 2023.6666666666667,
+   "label": "set. 2023",
+   "cacau": 161.5,
+   "pt": 118.3,
+   "ea": 119.2,
+   "cacauEur": 3.38,
+   "cacauUsd": 3.61
+  },
+  {
+   "x": 2023.75,
+   "label": "out. 2023",
+   "cacau": 164.2,
+   "pt": 119.2,
+   "ea": 119.8,
+   "cacauEur": 3.44,
+   "cacauUsd": 3.63
+  },
+  {
+   "x": 2023.8333333333333,
+   "label": "nov. 2023",
+   "cacau": 178.2,
+   "pt": 114,
+   "ea": 119.7,
+   "cacauEur": 3.73,
+   "cacauUsd": 4.03
+  },
+  {
+   "x": 2023.9166666666667,
+   "label": "dez. 2023",
+   "cacau": 184.6,
+   "pt": 112,
+   "ea": 119.3,
+   "cacauEur": 3.86,
+   "cacauUsd": 4.21
+  },
+  {
+   "x": 2024,
+   "label": "jan. 2024",
+   "cacau": 192.8,
+   "pt": 118.4,
+   "ea": 120.7,
+   "cacauEur": 4.03,
+   "cacauUsd": 4.4
+  },
+  {
+   "x": 2024.0833333333333,
+   "label": "fev. 2024",
+   "cacau": 246.2,
+   "pt": 109.9,
+   "ea": 120.8,
+   "cacauEur": 5.15,
+   "cacauUsd": 5.56
+  },
+  {
+   "x": 2024.1666666666667,
+   "label": "mar. 2024",
+   "cacau": 311.7,
+   "pt": 116.2,
+   "ea": 122.8,
+   "cacauEur": 6.52,
+   "cacauUsd": 7.09
+  },
+  {
+   "x": 2024.25,
+   "label": "abr. 2024",
+   "cacau": 433.9,
+   "pt": 122.7,
+   "ea": 124.2,
+   "cacauEur": 9.08,
+   "cacauUsd": 9.74
+  },
+  {
+   "x": 2024.3333333333333,
+   "label": "maio 2024",
+   "cacau": 333.3,
+   "pt": 123.5,
+   "ea": 124.8,
+   "cacauEur": 6.97,
+   "cacauUsd": 7.54
+  },
+  {
+   "x": 2024.4166666666667,
+   "label": "jun. 2024",
+   "cacau": 367.4,
+   "pt": 124.5,
+   "ea": 126.4,
+   "cacauEur": 7.69,
+   "cacauUsd": 8.27
+  },
+  {
+   "x": 2024.5,
+   "label": "jul. 2024",
+   "cacau": 312.5,
+   "pt": 129.5,
+   "ea": 127.7,
+   "cacauEur": 6.54,
+   "cacauUsd": 7.09
+  },
+  {
+   "x": 2024.5833333333333,
+   "label": "ago. 2024",
+   "cacau": 298.6,
+   "pt": 133.4,
+   "ea": 129.3,
+   "cacauEur": 6.25,
+   "cacauUsd": 6.88
+  },
+  {
+   "x": 2024.6666666666667,
+   "label": "set. 2024",
+   "cacau": 280.6,
+   "pt": 134.3,
+   "ea": 130.4,
+   "cacauEur": 5.87,
+   "cacauUsd": 6.52
+  },
+  {
+   "x": 2024.75,
+   "label": "out. 2024",
+   "cacau": 291.9,
+   "pt": 133.3,
+   "ea": 131.7,
+   "cacauEur": 6.11,
+   "cacauUsd": 6.66
+  },
+  {
+   "x": 2024.8333333333333,
+   "label": "nov. 2024",
+   "cacau": 354.8,
+   "pt": 131.5,
+   "ea": 132.3,
+   "cacauEur": 7.42,
+   "cacauUsd": 7.89
+  },
+  {
+   "x": 2024.9166666666667,
+   "label": "dez. 2024",
+   "cacau": 470.7,
+   "pt": 127.2,
+   "ea": 132.2,
+   "cacauEur": 9.85,
+   "cacauUsd": 10.32
+  },
+  {
+   "x": 2025,
+   "label": "jan. 2025",
+   "cacau": 496.2,
+   "pt": 139.9,
+   "ea": 134.8,
+   "cacauEur": 10.38,
+   "cacauUsd": 10.75
+  },
+  {
+   "x": 2025.0833333333333,
+   "label": "fev. 2025",
+   "cacau": 452.6,
+   "pt": 137.8,
+   "ea": 137.7,
+   "cacauEur": 9.47,
+   "cacauUsd": 9.86
+  },
+  {
+   "x": 2025.1666666666667,
+   "label": "mar. 2025",
+   "cacau": 357.3,
+   "pt": 142.3,
+   "ea": 141.3,
+   "cacauEur": 7.48,
+   "cacauUsd": 8.08
+  },
+  {
+   "x": 2025.25,
+   "label": "abr. 2025",
+   "cacau": 347.4,
+   "pt": 143.8,
+   "ea": 144.1,
+   "cacauEur": 7.27,
+   "cacauUsd": 8.15
+  },
+  {
+   "x": 2025.3333333333333,
+   "label": "maio 2025",
+   "cacau": 381,
+   "pt": 147,
+   "ea": 147.3,
+   "cacauEur": 7.97,
+   "cacauUsd": 8.99
+  },
+  {
+   "x": 2025.4166666666667,
+   "label": "jun. 2025",
+   "cacau": 348.6,
+   "pt": 149.1,
+   "ea": 148.3,
+   "cacauEur": 7.29,
+   "cacauUsd": 8.4
+  },
+  {
+   "x": 2025.5,
+   "label": "jul. 2025",
+   "cacau": 301.7,
+   "pt": 150.5,
+   "ea": 149.5,
+   "cacauEur": 6.31,
+   "cacauUsd": 7.37
+  },
+  {
+   "x": 2025.5833333333333,
+   "label": "ago. 2025",
+   "cacau": 312.3,
+   "pt": 153,
+   "ea": 151,
+   "cacauEur": 6.53,
+   "cacauUsd": 7.6
+  },
+  {
+   "x": 2025.6666666666667,
+   "label": "set. 2025",
+   "cacau": 286.4,
+   "pt": 152.1,
+   "ea": 151.1,
+   "cacauEur": 5.99,
+   "cacauUsd": 7.03
+  },
+  {
+   "x": 2025.75,
+   "label": "out. 2025",
+   "cacau": 244.5,
+   "pt": 149.3,
+   "ea": 151.8,
+   "cacauEur": 5.12,
+   "cacauUsd": 5.95
+  },
+  {
+   "x": 2025.8333333333333,
+   "label": "nov. 2025",
+   "cacau": 231.9,
+   "pt": 145.8,
+   "ea": 151.3,
+   "cacauEur": 4.85,
+   "cacauUsd": 5.61
+  },
+  {
+   "x": 2025.9166666666667,
+   "label": "dez. 2025",
+   "cacau": 235.9,
+   "pt": 143.2,
+   "ea": 150.8,
+   "cacauEur": 4.94,
+   "cacauUsd": 5.78
+  },
+  {
+   "x": 2026,
+   "label": "jan. 2026",
+   "cacau": 202.4,
+   "pt": 146.2,
+   "ea": 151.8,
+   "cacauEur": 4.23,
+   "cacauUsd": 4.97
+  },
+  {
+   "x": 2026.0833333333333,
+   "label": "fev. 2026",
+   "cacau": 145.1,
+   "pt": 144,
+   "ea": 151.5,
+   "cacauEur": 3.04,
+   "cacauUsd": 3.59
+  },
+  {
+   "x": 2026.1666666666667,
+   "label": "mar. 2026",
+   "cacau": 134,
+   "pt": 141.3,
+   "ea": 151.6,
+   "cacauEur": 2.8,
+   "cacauUsd": 3.24
+  },
+  {
+   "x": 2026.25,
+   "label": "abr. 2026",
+   "cacau": 138.8,
+   "pt": 143.8,
+   "ea": 152.3,
+   "cacauEur": 2.9,
+   "cacauUsd": 3.4
+  },
+  {
+   "x": 2026.3333333333333,
+   "label": "maio 2026",
+   "cacau": 170.3,
+   "pt": 143.5,
+   "ea": 151.9,
+   "cacauEur": 3.56,
+   "cacauUsd": 4.16
+  },
+  {
+   "x": 2026.4166666666667,
+   "label": "jun. 2026",
+   "cacau": 182.6,
+   "pt": 142.3,
+   "ea": 152.9,
+   "cacauEur": 3.82,
+   "cacauUsd": 4.4
+  },
+  {
+   "x": 2026.5,
+   "label": "jul. 2026",
+   "cacau": 234.9,
+   "pt": 145.5,
+   "ea": 153,
+   "cacauEur": 4.91,
+   "cacauUsd": 5.61
+  },
+  {
+   "x": 2026.5833333333333,
+   "label": "ago. 2026",
+   "cacau": 245.3,
+   "pt": 149.8,
+   "ea": 152.9,
+   "cacauEur": 5.13,
+   "cacauUsd": 5.95
+  },
+  {
+   "x": 2026.6666666666667,
+   "label": "set. 2026",
+   "cacau": 245.8,
+   "pt": 146.7,
+   "ea": 151.3,
+   "cacauEur": 5.14,
+   "cacauUsd": 5.92
+  },
+  {
+   "x": 2026.75,
+   "label": "out. 2026",
+   "cacau": 245.3,
+   "pt": 142.6,
+   "ea": 151.2,
+   "cacauEur": 5.13,
+   "cacauUsd": 5.75
+  },
+  {
+   "x": 2026.8333333333333,
+   "label": "nov. 2026",
+   "cacau": 230.7,
+   "pt": 144.2,
+   "ea": 151.4,
+   "cacauEur": 4.83,
+   "cacauUsd": 5.34
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 2019,
+   "max": 2026.8333333333333,
+   "ticks": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "tableLabel": "Mês"
+  },
+  "y": {
+   "label": "Índice, média de 2019 = 100",
+   "suffix": "",
+   "decimals": 1,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 500,
+   "linTicks": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+   ],
+   "logMin": 50,
+   "logMax": 600,
+   "logTicks": [
+    50,
+    100,
+    200,
+    400
+   ]
+  },
+  "scaleToggle": true,
+  "dots": false,
+  "labelMargin": [
+   92,
+   170
+  ],
+  "shortEndLabels": true,
+  "series": [
+   {
+    "key": "cacau",
+    "label": "Cacau no mercado mundial (em euros)",
+    "short": "Cacau",
+    "color": "--accent-2",
+    "width": 2.4
+   },
+   {
+    "key": "pt",
+    "label": "Chocolate em Portugal (IHPC)",
+    "short": "Portugal",
+    "color": "--accent",
+    "width": 3
+   },
+   {
+    "key": "ea",
+    "label": "Chocolate na zona euro (IHPC)",
+    "short": "Zona euro",
+    "color": "--ink-3",
+    "width": 1.8,
+    "dash": true
+   }
+  ],
+  "refLine": {
+   "value": 100,
+   "label": "Média de 2019",
+   "short": "2019"
+  },
+  "annotations": [
+   {
+    "x": 2025,
+    "key": "cacau",
+    "text": "jan. 2025: 496,2",
+    "short": "496",
+    "anchor": "start",
+    "dx": 8,
+    "dy": -4
+   }
+  ],
+  "howToRead": "As três linhas partem da mesma base: a média de 2019 vale 100. Um valor de 200 significa o dobro do preço médio de 2019. A linha azul é o preço do cacau em bruto nas bolsas de Nova Iorque e Londres, convertido para euros; as outras duas são os preços do chocolate e produtos de cacau pagos pelos consumidores."
+ },
+ "summary": {
+  "cocoaPeakLabel": "jan. 2025",
+  "cocoaPeakEur": 10.38,
+  "cocoaPeakUsd": 10.75,
+  "cocoaPeakIdx": 496.2,
+  "cocoaLastEur": 4.83,
+  "cocoaLastUsd": 5.34,
+  "cocoaLastIdx": 230.7,
+  "cocoaMinAfterLabel": "mar. 2026",
+  "cocoaMinAfterIdx": 134,
+  "cocoaMinAfterUsd": 3.24,
+  "cocoaFallFromPeak": 53.5,
+  "cocoaAvg19Eur": 2.09,
+  "ptPeakLabel": "ago. 2025",
+  "ptPeakIdx": 153,
+  "ptLastIdx": 144.2,
+  "ptFallFromPeak": 5.8,
+  "eaPeakLabel": "jul. 2026",
+  "eaPeakIdx": 153,
+  "eaLastIdx": 151.4,
+  "eaFallFromPeak": 1.1,
+  "ptYoY": -1.2,
+  "eaYoY": 0,
+  "hicpUpdated": "2026-12-17T11:00:00+0100",
+  "fxUpdated": "2026-12-05T11:00:00+0100"
+ }
+}

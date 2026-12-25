@@ -1,0 +1,116 @@
+{
+  "short_name": "historical_battery_costs",
+  "title": "Historical battery costs and production",
+  "description": "This dataset is a compilation of historical and recent data on battery costs and production.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "energy",
+    "short_name": "historical_battery_costs",
+    "title": "Historical battery costs and production",
+    "description": "This dataset is a compilation of historical and recent data on battery costs and production.",
+    "is_public": true,
+    "version": "2025-11-19",
+    "update_period_days": 365,
+    "non_redistributable": true,
+    "jsonld": false,
+    "owners": [
+      "Pablo Rosado"
+    ],
+    "source_checksum": "dc5a072e8a11ed768c0eef88eb6b7f53"
+  },
+  "primary_key": [
+    "year"
+  ],
+  "dimensions": [
+    {
+      "name": "Year",
+      "slug": "year"
+    }
+  ],
+  "fields": {
+    "year": {
+      "title": "Year",
+      "origins": [
+        {
+          "producer": "Rupert Way",
+          "title": "Historical battery costs and production",
+          "description": "This dataset is a compilation of historical and recent data on battery costs and production.",
+          "citation_full": "Rupert Way (in preparation, 2026). Compiled by Rupert Way, based on data from Ziegler and Trancik (Energy Environ. Sci., 2021, 14, 1635-1651), BloombergNEF, and Avicenne Energy. The compiled dataset was shared with Our World in Data via private communication.",
+          "attribution": "Rupert Way (2026) based on Ziegler and Trancik (2021), BloombergNEF, and Avicenne Energy",
+          "url_main": "https://www.smithschool.ox.ac.uk/person/rupert-way",
+          "date_accessed": "2026-01-08",
+          "date_published": "2026-01-08",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://www.smithschool.ox.ac.uk/person/rupert-way"
+          }
+        }
+      ]
+    },
+    "price": {
+      "title": "Price of lithium-ion battery cells",
+      "description_short": "Representative estimate of the price of [battery cells](#dod:battery-cell) for [lithium-ion batteries](#dod:lithium-ion-battery), across all major cell chemistries. Prices are in US dollars per [kilowatt-hour](#dod:watt-hours), adjusted for inflation.",
+      "origins": [
+        {
+          "producer": "Rupert Way",
+          "title": "Historical battery costs and production",
+          "description": "This dataset is a compilation of historical and recent data on battery costs and production.",
+          "citation_full": "Rupert Way (in preparation, 2026). Compiled by Rupert Way, based on data from Ziegler and Trancik (Energy Environ. Sci., 2021, 14, 1635-1651), BloombergNEF, and Avicenne Energy. The compiled dataset was shared with Our World in Data via private communication.",
+          "attribution": "Rupert Way (2026) based on Ziegler and Trancik (2021), BloombergNEF, and Avicenne Energy",
+          "url_main": "https://www.smithschool.ox.ac.uk/person/rupert-way",
+          "date_accessed": "2026-01-08",
+          "date_published": "2026-01-08",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://www.smithschool.ox.ac.uk/person/rupert-way"
+          }
+        }
+      ],
+      "unit": "constant 2024 US$ per kilowatt-hour",
+      "short_unit": "$/kWh",
+      "display": {
+        "shortUnit": "$"
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "grapher_config": {
+          "note": "This data is expressed in constant 2024 US$ per kilowatt-hour."
+        },
+        "topic_tags": [
+          "Energy"
+        ]
+      }
+    },
+    "cumulative_production": {
+      "title": "Cumulative production of lithium-ion batteries",
+      "description_short": "Cumulative global production of [lithium-ion batteries](#dod:lithium-ion-battery), across all main applications, including consumer electronics, electric vehicles, and stationary storage. Measured in [gigawatt-hours](#dod:gigawatt-hour).",
+      "origins": [
+        {
+          "producer": "Rupert Way",
+          "title": "Historical battery costs and production",
+          "description": "This dataset is a compilation of historical and recent data on battery costs and production.",
+          "citation_full": "Rupert Way (in preparation, 2026). Compiled by Rupert Way, based on data from Ziegler and Trancik (Energy Environ. Sci., 2021, 14, 1635-1651), BloombergNEF, and Avicenne Energy. The compiled dataset was shared with Our World in Data via private communication.",
+          "attribution": "Rupert Way (2026) based on Ziegler and Trancik (2021), BloombergNEF, and Avicenne Energy",
+          "url_main": "https://www.smithschool.ox.ac.uk/person/rupert-way",
+          "date_accessed": "2026-01-08",
+          "date_published": "2026-01-08",
+          "license": {
+            "name": "CC BY 4.0",
+            "url": "https://www.smithschool.ox.ac.uk/person/rupert-way"
+          }
+        }
+      ],
+      "unit": "gigawatt-hours",
+      "short_unit": "GWh",
+      "display": {
+        "shortUnit": "GWh"
+      },
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Energy"
+        ]
+      }
+    }
+  }
+}
