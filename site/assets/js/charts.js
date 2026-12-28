@@ -638,9 +638,12 @@ function dumbbell(host, data) {
     // C.hlNamed: o rótulo nomeia os dois valores («PT 85,9 · ES 89,0») em vez de «a → b» (para comparações que não são no tempo)
     const hlW = C.hlNamed ? 132 : 84;
     const hlText = (q) => (C.hlNamed ? `${C.bShort || C.bLabel} ${fmtN(q.b, d)}${C.unit} · ${C.aShort || C.aLabel} ${fmtN(q.a, d)}${C.unit}` : `${fmtN(q.a, d)} → ${fmtN(q.b, d)}${C.unit}`);
-    const fitsHl = (q) => x(Math.max(q.a, q.b)) + hlW <= W || x(Math.min(q.a, q.b)) - hlW - 8 >= m.l;
+    // o rótulo fica fora de todos os marcadores da linha (a, b e, se existir, c)
+    const hiV = (q) => Math.max(q.a, q.b, q.c ?? -Infinity), loV = (q) => Math.min(q.a, q.b, q.c ?? Infinity);
+    const hlWq = (q) => Math.max(hlW, hlText(q).length * 6.4 + 8); // largura estimada do texto (11 px, negrito)
+    const fitsHl = (q) => x(hiV(q)) + hlWq(q) <= W || x(loV(q)) - hlWq(q) - 8 >= m.l;
     g.filter((q) => q.highlight && q.b != null && fitsHl(q)).append("text").attr("class", "ann").style("font-size", "11px").style("font-weight", 700)
-      .attr("x", (q) => (x(Math.max(q.a, q.b)) + hlW > W ? x(Math.min(q.a, q.b)) - 8 : x(Math.max(q.a, q.b)) + 8)).attr("text-anchor", (q) => (x(Math.max(q.a, q.b)) + hlW > W ? "end" : "start"))
+      .attr("x", (q) => (x(hiV(q)) + hlWq(q) > W ? x(loV(q)) - 8 : x(hiV(q)) + 8)).attr("text-anchor", (q) => (x(hiV(q)) + hlWq(q) > W ? "end" : "start"))
       .attr("y", 4).text(hlText);
   });
   return r;

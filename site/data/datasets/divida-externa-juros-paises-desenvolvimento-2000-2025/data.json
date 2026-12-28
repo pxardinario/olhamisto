@@ -1,0 +1,270 @@
+{
+ "rows": [
+  {
+   "cat": "2000",
+   "juros": 99,
+   "capital": 201.7,
+   "total": 300.7,
+   "quota": 32.9
+  },
+  {
+   "cat": "2001",
+   "juros": 87.5,
+   "capital": 191.5,
+   "total": 279,
+   "quota": 31.4
+  },
+  {
+   "cat": "2002",
+   "juros": 73.8,
+   "capital": 207.3,
+   "total": 281.1,
+   "quota": 26.3
+  },
+  {
+   "cat": "2003",
+   "juros": 77.7,
+   "capital": 233.5,
+   "total": 311.2,
+   "quota": 25
+  },
+  {
+   "cat": "2004",
+   "juros": 79.2,
+   "capital": 225.8,
+   "total": 305,
+   "quota": 26
+  },
+  {
+   "cat": "2005",
+   "juros": 86.5,
+   "capital": 264,
+   "total": 350.5,
+   "quota": 24.7
+  },
+  {
+   "cat": "2006",
+   "juros": 95.4,
+   "capital": 301,
+   "total": 396.4,
+   "quota": 24.1
+  },
+  {
+   "cat": "2007",
+   "juros": 109.2,
+   "capital": 293.6,
+   "total": 402.8,
+   "quota": 27.1
+  },
+  {
+   "cat": "2008",
+   "juros": 108.6,
+   "capital": 306.9,
+   "total": 415.5,
+   "quota": 26.1
+  },
+  {
+   "cat": "2009",
+   "juros": 97.9,
+   "capital": 302.8,
+   "total": 400.7,
+   "quota": 24.4
+  },
+  {
+   "cat": "2010",
+   "juros": 125.3,
+   "capital": 317.3,
+   "total": 442.6,
+   "quota": 28.3
+  },
+  {
+   "cat": "2011",
+   "juros": 147.5,
+   "capital": 337.2,
+   "total": 484.7,
+   "quota": 30.4
+  },
+  {
+   "cat": "2012",
+   "juros": 173.8,
+   "capital": 357.1,
+   "total": 530.9,
+   "quota": 32.7
+  },
+  {
+   "cat": "2013",
+   "juros": 166.5,
+   "capital": 424.5,
+   "total": 591,
+   "quota": 28.2
+  },
+  {
+   "cat": "2014",
+   "juros": 177.1,
+   "capital": 494.4,
+   "total": 671.5,
+   "quota": 26.4
+  },
+  {
+   "cat": "2015",
+   "juros": 190.4,
+   "capital": 537.8,
+   "total": 728.2,
+   "quota": 26.1
+  },
+  {
+   "cat": "2016",
+   "juros": 192.1,
+   "capital": 655,
+   "total": 847.1,
+   "quota": 22.7
+  },
+  {
+   "cat": "2017",
+   "juros": 235.2,
+   "capital": 647.3,
+   "total": 882.5,
+   "quota": 26.6
+  },
+  {
+   "cat": "2018",
+   "juros": 271.9,
+   "capital": 696.5,
+   "total": 968.4,
+   "quota": 28.1
+  },
+  {
+   "cat": "2019",
+   "juros": 299,
+   "capital": 818.7,
+   "total": 1117.7,
+   "quota": 26.8
+  },
+  {
+   "cat": "2020",
+   "juros": 266.3,
+   "capital": 799.7,
+   "total": 1066,
+   "quota": 25
+  },
+  {
+   "cat": "2021",
+   "juros": 289,
+   "capital": 860.9,
+   "total": 1149.9,
+   "quota": 25.1
+  },
+  {
+   "cat": "2022",
+   "juros": 297,
+   "capital": 969.9,
+   "total": 1266.9,
+   "quota": 23.4
+  },
+  {
+   "cat": "2023",
+   "juros": 409.6,
+   "capital": 937.9,
+   "total": 1347.5,
+   "quota": 30.4
+  },
+  {
+   "cat": "2024",
+   "juros": 425.1,
+   "capital": 948.2,
+   "total": 1373.3,
+   "quota": 31
+  },
+  {
+   "cat": "2025",
+   "juros": 425.5,
+   "capital": 973.3,
+   "total": 1398.8,
+   "quota": 30.4
+  }
+ ],
+ "views": [
+  {
+   "id": "abs",
+   "label": "Mil milhões de dólares",
+   "yLabel": "Serviço da dívida externa pago pelos países de rendimento baixo e médio (mil milhões de dólares correntes)",
+   "unit": "",
+   "decimals": 1,
+   "marginLeft": [
+    40,
+    48
+   ],
+   "valueLabels": false,
+   "labelEvery": 5,
+   "labelEveryNarrow": 5,
+   "series": [
+    {
+     "key": "juros",
+     "label": "Juros",
+     "color": "--accent-2"
+    },
+    {
+     "key": "capital",
+     "label": "Reembolso do capital e outros pagamentos",
+     "color": "--muted"
+    }
+   ],
+   "tipExtra": [
+    {
+     "label": "Total",
+     "key": "total",
+     "suffix": ""
+    }
+   ]
+  },
+  {
+   "id": "quota",
+   "label": "Juros em % do total",
+   "yLabel": "Juros em percentagem do serviço da dívida externa dos países de rendimento baixo e médio (%)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    34,
+    40
+   ],
+   "valueLabels": false,
+   "labelEvery": 5,
+   "labelEveryNarrow": 5,
+   "series": [
+    {
+     "key": "quota",
+     "label": "Juros (% do serviço da dívida)",
+     "color": "--accent-2"
+    }
+   ]
+  }
+ ],
+ "howToRead": "Cada coluna é o que os países de rendimento baixo e médio pagaram aos credores estrangeiros num ano: a parte azul são juros, a cinzenta o reembolso do capital emprestado e outros pagamentos. Valores em dólares correntes, sem correção da inflação.",
+ "summary": {
+  "tds2025": 1398.8,
+  "tds2024": 1373.3,
+  "tds2000": 300.7,
+  "tds2010": 442.6,
+  "int2025": 425.5,
+  "int2021": 289,
+  "int2022": 297,
+  "int2023": 409.6,
+  "int2010": 125.3,
+  "int2000": 99,
+  "intRise2021_2025": 47.3,
+  "intRise2022_2023": 37.9,
+  "share2025": 30.4,
+  "share2021": 25.1,
+  "share2000": 32.9,
+  "tdsRecord": true,
+  "intRecord": true,
+  "nfl2022": 31,
+  "nfl2025": 423.5,
+  "nfl2021": 589.6,
+  "updated": "2026-11-05",
+  "intRecordAll": true,
+  "tdsRecordAll": true,
+  "intMaxYoYYear": 2023,
+  "firstYear": 1970
+ }
+}

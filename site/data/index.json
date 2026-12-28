@@ -1,8 +1,101 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-25T07:42:03.076Z",
- "latest": "2026-12-25",
+ "updated": "2026-12-28T07:43:43.909Z",
+ "latest": "2026-12-28",
  "editions": [
+  {
+   "date": "2026-12-28",
+   "number": 40,
+   "lead": "salario-minimo-mediano-ocde-2015-2025",
+   "opening": "Quatro histórias para a última semana do ano: o salário mínimo, que sobe para 970 euros mas valia em 2025 uma parte menor do salário mediano do que em 2018; o ouro do Banco de Portugal, que chegou aos 54,3 mil milhões de euros; os juros que os países em desenvolvimento pagam aos credores estrangeiros; e as mulheres no Parlamento, que chegaram a 40% e recuaram.",
+   "pieces": [
+    {
+     "id": "salario-minimo-mediano-ocde-2015-2025",
+     "title": "Em 2018, o salário mínimo valia 63,3% do salário mediano português. Em 2025, 58,9%",
+     "kind": "atualidade",
+     "theme": "portugal",
+     "themeLabel": "Portugal",
+     "vizType": "halteres",
+     "vizLabel": "Halteres 2015 → 2025 · ordenação alternável",
+     "interactive": true,
+     "question": "Com o salário mínimo a subir todos os anos, está a aproximar-se do salário típico?",
+     "finding": "Segundo a OCDE, o salário mínimo português valia 58,9% do salário mediano dos trabalhadores a tempo completo em 2025, o 10.º valor mais alto de 30 países: mais 2,5 pontos do que em 2015, mas menos 4,4 do que no máximo de 2018 (63,3%). Em Espanha, a relação passou de 37,1% para 55,3%.",
+     "period": "2015 e 2025 (anual)",
+     "dataset": "salario-minimo-mediano-ocde-2015-2025",
+     "sourceNames": [
+      "OCDE — Minimum relative to average wages of full-time workers (OECD.ELS.SAE, DSD_EARNINGS@MIN2AVE), medida «mediana», CC BY 4.0",
+      "Governo de Portugal — Comunicado do Conselho de Ministros de 16 de dezembro de 2026",
+      "União Europeia — Diretiva (UE) 2022/2041, relativa a salários mínimos adequados (artigo 5.º, n.º 4: valores de referência indicativos de 60% do salário mediano bruto e 50% do salário médio bruto)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "ouro-reservas-banco-portugal-2001-2026",
+     "title": "O ouro do Banco de Portugal chegou a valer 54,3 mil milhões de euros em fevereiro. Desde então, perdeu 24%",
+     "kind": "atualidade",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "linha",
+     "vizLabel": "Linhas mensais · valor ⇄ índice com o preço do ouro, com cursor",
+     "interactive": true,
+     "question": "Quanto vale o ouro guardado pelo Banco de Portugal e porque mudou tanto em 2026?",
+     "finding": "As reservas de ouro do Banco de Portugal valiam 5,6 mil milhões de euros em janeiro de 2001 e 54,3 mil milhões em fevereiro de 2026, 9,7 vezes mais. Em novembro, com o preço do ouro em euros 18,7% abaixo da média de fevereiro, valiam 41,2 mil milhões, menos 24,2%.",
+     "period": "Janeiro de 2001 a novembro de 2026 (mensal)",
+     "dataset": "ouro-reservas-banco-portugal-2001-2026",
+     "sourceNames": [
+      "Banco de Portugal, BPstat — série 12469159, «Ativos reserva — Ouro monetário — Ouro — M€», atualizada a 21-12-2026 (reutilização permitida citando a fonte)",
+      "Banco Mundial — Commodity Price Data («Pink Sheet»), preços mensais, atualização de 2-12-2026 (ouro, dólares por onça troy), CC BY 4.0",
+      "Eurostat — taxas de câmbio do euro, médias mensais (ert_bil_eur_m), reutilização com atribuição"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "divida-externa-juros-paises-desenvolvimento-2000-2025",
+     "title": "Os países em desenvolvimento pagaram 425,5 mil milhões de dólares de juros da dívida externa em 2025. Em 2021, 289 mil milhões",
+     "kind": "descoberta",
+     "theme": "geopolitica",
+     "themeLabel": "Geopolítica",
+     "vizType": "colunas",
+     "vizLabel": "Colunas empilhadas · valores ⇄ peso dos juros",
+     "interactive": true,
+     "question": "Quanto custa aos países de rendimento baixo e médio pagar a dívida aos credores estrangeiros?",
+     "finding": "Em 2025, os países de rendimento baixo e médio pagaram 1 398,8 mil milhões de dólares de serviço da dívida externa, o valor nominal mais alto da série do Banco Mundial, que começa em 1970. Os juros, 425,5 mil milhões, subiram 47,3% desde 2021 e passaram de 25,1% para 30,4% do total pago.",
+     "period": "2000 a 2025 (anual)",
+     "dataset": "divida-externa-juros-paises-desenvolvimento-2000-2025",
+     "sourceNames": [
+      "Banco Mundial — International Debt Statistics (fonte 6 da API), séries DT.TDS.DECT.CD e DT.INT.DECT.CD, agregado «Low & middle income», credores de todo o mundo, atualizado a 5-11-2026, CC BY 4.0",
+      "Banco Mundial — comunicado de imprensa do International Debt Report 2026 (5-11-2026)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "mulheres-parlamento-portugal-1976-2025",
+     "title": "As mulheres chegaram a ser 40% dos deputados em 2020. Em 2025, eram 35,7%",
+     "kind": "descoberta",
+     "theme": "politica",
+     "themeLabel": "Política",
+     "vizType": "linha",
+     "vizLabel": "Linhas anuais · com cursor",
+     "interactive": true,
+     "question": "A lei da paridade pôs mais mulheres na Assembleia da República?",
+     "finding": "Segundo o V-Dem, as mulheres eram 4,9% dos deputados em 1976 e 21,3% em 2005. Chegaram a 40% em 2020 e 2021 e desceram para 32,6% em 2024; em 2025 eram 35,7%, cerca de 82 em 230, acima da mediana da UE-27 (32,8%) e abaixo de Espanha (44,3%).",
+     "period": "1976 a 2025 (anual)",
+     "dataset": "mulheres-parlamento-portugal-1976-2025",
+     "sourceNames": [
+      "V-Dem — Coppedge, M. et al. (2026), «V-Dem Country-Year Dataset v16», Varieties of Democracy Project, variável v2lgfemleg (mulheres na câmara baixa), CC BY-SA 4.0; ficheiro do pacote R oficial vdemdata",
+      "Diário da República — Lei Orgânica n.º 3/2006, de 21 de agosto (lei da paridade)",
+      "Governo de Portugal — «Aprovadas as Leis da Paridade e da Representação Equilibrada» (8-2-2019)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "saldo-natural-saldo-migratorio",
+    "title": "O saldo natural e o saldo migratório",
+    "axis": "portugal",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-25",
    "number": 39,

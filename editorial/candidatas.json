@@ -13,68 +13,13 @@
    "tentativas": 1
   },
   {
-   "id": "azeite-producao-regioes",
-   "tema": "agricultura",
-   "ideia": "Produção de azeite em Portugal desde 2004 e o peso do Alentejo",
-   "fonte": "INE 0013162 (NUTS 2024, 2004–2025) e 0000709 (região agrária)",
-   "licenca": "CC BY 4.0 (INE)",
-   "estado": "descartada",
-   "bloqueio": "2026-11-25: muitos valores sob segredo estatístico («…»), 2022 em falta no total e o indicador por região agrária mistura dimensões (tipo de lagar, acidez, sistema de extração). Tentar o Eurostat apro_cpsh1 (azeitona para azeite) ou o total por NUTS II. 2026-12-17: descartada para manter a lista com até 30 entradas ativas; bloqueio metodológico sem solução à vista.",
-   "registada": "2026-11-25",
-   "tentativas": 1
-  },
-  {
-   "id": "passageiros-aereos-ue-2026",
-   "tema": "turismo",
-   "ideia": "Passageiros aéreos na UE no verão de 2026 face a 2019 e 2025",
-   "fonte": "Eurostat avia_paoc (trimestral)",
-   "licenca": "CC BY 4.0",
-   "estado": "descartada",
-   "bloqueio": "2026-11-25: o 3.º trimestre de 2026 só existia para seis países; tentar em dezembro. 2026-11-27: avia_paoc já tem o 3.º trimestre de 2026, mas só para Áustria, Bulgária, Chipre, Lituânia, Luxemburgo e Eslováquia; continua sem Portugal, Espanha ou a UE. 2026-12-04: avia_paoc foi atualizado a 03-12 com o 3.º trimestre de 2026; não confirmado hoje se já inclui Portugal (o pedido de teste usou um código de horário inválido). 2026-12-07: avia_paoc (atualizado a 03-12) continua sem o 3.º trimestre de 2026 para Portugal, Espanha, Itália, Grécia e a UE; ttr00016 (mensal) só chega a maio de 2026 para Portugal. 2026-12-08: ttr00016 passou a ter só julho de 2025 a outubro de 2026 (série curta); avia_paoc não foi revisto hoje. 2026-12-10: ttr00016 continua sem Portugal depois de maio de 2026.",
-   "registada": "2026-11-25",
-   "tentativas": 4
-  },
-  {
-   "id": "sacos-plastico-leves-ue",
-   "tema": "ambiente",
-   "ideia": "Sacos de plástico leves por habitante face à meta europeia de 40 por pessoa até ao fim de 2025",
-   "fonte": "Eurostat env_waspcb (até 2024)",
-   "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "descartada",
-   "bloqueio": "2026-11-26: muitos países com marca «d» (definição diferente) e Portugal só com o total abaixo de 50 mícrones (10,5 em 2024, contra 135 em Itália); comparar exige confirmar nos metadados se se excluem os sacos muito leves. 2026-12-17: descartada para manter a lista com até 30 entradas ativas; bloqueio metodológico sem solução à vista.",
-   "registada": "2026-11-26",
-   "tentativas": 1
-  },
-  {
-   "id": "disparidade-salarial-idade-ue-2024",
-   "tema": "sociedade",
-   "ideia": "Disparidade salarial entre homens e mulheres por idade (Portugal e UE, 2024): a diferença cresce com a idade?",
-   "fonte": "Eurostat earn_gr_gpgr2ag (atualizado a 26-11-2026)",
-   "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "descartada",
-   "bloqueio": "2026-11-27: os valores de 2023 e 2024 são provisórios ou estimados e repetem-se em vários países (Espanha, Bélgica, Roménia: 2024 igual a 2023); a série portuguesa dos 65 ou mais anos cai de 42,8% (2014) para 6,9% (2024), sem explicação; a UE não tem agregado por idade. Esperar pelo inquérito à estrutura dos ganhos de 2026 ou confirmar nos metadados. 2026-12-21: descartada para manter a lista com 30 entradas ativas (sem descoberta forte).",
-   "registada": "2026-11-27",
-   "tentativas": 1
-  },
-  {
-   "id": "populacao-continentes-onu",
-   "tema": "geopolitica",
-   "ideia": "População de África contra a da Europa desde 1950 (ONU, World Population Prospects)",
-   "fonte": "ONU, WPP 2024, via catálogo da OWID (garden/un/2024-07-12/un_wpp/population)",
-   "licenca": "CC BY 3.0 IGO",
-   "estado": "descartada",
-   "bloqueio": "2026-11-27: a cópia da OWID é a revisão de 2024, com estimativas só até 2023 e projeções a partir daí; procurar a revisão de 2026 (population.un.org) antes de usar como retrato do presente. 2026-12-25: descartada para manter a lista com até 30 entradas ativas (bloqueio sem progresso há mais de três semanas).",
-   "registada": "2026-11-27",
-   "tentativas": 1
-  },
-  {
    "id": "nacionalidade-aquisicoes-ue-2024",
    "tema": "sociedade",
    "ideia": "Aquisições de nacionalidade na UE em 2024 (1,18 milhões, recorde) e o caso português, a propósito da nova lei da nacionalidade",
    "fonte": "Eurostat migr_acq e migr_acqs (atualizados a 26-11-2026)",
    "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-30: o Eurostat conta só residentes (Portugal: 20 624 em 2024), o que deixa de fora a maioria das naturalizações portuguesas de não residentes (descendentes, sefarditas). Precisa dos dados do IRN/Ministério da Justiça por via de aquisição; a semana anterior já teve duas peças de migração.",
+   "estado": "descartada",
+   "bloqueio": "2026-11-30: o Eurostat conta só residentes (Portugal: 20 624 em 2024), o que deixa de fora a maioria das naturalizações portuguesas de não residentes (descendentes, sefarditas). Precisa dos dados do IRN/Ministério da Justiça por via de aquisição; a semana anterior já teve duas peças de migração. 2026-12-28: descartada para manter a lista curta; os dados do IRN continuam fora do alcance.",
    "registada": "2026-11-30",
    "tentativas": 1
   },
@@ -84,8 +29,8 @@
    "ideia": "Reservas de emergência de petróleo dos países da UE (em dias) durante a crise de Ormuz de 2026",
    "fonte": "Eurostat nrg_stk_oem (mensal, até outubro de 2026)",
    "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-11-30: dados acessíveis, mas não explorados (o conjunto mistura métodos de cálculo por país, dimensão stk_flow); confirmar se houve libertação coordenada de reservas pela AIE em 2026 antes de procurar a história. 2026-12-02: confirmada a libertação coordenada da AIE (400 milhões de barris, 11-03-2026; aceleração a 7-10-2026). Mas os stocks em dias equivalentes (STK_EUE_DIR) quase não mexeram (Portugal 93,9 em dez. 2025 e 87,9 em set. 2026), porque os dias se medem face às importações líquidas, que também caíram. Tentar em toneladas (unidade THS_T) e com a soma dos países, ou largar.",
+   "estado": "descartada",
+   "bloqueio": "2026-11-30: dados acessíveis, mas não explorados (o conjunto mistura métodos de cálculo por país, dimensão stk_flow); confirmar se houve libertação coordenada de reservas pela AIE em 2026 antes de procurar a história. 2026-12-02: confirmada a libertação coordenada da AIE (400 milhões de barris, 11-03-2026; aceleração a 7-10-2026). Mas os stocks em dias equivalentes (STK_EUE_DIR) quase não mexeram (Portugal 93,9 em dez. 2025 e 87,9 em set. 2026), porque os dias se medem face às importações líquidas, que também caíram. Tentar em toneladas (unidade THS_T) e com a soma dos países, ou largar. 2026-12-28: descartada — perdeu a atualidade (crise de Ormuz) e os dias de reserva quase não mexeram.",
    "registada": "2026-11-30",
    "tentativas": 1
   },
@@ -316,9 +261,9 @@
    "fonte": "Eichholtz, Korevaar e Lindenthal (2019), via catálogo da OWID garden/housing/2025-07-11/korevaar (CC BY 4.0)",
    "licenca": "CC BY 4.0",
    "estado": "bloqueada",
-   "bloqueio": "2026-12-17: explorada só por alto; as séries de área por ocupante começam em 1982 em Amsterdão; confirmar a cobertura das outras cidades e variáveis antes de investir.",
+   "bloqueio": "2026-12-17: explorada só por alto; as séries de área por ocupante começam em 1982 em Amsterdão; confirmar a cobertura das outras cidades e variáveis antes de investir. 2026-12-28: o caminho garden/housing/2025-07-11/korevaar(.meta.json) devolveu 404 no catálogo da OWID; procurar o caminho atual (catalog.ourworldindata.org) antes de voltar a tentar.",
    "registada": "2026-12-17",
-   "tentativas": 0
+   "tentativas": 1
   },
   {
    "id": "custos-trabalho-ue-2026t3",
@@ -349,7 +294,7 @@
    "fonte": "GCAT launch.tsv (J. McDowell), CC BY",
    "licenca": "CC BY",
    "estado": "bloqueada",
-   "bloqueio": "2026-12-18: em 17-12-2026 o GCAT contava 296 lançamentos orbitais em 2026, contra 325 em 2025; esperar pelo fim do ano (janeiro) para confirmar a descida. A peça dos satélites (satelites-lancados-orbita-1957-2026) já usou o satcat.",
+   "bloqueio": "2026-12-18: em 17-12-2026 o GCAT contava 296 lançamentos orbitais em 2026, contra 325 em 2025; esperar pelo fim do ano (janeiro) para confirmar a descida. A peça dos satélites (satelites-lancados-orbita-1957-2026) já usou o satcat. 2026-12-28: ainda faltam três dias do ano; tentar na primeira edição de janeiro, com o ano fechado.",
    "registada": "2026-12-18",
    "tentativas": 0
   },
@@ -506,6 +451,28 @@
    "bloqueio": "2026-12-25: não explorado; ver as dimensões do conjunto e escolher um produto que não repita o cacau (25-12), o azeite ou o bacalhau.",
    "registada": "2026-12-25",
    "tentativas": 0
+  },
+  {
+   "id": "nivel-mar-global-1880",
+   "tema": "ambiente",
+   "ideia": "Subida do nível médio do mar desde 1880 (reconstrução de Church e White e marégrafos da UHSLC) e aceleração recente",
+   "fonte": "NOAA Climate.gov (2022), via OWID grapher sea-level",
+   "licenca": "Domínio público (NOAA) / CC BY 4.0 (OWID)",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-28: a cópia da OWID acaba em 2020 (4.º trimestre); precisa de uma série de altimetria por satélite atualizada (NASA/NOAA STAR, por confirmar acesso) para não apresentar dados antigos como atuais.",
+   "registada": "2026-12-28",
+   "tentativas": 1
+  },
+  {
+   "id": "quantidade-ouro-bancos-centrais",
+   "tema": "economia",
+   "ideia": "Toneladas de ouro dos bancos centrais da zona euro e vendas de Portugal no início dos anos 2000 (Acordos de Washington sobre o ouro)",
+   "fonte": "FMI, International Financial Statistics, ou Relatório do Conselho de Administração do Banco de Portugal",
+   "licenca": "Por confirmar (FMI: termos próprios)",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-28: a peça ouro-reservas-banco-portugal-2001-2026 estimou as toneladas a partir do valor e do preço (cerca de 618 t em 2001, cerca de 384 t desde 2007); www.bportugal.pt devolveu 403 pela linha de comandos e pelo WebFetch, e imf.org está fora do alcance. Voltar só com uma fonte oficial das quantidades.",
+   "registada": "2026-12-28",
+   "tentativas": 1
   }
  ]
 }

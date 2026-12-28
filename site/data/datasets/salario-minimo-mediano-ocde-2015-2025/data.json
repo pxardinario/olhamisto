@@ -1,0 +1,268 @@
+{
+ "rows": [
+  {
+   "label": "Austrália",
+   "a": 53.3,
+   "b": 54.5,
+   "c": 55.2
+  },
+  {
+   "label": "Bélgica",
+   "a": 45.3,
+   "b": 47.5,
+   "c": 47.6
+  },
+  {
+   "label": "Canadá",
+   "a": 44.4,
+   "b": 49.2,
+   "c": 51.4
+  },
+  {
+   "label": "Colômbia",
+   "a": 82.6,
+   "b": 90.5,
+   "c": 92.3
+  },
+  {
+   "label": "Costa Rica",
+   "a": 76.6,
+   "b": 84.7,
+   "c": 90.3
+  },
+  {
+   "label": "Chéquia",
+   "a": 38.8,
+   "b": 46.9,
+   "c": 46.9
+  },
+  {
+   "label": "Estónia",
+   "a": 41.4,
+   "b": 42.7,
+   "c": 45.5
+  },
+  {
+   "label": "França",
+   "a": 62.3,
+   "b": 62.5,
+   "c": 62.5
+  },
+  {
+   "label": "Grécia",
+   "a": 42.3,
+   "b": 50.1,
+   "c": 50.8
+  },
+  {
+   "label": "Hungria",
+   "a": 52.5,
+   "b": 47.6,
+   "c": 52.5
+  },
+  {
+   "label": "Israel",
+   "a": 57,
+   "b": 50.7,
+   "c": 58.9
+  },
+  {
+   "label": "Japão",
+   "a": 39.1,
+   "b": 46.4,
+   "c": 46.8
+  },
+  {
+   "label": "Coreia do Sul",
+   "a": 48.6,
+   "b": 59.6,
+   "c": 62.7
+  },
+  {
+   "label": "Letónia",
+   "a": 51.8,
+   "b": 44.8,
+   "c": 51.8
+  },
+  {
+   "label": "Lituânia",
+   "a": 51.8,
+   "b": 50.1,
+   "c": 55.8
+  },
+  {
+   "label": "Luxemburgo",
+   "a": 54.5,
+   "b": 56.4,
+   "c": 56.4
+  },
+  {
+   "label": "México",
+   "a": 38.7,
+   "b": 74.9,
+   "c": 74.9
+  },
+  {
+   "label": "Países Baixos",
+   "a": 46.6,
+   "b": 48.3,
+   "c": 48.3
+  },
+  {
+   "label": "Nova Zelândia",
+   "a": 60.1,
+   "b": 64,
+   "c": 67.6
+  },
+  {
+   "label": "Polónia",
+   "a": 51.3,
+   "b": 59.2,
+   "c": 59.2
+  },
+  {
+   "label": "Portugal",
+   "a": 56.4,
+   "b": 58.9,
+   "c": 63.3,
+   "highlight": true
+  },
+  {
+   "label": "Eslováquia",
+   "a": 47.3,
+   "b": 51.5,
+   "c": 52.4
+  },
+  {
+   "label": "Eslovénia",
+   "a": 59.8,
+   "b": 58.5,
+   "c": 62
+  },
+  {
+   "label": "Espanha",
+   "a": 37.1,
+   "b": 55.3,
+   "c": 55.3
+  },
+  {
+   "label": "Turquia",
+   "a": 69.9,
+   "b": 47.2,
+   "c": 74.9
+  },
+  {
+   "label": "Reino Unido",
+   "a": 48.7,
+   "b": 61.9,
+   "c": 61.9
+  },
+  {
+   "label": "EUA",
+   "a": 35.8,
+   "b": 24.1,
+   "c": 35.8
+  },
+  {
+   "label": "Roménia",
+   "a": 54.9,
+   "b": 60.5,
+   "c": 60.5
+  },
+  {
+   "label": "Irlanda",
+   "a": 39.2,
+   "b": 51.1,
+   "c": 51.1
+  },
+  {
+   "label": "Alemanha",
+   "a": 48.2,
+   "b": 49.6,
+   "c": 51
+  }
+ ],
+ "config": {
+  "aLabel": "2015",
+  "bLabel": "2025",
+  "cLabel": "Valor mais alto entre 2015 e 2025",
+  "ref": 60,
+  "refLabel": "60% do mediano",
+  "unit": "%",
+  "decimals": 1,
+  "domain": [
+   20,
+   100
+  ],
+  "labelWidth": 120,
+  "labelWidthNarrow": 96,
+  "hlNamed": true,
+  "aShort": "2015",
+  "bShort": "2025",
+  "sorts": [
+   [
+    "b",
+    "Pelo valor de 2025"
+   ],
+   [
+    "delta",
+    "Pela variação desde 2015"
+   ]
+  ],
+  "howToRead": "Cada linha é um país. O ponto cinzento é o salário mínimo em 2015 e o ponto azul em 2025, ambos em percentagem do salário mediano de quem trabalha a tempo completo; o anel marca o valor mais alto entre 2015 e 2025. A linha tracejada assinala 60%, referência indicativa da diretiva europeia sobre salários mínimos. Portugal está a terracota. A escala começa em 20."
+ },
+ "summary": {
+  "n": 30,
+  "pt2015": 56.4,
+  "pt2025": 58.9,
+  "pt2018": 63.3,
+  "pt2006": 47.4,
+  "pt2000": 49.2,
+  "ptPeakYear": 2018,
+  "ptPeak": 63.3,
+  "ptRank2025": 10,
+  "ptDelta": 2.5,
+  "es2015": 37.1,
+  "es2025": 55.3,
+  "esDelta": 18.2,
+  "above60_2025": 7,
+  "rising": 23,
+  "ptSeries": {
+   "2000": 49.2,
+   "2001": 48.8,
+   "2002": 50.7,
+   "2003": 50.1,
+   "2004": 50.3,
+   "2005": 50,
+   "2006": 47.4,
+   "2007": 47.7,
+   "2008": 48.6,
+   "2009": 49.9,
+   "2010": 52.8,
+   "2011": 52.7,
+   "2012": 52.2,
+   "2013": 52.3,
+   "2014": 54.9,
+   "2015": 56.4,
+   "2016": 58.6,
+   "2017": 60.2,
+   "2018": 63.3,
+   "2019": 61.2,
+   "2020": 60.6,
+   "2021": 59.3,
+   "2022": 58.8,
+   "2023": 58,
+   "2024": 58.2,
+   "2025": 58.9
+  },
+  "smn": {
+   "y2015": 505,
+   "y2018": 580,
+   "y2025": 870,
+   "y2026": 920,
+   "y2027": 970
+  },
+  "smnRise2018_2025": 50,
+  "smnRise2027": 5.4
+ }
+}

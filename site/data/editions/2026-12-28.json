@@ -1,0 +1,244 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-28",
+ "number": 40,
+ "status": "publicada",
+ "opening": "Quatro histórias para a última semana do ano: o salário mínimo, que sobe para 970 euros mas valia em 2025 uma parte menor do salário mediano do que em 2018; o ouro do Banco de Portugal, que chegou aos 54,3 mil milhões de euros; os juros que os países em desenvolvimento pagam aos credores estrangeiros; e as mulheres no Parlamento, que chegaram a 40% e recuaram.",
+ "lead": "salario-minimo-mediano-ocde-2015-2025",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. Das cerca de 13 candidatas avaliadas, nenhuma quinta juntava dados atuais, licença aberta e um tema que não repetisse as últimas semanas: o nível médio do mar (cópia da OWID só até 2020), a qualidade da habitação em cinco séculos (caminho do catálogo da OWID com erro 404), as quantidades de ouro dos bancos centrais (sem fonte oficial acessível), os lançamentos orbitais de 2026 (ano ainda por fechar) e a ferramenta de preços dos alimentos do Eurostat (repetiria o cacau de 25-12).",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas, três peças e a Chave depois de correções obrigatórias. Salário mínimo: a Roménia, incluída na base da OCDE, não é membro. Ouro: escala da vista «Índice» e guia de leitura. Dívida: frase sobre os juros. Chave: grau de certeza, quebra de série de 2022 no saldo migratório e segundo parágrafo.",
+  "Mistura da edição: 2 peças de atualidade (salário mínimo de 2027; reservas de ouro, BPstat atualizado a 21-12) e 2 de descoberta (dívida externa; mulheres no Parlamento). Comparações oficiais «Portugal e a Europa/OCDE»: uma (salário mínimo). Fonte fora da estatística oficial: V-Dem (mulheres no Parlamento). Sem Portugal como ângulo principal: dívida externa. Tipos de gráfico: linhas (2), halteres (1), colunas (1). As toneladas de ouro são uma estimativa (valor ÷ preço), assinalada no método. O renderizador dumbbell passou a pôr o rótulo do destaque fora do terceiro marcador (c) e a estimar a largura do texto, para não o cortar em ecrãs estreitos.",
+  "Acesso: no net-check falharam a API do INE (ligação reiniciada) e o OSF (403). Domínios recusados ou inacessíveis que fizeram falta: www.bportugal.pt (403; relatório anual com as toneladas de ouro), cite.gov.pt (recusado pelo proxy; cópia da Lei Orgânica n.º 1/2019) e www.portugal.gov.pt (recusado; a versão sem «www» abriu). Nenhuma peça deixou de sair por falta de acesso."
+ ],
+ "pieces": [
+  {
+   "id": "salario-minimo-mediano-ocde-2015-2025",
+   "slug": "salario-minimo-salario-mediano-ocde-2015-2025",
+   "kind": "atualidade",
+   "theme": "portugal",
+   "themeLabel": "Portugal",
+   "vizType": "halteres",
+   "vizLabel": "Halteres 2015 → 2025 · ordenação alternável",
+   "interactive": true,
+   "title": "Em 2018, o salário mínimo valia 63,3% do salário mediano português. Em 2025, 58,9%",
+   "question": "Com o salário mínimo a subir todos os anos, está a aproximar-se do salário típico?",
+   "finding": "Segundo a OCDE, o salário mínimo português valia 58,9% do salário mediano dos trabalhadores a tempo completo em 2025, o 10.º valor mais alto de 30 países: mais 2,5 pontos do que em 2015, mas menos 4,4 do que no máximo de 2018 (63,3%). Em Espanha, a relação passou de 37,1% para 55,3%.",
+   "context": "O Conselho de Ministros aprovou a 16 de dezembro um decreto-lei que fixa o salário mínimo nacional em 970 euros a partir de 1 de janeiro de 2027, mais 50 euros do que em 2026. A OCDE compara o salário mínimo com o salário mediano de quem trabalha a tempo completo, o valor que deixa metade dos trabalhadores abaixo e metade acima. Os dados vão até 2025.",
+   "interpretation": "Entre 2015 e 2018, o mínimo subiu mais depressa do que o salário mediano e a distância encurtou. Desde então, o mínimo continuou a subir todos os anos e, mesmo assim, a relação desceu: os salários do meio da distribuição cresceram ainda mais depressa. Em 2025, só sete dos 30 países ficavam acima de 60% do mediano, a referência indicativa da diretiva europeia sobre salários mínimos adequados.",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "salario-minimo-mediano-ocde-2015-2025"
+   },
+   "period": "2015 e 2025 (anual)",
+   "unit": "% do salário mediano bruto dos trabalhadores a tempo completo",
+   "chartTitle": "Salário mínimo em percentagem do salário mediano dos trabalhadores a tempo completo, em 30 países da base da OCDE (%)",
+   "sources": [
+    {
+     "name": "OCDE — Minimum relative to average wages of full-time workers (OECD.ELS.SAE, DSD_EARNINGS@MIN2AVE), medida «mediana», CC BY 4.0",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_EARNINGS@MIN2AVE,/all?startPeriod=2000&format=csvfilewithlabels",
+     "accessed": "2026-12-28"
+    },
+    {
+     "name": "Governo de Portugal — Comunicado do Conselho de Ministros de 16 de dezembro de 2026",
+     "url": "https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-16-de-dezembro-de-2026",
+     "accessed": "2026-12-28"
+    },
+    {
+     "name": "União Europeia — Diretiva (UE) 2022/2041, relativa a salários mínimos adequados (artigo 5.º, n.º 4: valores de referência indicativos de 60% do salário mediano bruto e 50% do salário médio bruto)",
+     "url": "https://eur-lex.europa.eu/eli/dir/2022/2041/oj",
+     "accessed": "2026-12-28"
+    }
+   ],
+   "method": [
+    "A OCDE divide o salário mínimo legal pelo salário mediano bruto dos trabalhadores a tempo completo, ambos em termos anuais. Entram os 30 países com valor em 2015 e em 2025 na base da OCDE, 29 membros e a Roménia, candidata à adesão; ficam de fora os que não têm salário mínimo nacional legal (p. ex. Itália, Áustria, os países nórdicos e a Suíça) e o Chile, sem dado de 2025. O anel marca o valor mais alto de cada país entre 2015 e 2025.",
+    "A relação não diz se o salário mínimo é alto ou baixo em euros, mas sim a distância face ao salário do meio da distribuição em cada país. A referência de 60% da diretiva europeia é indicativa, não obrigatória. O valor de 970 euros para 2027 vem do comunicado do Conselho de Ministros; o decreto-lei ainda não tinha sido publicado no Diário da República à data de consulta. Brutos em raw/salario-minimo/ e transformação em tools/prepare-2026-12-28.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-28",
+    "note": "Conferidos contra nova descarga da OCDE (MIN2AVE, mediana): os 30 países, a série portuguesa de 2000 a 2025, o 10.º lugar, os sete países acima de 60% e o comunicado do Conselho de Ministros (970 euros). Corrigido: a Roménia não é membro da OCDE (título do gráfico e método); interpretação afinada."
+   }
+  },
+  {
+   "id": "ouro-reservas-banco-portugal-2001-2026",
+   "slug": "ouro-banco-portugal-valor-2001-2026",
+   "kind": "atualidade",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "linha",
+   "vizLabel": "Linhas mensais · valor ⇄ índice com o preço do ouro, com cursor",
+   "interactive": true,
+   "title": "O ouro do Banco de Portugal chegou a valer 54,3 mil milhões de euros em fevereiro. Desde então, perdeu 24%",
+   "question": "Quanto vale o ouro guardado pelo Banco de Portugal e porque mudou tanto em 2026?",
+   "finding": "As reservas de ouro do Banco de Portugal valiam 5,6 mil milhões de euros em janeiro de 2001 e 54,3 mil milhões em fevereiro de 2026, 9,7 vezes mais. Em novembro, com o preço do ouro em euros 18,7% abaixo da média de fevereiro, valiam 41,2 mil milhões, menos 24,2%.",
+   "context": "O Banco de Portugal publica todos os meses, no BPstat, o valor de mercado do ouro que detém como reserva. Entre o fim de 2024 e o fim de 2025, esse valor subiu 46,1%, para 45,1 mil milhões de euros. O preço internacional do ouro, em dólares por onça, teve em fevereiro de 2026 a média mensal mais alta da série do Banco Mundial e ficou abaixo desse nível nos meses seguintes.",
+   "interpretation": "A subida vem do preço, não de compras. Dividindo o valor pelo preço médio de cada mês, as reservas equivalem a cerca de 618 toneladas no fim de 2001 e a entre 374 e 394 toneladas em todos os dezembros desde 2007: a quantidade caiu no início da década e depois ficou estável. Por isso, o índice do valor fica abaixo do índice do preço.",
+   "chart": {
+    "type": "lines",
+    "dataset": "ouro-reservas-banco-portugal-2001-2026"
+   },
+   "period": "Janeiro de 2001 a novembro de 2026 (mensal)",
+   "unit": "mil milhões de euros (fim do mês)",
+   "chartTitle": "Valor de mercado das reservas de ouro do Banco de Portugal (mil milhões de euros)",
+   "sources": [
+    {
+     "name": "Banco de Portugal, BPstat — série 12469159, «Ativos reserva — Ouro monetário — Ouro — M€», atualizada a 21-12-2026 (reutilização permitida citando a fonte)",
+     "url": "https://bpstat.bportugal.pt/serie/12469159",
+     "accessed": "2026-12-28"
+    },
+    {
+     "name": "Banco Mundial — Commodity Price Data («Pink Sheet»), preços mensais, atualização de 2-12-2026 (ouro, dólares por onça troy), CC BY 4.0",
+     "url": "https://www.worldbank.org/en/research/commodity-markets",
+     "accessed": "2026-12-28"
+    },
+    {
+     "name": "Eurostat — taxas de câmbio do euro, médias mensais (ert_bil_eur_m), reutilização com atribuição",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/ert_bil_eur_m/default/table",
+     "accessed": "2026-12-28"
+    }
+   ],
+   "method": [
+    "O BPstat dá o valor do ouro monetário dos ativos de reserva no fim de cada mês, em milhões de euros correntes. O preço do ouro do Banco Mundial (dólares por onça troy, média do mês) foi convertido para euros com a taxa de câmbio média mensal. Na vista «Índice», as duas séries valem 100 na média de 2001.",
+    "As toneladas são uma estimativa nossa, não um dado publicado: valor no fim do mês a dividir pelo preço médio do mês (1 tonelada = 32 150,75 onças troy). Como o valor é medido num dia e o preço é uma média, a estimativa oscila alguns por cento de mês para mês. O valor de mercado não é um ganho realizado: só seria se o ouro fosse vendido. Brutos em raw/ouro-bdp/ e transformação em tools/prepare-2026-12-28.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-28",
+    "note": "Conferidos contra nova descarga do BPstat, do Pink Sheet e do câmbio do Eurostat (18 meses de amostra, máximos, variações e toneladas implícitas). Corrigidos: escala da vista «Índice» (linha cortada acima de 1 200) e guia de leitura, que atribuía a distância entre as linhas à medição e não às vendas do início da década."
+   }
+  },
+  {
+   "id": "divida-externa-juros-paises-desenvolvimento-2000-2025",
+   "slug": "divida-externa-juros-paises-desenvolvimento-2000-2025",
+   "kind": "descoberta",
+   "theme": "geopolitica",
+   "themeLabel": "Geopolítica",
+   "vizType": "colunas",
+   "vizLabel": "Colunas empilhadas · valores ⇄ peso dos juros",
+   "interactive": true,
+   "title": "Os países em desenvolvimento pagaram 425,5 mil milhões de dólares de juros da dívida externa em 2025. Em 2021, 289 mil milhões",
+   "question": "Quanto custa aos países de rendimento baixo e médio pagar a dívida aos credores estrangeiros?",
+   "finding": "Em 2025, os países de rendimento baixo e médio pagaram 1 398,8 mil milhões de dólares de serviço da dívida externa, o valor nominal mais alto da série do Banco Mundial, que começa em 1970. Os juros, 425,5 mil milhões, subiram 47,3% desde 2021 e passaram de 25,1% para 30,4% do total pago.",
+   "context": "O Banco Mundial publicou em novembro o relatório anual sobre a dívida internacional, com dados até 2025. O serviço da dívida externa é o que os países de rendimento baixo e médio pagam em cada ano aos credores estrangeiros, públicos e privados: juros e reembolso do capital. Entre 2022 e 2023, os juros cresceram 37,9%, a maior subida anual desde 2000.",
+   "interpretation": "Os valores estão em dólares correntes, sem correção da inflação, e a própria dívida também cresceu: um máximo nominal não é, por si, sinal de crise. O que mudou foi o peso dos juros. Em 2021, eram um quarto de cada dólar pago; em 2025, quase um terço, perto dos 32,9% de 2000. Os juros são o custo do empréstimo: pagá-los não reduz o que se deve.",
+   "chart": {
+    "type": "columns",
+    "dataset": "divida-externa-juros-paises-desenvolvimento-2000-2025"
+   },
+   "period": "2000 a 2025 (anual)",
+   "unit": "mil milhões de dólares correntes",
+   "chartTitle": "Serviço da dívida externa dos países de rendimento baixo e médio, juros e reembolso do capital (mil milhões de dólares correntes)",
+   "sources": [
+    {
+     "name": "Banco Mundial — International Debt Statistics (fonte 6 da API), séries DT.TDS.DECT.CD e DT.INT.DECT.CD, agregado «Low & middle income», credores de todo o mundo, atualizado a 5-11-2026, CC BY 4.0",
+     "url": "https://api.worldbank.org/v2/sources/6/country/LMY/series/DT.INT.DECT.CD/counterpart-area/WLD/time/all?format=json&per_page=200",
+     "accessed": "2026-12-28"
+    },
+    {
+     "name": "Banco Mundial — comunicado de imprensa do International Debt Report 2026 (5-11-2026)",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/11/05/developing-countries-external-debt-surges-to-record-9-4-trillion",
+     "accessed": "2026-12-28"
+    }
+   ],
+   "method": [
+    "Serviço da dívida externa total (DT.TDS.DECT.CD): pagamentos de capital e juros sobre a dívida de longo prazo, juros sobre a de curto prazo e reembolsos e encargos ao FMI. A parte cinzenta é a diferença entre o total e os juros (DT.INT.DECT.CD), arredondados a uma casa decimal. Agregado de rendimento baixo e médio do Banco Mundial, na classificação usada pela base de dados.",
+    "Dólares correntes, sem correção da inflação nem das taxas de câmbio; a comparação com a dimensão das economias exigiria o rendimento nacional, que não entra aqui. A base também publica projeções de pagamentos para 2026 e anos seguintes, que não se mostram. Brutos em raw/divida-externa/ e transformação em tools/prepare-2026-12-28.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-28",
+    "note": "Conferidos contra nova descarga da API IDS (1970–2025) e o comunicado do IDR 2026: totais, juros, máximos da série, +47,3%, pesos de 25,1%, 30,4% e 32,9% e a subida de 37,9% em 2023. Corrigida a frase sobre os juros (são o custo do empréstimo)."
+   }
+  },
+  {
+   "id": "mulheres-parlamento-portugal-1976-2025",
+   "slug": "mulheres-parlamento-portugal-1976-2025",
+   "kind": "descoberta",
+   "theme": "politica",
+   "themeLabel": "Política",
+   "vizType": "linha",
+   "vizLabel": "Linhas anuais · com cursor",
+   "interactive": true,
+   "title": "As mulheres chegaram a ser 40% dos deputados em 2020. Em 2025, eram 35,7%",
+   "question": "A lei da paridade pôs mais mulheres na Assembleia da República?",
+   "finding": "Segundo o V-Dem, as mulheres eram 4,9% dos deputados em 1976 e 21,3% em 2005. Chegaram a 40% em 2020 e 2021 e desceram para 32,6% em 2024; em 2025 eram 35,7%, cerca de 82 em 230, acima da mediana da UE-27 (32,8%) e abaixo de Espanha (44,3%).",
+   "context": "A lei da paridade, de agosto de 2006, obrigou as listas de candidatos à Assembleia da República a ter pelo menos um terço de cada sexo. A revisão aprovada em 2019 subiu o mínimo para 40% e passou a rejeitar as listas que não o cumprem. A lei regula as listas, não os eleitos: quem entra depende da ordem dos nomes e dos lugares que cada partido ganha.",
+   "interpretation": "O efeito da lei não é automático. Depende de quantas mulheres ficam nos lugares elegíveis das listas mais votadas e das substituições ao longo da legislatura. Depois da eleição de 2024, o Parlamento ficou com cerca de 75 deputadas, menos dez do que em 2022; em 2025, cerca de 82. Em quase meio século, nenhum ano chegou a metade.",
+   "chart": {
+    "type": "lines",
+    "dataset": "mulheres-parlamento-portugal-1976-2025"
+   },
+   "period": "1976 a 2025 (anual)",
+   "unit": "% dos deputados",
+   "chartTitle": "Mulheres no parlamento (câmara baixa ou única) em Portugal, Espanha e na mediana da UE-27 (% dos deputados)",
+   "sources": [
+    {
+     "name": "V-Dem — Coppedge, M. et al. (2026), «V-Dem Country-Year Dataset v16», Varieties of Democracy Project, variável v2lgfemleg (mulheres na câmara baixa), CC BY-SA 4.0; ficheiro do pacote R oficial vdemdata",
+     "url": "https://doi.org/10.23696/vdemds26",
+     "accessed": "2026-12-28"
+    },
+    {
+     "name": "Diário da República — Lei Orgânica n.º 3/2006, de 21 de agosto (lei da paridade)",
+     "url": "https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2006-540469",
+     "accessed": "2026-12-28"
+    },
+    {
+     "name": "Governo de Portugal — «Aprovadas as Leis da Paridade e da Representação Equilibrada» (8-2-2019)",
+     "url": "https://portugal.gov.pt/gc21/comunicacao/comunicados/aprovadas-as-leis-da-paridade-e-da-representacao-equilibrada",
+     "accessed": "2026-12-28"
+    }
+   ],
+   "method": [
+    "Percentagem de mulheres na câmara baixa ou única do parlamento, segundo o V-Dem, um valor por ano. Os números de deputadas são aproximações nossas: percentagem vezes 230 lugares, arredondada. A mediana da UE-27 usa os 27 países atuais em todos os anos e só se mostra desde 1990, porque antes inclui parlamentos de regimes comunistas, com quotas de outra natureza.",
+    "O V-Dem é um projeto académico (Instituto V-Dem, Universidade de Gotemburgo); os dados derivados publicados aqui ficam sob a mesma licença CC BY-SA 4.0. As marcas de 2006 e 2019 assinalam as leis; a primeira eleição com o limiar de 40% foi a de outubro de 2019. Brutos em raw/mulheres-parlamento/ e transformação em tools/prepare-2026-12-28.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-28",
+    "note": "Conferidos contra novo clone do vdemdata (sha256 igual, 13 408 linhas sem diferenças) e o comunicado do Governo de 2019: série portuguesa, Espanha, mediana da UE-27 e aproximações de deputadas. Sem correções obrigatórias."
+   }
+  }
+ ],
+ "chave": {
+  "id": "saldo-natural-saldo-migratorio",
+  "axis": "portugal",
+  "axisLabel": "Portugal em foco",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "O saldo natural e o saldo migratório",
+  "concept": "A população de um país muda por duas vias. O saldo natural é a diferença entre os nascimentos e os óbitos; o saldo migratório, a diferença entre quem chega para viver no país e quem sai. Somados, dão a variação da população num ano.",
+  "lesson": [
+   "Em 2025 nasceram em Portugal 87 764 bebés e morreram 121 817 pessoas: 34 053 óbitos a mais do que nascimentos. Mesmo assim, segundo o Eurostat, a população residente passou de 11 387 222 habitantes a 1 de janeiro de 2025 para 11 424 031 um ano depois, mais 36 809. A diferença veio de fora: o saldo migratório estimado, com ajustamento estatístico, foi de mais 70 862 pessoas.",
+   "A imagem mais simples é uma banheira com duas torneiras e dois ralos. Por uma torneira entram os nascimentos, pela outra os imigrantes; por um ralo saem os óbitos, pelo outro os emigrantes. Em Portugal, o par nascimentos–óbitos está negativo todos os anos desde 2009; o segundo oscilou entre menos 37 290 em 2012 e mais 371 277 em 2022.",
+   "Os dois saldos não se medem com a mesma precisão. Nascimentos e óbitos vêm de registos completos; as migrações são estimativas, revistas depois dos recenseamentos, e no Eurostat incluem um ajustamento estatístico. Além disso, um saldo natural negativo não depende só de nascerem poucas crianças: com uma população mais velha, morrem mais pessoas todos os anos, mesmo que a fecundidade suba."
+  ],
+  "diagram": {
+   "title": "A população como uma banheira",
+   "svg": "<svg viewBox=\"0 0 340 236\" role=\"img\" aria-label=\"Esquema da população como uma banheira. Entram duas torneiras: à esquerda, os nascimentos; à direita, os imigrantes. Saem dois ralos: os óbitos e os emigrantes. A diferença entre nascimentos e óbitos é o saldo natural; a diferença entre imigrantes e emigrantes é o saldo migratório. Em baixo, os números de Portugal em 2025, segundo o Eurostat: saldo natural de menos 34 053 pessoas, saldo migratório de mais 70 862, e uma população que passou de 11 387 222 para 11 424 031 habitantes, mais 36 809.\"><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path d=\"M0,0L10,5L0,10z\" fill=\"var(--key-ink-2)\"/></marker></defs><text x=\"85\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">Nascimentos</text><text x=\"255\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">Imigrantes</text><line x1=\"85\" y1=\"22\" x2=\"110\" y2=\"46\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.6\" marker-end=\"url(#chave-seta)\"/><line x1=\"255\" y1=\"22\" x2=\"230\" y2=\"46\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.6\" marker-end=\"url(#chave-seta)\"/><path d=\"M90,50 L250,50 L238,118 L102,118 Z\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"1.6\"/><text x=\"170\" y=\"82\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--key-ink)\">População</text><text x=\"170\" y=\"98\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">a 1 de janeiro</text><line x1=\"125\" y1=\"118\" x2=\"100\" y2=\"140\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.6\" marker-end=\"url(#chave-seta)\"/><line x1=\"215\" y1=\"118\" x2=\"240\" y2=\"140\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.6\" marker-end=\"url(#chave-seta)\"/><text x=\"85\" y=\"154\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">Óbitos</text><text x=\"255\" y=\"154\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--key-ink)\">Emigrantes</text><line x1=\"10\" y1=\"166\" x2=\"330\" y2=\"166\" stroke=\"var(--key-rule)\"/><text x=\"85\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">Saldo natural, 2025</text><text x=\"85\" y=\"202\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--key-ink)\">−34 053</text><text x=\"255\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">Saldo migratório, 2025</text><text x=\"255\" y=\"202\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--key-ink)\">+70 862</text><text x=\"170\" y=\"226\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Portugal: 11 387 222 → 11 424 031 habitantes (+36 809)</text></svg>",
+   "caption": "Parte de cima: esquema ilustrativo, não são dados reais. Parte de baixo: Portugal em 2025, segundo o Eurostat (demo_gind, atualizado a 26-11-2026); o saldo migratório inclui o ajustamento estatístico."
+  },
+  "aside": "O último ano em que nasceram mais pessoas do que morreram em Portugal foi 2008: 104 594 nascimentos e 104 280 óbitos, uma diferença de 314. Em 2007, o saldo já tinha sido negativo, com menos 1 020.",
+  "application": "O conceito aparece nas projeções de população e no financiamento da Segurança Social, no planeamento de escolas e de lares, nas notícias sobre o «inverno demográfico» e nos debates sobre imigração, em que a mesma subida da população pode ter origens muito diferentes conforme o saldo que a explica.",
+  "motto": "O número de habitantes mostra o nível da banheira, não as torneiras.",
+  "sources": [
+   {
+    "name": "Eurostat — Population change: demographic balance and crude rates at national level (demo_gind), Portugal, atualizado a 26-11-2026",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table",
+    "accessed": "2026-12-28"
+   }
+  ],
+  "notes": [
+   "Todos os números vêm do conjunto demo_gind do Eurostat (indicadores LBIRTH, DEATH, NATGROW, CNMIGRAT e JAN), em raw/chave-saldo-natural/. O indicador CNMIGRAT é o «saldo migratório mais ajustamento estatístico»: calcula-se como a variação da população menos o saldo natural. O valor de 2022 tem a marca «b» (quebra de série) no Eurostat e inclui o ajustamento da revisão das estimativas de população depois dos Censos 2021. Grau de certeza «Consenso, com uma ressalva»: os conceitos são definições estatísticas consensuais; a ressalva é que os valores das migrações são estimativas revisíveis."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-28",
+   "note": "Conferidos contra nova descarga do demo_gind: nascimentos, óbitos, saldos, população a 1 de janeiro e o «Já agora» de 2007–2008. Corrigidos: grau de certeza (rótulo da lista), quebra de série de 2022 assinalada nas notas e segundo parágrafo encurtado e desambiguado."
+  }
+ }
+}

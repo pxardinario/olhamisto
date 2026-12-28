@@ -1,0 +1,2677 @@
+{
+ "rows": [
+  {
+   "x": 2001,
+   "label": "jan. 2001",
+   "valor": 5.58,
+   "iValor": 94,
+   "iPreco": 93.3,
+   "precoEur": 282
+  },
+  {
+   "x": 2001.0833333333333,
+   "label": "fev. 2001",
+   "valor": 5.61,
+   "iValor": 94.5,
+   "iPreco": 93.9,
+   "precoEur": 284
+  },
+  {
+   "x": 2001.1666666666667,
+   "label": "mar. 2001",
+   "valor": 5.74,
+   "iValor": 96.6,
+   "iPreco": 95.6,
+   "precoEur": 289
+  },
+  {
+   "x": 2001.25,
+   "label": "abr. 2001",
+   "valor": 5.77,
+   "iValor": 97.2,
+   "iPreco": 96.3,
+   "precoEur": 291
+  },
+  {
+   "x": 2001.3333333333333,
+   "label": "maio 2001",
+   "valor": 6.11,
+   "iValor": 103,
+   "iPreco": 102.8,
+   "precoEur": 311
+  },
+  {
+   "x": 2001.4166666666667,
+   "label": "jun. 2001",
+   "valor": 6.21,
+   "iValor": 104.6,
+   "iPreco": 104.6,
+   "precoEur": 316
+  },
+  {
+   "x": 2001.5,
+   "label": "jul. 2001",
+   "valor": 5.91,
+   "iValor": 99.6,
+   "iPreco": 102.9,
+   "precoEur": 311
+  },
+  {
+   "x": 2001.5833333333333,
+   "label": "ago. 2001",
+   "valor": 5.85,
+   "iValor": 98.6,
+   "iPreco": 99.8,
+   "precoEur": 302
+  },
+  {
+   "x": 2001.6666666666667,
+   "label": "set. 2001",
+   "valor": 6.21,
+   "iValor": 104.6,
+   "iPreco": 102.6,
+   "precoEur": 311
+  },
+  {
+   "x": 2001.75,
+   "label": "out. 2001",
+   "valor": 6.06,
+   "iValor": 102.1,
+   "iPreco": 103.2,
+   "precoEur": 312
+  },
+  {
+   "x": 2001.8333333333333,
+   "label": "nov. 2001",
+   "valor": 6.04,
+   "iValor": 101.8,
+   "iPreco": 102.7,
+   "precoEur": 311
+  },
+  {
+   "x": 2001.9166666666667,
+   "label": "dez. 2001",
+   "valor": 6.14,
+   "iValor": 103.5,
+   "iPreco": 102.2,
+   "precoEur": 309
+  },
+  {
+   "x": 2002,
+   "label": "jan. 2002",
+   "valor": 6.37,
+   "iValor": 107.2,
+   "iPreco": 105.5,
+   "precoEur": 319
+  },
+  {
+   "x": 2002.0833333333333,
+   "label": "fev. 2002",
+   "valor": 6.68,
+   "iValor": 112.5,
+   "iPreco": 112.4,
+   "precoEur": 340
+  },
+  {
+   "x": 2002.1666666666667,
+   "label": "mar. 2002",
+   "valor": 6.78,
+   "iValor": 114.1,
+   "iPreco": 110.9,
+   "precoEur": 336
+  },
+  {
+   "x": 2002.25,
+   "label": "abr. 2002",
+   "valor": 6.69,
+   "iValor": 112.7,
+   "iPreco": 113,
+   "precoEur": 342
+  },
+  {
+   "x": 2002.3333333333333,
+   "label": "maio 2002",
+   "valor": 6.81,
+   "iValor": 114.6,
+   "iPreco": 113.2,
+   "precoEur": 342
+  },
+  {
+   "x": 2002.4166666666667,
+   "label": "jun. 2002",
+   "valor": 6.24,
+   "iValor": 105.1,
+   "iPreco": 111,
+   "precoEur": 336
+  },
+  {
+   "x": 2002.5,
+   "label": "jul. 2002",
+   "valor": 6.08,
+   "iValor": 102.4,
+   "iPreco": 104.2,
+   "precoEur": 315
+  },
+  {
+   "x": 2002.5833333333333,
+   "label": "ago. 2002",
+   "valor": 6.18,
+   "iValor": 104.1,
+   "iPreco": 104.8,
+   "precoEur": 317
+  },
+  {
+   "x": 2002.6666666666667,
+   "label": "set. 2002",
+   "valor": 6.38,
+   "iValor": 107.4,
+   "iPreco": 107.5,
+   "precoEur": 325
+  },
+  {
+   "x": 2002.75,
+   "label": "out. 2002",
+   "valor": 6.25,
+   "iValor": 105.3,
+   "iPreco": 106.8,
+   "precoEur": 323
+  },
+  {
+   "x": 2002.8333333333333,
+   "label": "nov. 2002",
+   "valor": 6.25,
+   "iValor": 105.3,
+   "iPreco": 105.3,
+   "precoEur": 319
+  },
+  {
+   "x": 2002.9166666666667,
+   "label": "dez. 2002",
+   "valor": 6.22,
+   "iValor": 104.7,
+   "iPreco": 107.7,
+   "precoEur": 326
+  },
+  {
+   "x": 2003,
+   "label": "jan. 2003",
+   "valor": 6.52,
+   "iValor": 109.7,
+   "iPreco": 111.1,
+   "precoEur": 336
+  },
+  {
+   "x": 2003.0833333333333,
+   "label": "fev. 2003",
+   "valor": 5.83,
+   "iValor": 98.3,
+   "iPreco": 110.1,
+   "precoEur": 333
+  },
+  {
+   "x": 2003.1666666666667,
+   "label": "mar. 2003",
+   "valor": 5.56,
+   "iValor": 93.6,
+   "iPreco": 104.3,
+   "precoEur": 316
+  },
+  {
+   "x": 2003.25,
+   "label": "abr. 2003",
+   "valor": 5.02,
+   "iValor": 84.6,
+   "iPreco": 99.9,
+   "precoEur": 302
+  },
+  {
+   "x": 2003.3333333333333,
+   "label": "maio 2003",
+   "valor": 5.13,
+   "iValor": 86.4,
+   "iPreco": 101.6,
+   "precoEur": 307
+  },
+  {
+   "x": 2003.4166666666667,
+   "label": "jun. 2003",
+   "valor": 5.02,
+   "iValor": 84.6,
+   "iPreco": 100.9,
+   "precoEur": 305
+  },
+  {
+   "x": 2003.5,
+   "label": "jul. 2003",
+   "valor": 5.22,
+   "iValor": 87.9,
+   "iPreco": 102,
+   "precoEur": 309
+  },
+  {
+   "x": 2003.5833333333333,
+   "label": "ago. 2003",
+   "valor": 5.65,
+   "iValor": 95.2,
+   "iPreco": 106.8,
+   "precoEur": 323
+  },
+  {
+   "x": 2003.6666666666667,
+   "label": "set. 2003",
+   "valor": 5.49,
+   "iValor": 92.4,
+   "iPreco": 111.6,
+   "precoEur": 338
+  },
+  {
+   "x": 2003.75,
+   "label": "out. 2003",
+   "valor": 5.49,
+   "iValor": 92.5,
+   "iPreco": 107.1,
+   "precoEur": 324
+  },
+  {
+   "x": 2003.8333333333333,
+   "label": "nov. 2003",
+   "valor": 5.52,
+   "iValor": 93,
+   "iPreco": 110.1,
+   "precoEur": 333
+  },
+  {
+   "x": 2003.9166666666667,
+   "label": "dez. 2003",
+   "valor": 5.49,
+   "iValor": 92.5,
+   "iPreco": 109.5,
+   "precoEur": 331
+  },
+  {
+   "x": 2004,
+   "label": "jan. 2004",
+   "valor": 5.37,
+   "iValor": 90.5,
+   "iPreco": 108.5,
+   "precoEur": 328
+  },
+  {
+   "x": 2004.0833333333333,
+   "label": "fev. 2004",
+   "valor": 5.26,
+   "iValor": 88.7,
+   "iPreco": 105.8,
+   "precoEur": 320
+  },
+  {
+   "x": 2004.1666666666667,
+   "label": "mar. 2004",
+   "valor": 5.75,
+   "iValor": 96.9,
+   "iPreco": 109.7,
+   "precoEur": 332
+  },
+  {
+   "x": 2004.25,
+   "label": "abr. 2004",
+   "valor": 5.39,
+   "iValor": 90.8,
+   "iPreco": 111.1,
+   "precoEur": 336
+  },
+  {
+   "x": 2004.3333333333333,
+   "label": "maio 2004",
+   "valor": 4.99,
+   "iValor": 84,
+   "iPreco": 105.7,
+   "precoEur": 320
+  },
+  {
+   "x": 2004.4166666666667,
+   "label": "jun. 2004",
+   "valor": 5.02,
+   "iValor": 84.6,
+   "iPreco": 106.7,
+   "precoEur": 323
+  },
+  {
+   "x": 2004.5,
+   "label": "jul. 2004",
+   "valor": 5.01,
+   "iValor": 84.5,
+   "iPreco": 107.2,
+   "precoEur": 324
+  },
+  {
+   "x": 2004.5833333333333,
+   "label": "ago. 2004",
+   "valor": 5.24,
+   "iValor": 88.2,
+   "iPreco": 108.8,
+   "precoEur": 329
+  },
+  {
+   "x": 2004.6666666666667,
+   "label": "set. 2004",
+   "valor": 5.15,
+   "iValor": 86.8,
+   "iPreco": 109.5,
+   "precoEur": 331
+  },
+  {
+   "x": 2004.75,
+   "label": "out. 2004",
+   "valor": 5.18,
+   "iValor": 87.3,
+   "iPreco": 111.1,
+   "precoEur": 336
+  },
+  {
+   "x": 2004.8333333333333,
+   "label": "nov. 2004",
+   "valor": 5.28,
+   "iValor": 88.9,
+   "iPreco": 111.7,
+   "precoEur": 338
+  },
+  {
+   "x": 2004.9166666666667,
+   "label": "dez. 2004",
+   "valor": 4.78,
+   "iValor": 80.5,
+   "iPreco": 108.9,
+   "precoEur": 330
+  },
+  {
+   "x": 2005,
+   "label": "jan. 2005",
+   "valor": 4.85,
+   "iValor": 81.7,
+   "iPreco": 106.8,
+   "precoEur": 323
+  },
+  {
+   "x": 2005.0833333333333,
+   "label": "fev. 2005",
+   "valor": 4.89,
+   "iValor": 82.4,
+   "iPreco": 107.4,
+   "precoEur": 325
+  },
+  {
+   "x": 2005.1666666666667,
+   "label": "mar. 2005",
+   "valor": 4.9,
+   "iValor": 82.5,
+   "iPreco": 108.6,
+   "precoEur": 329
+  },
+  {
+   "x": 2005.25,
+   "label": "abr. 2005",
+   "valor": 4.97,
+   "iValor": 83.7,
+   "iPreco": 109.6,
+   "precoEur": 332
+  },
+  {
+   "x": 2005.3333333333333,
+   "label": "maio 2005",
+   "valor": 5,
+   "iValor": 84.3,
+   "iPreco": 109.9,
+   "precoEur": 332
+  },
+  {
+   "x": 2005.4166666666667,
+   "label": "jun. 2005",
+   "valor": 5.08,
+   "iValor": 85.5,
+   "iPreco": 117.1,
+   "precoEur": 354
+  },
+  {
+   "x": 2005.5,
+   "label": "jul. 2005",
+   "valor": 4.86,
+   "iValor": 81.8,
+   "iPreco": 116.4,
+   "precoEur": 352
+  },
+  {
+   "x": 2005.5833333333333,
+   "label": "ago. 2005",
+   "valor": 4.87,
+   "iValor": 82.1,
+   "iPreco": 117.8,
+   "precoEur": 356
+  },
+  {
+   "x": 2005.6666666666667,
+   "label": "set. 2005",
+   "valor": 5.4,
+   "iValor": 91,
+   "iPreco": 123,
+   "precoEur": 372
+  },
+  {
+   "x": 2005.75,
+   "label": "out. 2005",
+   "valor": 5.39,
+   "iValor": 90.7,
+   "iPreco": 129.3,
+   "precoEur": 391
+  },
+  {
+   "x": 2005.8333333333333,
+   "label": "nov. 2005",
+   "valor": 5.76,
+   "iValor": 97,
+   "iPreco": 133.7,
+   "precoEur": 405
+  },
+  {
+   "x": 2005.9166666666667,
+   "label": "dez. 2005",
+   "valor": 5.84,
+   "iValor": 98.3,
+   "iPreco": 142.1,
+   "precoEur": 430
+  },
+  {
+   "x": 2006,
+   "label": "jan. 2006",
+   "valor": 6.32,
+   "iValor": 106.4,
+   "iPreco": 150.2,
+   "precoEur": 454
+  },
+  {
+   "x": 2006.0833333333333,
+   "label": "fev. 2006",
+   "valor": 6.3,
+   "iValor": 106,
+   "iPreco": 153.6,
+   "precoEur": 465
+  },
+  {
+   "x": 2006.1666666666667,
+   "label": "mar. 2006",
+   "valor": 6.48,
+   "iValor": 109.1,
+   "iPreco": 153.1,
+   "precoEur": 463
+  },
+  {
+   "x": 2006.25,
+   "label": "abr. 2006",
+   "valor": 6.82,
+   "iValor": 114.9,
+   "iPreco": 164.5,
+   "precoEur": 498
+  },
+  {
+   "x": 2006.3333333333333,
+   "label": "maio 2006",
+   "valor": 6.82,
+   "iValor": 114.8,
+   "iPreco": 174.7,
+   "precoEur": 529
+  },
+  {
+   "x": 2006.4166666666667,
+   "label": "jun. 2006",
+   "valor": 6.34,
+   "iValor": 106.7,
+   "iPreco": 155.7,
+   "precoEur": 471
+  },
+  {
+   "x": 2006.5,
+   "label": "jul. 2006",
+   "valor": 6.46,
+   "iValor": 108.8,
+   "iPreco": 165.2,
+   "precoEur": 500
+  },
+  {
+   "x": 2006.5833333333333,
+   "label": "ago. 2006",
+   "valor": 6.26,
+   "iValor": 105.4,
+   "iPreco": 163.3,
+   "precoEur": 494
+  },
+  {
+   "x": 2006.6666666666667,
+   "label": "set. 2006",
+   "valor": 5.85,
+   "iValor": 98.5,
+   "iPreco": 155.3,
+   "precoEur": 470
+  },
+  {
+   "x": 2006.75,
+   "label": "out. 2006",
+   "valor": 5.82,
+   "iValor": 98.1,
+   "iPreco": 153.6,
+   "precoEur": 465
+  },
+  {
+   "x": 2006.8333333333333,
+   "label": "nov. 2006",
+   "valor": 5.95,
+   "iValor": 100.2,
+   "iPreco": 161.1,
+   "precoEur": 488
+  },
+  {
+   "x": 2006.9166666666667,
+   "label": "dez. 2006",
+   "valor": 5.94,
+   "iValor": 100,
+   "iPreco": 157.6,
+   "precoEur": 477
+  },
+  {
+   "x": 2007,
+   "label": "jan. 2007",
+   "valor": 6.14,
+   "iValor": 103.4,
+   "iPreco": 160.4,
+   "precoEur": 485
+  },
+  {
+   "x": 2007.0833333333333,
+   "label": "fev. 2007",
+   "valor": 6.31,
+   "iValor": 106.3,
+   "iPreco": 168.1,
+   "precoEur": 509
+  },
+  {
+   "x": 2007.1666666666667,
+   "label": "mar. 2007",
+   "valor": 6.13,
+   "iValor": 103.2,
+   "iPreco": 163.5,
+   "precoEur": 495
+  },
+  {
+   "x": 2007.25,
+   "label": "abr. 2007",
+   "valor": 6.13,
+   "iValor": 103.2,
+   "iPreco": 166,
+   "precoEur": 502
+  },
+  {
+   "x": 2007.3333333333333,
+   "label": "maio 2007",
+   "valor": 6.01,
+   "iValor": 101.2,
+   "iPreco": 163.1,
+   "precoEur": 494
+  },
+  {
+   "x": 2007.4166666666667,
+   "label": "jun. 2007",
+   "valor": 5.91,
+   "iValor": 99.5,
+   "iPreco": 161.5,
+   "precoEur": 489
+  },
+  {
+   "x": 2007.5,
+   "label": "jul. 2007",
+   "valor": 5.99,
+   "iValor": 100.8,
+   "iPreco": 160.2,
+   "precoEur": 485
+  },
+  {
+   "x": 2007.5833333333333,
+   "label": "ago. 2007",
+   "valor": 6.01,
+   "iValor": 101.3,
+   "iPreco": 161.3,
+   "precoEur": 488
+  },
+  {
+   "x": 2007.6666666666667,
+   "label": "set. 2007",
+   "valor": 6.4,
+   "iValor": 107.8,
+   "iPreco": 169.6,
+   "precoEur": 513
+  },
+  {
+   "x": 2007.75,
+   "label": "out. 2007",
+   "valor": 6.66,
+   "iValor": 112.2,
+   "iPreco": 175.4,
+   "precoEur": 531
+  },
+  {
+   "x": 2007.8333333333333,
+   "label": "nov. 2007",
+   "valor": 6.61,
+   "iValor": 111.4,
+   "iPreco": 181.4,
+   "precoEur": 549
+  },
+  {
+   "x": 2007.9166666666667,
+   "label": "dez. 2007",
+   "valor": 6.99,
+   "iValor": 117.7,
+   "iPreco": 182.1,
+   "precoEur": 551
+  },
+  {
+   "x": 2008,
+   "label": "jan. 2008",
+   "valor": 7.64,
+   "iValor": 128.7,
+   "iPreco": 199.8,
+   "precoEur": 605
+  },
+  {
+   "x": 2008.0833333333333,
+   "label": "fev. 2008",
+   "valor": 7.86,
+   "iValor": 132.3,
+   "iPreco": 206.6,
+   "precoEur": 625
+  },
+  {
+   "x": 2008.1666666666667,
+   "label": "mar. 2008",
+   "valor": 7.29,
+   "iValor": 122.8,
+   "iPreco": 206,
+   "precoEur": 623
+  },
+  {
+   "x": 2008.25,
+   "label": "abr. 2008",
+   "valor": 6.87,
+   "iValor": 115.7,
+   "iPreco": 190.9,
+   "precoEur": 578
+  },
+  {
+   "x": 2008.3333333333333,
+   "label": "maio 2008",
+   "valor": 6.98,
+   "iValor": 117.5,
+   "iPreco": 188.8,
+   "precoEur": 571
+  },
+  {
+   "x": 2008.4166666666667,
+   "label": "jun. 2008",
+   "valor": 7.28,
+   "iValor": 122.6,
+   "iPreco": 188.9,
+   "precoEur": 572
+  },
+  {
+   "x": 2008.5,
+   "label": "jul. 2008",
+   "valor": 7.19,
+   "iValor": 121,
+   "iPreco": 197,
+   "precoEur": 596
+  },
+  {
+   "x": 2008.5833333333333,
+   "label": "ago. 2008",
+   "valor": 6.98,
+   "iValor": 117.6,
+   "iPreco": 185.1,
+   "precoEur": 560
+  },
+  {
+   "x": 2008.6666666666667,
+   "label": "set. 2008",
+   "valor": 7.71,
+   "iValor": 129.9,
+   "iPreco": 190.9,
+   "precoEur": 578
+  },
+  {
+   "x": 2008.75,
+   "label": "out. 2008",
+   "valor": 7.02,
+   "iValor": 118.3,
+   "iPreco": 200.2,
+   "precoEur": 606
+  },
+  {
+   "x": 2008.8333333333333,
+   "label": "nov. 2008",
+   "valor": 7.86,
+   "iValor": 132.4,
+   "iPreco": 197.5,
+   "precoEur": 598
+  },
+  {
+   "x": 2008.9166666666667,
+   "label": "dez. 2008",
+   "valor": 7.64,
+   "iValor": 128.7,
+   "iPreco": 200.5,
+   "precoEur": 607
+  },
+  {
+   "x": 2009,
+   "label": "jan. 2009",
+   "valor": 8.81,
+   "iValor": 148.5,
+   "iPreco": 214.4,
+   "precoEur": 649
+  },
+  {
+   "x": 2009.0833333333333,
+   "label": "fev. 2009",
+   "valor": 9.18,
+   "iValor": 154.6,
+   "iPreco": 243.7,
+   "precoEur": 738
+  },
+  {
+   "x": 2009.1666666666667,
+   "label": "mar. 2009",
+   "valor": 8.49,
+   "iValor": 143,
+   "iPreco": 234,
+   "precoEur": 708
+  },
+  {
+   "x": 2009.25,
+   "label": "abr. 2009",
+   "valor": 8.24,
+   "iValor": 138.7,
+   "iPreco": 223,
+   "precoEur": 675
+  },
+  {
+   "x": 2009.3333333333333,
+   "label": "maio 2009",
+   "valor": 8.48,
+   "iValor": 142.8,
+   "iPreco": 224.9,
+   "precoEur": 681
+  },
+  {
+   "x": 2009.4166666666667,
+   "label": "jun. 2009",
+   "valor": 8.19,
+   "iValor": 137.9,
+   "iPreco": 223,
+   "precoEur": 675
+  },
+  {
+   "x": 2009.5,
+   "label": "jul. 2009",
+   "valor": 8.15,
+   "iValor": 137.2,
+   "iPreco": 219.1,
+   "precoEur": 663
+  },
+  {
+   "x": 2009.5833333333333,
+   "label": "ago. 2009",
+   "valor": 8.19,
+   "iValor": 138,
+   "iPreco": 219.8,
+   "precoEur": 665
+  },
+  {
+   "x": 2009.6666666666667,
+   "label": "set. 2009",
+   "valor": 8.41,
+   "iValor": 141.6,
+   "iPreco": 226.2,
+   "precoEur": 685
+  },
+  {
+   "x": 2009.75,
+   "label": "out. 2009",
+   "valor": 8.68,
+   "iValor": 146.2,
+   "iPreco": 232.6,
+   "precoEur": 704
+  },
+  {
+   "x": 2009.8333333333333,
+   "label": "nov. 2009",
+   "valor": 9.59,
+   "iValor": 161.6,
+   "iPreco": 249.7,
+   "precoEur": 756
+  },
+  {
+   "x": 2009.9166666666667,
+   "label": "dez. 2009",
+   "valor": 9.42,
+   "iValor": 158.7,
+   "iPreco": 256.6,
+   "precoEur": 777
+  },
+  {
+   "x": 2010,
+   "label": "jan. 2010",
+   "valor": 9.53,
+   "iValor": 160.6,
+   "iPreco": 258.9,
+   "precoEur": 783
+  },
+  {
+   "x": 2010.0833333333333,
+   "label": "fev. 2010",
+   "valor": 10.08,
+   "iValor": 169.8,
+   "iPreco": 264.4,
+   "precoEur": 800
+  },
+  {
+   "x": 2010.1666666666667,
+   "label": "mar. 2010",
+   "valor": 10.12,
+   "iValor": 170.5,
+   "iPreco": 271.1,
+   "precoEur": 820
+  },
+  {
+   "x": 2010.25,
+   "label": "abr. 2010",
+   "valor": 10.85,
+   "iValor": 182.8,
+   "iPreco": 283.2,
+   "precoEur": 857
+  },
+  {
+   "x": 2010.3333333333333,
+   "label": "maio 2010",
+   "valor": 12.13,
+   "iValor": 204.3,
+   "iPreco": 316.9,
+   "precoEur": 959
+  },
+  {
+   "x": 2010.4166666666667,
+   "label": "jun. 2010",
+   "valor": 12.43,
+   "iValor": 209.4,
+   "iPreco": 333.7,
+   "precoEur": 1010
+  },
+  {
+   "x": 2010.5,
+   "label": "jul. 2010",
+   "valor": 11.03,
+   "iValor": 185.7,
+   "iPreco": 308.7,
+   "precoEur": 934
+  },
+  {
+   "x": 2010.5833333333333,
+   "label": "ago. 2010",
+   "valor": 11.96,
+   "iValor": 201.5,
+   "iPreco": 311.6,
+   "precoEur": 943
+  },
+  {
+   "x": 2010.6666666666667,
+   "label": "set. 2010",
+   "valor": 11.81,
+   "iValor": 199,
+   "iPreco": 321.4,
+   "precoEur": 973
+  },
+  {
+   "x": 2010.75,
+   "label": "out. 2010",
+   "valor": 11.86,
+   "iValor": 199.8,
+   "iPreco": 319.1,
+   "precoEur": 966
+  },
+  {
+   "x": 2010.8333333333333,
+   "label": "nov. 2010",
+   "valor": 13.01,
+   "iValor": 219.1,
+   "iPreco": 331.4,
+   "precoEur": 1003
+  },
+  {
+   "x": 2010.9166666666667,
+   "label": "dez. 2010",
+   "valor": 12.98,
+   "iValor": 218.6,
+   "iPreco": 347.7,
+   "precoEur": 1052
+  },
+  {
+   "x": 2011,
+   "label": "jan. 2011",
+   "valor": 11.98,
+   "iValor": 201.7,
+   "iPreco": 336.4,
+   "precoEur": 1018
+  },
+  {
+   "x": 2011.0833333333333,
+   "label": "fev. 2011",
+   "valor": 12.53,
+   "iValor": 211.1,
+   "iPreco": 332.9,
+   "precoEur": 1007
+  },
+  {
+   "x": 2011.1666666666667,
+   "label": "mar. 2011",
+   "valor": 12.39,
+   "iValor": 208.6,
+   "iPreco": 335.9,
+   "precoEur": 1017
+  },
+  {
+   "x": 2011.25,
+   "label": "abr. 2011",
+   "valor": 12.67,
+   "iValor": 213.4,
+   "iPreco": 338.9,
+   "precoEur": 1025
+  },
+  {
+   "x": 2011.3333333333333,
+   "label": "maio 2011",
+   "valor": 13.14,
+   "iValor": 221.3,
+   "iPreco": 348.4,
+   "precoEur": 1054
+  },
+  {
+   "x": 2011.4166666666667,
+   "label": "jun. 2011",
+   "valor": 12.83,
+   "iValor": 216.1,
+   "iPreco": 351.2,
+   "precoEur": 1063
+  },
+  {
+   "x": 2011.5,
+   "label": "jul. 2011",
+   "valor": 13.92,
+   "iValor": 234.4,
+   "iPreco": 364.4,
+   "precoEur": 1103
+  },
+  {
+   "x": 2011.5833333333333,
+   "label": "ago. 2011",
+   "valor": 15.54,
+   "iValor": 261.7,
+   "iPreco": 405.3,
+   "precoEur": 1226
+  },
+  {
+   "x": 2011.6666666666667,
+   "label": "set. 2011",
+   "valor": 14.84,
+   "iValor": 249.9,
+   "iPreco": 425.2,
+   "precoEur": 1287
+  },
+  {
+   "x": 2011.75,
+   "label": "out. 2011",
+   "valor": 15.09,
+   "iValor": 254.1,
+   "iPreco": 401.7,
+   "precoEur": 1216
+  },
+  {
+   "x": 2011.8333333333333,
+   "label": "nov. 2011",
+   "valor": 15.62,
+   "iValor": 263,
+   "iPreco": 423.9,
+   "precoEur": 1283
+  },
+  {
+   "x": 2011.9166666666667,
+   "label": "dez. 2011",
+   "valor": 14.96,
+   "iValor": 252,
+   "iPreco": 411.2,
+   "precoEur": 1244
+  },
+  {
+   "x": 2012,
+   "label": "jan. 2012",
+   "valor": 16.22,
+   "iValor": 273.2,
+   "iPreco": 423.5,
+   "precoEur": 1282
+  },
+  {
+   "x": 2012.0833333333333,
+   "label": "fev. 2012",
+   "valor": 16.36,
+   "iValor": 275.5,
+   "iPreco": 436.1,
+   "precoEur": 1320
+  },
+  {
+   "x": 2012.1666666666667,
+   "label": "mar. 2012",
+   "valor": 15.29,
+   "iValor": 257.5,
+   "iPreco": 419.5,
+   "precoEur": 1270
+  },
+  {
+   "x": 2012.25,
+   "label": "abr. 2012",
+   "valor": 15.47,
+   "iValor": 260.6,
+   "iPreco": 414,
+   "precoEur": 1253
+  },
+  {
+   "x": 2012.3333333333333,
+   "label": "maio 2012",
+   "valor": 15.54,
+   "iValor": 261.8,
+   "iPreco": 410.6,
+   "precoEur": 1242
+  },
+  {
+   "x": 2012.4166666666667,
+   "label": "jun. 2012",
+   "valor": 15.33,
+   "iValor": 258.2,
+   "iPreco": 421.8,
+   "precoEur": 1277
+  },
+  {
+   "x": 2012.5,
+   "label": "jul. 2012",
+   "valor": 16.25,
+   "iValor": 273.6,
+   "iPreco": 428.7,
+   "precoEur": 1297
+  },
+  {
+   "x": 2012.5833333333333,
+   "label": "ago. 2012",
+   "valor": 16.17,
+   "iValor": 272.3,
+   "iPreco": 434.4,
+   "precoEur": 1315
+  },
+  {
+   "x": 2012.6666666666667,
+   "label": "set. 2012",
+   "valor": 16.94,
+   "iValor": 285.3,
+   "iPreco": 448.5,
+   "precoEur": 1357
+  },
+  {
+   "x": 2012.75,
+   "label": "out. 2012",
+   "valor": 16.26,
+   "iValor": 273.9,
+   "iPreco": 445,
+   "precoEur": 1347
+  },
+  {
+   "x": 2012.8333333333333,
+   "label": "nov. 2012",
+   "valor": 16.37,
+   "iValor": 275.6,
+   "iPreco": 443.6,
+   "precoEur": 1342
+  },
+  {
+   "x": 2012.9166666666667,
+   "label": "dez. 2012",
+   "valor": 15.51,
+   "iValor": 261.2,
+   "iPreco": 424.4,
+   "precoEur": 1284
+  },
+  {
+   "x": 2013,
+   "label": "jan. 2013",
+   "valor": 15.2,
+   "iValor": 255.9,
+   "iPreco": 415.8,
+   "precoEur": 1258
+  },
+  {
+   "x": 2013.0833333333333,
+   "label": "fev. 2013",
+   "valor": 14.9,
+   "iValor": 251,
+   "iPreco": 402.7,
+   "precoEur": 1219
+  },
+  {
+   "x": 2013.1666666666667,
+   "label": "mar. 2013",
+   "valor": 15.39,
+   "iValor": 259.2,
+   "iPreco": 406.1,
+   "precoEur": 1229
+  },
+  {
+   "x": 2013.25,
+   "label": "abr. 2013",
+   "valor": 13.85,
+   "iValor": 233.3,
+   "iPreco": 377.5,
+   "precoEur": 1142
+  },
+  {
+   "x": 2013.3333333333333,
+   "label": "maio 2013",
+   "valor": 13.33,
+   "iValor": 224.6,
+   "iPreco": 359.9,
+   "precoEur": 1089
+  },
+  {
+   "x": 2013.4166666666667,
+   "label": "jun. 2013",
+   "valor": 11.31,
+   "iValor": 190.5,
+   "iPreco": 336.5,
+   "precoEur": 1018
+  },
+  {
+   "x": 2013.5,
+   "label": "jul. 2013",
+   "valor": 12.33,
+   "iValor": 207.7,
+   "iPreco": 324.9,
+   "precoEur": 983
+  },
+  {
+   "x": 2013.5833333333333,
+   "label": "ago. 2013",
+   "valor": 12.94,
+   "iValor": 217.9,
+   "iPreco": 335.7,
+   "precoEur": 1016
+  },
+  {
+   "x": 2013.6666666666667,
+   "label": "set. 2013",
+   "valor": 12.16,
+   "iValor": 204.9,
+   "iPreco": 334,
+   "precoEur": 1011
+  },
+  {
+   "x": 2013.75,
+   "label": "out. 2013",
+   "valor": 12.02,
+   "iValor": 202.5,
+   "iPreco": 319.2,
+   "precoEur": 966
+  },
+  {
+   "x": 2013.8333333333333,
+   "label": "nov. 2013",
+   "valor": 11.25,
+   "iValor": 189.5,
+   "iPreco": 312.5,
+   "precoEur": 946
+  },
+  {
+   "x": 2013.9166666666667,
+   "label": "dez. 2013",
+   "valor": 10.71,
+   "iValor": 180.4,
+   "iPreco": 294.7,
+   "precoEur": 892
+  },
+  {
+   "x": 2014,
+   "label": "jan. 2014",
+   "valor": 11.34,
+   "iValor": 191,
+   "iPreco": 302,
+   "precoEur": 914
+  },
+  {
+   "x": 2014.0833333333333,
+   "label": "fev. 2014",
+   "valor": 11.82,
+   "iValor": 199.1,
+   "iPreco": 314.5,
+   "precoEur": 952
+  },
+  {
+   "x": 2014.1666666666667,
+   "label": "mar. 2014",
+   "valor": 11.54,
+   "iValor": 194.4,
+   "iPreco": 319.4,
+   "precoEur": 967
+  },
+  {
+   "x": 2014.25,
+   "label": "abr. 2014",
+   "valor": 11.47,
+   "iValor": 193.2,
+   "iPreco": 310.5,
+   "precoEur": 940
+  },
+  {
+   "x": 2014.3333333333333,
+   "label": "maio 2014",
+   "valor": 11.33,
+   "iValor": 190.9,
+   "iPreco": 310.2,
+   "precoEur": 939
+  },
+  {
+   "x": 2014.4166666666667,
+   "label": "jun. 2014",
+   "valor": 11.82,
+   "iValor": 199.1,
+   "iPreco": 311,
+   "precoEur": 941
+  },
+  {
+   "x": 2014.5,
+   "label": "jul. 2014",
+   "valor": 11.9,
+   "iValor": 200.5,
+   "iPreco": 320,
+   "precoEur": 968
+  },
+  {
+   "x": 2014.5833333333333,
+   "label": "ago. 2014",
+   "valor": 11.99,
+   "iValor": 201.9,
+   "iPreco": 321.4,
+   "precoEur": 973
+  },
+  {
+   "x": 2014.6666666666667,
+   "label": "set. 2014",
+   "valor": 11.83,
+   "iValor": 199.2,
+   "iPreco": 316.9,
+   "precoEur": 959
+  },
+  {
+   "x": 2014.75,
+   "label": "out. 2014",
+   "valor": 11.52,
+   "iValor": 194,
+   "iPreco": 318.6,
+   "precoEur": 964
+  },
+  {
+   "x": 2014.8333333333333,
+   "label": "nov. 2014",
+   "valor": 11.67,
+   "iValor": 196.5,
+   "iPreco": 311.3,
+   "precoEur": 942
+  },
+  {
+   "x": 2014.9166666666667,
+   "label": "dez. 2014",
+   "valor": 12.15,
+   "iValor": 204.6,
+   "iPreco": 321.9,
+   "precoEur": 974
+  },
+  {
+   "x": 2015,
+   "label": "jan. 2015",
+   "valor": 13.74,
+   "iValor": 231.5,
+   "iPreco": 355.7,
+   "precoEur": 1076
+  },
+  {
+   "x": 2015.0833333333333,
+   "label": "fev. 2015",
+   "valor": 13.18,
+   "iValor": 222,
+   "iPreco": 357.2,
+   "precoEur": 1081
+  },
+  {
+   "x": 2015.1666666666667,
+   "label": "mar. 2015",
+   "valor": 13.56,
+   "iValor": 228.4,
+   "iPreco": 359.5,
+   "precoEur": 1088
+  },
+  {
+   "x": 2015.25,
+   "label": "abr. 2015",
+   "valor": 13.21,
+   "iValor": 222.4,
+   "iPreco": 367.6,
+   "precoEur": 1112
+  },
+  {
+   "x": 2015.3333333333333,
+   "label": "maio 2015",
+   "valor": 13.34,
+   "iValor": 224.7,
+   "iPreco": 355.4,
+   "precoEur": 1075
+  },
+  {
+   "x": 2015.4166666666667,
+   "label": "jun. 2015",
+   "valor": 12.88,
+   "iValor": 216.9,
+   "iPreco": 348.3,
+   "precoEur": 1054
+  },
+  {
+   "x": 2015.5,
+   "label": "jul. 2015",
+   "valor": 12.11,
+   "iValor": 204,
+   "iPreco": 339,
+   "precoEur": 1026
+  },
+  {
+   "x": 2015.5833333333333,
+   "label": "ago. 2015",
+   "valor": 12.34,
+   "iValor": 207.8,
+   "iPreco": 331.7,
+   "precoEur": 1004
+  },
+  {
+   "x": 2015.6666666666667,
+   "label": "set. 2015",
+   "valor": 12.33,
+   "iValor": 207.6,
+   "iPreco": 331.3,
+   "precoEur": 1003
+  },
+  {
+   "x": 2015.75,
+   "label": "out. 2015",
+   "valor": 12.81,
+   "iValor": 215.8,
+   "iPreco": 340.9,
+   "precoEur": 1032
+  },
+  {
+   "x": 2015.8333333333333,
+   "label": "nov. 2015",
+   "valor": 12.27,
+   "iValor": 206.7,
+   "iPreco": 334.3,
+   "precoEur": 1012
+  },
+  {
+   "x": 2015.9166666666667,
+   "label": "dez. 2015",
+   "valor": 11.97,
+   "iValor": 201.6,
+   "iPreco": 326.9,
+   "precoEur": 989
+  },
+  {
+   "x": 2016,
+   "label": "jan. 2016",
+   "valor": 12.53,
+   "iValor": 211.1,
+   "iPreco": 334.1,
+   "precoEur": 1011
+  },
+  {
+   "x": 2016.0833333333333,
+   "label": "fev. 2016",
+   "valor": 13.94,
+   "iValor": 234.8,
+   "iPreco": 357.5,
+   "precoEur": 1082
+  },
+  {
+   "x": 2016.1666666666667,
+   "label": "mar. 2016",
+   "valor": 13.33,
+   "iValor": 224.5,
+   "iPreco": 370.6,
+   "precoEur": 1122
+  },
+  {
+   "x": 2016.25,
+   "label": "abr. 2016",
+   "valor": 13.74,
+   "iValor": 231.5,
+   "iPreco": 362,
+   "precoEur": 1095
+  },
+  {
+   "x": 2016.3333333333333,
+   "label": "maio 2016",
+   "valor": 13.35,
+   "iValor": 224.8,
+   "iPreco": 368.4,
+   "precoEur": 1115
+  },
+  {
+   "x": 2016.4166666666667,
+   "label": "jun. 2016",
+   "valor": 14.6,
+   "iValor": 245.9,
+   "iPreco": 375.5,
+   "precoEur": 1136
+  },
+  {
+   "x": 2016.5,
+   "label": "jul. 2016",
+   "valor": 14.74,
+   "iValor": 248.3,
+   "iPreco": 399.1,
+   "precoEur": 1208
+  },
+  {
+   "x": 2016.5833333333333,
+   "label": "ago. 2016",
+   "valor": 14.52,
+   "iValor": 244.6,
+   "iPreco": 394.9,
+   "precoEur": 1195
+  },
+  {
+   "x": 2016.6666666666667,
+   "label": "set. 2016",
+   "valor": 14.58,
+   "iValor": 245.6,
+   "iPreco": 391.1,
+   "precoEur": 1184
+  },
+  {
+   "x": 2016.75,
+   "label": "out. 2016",
+   "valor": 14.31,
+   "iValor": 241.1,
+   "iPreco": 379.7,
+   "precoEur": 1149
+  },
+  {
+   "x": 2016.8333333333333,
+   "label": "nov. 2016",
+   "valor": 13.73,
+   "iValor": 231.2,
+   "iPreco": 378.8,
+   "precoEur": 1146
+  },
+  {
+   "x": 2016.9166666666667,
+   "label": "dez. 2016",
+   "valor": 13.5,
+   "iValor": 227.4,
+   "iPreco": 362.6,
+   "precoEur": 1097
+  },
+  {
+   "x": 2017,
+   "label": "jan. 2017",
+   "valor": 13.71,
+   "iValor": 230.9,
+   "iPreco": 371.1,
+   "precoEur": 1123
+  },
+  {
+   "x": 2017.0833333333333,
+   "label": "fev. 2017",
+   "valor": 14.59,
+   "iValor": 245.8,
+   "iPreco": 383.1,
+   "precoEur": 1159
+  },
+  {
+   "x": 2017.1666666666667,
+   "label": "mar. 2017",
+   "valor": 14.28,
+   "iValor": 240.6,
+   "iPreco": 380.7,
+   "precoEur": 1152
+  },
+  {
+   "x": 2017.25,
+   "label": "abr. 2017",
+   "valor": 14.24,
+   "iValor": 239.8,
+   "iPreco": 390.5,
+   "precoEur": 1182
+  },
+  {
+   "x": 2017.3333333333333,
+   "label": "maio 2017",
+   "valor": 13.85,
+   "iValor": 233.3,
+   "iPreco": 372.4,
+   "precoEur": 1127
+  },
+  {
+   "x": 2017.4166666666667,
+   "label": "jun. 2017",
+   "valor": 13.4,
+   "iValor": 225.7,
+   "iPreco": 370.8,
+   "precoEur": 1122
+  },
+  {
+   "x": 2017.5,
+   "label": "jul. 2017",
+   "valor": 13.28,
+   "iValor": 223.7,
+   "iPreco": 355.1,
+   "precoEur": 1075
+  },
+  {
+   "x": 2017.5833333333333,
+   "label": "ago. 2017",
+   "valor": 13.58,
+   "iValor": 228.7,
+   "iPreco": 359.1,
+   "precoEur": 1087
+  },
+  {
+   "x": 2017.6666666666667,
+   "label": "set. 2017",
+   "valor": 13.4,
+   "iValor": 225.7,
+   "iPreco": 364.4,
+   "precoEur": 1103
+  },
+  {
+   "x": 2017.75,
+   "label": "out. 2017",
+   "valor": 13.47,
+   "iValor": 226.8,
+   "iPreco": 359.8,
+   "precoEur": 1089
+  },
+  {
+   "x": 2017.8333333333333,
+   "label": "nov. 2017",
+   "valor": 13.29,
+   "iValor": 223.8,
+   "iPreco": 360.9,
+   "precoEur": 1092
+  },
+  {
+   "x": 2017.9166666666667,
+   "label": "dez. 2017",
+   "valor": 13.3,
+   "iValor": 224.1,
+   "iPreco": 352.9,
+   "precoEur": 1068
+  },
+  {
+   "x": 2018,
+   "label": "jan. 2018",
+   "valor": 13.27,
+   "iValor": 223.4,
+   "iPreco": 360.5,
+   "precoEur": 1091
+  },
+  {
+   "x": 2018.0833333333333,
+   "label": "fev. 2018",
+   "valor": 13.28,
+   "iValor": 223.7,
+   "iPreco": 356.2,
+   "precoEur": 1078
+  },
+  {
+   "x": 2018.1666666666667,
+   "label": "mar. 2018",
+   "valor": 13.23,
+   "iValor": 222.8,
+   "iPreco": 354.9,
+   "precoEur": 1074
+  },
+  {
+   "x": 2018.25,
+   "label": "abr. 2018",
+   "valor": 13.37,
+   "iValor": 225.2,
+   "iPreco": 359.4,
+   "precoEur": 1087
+  },
+  {
+   "x": 2018.3333333333333,
+   "label": "maio 2018",
+   "valor": 13.76,
+   "iValor": 231.8,
+   "iPreco": 364.5,
+   "precoEur": 1103
+  },
+  {
+   "x": 2018.4166666666667,
+   "label": "jun. 2018",
+   "valor": 13.2,
+   "iValor": 222.3,
+   "iPreco": 362.8,
+   "precoEur": 1098
+  },
+  {
+   "x": 2018.5,
+   "label": "jul. 2018",
+   "valor": 12.79,
+   "iValor": 215.4,
+   "iPreco": 350.1,
+   "precoEur": 1059
+  },
+  {
+   "x": 2018.5833333333333,
+   "label": "ago. 2018",
+   "valor": 12.71,
+   "iValor": 214.1,
+   "iPreco": 343.9,
+   "precoEur": 1041
+  },
+  {
+   "x": 2018.6666666666667,
+   "label": "set. 2018",
+   "valor": 12.57,
+   "iValor": 211.7,
+   "iPreco": 339.6,
+   "precoEur": 1028
+  },
+  {
+   "x": 2018.75,
+   "label": "out. 2018",
+   "valor": 13.2,
+   "iValor": 222.4,
+   "iPreco": 349.6,
+   "precoEur": 1058
+  },
+  {
+   "x": 2018.8333333333333,
+   "label": "nov. 2018",
+   "valor": 13.21,
+   "iValor": 222.6,
+   "iPreco": 355,
+   "precoEur": 1074
+  },
+  {
+   "x": 2018.9166666666667,
+   "label": "dez. 2018",
+   "valor": 13.79,
+   "iValor": 232.2,
+   "iPreco": 362.9,
+   "precoEur": 1098
+  },
+  {
+   "x": 2019,
+   "label": "jan. 2019",
+   "valor": 14.17,
+   "iValor": 238.6,
+   "iPreco": 374,
+   "precoEur": 1132
+  },
+  {
+   "x": 2019.0833333333333,
+   "label": "fev. 2019",
+   "valor": 14.28,
+   "iValor": 240.5,
+   "iPreco": 384.3,
+   "precoEur": 1163
+  },
+  {
+   "x": 2019.1666666666667,
+   "label": "mar. 2019",
+   "valor": 14.22,
+   "iValor": 239.6,
+   "iPreco": 380.4,
+   "precoEur": 1151
+  },
+  {
+   "x": 2019.25,
+   "label": "abr. 2019",
+   "valor": 14.09,
+   "iValor": 237.3,
+   "iPreco": 378.2,
+   "precoEur": 1144
+  },
+  {
+   "x": 2019.3333333333333,
+   "label": "maio 2019",
+   "valor": 14.32,
+   "iValor": 241.2,
+   "iPreco": 379.4,
+   "precoEur": 1148
+  },
+  {
+   "x": 2019.4166666666667,
+   "label": "jun. 2019",
+   "valor": 15.28,
+   "iValor": 257.3,
+   "iPreco": 397.7,
+   "precoEur": 1203
+  },
+  {
+   "x": 2019.5,
+   "label": "jul. 2019",
+   "valor": 15.81,
+   "iValor": 266.3,
+   "iPreco": 416.2,
+   "precoEur": 1260
+  },
+  {
+   "x": 2019.5833333333333,
+   "label": "ago. 2019",
+   "valor": 17.01,
+   "iValor": 286.5,
+   "iPreco": 445.5,
+   "precoEur": 1348
+  },
+  {
+   "x": 2019.6666666666667,
+   "label": "set. 2019",
+   "valor": 16.77,
+   "iValor": 282.5,
+   "iPreco": 453.8,
+   "precoEur": 1373
+  },
+  {
+   "x": 2019.75,
+   "label": "out. 2019",
+   "valor": 16.62,
+   "iValor": 280,
+   "iPreco": 447,
+   "precoEur": 1353
+  },
+  {
+   "x": 2019.8333333333333,
+   "label": "nov. 2019",
+   "valor": 16.28,
+   "iValor": 274.2,
+   "iPreco": 439.9,
+   "precoEur": 1331
+  },
+  {
+   "x": 2019.9166666666667,
+   "label": "dez. 2019",
+   "valor": 16.65,
+   "iValor": 280.5,
+   "iPreco": 439.8,
+   "precoEur": 1331
+  },
+  {
+   "x": 2020,
+   "label": "jan. 2020",
+   "valor": 17.6,
+   "iValor": 296.4,
+   "iPreco": 464.7,
+   "precoEur": 1406
+  },
+  {
+   "x": 2020.0833333333333,
+   "label": "fev. 2020",
+   "valor": 18.17,
+   "iValor": 306,
+   "iPreco": 483.9,
+   "precoEur": 1464
+  },
+  {
+   "x": 2020.1666666666667,
+   "label": "mar. 2020",
+   "valor": 18.04,
+   "iValor": 303.9,
+   "iPreco": 475.5,
+   "precoEur": 1439
+  },
+  {
+   "x": 2020.25,
+   "label": "abr. 2020",
+   "valor": 19.37,
+   "iValor": 326.3,
+   "iPreco": 512,
+   "precoEur": 1549
+  },
+  {
+   "x": 2020.3333333333333,
+   "label": "maio 2020",
+   "valor": 19.08,
+   "iValor": 321.4,
+   "iPreco": 520.1,
+   "precoEur": 1574
+  },
+  {
+   "x": 2020.4166666666667,
+   "label": "jun. 2020",
+   "valor": 19.42,
+   "iValor": 327.1,
+   "iPreco": 508.5,
+   "precoEur": 1539
+  },
+  {
+   "x": 2020.5,
+   "label": "jul. 2020",
+   "valor": 20.52,
+   "iValor": 345.7,
+   "iPreco": 532.5,
+   "precoEur": 1611
+  },
+  {
+   "x": 2020.5833333333333,
+   "label": "ago. 2020",
+   "valor": 20.25,
+   "iValor": 341,
+   "iPreco": 550.1,
+   "precoEur": 1665
+  },
+  {
+   "x": 2020.6666666666667,
+   "label": "set. 2020",
+   "valor": 19.79,
+   "iValor": 333.4,
+   "iPreco": 538.6,
+   "precoEur": 1630
+  },
+  {
+   "x": 2020.75,
+   "label": "out. 2020",
+   "valor": 19.85,
+   "iValor": 334.2,
+   "iPreco": 533.2,
+   "precoEur": 1614
+  },
+  {
+   "x": 2020.8333333333333,
+   "label": "nov. 2020",
+   "valor": 18.17,
+   "iValor": 306.1,
+   "iPreco": 520.9,
+   "precoEur": 1576
+  },
+  {
+   "x": 2020.9166666666667,
+   "label": "dez. 2020",
+   "valor": 18.99,
+   "iValor": 319.8,
+   "iPreco": 504.5,
+   "precoEur": 1527
+  },
+  {
+   "x": 2021,
+   "label": "jan. 2021",
+   "valor": 18.94,
+   "iValor": 319,
+   "iPreco": 506.9,
+   "precoEur": 1534
+  },
+  {
+   "x": 2021.0833333333333,
+   "label": "fev. 2021",
+   "valor": 17.9,
+   "iValor": 301.4,
+   "iPreco": 493.9,
+   "precoEur": 1494
+  },
+  {
+   "x": 2021.1666666666667,
+   "label": "mar. 2021",
+   "valor": 17.67,
+   "iValor": 297.6,
+   "iPreco": 477.1,
+   "precoEur": 1444
+  },
+  {
+   "x": 2021.25,
+   "label": "abr. 2021",
+   "valor": 18,
+   "iValor": 303.1,
+   "iPreco": 485.5,
+   "precoEur": 1469
+  },
+  {
+   "x": 2021.3333333333333,
+   "label": "maio 2021",
+   "valor": 19.21,
+   "iValor": 323.5,
+   "iPreco": 503.3,
+   "precoEur": 1523
+  },
+  {
+   "x": 2021.4166666666667,
+   "label": "jun. 2021",
+   "valor": 18.22,
+   "iValor": 306.9,
+   "iPreco": 503.3,
+   "precoEur": 1523
+  },
+  {
+   "x": 2021.5,
+   "label": "jul. 2021",
+   "valor": 18.91,
+   "iValor": 318.4,
+   "iPreco": 505.4,
+   "precoEur": 1529
+  },
+  {
+   "x": 2021.5833333333333,
+   "label": "ago. 2021",
+   "valor": 18.85,
+   "iValor": 317.5,
+   "iPreco": 501.1,
+   "precoEur": 1516
+  },
+  {
+   "x": 2021.6666666666667,
+   "label": "set. 2021",
+   "valor": 18.33,
+   "iValor": 308.7,
+   "iPreco": 498.4,
+   "precoEur": 1508
+  },
+  {
+   "x": 2021.75,
+   "label": "out. 2021",
+   "valor": 18.87,
+   "iValor": 317.8,
+   "iPreco": 506.2,
+   "precoEur": 1532
+  },
+  {
+   "x": 2021.8333333333333,
+   "label": "nov. 2021",
+   "valor": 19.41,
+   "iValor": 327,
+   "iPreco": 527.5,
+   "precoEur": 1596
+  },
+  {
+   "x": 2021.9166666666667,
+   "label": "dez. 2021",
+   "valor": 19.8,
+   "iValor": 333.4,
+   "iPreco": 523.3,
+   "precoEur": 1584
+  },
+  {
+   "x": 2022,
+   "label": "jan. 2022",
+   "valor": 19.74,
+   "iValor": 332.5,
+   "iPreco": 530.4,
+   "precoEur": 1605
+  },
+  {
+   "x": 2022.0833333333333,
+   "label": "fev. 2022",
+   "valor": 20.99,
+   "iValor": 353.5,
+   "iPreco": 540.8,
+   "precoEur": 1636
+  },
+  {
+   "x": 2022.1666666666667,
+   "label": "mar. 2022",
+   "valor": 21.39,
+   "iValor": 360.2,
+   "iPreco": 584.2,
+   "precoEur": 1768
+  },
+  {
+   "x": 2022.25,
+   "label": "abr. 2022",
+   "valor": 22.36,
+   "iValor": 376.7,
+   "iPreco": 591.6,
+   "precoEur": 1790
+  },
+  {
+   "x": 2022.3333333333333,
+   "label": "maio 2022",
+   "valor": 21.26,
+   "iValor": 358.1,
+   "iPreco": 577.6,
+   "precoEur": 1748
+  },
+  {
+   "x": 2022.4166666666667,
+   "label": "jun. 2022",
+   "valor": 21.39,
+   "iValor": 360.2,
+   "iPreco": 574.5,
+   "precoEur": 1739
+  },
+  {
+   "x": 2022.5,
+   "label": "jul. 2022",
+   "valor": 21.2,
+   "iValor": 357.1,
+   "iPreco": 562.6,
+   "precoEur": 1703
+  },
+  {
+   "x": 2022.5833333333333,
+   "label": "ago. 2022",
+   "valor": 21.07,
+   "iValor": 354.9,
+   "iPreco": 575.9,
+   "precoEur": 1743
+  },
+  {
+   "x": 2022.6666666666667,
+   "label": "set. 2022",
+   "valor": 20.98,
+   "iValor": 353.4,
+   "iPreco": 560.9,
+   "precoEur": 1697
+  },
+  {
+   "x": 2022.75,
+   "label": "out. 2022",
+   "valor": 20.31,
+   "iValor": 342,
+   "iPreco": 559.6,
+   "precoEur": 1693
+  },
+  {
+   "x": 2022.8333333333333,
+   "label": "nov. 2022",
+   "valor": 20.87,
+   "iValor": 351.5,
+   "iPreco": 558.8,
+   "precoEur": 1691
+  },
+  {
+   "x": 2022.9166666666667,
+   "label": "dez. 2022",
+   "valor": 20.99,
+   "iValor": 353.4,
+   "iPreco": 561.1,
+   "precoEur": 1698
+  },
+  {
+   "x": 2023,
+   "label": "jan. 2023",
+   "valor": 21.67,
+   "iValor": 365,
+   "iPreco": 582.4,
+   "precoEur": 1762
+  },
+  {
+   "x": 2023.0833333333333,
+   "label": "fev. 2023",
+   "valor": 20.96,
+   "iValor": 352.9,
+   "iPreco": 572.1,
+   "precoEur": 1731
+  },
+  {
+   "x": 2023.1666666666667,
+   "label": "mar. 2023",
+   "valor": 22.4,
+   "iValor": 377.2,
+   "iPreco": 590.5,
+   "precoEur": 1787
+  },
+  {
+   "x": 2023.25,
+   "label": "abr. 2023",
+   "valor": 22.2,
+   "iValor": 374,
+   "iPreco": 602.6,
+   "precoEur": 1823
+  },
+  {
+   "x": 2023.3333333333333,
+   "label": "maio 2023",
+   "valor": 22.59,
+   "iValor": 380.4,
+   "iPreco": 605.7,
+   "precoEur": 1833
+  },
+  {
+   "x": 2023.4166666666667,
+   "label": "jun. 2023",
+   "valor": 21.57,
+   "iValor": 363.3,
+   "iPreco": 592.3,
+   "precoEur": 1792
+  },
+  {
+   "x": 2023.5,
+   "label": "jul. 2023",
+   "valor": 21.85,
+   "iValor": 368,
+   "iPreco": 583,
+   "precoEur": 1764
+  },
+  {
+   "x": 2023.5833333333333,
+   "label": "ago. 2023",
+   "valor": 22.02,
+   "iValor": 370.8,
+   "iPreco": 581.3,
+   "precoEur": 1759
+  },
+  {
+   "x": 2023.6666666666667,
+   "label": "set. 2023",
+   "valor": 21.71,
+   "iValor": 365.6,
+   "iPreco": 592.6,
+   "precoEur": 1793
+  },
+  {
+   "x": 2023.75,
+   "label": "out. 2023",
+   "valor": 23.13,
+   "iValor": 389.5,
+   "iPreco": 599.4,
+   "precoEur": 1814
+  },
+  {
+   "x": 2023.8333333333333,
+   "label": "nov. 2023",
+   "valor": 22.96,
+   "iValor": 386.7,
+   "iPreco": 606.6,
+   "precoEur": 1836
+  },
+  {
+   "x": 2023.9166666666667,
+   "label": "dez. 2023",
+   "valor": 22.98,
+   "iValor": 387,
+   "iPreco": 614.1,
+   "precoEur": 1858
+  },
+  {
+   "x": 2024,
+   "label": "jan. 2024",
+   "valor": 23.13,
+   "iValor": 389.5,
+   "iPreco": 616.4,
+   "precoEur": 1865
+  },
+  {
+   "x": 2024.0833333333333,
+   "label": "fev. 2024",
+   "valor": 23.08,
+   "iValor": 388.7,
+   "iPreco": 619.3,
+   "precoEur": 1874
+  },
+  {
+   "x": 2024.1666666666667,
+   "label": "mar. 2024",
+   "valor": 25.18,
+   "iValor": 424,
+   "iPreco": 655.9,
+   "precoEur": 1985
+  },
+  {
+   "x": 2024.25,
+   "label": "abr. 2024",
+   "valor": 26.53,
+   "iValor": 446.9,
+   "iPreco": 718,
+   "precoEur": 2173
+  },
+  {
+   "x": 2024.3333333333333,
+   "label": "maio 2024",
+   "valor": 26.57,
+   "iValor": 447.5,
+   "iPreco": 718.6,
+   "precoEur": 2174
+  },
+  {
+   "x": 2024.4166666666667,
+   "label": "jun. 2024",
+   "valor": 26.82,
+   "iValor": 451.7,
+   "iPreco": 714.4,
+   "precoEur": 2162
+  },
+  {
+   "x": 2024.5,
+   "label": "jul. 2024",
+   "valor": 27.47,
+   "iValor": 462.6,
+   "iPreco": 730.8,
+   "precoEur": 2211
+  },
+  {
+   "x": 2024.5833333333333,
+   "label": "ago. 2024",
+   "valor": 27.97,
+   "iValor": 471.1,
+   "iPreco": 741.2,
+   "precoEur": 2243
+  },
+  {
+   "x": 2024.6666666666667,
+   "label": "set. 2024",
+   "valor": 29.03,
+   "iValor": 489,
+   "iPreco": 765,
+   "precoEur": 2315
+  },
+  {
+   "x": 2024.75,
+   "label": "out. 2024",
+   "valor": 31.3,
+   "iValor": 527.2,
+   "iPreco": 815.2,
+   "precoEur": 2467
+  },
+  {
+   "x": 2024.8333333333333,
+   "label": "nov. 2024",
+   "valor": 31,
+   "iValor": 522,
+   "iPreco": 824.1,
+   "precoEur": 2494
+  },
+  {
+   "x": 2024.9166666666667,
+   "label": "dez. 2024",
+   "valor": 30.9,
+   "iValor": 520.3,
+   "iPreco": 835,
+   "precoEur": 2527
+  },
+  {
+   "x": 2025,
+   "label": "jan. 2025",
+   "valor": 33.2,
+   "iValor": 559.2,
+   "iPreco": 864.9,
+   "precoEur": 2617
+  },
+  {
+   "x": 2025.0833333333333,
+   "label": "fev. 2025",
+   "valor": 33.79,
+   "iValor": 569.1,
+   "iPreco": 918.7,
+   "precoEur": 2780
+  },
+  {
+   "x": 2025.1666666666667,
+   "label": "mar. 2025",
+   "valor": 35.5,
+   "iValor": 597.9,
+   "iPreco": 912.1,
+   "precoEur": 2760
+  },
+  {
+   "x": 2025.25,
+   "label": "abr. 2025",
+   "valor": 35.42,
+   "iValor": 596.6,
+   "iPreco": 948.3,
+   "precoEur": 2870
+  },
+  {
+   "x": 2025.3333333333333,
+   "label": "maio 2025",
+   "valor": 35.69,
+   "iValor": 601.1,
+   "iPreco": 969.6,
+   "precoEur": 2934
+  },
+  {
+   "x": 2025.4166666666667,
+   "label": "jun. 2025",
+   "valor": 34.45,
+   "iValor": 580.2,
+   "iPreco": 962.2,
+   "precoEur": 2912
+  },
+  {
+   "x": 2025.5,
+   "label": "jul. 2025",
+   "valor": 35.53,
+   "iValor": 598.3,
+   "iPreco": 945.2,
+   "precoEur": 2860
+  },
+  {
+   "x": 2025.5833333333333,
+   "label": "ago. 2025",
+   "valor": 35.98,
+   "iValor": 606,
+   "iPreco": 956.9,
+   "precoEur": 2896
+  },
+  {
+   "x": 2025.6666666666667,
+   "label": "set. 2025",
+   "valor": 39.98,
+   "iValor": 673.3,
+   "iPreco": 1033.2,
+   "precoEur": 3126
+  },
+  {
+   "x": 2025.75,
+   "label": "out. 2025",
+   "valor": 42.91,
+   "iValor": 722.6,
+   "iPreco": 1153,
+   "precoEur": 3489
+  },
+  {
+   "x": 2025.8333333333333,
+   "label": "nov. 2025",
+   "valor": 44.41,
+   "iValor": 748,
+   "iPreco": 1168.3,
+   "precoEur": 3535
+  },
+  {
+   "x": 2025.9166666666667,
+   "label": "dez. 2025",
+   "valor": 45.14,
+   "iValor": 760.3,
+   "iPreco": 1216.1,
+   "precoEur": 3680
+  },
+  {
+   "x": 2026,
+   "label": "jan. 2026",
+   "valor": 52.45,
+   "iValor": 883.4,
+   "iPreco": 1338.1,
+   "precoEur": 4049
+  },
+  {
+   "x": 2026.0833333333333,
+   "label": "fev. 2026",
+   "valor": 54.31,
+   "iValor": 914.7,
+   "iPreco": 1403,
+   "precoEur": 4246
+  },
+  {
+   "x": 2026.1666666666667,
+   "label": "mar. 2026",
+   "valor": 49.13,
+   "iValor": 827.5,
+   "iPreco": 1388.4,
+   "precoEur": 4201
+  },
+  {
+   "x": 2026.25,
+   "label": "abr. 2026",
+   "valor": 48.69,
+   "iValor": 820.1,
+   "iPreco": 1332.7,
+   "precoEur": 4033
+  },
+  {
+   "x": 2026.3333333333333,
+   "label": "maio 2026",
+   "valor": 47.87,
+   "iValor": 806.2,
+   "iPreco": 1298.6,
+   "precoEur": 3930
+  },
+  {
+   "x": 2026.4166666666667,
+   "label": "jun. 2026",
+   "valor": 43.5,
+   "iValor": 732.6,
+   "iPreco": 1213,
+   "precoEur": 3671
+  },
+  {
+   "x": 2026.5,
+   "label": "jul. 2026",
+   "valor": 43.46,
+   "iValor": 732,
+   "iPreco": 1178.9,
+   "precoEur": 3567
+  },
+  {
+   "x": 2026.5833333333333,
+   "label": "ago. 2026",
+   "valor": 47.29,
+   "iValor": 796.4,
+   "iPreco": 1257.3,
+   "precoEur": 3805
+  },
+  {
+   "x": 2026.6666666666667,
+   "label": "set. 2026",
+   "valor": 45.38,
+   "iValor": 764.4,
+   "iPreco": 1239.7,
+   "precoEur": 3751
+  },
+  {
+   "x": 2026.75,
+   "label": "out. 2026",
+   "valor": 43.4,
+   "iValor": 730.9,
+   "iPreco": 1211,
+   "precoEur": 3665
+  },
+  {
+   "x": 2026.8333333333333,
+   "label": "nov. 2026",
+   "valor": 41.18,
+   "iValor": 693.6,
+   "iPreco": 1141.2,
+   "precoEur": 3454
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 2001,
+   "max": 2026.8333333333333,
+   "ticks": [
+    2001,
+    2005,
+    2010,
+    2015,
+    2020,
+    2026
+   ],
+   "tableLabel": "Mês"
+  },
+  "y": {
+   "label": "Valor das reservas de ouro do Banco de Portugal (mil milhões de euros)",
+   "suffix": " mil M€",
+   "decimals": 1,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 60,
+   "linTicks": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60
+   ]
+  },
+  "series": [
+   {
+    "key": "valor",
+    "label": "Valor das reservas de ouro",
+    "short": "Ouro",
+    "color": "--accent",
+    "width": 3
+   }
+  ],
+  "dots": false,
+  "labelMargin": [
+   64,
+   120
+  ],
+  "shortEndLabels": true,
+  "views": [
+   {
+    "id": "valor",
+    "label": "Mil milhões de euros",
+    "y": {
+     "label": "Valor das reservas de ouro do Banco de Portugal (mil milhões de euros)",
+     "suffix": " mil M€",
+     "decimals": 1,
+     "logDefault": false,
+     "linMin": 0,
+     "linMax": 60,
+     "linTicks": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60
+     ]
+    },
+    "series": [
+     {
+      "key": "valor",
+      "label": "Valor das reservas de ouro",
+      "short": "Ouro",
+      "color": "--accent",
+      "width": 3
+     }
+    ],
+    "scaleToggle": false,
+    "annotations": [
+     {
+      "x": 2026.0833333333333,
+      "key": "valor",
+      "text": "fev. 2026: 54,3 mil M€",
+      "short": "54,3",
+      "anchor": "end",
+      "dx": -8,
+      "dy": -4
+     },
+     {
+      "x": 2001,
+      "key": "valor",
+      "text": "jan. 2001: 5,6 mil M€",
+      "short": "5,6",
+      "anchor": "start",
+      "dx": 6,
+      "dy": -12
+     }
+    ],
+    "howToRead": "Valor de mercado do ouro detido pelo Banco de Portugal no fim de cada mês, em euros correntes. A alternativa «Índice» compara-o com o preço do ouro em euros."
+   },
+   {
+    "id": "indice",
+    "label": "Índice: valor e preço",
+    "y": {
+     "label": "Valor das reservas de ouro do Banco de Portugal e preço do ouro em euros (índice, média de 2001 = 100)",
+     "suffix": "",
+     "decimals": 0,
+     "logDefault": false,
+     "linMin": 0,
+     "linMax": 1500,
+     "linTicks": [
+      0,
+      300,
+      600,
+      900,
+      1200,
+      1500
+     ],
+     "logMin": 80,
+     "logMax": 1500,
+     "logTicks": [
+      100,
+      200,
+      400,
+      800
+     ]
+    },
+    "series": [
+     {
+      "key": "iValor",
+      "label": "Valor das reservas do Banco de Portugal",
+      "short": "Reservas",
+      "color": "--accent",
+      "width": 3
+     },
+     {
+      "key": "iPreco",
+      "label": "Preço do ouro em euros (média do mês)",
+      "short": "Preço",
+      "color": "--accent-2",
+      "width": 1.8,
+      "dash": true
+     }
+    ],
+    "scaleToggle": true,
+    "refLine": {
+     "value": 100,
+     "label": "Média de 2001",
+     "short": "2001"
+    },
+    "howToRead": "As duas linhas partem da mesma base: a média de 2001 vale 100. Se a quantidade de ouro não mudasse, as duas linhas andariam juntas. A distância entre elas vem sobretudo das vendas do início da década, que reduziram a quantidade; as pequenas oscilações vêm de o valor ser medido no fim do mês e o preço ser a média do mês."
+   }
+  ]
+ },
+ "summary": {
+  "jan2001": 5.6,
+  "dez2015": 12,
+  "dez2024": 30.9,
+  "dez2025": 45.1,
+  "peakLabel": "fev. 2026",
+  "peak": 54.3,
+  "last": 41.2,
+  "lastLabel": "nov. 2026",
+  "multPeak": 9.7,
+  "multLast": 7.4,
+  "fallFromPeak": 24.2,
+  "rise2025": 46.1,
+  "iValorLast": 693.6,
+  "iPrecoLast": 1141.2,
+  "iValorPeak": 914.7,
+  "priceEurJan2001": 282,
+  "priceEurFeb2026": 4246,
+  "priceEurNov2026": 3454,
+  "priceFallFromFeb": 18.7,
+  "corrMonthly": 0.66,
+  "fxUpdated": "2026-12-05T11:00:00+0100",
+  "priceEurMaxMonth": "2026-02",
+  "priceUsdMaxMonth": "2026-02",
+  "priceUsdFeb2026": 5020,
+  "priceUsdNov2026": 3821,
+  "tons2001": 618,
+  "tons2006": 387,
+  "tonsDecMin2007_2025": 374,
+  "tonsDecMax2007_2025": 394,
+  "tonsDecAvg2007_2025": 384
+ }
+}
