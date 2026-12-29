@@ -1,8 +1,95 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-28T07:43:43.909Z",
- "latest": "2026-12-28",
+ "updated": "2026-12-29T07:34:52.974Z",
+ "latest": "2026-12-29",
  "editions": [
+  {
+   "date": "2026-12-29",
+   "number": 41,
+   "lead": "alimentos-precos-produto-portugal-2019-2026",
+   "opening": "Quatro histórias para fechar dezembro: os alimentos que mais subiram desde 2019, o euro que perdeu terreno face ao dólar e ao yuan, a neve que se perde no verão do hemisfério norte e as famílias portuguesas, que pouparam como não faziam há duas décadas.",
+   "pieces": [
+    {
+     "id": "alimentos-precos-produto-portugal-2019-2026",
+     "title": "Em novembro, os ovos custavam em Portugal mais 90% do que em 2019 e a carne de vaca mais 82%. O vinho, mais 7%",
+     "kind": "atualidade",
+     "theme": "portugal",
+     "themeLabel": "Portugal",
+     "vizType": "barras",
+     "vizLabel": "Barras por produto · Portugal ⇄ Espanha · ordenação alternável",
+     "interactive": true,
+     "question": "Que alimentos mais subiram desde antes da pandemia, e quais quase não mexeram?",
+     "finding": "Entre novembro de 2019 e novembro de 2026, os preços da alimentação no consumidor subiram 40,7% em Portugal. Os ovos subiram 90,1%, a carne de bovino 81,7% e a de ovino e caprino 78,6%. No outro extremo, o vinho subiu 7,0%, a cerveja 8,7% e os iogurtes 11,4%, e os frutos de casca rija ficaram 0,5% mais baratos.",
+     "period": "novembro de 2019 a novembro de 2026 (mensal)",
+     "dataset": "alimentos-precos-produto-portugal-2019-2026",
+     "sourceNames": [
+      "Eurostat — Food price monitoring tool (prc_fpmt_m), índice harmonizado de preços no consumidor (HICP), 2025 = 100, COICOP 2018, Portugal, Espanha e UE27, atualizado a 22-12-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "euro-moedas-2025-2026",
+     "title": "Em 2026, o euro perdeu 9,1% face ao dólar e 13,3% face ao yuan. Desceu face a 21 de 29 moedas",
+     "kind": "atualidade",
+     "theme": "economia",
+     "themeLabel": "Economia e mercados",
+     "vizType": "barras",
+     "vizLabel": "Barras por moeda · 2026 ⇄ 2025 · ordenação alternável",
+     "interactive": true,
+     "question": "Quanto valeu o euro em 2026 face às outras moedas, e como compara com 2025?",
+     "finding": "A 28 de dezembro, um euro valia 1,0677 dólares, o valor mais baixo de 2026 e menos 9,1% do que no fim de 2025 (1,175). Em 2025, tinha subido 13,1%. O euro desceu face a 21 das 29 moedas com taxa de referência do BCE; as maiores perdas foram face ao won sul-coreano (−15,7%) e ao yuan chinês (−13,3%).",
+     "period": "31 de dezembro de 2024 a 28 de dezembro de 2026 (diário)",
+     "dataset": "euro-moedas-2025-2026",
+     "sourceNames": [
+      "Banco Central Europeu — Data Portal, taxas de câmbio de referência do euro (EXR, séries diárias D.<moeda>.EUR.SP00.A), até 28-12-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "neve-hemisferio-norte-1972-2025",
+     "title": "Em junho e julho, a neve no hemisfério norte cobre pouco mais de metade da área de 1972–1981",
+     "kind": "descoberta",
+     "theme": "ambiente",
+     "themeLabel": "Ambiente e clima",
+     "vizType": "colunas",
+     "vizLabel": "Colunas por mês · % ⇄ milhões de km²",
+     "interactive": true,
+     "question": "A neve está a desaparecer do hemisfério norte em todas as estações do ano?",
+     "finding": "Na média de 2016–2025, a neve cobriu em junho 6,54 milhões de km² do hemisfério norte, contra 12,31 milhões em 1972–1981: menos 46,9%. Em julho, a descida foi de 48,9%; em maio, de 18,7%. Em outubro e novembro, pelo contrário, a área subiu 9,3% e 10,6%. Na média do ano, a descida foi de 4,3%.",
+     "period": "médias de 1972–1981 e de 2016–2025, por mês",
+     "dataset": "neve-hemisferio-norte-1972-2025",
+     "sourceNames": [
+      "Rutgers University Global Snow Lab — Area of Snow Extent, Northern Hemisphere (Robinson, Estilow e NOAA CDR Program, 2012, doi:10.7289/V5N014G9), CC BY 4.0",
+      "Our World in Data — catálogo de dados, snow_cover_extent (cópia secundária, recolhida a 2026-12-10)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "poupanca-familias-portugal-1995-2025",
+     "title": "Em 2024, as famílias portuguesas pouparam 12,9% do rendimento, a mais alta desde 2002. Em 2019, 7%",
+     "kind": "descoberta",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "linha",
+     "vizLabel": "Linhas anuais com cursor",
+     "interactive": true,
+     "question": "As famílias portuguesas voltaram a poupar, ou foi só um efeito da pandemia?",
+     "finding": "A taxa de poupança bruta das famílias portuguesas chegou a 12,9% do rendimento disponível em 2024, a mais alta desde 2002, quando foi de 13,0%, e acima dos 12,1% de 2020. Em 2025, segundo o valor provisório, ficou em 12,3%. Em 2019 era de 7,0%, menos 5,2 pontos do que na UE; em 2025, a distância encolheu para 2,0 pontos.",
+     "period": "1995 a 2025 (anual; 2025 provisório para Portugal)",
+     "dataset": "poupanca-familias-portugal-1995-2025",
+     "sourceNames": [
+      "Eurostat — Key indicators for sector accounts, annual data (nasa_10_ki), taxa de poupança bruta das famílias (SRG_S14_S15), atualizado a 16-11-2026"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "paradoxo-do-aniversario",
+    "title": "O paradoxo do aniversário",
+    "axis": "pensamento",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-28",
    "number": 40,

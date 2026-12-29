@@ -1,0 +1,215 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-29",
+ "number": 41,
+ "status": "publicada",
+ "opening": "Quatro histórias para fechar dezembro: os alimentos que mais subiram desde 2019, o euro que perdeu terreno face ao dólar e ao yuan, a neve que se perde no verão do hemisfério norte e as famílias portuguesas, que pouparam como não faziam há duas décadas.",
+ "lead": "alimentos-precos-produto-portugal-2019-2026",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. Das cerca de 15 candidatas avaliadas, nenhuma quinta juntava dados verificáveis, licença aberta e um tema que não repetisse as últimas semanas: as perguntas no Stack Overflow depois do ChatGPT (data.stackexchange.com e archive.org recusados pelo proxy), a precipitação em Portugal em 2026 (adiada para não haver duas peças de clima), os preços da carne de bovino ao produtor (valores mensais imputados pelo Eurostat e forma igual à do cacau de 25-12), os lançamentos orbitais de 2026 (ano por fechar), o desemprego jovem (sem descoberta nova), o índice regional de rendas do Eurostat (variações quase iguais em todas as regiões portuguesas), as leis sobre touradas (dados escassos) e conjuntos excluídos por licença (YouGov, CC BY-NC; Pew; World Happiness Report; custos de transporte da OCDE de 2007, sem licença indicada).",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas, três peças e a Chave depois de correções obrigatórias. Euro: frase do câmbio entre o dólar e o yuan. Alimentos: título do gráfico, bebidas fora do total e «ovino e caprino». Poupança: «em Espanha» e frase causal sobre os confinamentos. Chave: frase sem fonte sobre o que as pessoas apostam.",
+  "Mistura da edição: 2 peças de atualidade (preços dos alimentos, Eurostat atualizado a 22-12; euro, taxas do BCE até 28-12) e 2 de descoberta (neve no hemisfério norte; poupança das famílias). Comparações oficiais «Portugal e a Europa»: duas (alimentos com Espanha; poupança com a UE). Fonte fora da estatística oficial: Rutgers University Global Snow Lab (neve). Sem Portugal como ângulo principal: euro e neve. Tipos de gráfico: barras (2), colunas (1), linhas (1). O renderizador columns passou a pôr fora da barra os rótulos de valores negativos curtos e aceita valueLabelsNarrow: false para os esconder em ecrãs estreitos.",
+  "Acesso: no net-check falharam a API do INE (ligação reiniciada) e o OSF (403). Domínios recusados que fizeram falta: data.stackexchange.com e archive.org (candidata do Stack Overflow, rejeitada), climate.rutgers.edu (original da série da neve; usou-se a cópia da OWID) e, para a Chave do Dia, en.wikipedia.org, www.tandfonline.com, marilynvossavant.com, oeis.org e mathworld.wolfram.com (o tema inicial, o problema de Monty Hall, foi trocado pelo paradoxo do aniversário porque as fontes originais não abriram)."
+ ],
+ "pieces": [
+  {
+   "id": "alimentos-precos-produto-portugal-2019-2026",
+   "slug": "alimentos-precos-produto-portugal-2019-2026",
+   "kind": "atualidade",
+   "theme": "portugal",
+   "themeLabel": "Portugal",
+   "vizType": "barras",
+   "vizLabel": "Barras por produto · Portugal ⇄ Espanha · ordenação alternável",
+   "interactive": true,
+   "title": "Em novembro, os ovos custavam em Portugal mais 90% do que em 2019 e a carne de vaca mais 82%. O vinho, mais 7%",
+   "question": "Que alimentos mais subiram desde antes da pandemia, e quais quase não mexeram?",
+   "finding": "Entre novembro de 2019 e novembro de 2026, os preços da alimentação no consumidor subiram 40,7% em Portugal. Os ovos subiram 90,1%, a carne de bovino 81,7% e a de ovino e caprino 78,6%. No outro extremo, o vinho subiu 7,0%, a cerveja 8,7% e os iogurtes 11,4%, e os frutos de casca rija ficaram 0,5% mais baratos.",
+   "context": "O Eurostat atualizou a 22 de dezembro a sua ferramenta de monitorização dos preços dos alimentos, com dados até novembro de 2026, que separa o índice harmonizado de preços no consumidor em dezenas de produtos. Comparar novembro com novembro evita confundir subidas com oscilações sazonais, como as da fruta ou do peixe. Em sete anos, a alimentação subiu 40,7% em Portugal, 40,1% em Espanha e 39,6% na UE.",
+   "interpretation": "A média esconde distâncias grandes: metade dos 28 produtos subiu mais do que o conjunto. No topo estão produtos de origem animal, como os ovos e a carne de vaca e a de ovino e caprino, também em Espanha, onde os ovos subiram 89,9%. O índice mede preços, não causas: não diz que parte da subida vem dos custos de produção e que parte das margens ao longo da cadeia.",
+   "chart": {
+    "type": "bars",
+    "dataset": "alimentos-precos-produto-portugal-2019-2026"
+   },
+   "period": "novembro de 2019 a novembro de 2026 (mensal)",
+   "unit": "%",
+   "chartTitle": "Variação dos preços no consumidor de alimentos e bebidas, por produto, em Portugal e em Espanha (%)",
+   "sources": [
+    {
+     "name": "Eurostat — Food price monitoring tool (prc_fpmt_m), índice harmonizado de preços no consumidor (HICP), 2025 = 100, COICOP 2018, Portugal, Espanha e UE27, atualizado a 22-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_fpmt_m/default/table",
+     "accessed": "2026-12-29"
+    }
+   ],
+   "method": [
+    "Variação entre o índice de novembro de 2026 e o de novembro de 2019 de cada produto (base 2025 = 100), em preços correntes, sem descontar a inflação geral. A comparação do mesmo mês evita os efeitos sazonais. Os produtos são categorias da classificação COICOP 2018 usada pelo Eurostat; «leite gordo» corresponde a «raw and whole milk» (01.1.4.1) e «leite magro» a «skimmed milk» (01.1.4.2).",
+    "Entram 28 produtos e o total da alimentação (01.1). Ficam de fora o pão, os outros produtos de padaria e as bebidas de cacau, porque Espanha não tem valores de 2019 na ferramenta, e o tabaco, que não é alimento. Ficam também de fora os agregados intermédios (carne, leite e derivados, óleos e gorduras, óleos vegetais, fruta) e os produtos sem valores para Portugal (carne de equídeos, fruta congelada, fruta seca). O total da alimentação (01.1) não inclui bebidas; os sumos, o café, o chá, a cerveja e o vinho comparam-se com ele apenas como referência. «Manteiga» inclui as outras gorduras do leite e «legumes e hortícolas» inclui as leguminosas. Brutos em raw/alimentos-2019-2026/ e transformação em tools/prepare-2026-12-29.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-29",
+    "note": "Conferidos contra nova descarga do prc_fpmt_m: as 28 variações de Portugal e de Espanha, os totais (40,7%, 40,1% e 39,6%), os ovos na UE, a contagem «metade» (14 de 28) e a falta de valores espanhóis de 2019 para pão, padaria e bebidas de cacau. Corrigidos: título do gráfico (alimentos e bebidas), método (bebidas fora do total e agregados excluídos) e «ovino e caprino» em vez de «borrego»."
+   }
+  },
+  {
+   "id": "euro-moedas-2025-2026",
+   "slug": "euro-moedas-2025-2026",
+   "kind": "atualidade",
+   "theme": "economia",
+   "themeLabel": "Economia e mercados",
+   "vizType": "barras",
+   "vizLabel": "Barras por moeda · 2026 ⇄ 2025 · ordenação alternável",
+   "interactive": true,
+   "title": "Em 2026, o euro perdeu 9,1% face ao dólar e 13,3% face ao yuan. Desceu face a 21 de 29 moedas",
+   "question": "Quanto valeu o euro em 2026 face às outras moedas, e como compara com 2025?",
+   "finding": "A 28 de dezembro, um euro valia 1,0677 dólares, o valor mais baixo de 2026 e menos 9,1% do que no fim de 2025 (1,175). Em 2025, tinha subido 13,1%. O euro desceu face a 21 das 29 moedas com taxa de referência do BCE; as maiores perdas foram face ao won sul-coreano (−15,7%) e ao yuan chinês (−13,3%).",
+   "context": "O Banco Central Europeu publica todos os dias úteis as taxas de referência do euro face a cerca de 30 moedas. O ano de 2026 começou com um euro a 1,175 dólares, que chegou ao máximo do ano a 28 de janeiro, com 1,1974. O lev búlgaro deixou de ter cotação: desde 1 de janeiro, a Bulgária usa o euro.",
+   "interpretation": "Um euro mais fraco encarece o que a zona euro compra em dólares ou em yuan, como a energia e muitos bens importados, e torna mais baratas as suas exportações e as viagens de quem vem de fora. A descida não foi geral: o euro subiu face à lira turca (+9,2%), ao zloty polaco (+5,3%) e ao leu romeno (+4,9%). E o dólar perdeu 4,5% face ao yuan.",
+   "chart": {
+    "type": "bars",
+    "dataset": "euro-moedas-2025-2026"
+   },
+   "period": "31 de dezembro de 2024 a 28 de dezembro de 2026 (diário)",
+   "unit": "%",
+   "chartTitle": "Variação do valor do euro face a 29 moedas, segundo as taxas de referência do BCE (%)",
+   "sources": [
+    {
+     "name": "Banco Central Europeu — Data Portal, taxas de câmbio de referência do euro (EXR, séries diárias D.<moeda>.EUR.SP00.A), até 28-12-2026",
+     "url": "https://data.ecb.europa.eu/data/datasets/EXR",
+     "accessed": "2026-12-29"
+    }
+   ],
+   "method": [
+    "Variação do número de unidades de cada moeda que um euro compra, entre as taxas de referência de 31-12-2024, 31-12-2025 e 28-12-2026 (último dia disponível). Um valor negativo quer dizer que o euro se desvalorizou face a essa moeda. Entram as 29 moedas com taxa de referência do BCE nas três datas; o lev búlgaro sai porque a Bulgária adotou o euro a 1-1-2026.",
+    "As taxas de referência são indicativas, fixadas uma vez por dia (por volta das 16h00 de Frankfurt). O valor de 2026 ainda pode mudar nos últimos dias do ano. O câmbio entre o yuan e o dólar calcula-se a partir das duas taxas face ao euro. Brutos em raw/euro-2026/ e transformação em tools/prepare-2026-12-29.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-29",
+    "note": "Conferidas contra nova descarga da API do BCE as 87 taxas (29 moedas em três datas) e as 58 variações, as contagens de 21 descidas e 21 subidas, o máximo e o mínimo do dólar em 2026 e a ausência do lev em 2026. Corrigida a frase do câmbio entre o dólar e o yuan."
+   }
+  },
+  {
+   "id": "neve-hemisferio-norte-1972-2025",
+   "slug": "neve-hemisferio-norte-1972-2025",
+   "kind": "descoberta",
+   "theme": "ambiente",
+   "themeLabel": "Ambiente e clima",
+   "vizType": "colunas",
+   "vizLabel": "Colunas por mês · % ⇄ milhões de km²",
+   "interactive": true,
+   "title": "Em junho e julho, a neve no hemisfério norte cobre pouco mais de metade da área de 1972–1981",
+   "question": "A neve está a desaparecer do hemisfério norte em todas as estações do ano?",
+   "finding": "Na média de 2016–2025, a neve cobriu em junho 6,54 milhões de km² do hemisfério norte, contra 12,31 milhões em 1972–1981: menos 46,9%. Em julho, a descida foi de 48,9%; em maio, de 18,7%. Em outubro e novembro, pelo contrário, a área subiu 9,3% e 10,6%. Na média do ano, a descida foi de 4,3%.",
+   "context": "O laboratório de neve da Universidade Rutgers, nos EUA, calcula todos os meses a área coberta de neve no hemisfério norte, a partir de mapas feitos com imagens de satélite. A série usada aqui começa em 1972 e chega a novembro de 2026. Compara-se cada mês da década de 2016–2025 com o mesmo mês da década de 1972–1981, para separar a tendência das oscilações de um ano para o outro.",
+   "interpretation": "As perdas concentram-se no fim da primavera e no verão: a neve derrete mais cedo, e o solo que fica descoberto reflete menos a luz do sol do que a neve. Em pleno inverno, a área quase não mudou: mais 1,0% em janeiro, menos 3,1% em fevereiro. A subida do outono é menor e deve ler-se com cautela, porque os métodos de cartografia mudaram ao longo das décadas.",
+   "chart": {
+    "type": "columns",
+    "dataset": "neve-hemisferio-norte-1972-2025"
+   },
+   "period": "médias de 1972–1981 e de 2016–2025, por mês",
+   "unit": "% e milhões de km²",
+   "chartTitle": "Variação da área coberta de neve no hemisfério norte, por mês, entre 1972–1981 e 2016–2025 (%)",
+   "sources": [
+    {
+     "name": "Rutgers University Global Snow Lab — Area of Snow Extent, Northern Hemisphere (Robinson, Estilow e NOAA CDR Program, 2012, doi:10.7289/V5N014G9), CC BY 4.0",
+     "url": "https://climate.rutgers.edu/snowcover/table_area.php?ui_set=1&ui_sort=0",
+     "accessed": "2026-12-29"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, snow_cover_extent (cópia secundária, recolhida a 2026-12-10)",
+     "url": "https://catalog.ourworldindata.org/garden/climate/2026-12-10/snow_cover_extent/snow_cover_extent.feather",
+     "accessed": "2026-12-29"
+    }
+   ],
+   "method": [
+    "Área mensal coberta de neve no hemisfério norte, em milhões de km², média dos dez anos de cada década (1972–1981 e 2016–2025, anos completos). A série da cópia da OWID começa em janeiro de 1972; usou-se a cópia porque o sítio da Rutgers não abre neste ambiente. A média anual é a média dos doze meses.",
+    "A Rutgers constrói a série a partir de mapas de neve desenhados com imagens de satélite (registo climático da NOAA), cujos métodos e resolução mudaram ao longo do tempo; diferenças pequenas devem ler-se com cautela. A explicação do derretimento antecipado é a física conhecida da neve, não uma conclusão destes dados. Brutos em raw/neve-hemisferio-norte/ e transformação em tools/prepare-2026-12-29.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-29",
+    "note": "Conferidas contra nova descarga do catálogo da OWID as médias dos 12 meses nas duas décadas, as diferenças, as variações e a média anual (−4,3%); licença CC BY 4.0. Afirmações físicas consideradas prudentes. Título ajustado para «1972–1981», por sugestão do verificador."
+   }
+  },
+  {
+   "id": "poupanca-familias-portugal-1995-2025",
+   "slug": "poupanca-familias-portugal-1995-2025",
+   "kind": "descoberta",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "linha",
+   "vizLabel": "Linhas anuais com cursor",
+   "interactive": true,
+   "title": "Em 2024, as famílias portuguesas pouparam 12,9% do rendimento, a mais alta desde 2002. Em 2019, 7%",
+   "question": "As famílias portuguesas voltaram a poupar, ou foi só um efeito da pandemia?",
+   "finding": "A taxa de poupança bruta das famílias portuguesas chegou a 12,9% do rendimento disponível em 2024, a mais alta desde 2002, quando foi de 13,0%, e acima dos 12,1% de 2020. Em 2025, segundo o valor provisório, ficou em 12,3%. Em 2019 era de 7,0%, menos 5,2 pontos do que na UE; em 2025, a distância encolheu para 2,0 pontos.",
+   "context": "A taxa de poupança mede a parte do rendimento disponível que as famílias não gastam em consumo e que fica para depósitos, outros ativos, amortização de empréstimos ou investimento, como a compra de casa. Em Portugal, desceu de 14,3% em 1995 para 6,5% em 2017, o valor mais baixo da série. Os dados anuais do Eurostat, atualizados em novembro, já incluem uma estimativa provisória para 2025.",
+   "interpretation": "Em 2020, a subida acompanhou a queda do consumo durante os confinamentos e desfez-se em 2022, quando a taxa voltou aos 7,3%. A de 2023 e 2024 aconteceu sem confinamentos e coincidiu com a subida dos juros. Uma taxa alta não significa dinheiro parado no banco: parte da poupança bruta serve para amortizar empréstimos e comprar casa, e o indicador não mostra como se distribui entre famílias.",
+   "chart": {
+    "type": "lines",
+    "dataset": "poupanca-familias-portugal-1995-2025"
+   },
+   "period": "1995 a 2025 (anual; 2025 provisório para Portugal)",
+   "unit": "% do rendimento disponível bruto",
+   "chartTitle": "Taxa de poupança bruta das famílias em Portugal, em Espanha e na UE-27 (% do rendimento disponível bruto)",
+   "sources": [
+    {
+     "name": "Eurostat — Key indicators for sector accounts, annual data (nasa_10_ki), taxa de poupança bruta das famílias (SRG_S14_S15), atualizado a 16-11-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/nasa_10_ki/default/table",
+     "accessed": "2026-12-29"
+    }
+   ],
+   "method": [
+    "Poupança bruta das famílias e das instituições sem fim lucrativo ao serviço das famílias, em percentagem do rendimento disponível bruto ajustado pela variação dos direitos de pensão (contas nacionais por setor, SEC 2010). Bruta quer dizer antes de deduzir o desgaste do capital, como as casas. O valor de Portugal em 2025 tem a marca «p» (provisório); a UE-27 só existe desde 1999.",
+    "A taxa é uma média de todas as famílias e não diz quem poupa. A coincidência com a subida dos juros não prova que esta tenha causado a subida da poupança. Brutos em raw/poupanca-familias/ e transformação em tools/prepare-2026-12-29.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-29",
+    "note": "Conferidos contra nova descarga do nasa_10_ki os 89 valores da série e todos os números citados, incluindo o máximo desde 2002, o mínimo de 2017 e as distâncias à UE. Corrigidos: «em Espanha» no título do gráfico, frase causal sobre os confinamentos e formulação do máximo desde 2002."
+   }
+  }
+ ],
+ "chave": {
+  "id": "paradoxo-do-aniversario",
+  "axis": "pensamento",
+  "axisLabel": "Pensamento crítico e modelos mentais",
+  "certainty": "Consenso",
+  "title": "O paradoxo do aniversário",
+  "concept": "Num grupo de apenas 23 pessoas, a probabilidade de duas fazerem anos no mesmo dia já passa dos 50%. Parece um paradoxo porque a intuição pensa nas coincidências com uma pessoa concreta, quando o que conta são todos os pares possíveis.",
+  "lesson": [
+   "Num jogo de futebol estão em campo 22 jogadores e um árbitro. Qual é a probabilidade de dois deles fazerem anos no mesmo dia? Com 365 dias igualmente prováveis, a resposta é 50,7%: mais provável do que não. Parece pouco provável, porque se imaginam 23 datas espalhadas por um calendário quase vazio.",
+   "O truque está nos pares. Com 23 pessoas formam-se 253 pares diferentes, e cada par é uma oportunidade de coincidência. Outra conta é a de alguém partilhar o próprio aniversário: com 22 outras pessoas, essa probabilidade é de apenas 5,9%, e são precisas 253 para passar os 50%. Com 50 pessoas, a coincidência entre quaisquer duas chega aos 97%.",
+   "O cálculo supõe que todos os dias são igualmente prováveis e ignora o 29 de fevereiro e os gémeos. Os nascimentos não se distribuem por igual, e isso torna as coincidências um pouco mais prováveis, não menos: com a distribuição real dos EUA, 23 pessoas dão 50,8%. A lição vale para outros acasos: surpreende o caso concreto, não a existência de algum."
+  ],
+  "diagram": {
+   "title": "Duas perguntas diferentes sobre o mesmo grupo",
+   "svg": "<svg viewBox=\"0 0 340 214\" role=\"img\" aria-label=\"Esquema com duas perguntas sobre um grupo de 23 pessoas. À esquerda, a pergunta: haverá duas pessoas quaisquer que fazem anos no mesmo dia? Sete pontos, que representam as pessoas, estão todos ligados entre si, porque cada par conta; com 23 pessoas há 253 pares e a probabilidade de pelo menos uma coincidência é de 50,7 por cento. À direita, a pergunta: haverá alguém que faz anos no mesmo dia que uma pessoa dada? O ponto central, destacado, só está ligado aos outros; com 22 outras pessoas há 22 comparações e a probabilidade é de 5,9 por cento. Os pontos são ilustrativos, não são 23.\"><text x=\"170\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink-2)\">Num grupo de 23 pessoas</text><text x=\"85\" y=\"36\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Duas quaisquer fazem</text><text x=\"85\" y=\"49\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">anos no mesmo dia?</text><text x=\"255\" y=\"36\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Alguém faz anos no</text><text x=\"255\" y=\"49\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">mesmo dia que eu?</text><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"204\" stroke=\"var(--key-rule)\"/><line x1=\"85\" y1=\"62\" x2=\"113.1\" y2=\"75.6\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"85\" y1=\"62\" x2=\"120.1\" y2=\"106\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"85\" y1=\"62\" x2=\"100.6\" y2=\"130.4\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"85\" y1=\"62\" x2=\"69.4\" y2=\"130.4\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"85\" y1=\"62\" x2=\"49.9\" y2=\"106\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"85\" y1=\"62\" x2=\"56.9\" y2=\"75.6\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"113.1\" y1=\"75.6\" x2=\"120.1\" y2=\"106\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"113.1\" y1=\"75.6\" x2=\"100.6\" y2=\"130.4\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"113.1\" y1=\"75.6\" x2=\"69.4\" y2=\"130.4\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"113.1\" y1=\"75.6\" x2=\"49.9\" y2=\"106\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"113.1\" y1=\"75.6\" x2=\"56.9\" y2=\"75.6\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"120.1\" y1=\"106\" x2=\"100.6\" y2=\"130.4\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"120.1\" y1=\"106\" x2=\"69.4\" y2=\"130.4\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"120.1\" y1=\"106\" x2=\"49.9\" y2=\"106\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"120.1\" y1=\"106\" x2=\"56.9\" y2=\"75.6\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"100.6\" y1=\"130.4\" x2=\"69.4\" y2=\"130.4\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"100.6\" y1=\"130.4\" x2=\"49.9\" y2=\"106\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"100.6\" y1=\"130.4\" x2=\"56.9\" y2=\"75.6\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"69.4\" y1=\"130.4\" x2=\"49.9\" y2=\"106\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"69.4\" y1=\"130.4\" x2=\"56.9\" y2=\"75.6\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><line x1=\"49.9\" y1=\"106\" x2=\"56.9\" y2=\"75.6\" stroke=\"var(--key-acc)\" stroke-width=\"1\"/><circle cx=\"85\" cy=\"62\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"113.1\" cy=\"75.6\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"120.1\" cy=\"106\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"100.6\" cy=\"130.4\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"69.4\" cy=\"130.4\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"49.9\" cy=\"106\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"56.9\" cy=\"75.6\" r=\"4.5\" fill=\"var(--key-ink)\"/><line x1=\"255\" y1=\"98\" x2=\"255\" y2=\"62\" stroke=\"var(--key-ink-2)\" stroke-width=\"1\"/><line x1=\"255\" y1=\"98\" x2=\"283.1\" y2=\"75.6\" stroke=\"var(--key-ink-2)\" stroke-width=\"1\"/><line x1=\"255\" y1=\"98\" x2=\"290.1\" y2=\"106\" stroke=\"var(--key-ink-2)\" stroke-width=\"1\"/><line x1=\"255\" y1=\"98\" x2=\"270.6\" y2=\"130.4\" stroke=\"var(--key-ink-2)\" stroke-width=\"1\"/><line x1=\"255\" y1=\"98\" x2=\"239.4\" y2=\"130.4\" stroke=\"var(--key-ink-2)\" stroke-width=\"1\"/><line x1=\"255\" y1=\"98\" x2=\"219.9\" y2=\"106\" stroke=\"var(--key-ink-2)\" stroke-width=\"1\"/><line x1=\"255\" y1=\"98\" x2=\"226.9\" y2=\"75.6\" stroke=\"var(--key-ink-2)\" stroke-width=\"1\"/><circle cx=\"255\" cy=\"62\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"283.1\" cy=\"75.6\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"290.1\" cy=\"106\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"270.6\" cy=\"130.4\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"239.4\" cy=\"130.4\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"219.9\" cy=\"106\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"226.9\" cy=\"75.6\" r=\"4.5\" fill=\"var(--key-ink)\"/><circle cx=\"255\" cy=\"98\" r=\"6.5\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\" stroke-width=\"2\"/><text x=\"85\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink-2)\">253 pares</text><text x=\"255\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink-2)\">22 comparações</text><text x=\"85\" y=\"184\" text-anchor=\"middle\" font-size=\"20\" fill=\"var(--key-ink)\">50,7%</text><text x=\"255\" y=\"184\" text-anchor=\"middle\" font-size=\"20\" fill=\"var(--key-ink)\">5,9%</text><text x=\"85\" y=\"201\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">de probabilidade</text><text x=\"255\" y=\"201\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">de probabilidade</text></svg>",
+   "caption": "Esquema ilustrativo: os pontos representam pessoas, não são 23. As probabilidades (50,7% e 5,9%) são calculadas para 23 pessoas, com 365 dias igualmente prováveis."
+  },
+  "aside": "Nos EUA, entre 2000 e 2014, nasceram em média 6 438 bebés por dia a 25 de dezembro, o dia do ano com menos nascimentos, e 12 735 a 12 de setembro, o dia com mais: quase o dobro. A média diária foi de 11 351, segundo os registos da Administração da Segurança Social norte-americana.",
+  "application": "O paradoxo aparece na segurança informática, em que os chamados «ataques do aniversário» procuram dois ficheiros diferentes com a mesma impressão digital (hash); na análise de grandes bases de dados, em que algumas coincidências são inevitáveis e não provam ligação; e nas histórias de acasos espantosos, em que a surpresa vem de olhar para um caso em vez de para todos os pares possíveis.",
+  "motto": "Entre muitos pares, alguma coincidência é quase certa.",
+  "sources": [
+   {
+    "name": "FiveThirtyEight — repositório «data», US_births_2000-2014_SSA.csv (nascimentos diários nos EUA, dados da Social Security Administration), CC BY 4.0",
+    "url": "https://github.com/fivethirtyeight/data/tree/master/births",
+    "accessed": "2026-12-29"
+   }
+  ],
+  "notes": [
+   "Grau de certeza «Consenso»: o resultado é matemático. Probabilidade de pelo menos uma coincidência entre n pessoas, com 365 dias igualmente prováveis: 1 − (365 × 364 × … × (365 − n + 1)) / 365ⁿ, que dá 50,7% para n = 23 (o menor n acima de 50%) e 97,0% para n = 50. Probabilidade de pelo menos uma de m outras pessoas fazer anos num dia dado: 1 − (364/365)ᵐ, que dá 5,9% para m = 22 e passa os 50% com m = 253. Cálculos em tools/prepare-2026-12-29.mjs.",
+   "O valor de 50,8% usa as proporções reais de nascimentos por dia do calendário nos EUA entre 2000 e 2014 (incluindo o 29 de fevereiro), num cálculo exato. As médias do «Já agora» excluem o 29 de fevereiro e contam os 15 anos de cada data. Brutos em raw/chave-aniversarios/."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-29",
+   "note": "Recalculados 50,7%, 253 pares, 5,9%, 253 pessoas, 97,0% e 50,8% (distribuição real com o 29 de fevereiro) e as médias do «Já agora» contra nova descarga dos dados da FiveThirtyEight; regras de forma do SVG e do texto cumpridas. Corrigida a frase sobre o que as pessoas apostam, que não tinha fonte; legenda do esquema ajustada (os pontos não são sete em cada lado)."
+  }
+ }
+}

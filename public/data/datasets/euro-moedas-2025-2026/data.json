@@ -1,0 +1,329 @@
+{
+ "rows": [
+  {
+   "label": "Dólar australiano",
+   "short": "Dólar AU",
+   "code": "AUD",
+   "y2026": -6.6,
+   "y2025": 4.8,
+   "highlight": false,
+   "note": "1 euro = 1,7581 AUD a 31-12-2025 e 1,6424 AUD a 28-12-2026"
+  },
+  {
+   "label": "Real (Brasil)",
+   "short": "Real",
+   "code": "BRL",
+   "y2026": -5.8,
+   "y2025": 0.2,
+   "highlight": false,
+   "note": "1 euro = 6,4364 BRL a 31-12-2025 e 6,0621 BRL a 28-12-2026"
+  },
+  {
+   "label": "Dólar canadiano",
+   "short": "Dólar CA",
+   "code": "CAD",
+   "y2026": -4.8,
+   "y2025": 7.6,
+   "highlight": false,
+   "note": "1 euro = 1,6088 CAD a 31-12-2025 e 1,5321 CAD a 28-12-2026"
+  },
+  {
+   "label": "Franco suíço",
+   "short": "Franco CH",
+   "code": "CHF",
+   "y2026": -0.8,
+   "y2025": -1,
+   "highlight": false,
+   "note": "1 euro = 0,9314 CHF a 31-12-2025 e 0,9237 CHF a 28-12-2026"
+  },
+  {
+   "label": "Yuan (China)",
+   "short": "Yuan",
+   "code": "CNY",
+   "y2026": -13.3,
+   "y2025": 8.5,
+   "highlight": true,
+   "note": "1 euro = 8,2262 CNY a 31-12-2025 e 7,1355 CNY a 28-12-2026"
+  },
+  {
+   "label": "Coroa checa",
+   "short": "Coroa CZ",
+   "code": "CZK",
+   "y2026": 1.2,
+   "y2025": -3.8,
+   "highlight": false,
+   "note": "1 euro = 24,237 CZK a 31-12-2025 e 24,518 CZK a 28-12-2026"
+  },
+  {
+   "label": "Coroa dinamarquesa",
+   "short": "Coroa DK",
+   "code": "DKK",
+   "y2026": 0.1,
+   "y2025": 0.1,
+   "highlight": false,
+   "note": "1 euro = 7,4689 DKK a 31-12-2025 e 7,4747 DKK a 28-12-2026"
+  },
+  {
+   "label": "Libra esterlina",
+   "short": "Libra",
+   "code": "GBP",
+   "y2026": -4.3,
+   "y2025": 5.2,
+   "highlight": false,
+   "note": "1 euro = 0,8726 GBP a 31-12-2025 e 0,83538 GBP a 28-12-2026"
+  },
+  {
+   "label": "Dólar de Hong Kong",
+   "short": "Dólar HK",
+   "code": "HKD",
+   "y2026": -8.5,
+   "y2025": 13.4,
+   "highlight": false,
+   "note": "1 euro = 9,1464 HKD a 31-12-2025 e 8,3699 HKD a 28-12-2026"
+  },
+  {
+   "label": "Forint (Hungria)",
+   "short": "Forint",
+   "code": "HUF",
+   "y2026": -5,
+   "y2025": -6.4,
+   "highlight": false,
+   "note": "1 euro = 385,15 HUF a 31-12-2025 e 365,85 HUF a 28-12-2026"
+  },
+  {
+   "label": "Rupia indonésia",
+   "short": "Rupia ID",
+   "code": "IDR",
+   "y2026": 0.3,
+   "y2025": 16.8,
+   "highlight": false,
+   "note": "1 euro = 19640,83 IDR a 31-12-2025 e 19696,93 IDR a 28-12-2026"
+  },
+  {
+   "label": "Novo shekel (Israel)",
+   "short": "Shekel",
+   "code": "ILS",
+   "y2026": -5.3,
+   "y2025": -1.1,
+   "highlight": false,
+   "note": "1 euro = 3,7471 ILS a 31-12-2025 e 3,55 ILS a 28-12-2026"
+  },
+  {
+   "label": "Rupia indiana",
+   "short": "Rupia IN",
+   "code": "INR",
+   "y2026": -5.5,
+   "y2025": 18.7,
+   "highlight": false,
+   "note": "1 euro = 105,5965 INR a 31-12-2025 e 99,8255 INR a 28-12-2026"
+  },
+  {
+   "label": "Coroa islandesa",
+   "short": "Coroa IS",
+   "code": "ISK",
+   "y2026": -7.9,
+   "y2025": 2.3,
+   "highlight": false,
+   "note": "1 euro = 147,2 ISK a 31-12-2025 e 135,6 ISK a 28-12-2026"
+  },
+  {
+   "label": "Iene (Japão)",
+   "short": "Iene",
+   "code": "JPY",
+   "y2026": -5.7,
+   "y2025": 12.9,
+   "highlight": false,
+   "note": "1 euro = 184,09 JPY a 31-12-2025 e 173,58 JPY a 28-12-2026"
+  },
+  {
+   "label": "Won (Coreia do Sul)",
+   "short": "Won",
+   "code": "KRW",
+   "y2026": -15.7,
+   "y2025": 10.8,
+   "highlight": false,
+   "note": "1 euro = 1696,94 KRW a 31-12-2025 e 1430,08 KRW a 28-12-2026"
+  },
+  {
+   "label": "Peso mexicano",
+   "short": "Peso MX",
+   "code": "MXN",
+   "y2026": 0.9,
+   "y2025": -2,
+   "highlight": false,
+   "note": "1 euro = 21,118 MXN a 31-12-2025 e 21,3089 MXN a 28-12-2026"
+  },
+  {
+   "label": "Ringgit (Malásia)",
+   "short": "Ringgit",
+   "code": "MYR",
+   "y2026": -6.7,
+   "y2025": 2.6,
+   "highlight": false,
+   "note": "1 euro = 4,7682 MYR a 31-12-2025 e 4,4496 MYR a 28-12-2026"
+  },
+  {
+   "label": "Coroa norueguesa",
+   "short": "Coroa NO",
+   "code": "NOK",
+   "y2026": -10.3,
+   "y2025": 0.4,
+   "highlight": false,
+   "note": "1 euro = 11,843 NOK a 31-12-2025 e 10,6288 NOK a 28-12-2026"
+  },
+  {
+   "label": "Dólar neozelandês",
+   "short": "Dólar NZ",
+   "code": "NZD",
+   "y2026": -2.6,
+   "y2025": 10,
+   "highlight": false,
+   "note": "1 euro = 2,038 NZD a 31-12-2025 e 1,9853 NZD a 28-12-2026"
+  },
+  {
+   "label": "Peso filipino",
+   "short": "Peso PH",
+   "code": "PHP",
+   "y2026": -0.7,
+   "y2025": 14.9,
+   "highlight": false,
+   "note": "1 euro = 69,266 PHP a 31-12-2025 e 68,815 PHP a 28-12-2026"
+  },
+  {
+   "label": "Zloty (Polónia)",
+   "short": "Zloty",
+   "code": "PLN",
+   "y2026": 5.3,
+   "y2025": -1.3,
+   "highlight": false,
+   "note": "1 euro = 4,221 PLN a 31-12-2025 e 4,443 PLN a 28-12-2026"
+  },
+  {
+   "label": "Leu romeno",
+   "short": "Leu",
+   "code": "RON",
+   "y2026": 4.9,
+   "y2025": 2.5,
+   "highlight": false,
+   "note": "1 euro = 5,0968 RON a 31-12-2025 e 5,3487 RON a 28-12-2026"
+  },
+  {
+   "label": "Coroa sueca",
+   "short": "Coroa SE",
+   "code": "SEK",
+   "y2026": 3.8,
+   "y2025": -5.6,
+   "highlight": false,
+   "note": "1 euro = 10,8215 SEK a 31-12-2025 e 11,2335 SEK a 28-12-2026"
+  },
+  {
+   "label": "Dólar de Singapura",
+   "short": "Dólar SG",
+   "code": "SGD",
+   "y2026": -8,
+   "y2025": 6.6,
+   "highlight": false,
+   "note": "1 euro = 1,5105 SGD a 31-12-2025 e 1,3892 SGD a 28-12-2026"
+  },
+  {
+   "label": "Baht (Tailândia)",
+   "short": "Baht",
+   "code": "THB",
+   "y2026": -2.3,
+   "y2025": 4.3,
+   "highlight": false,
+   "note": "1 euro = 37,218 THB a 31-12-2025 e 36,345 THB a 28-12-2026"
+  },
+  {
+   "label": "Lira turca",
+   "short": "Lira",
+   "code": "TRY",
+   "y2026": 9.2,
+   "y2025": 37.4,
+   "highlight": false,
+   "note": "1 euro = 50,4838 TRY a 31-12-2025 e 55,1446 TRY a 28-12-2026"
+  },
+  {
+   "label": "Dólar dos EUA",
+   "short": "Dólar EUA",
+   "code": "USD",
+   "y2026": -9.1,
+   "y2025": 13.1,
+   "highlight": true,
+   "note": "1 euro = 1,175 USD a 31-12-2025 e 1,0677 USD a 28-12-2026"
+  },
+  {
+   "label": "Rand (África do Sul)",
+   "short": "Rand",
+   "code": "ZAR",
+   "y2026": -1.9,
+   "y2025": -0.9,
+   "highlight": false,
+   "note": "1 euro = 19,4439 ZAR a 31-12-2025 e 19,0743 ZAR a 28-12-2026"
+  }
+ ],
+ "config": {
+  "views": [
+   {
+    "id": "y2026",
+    "label": "Em 2026",
+    "key": "y2026",
+    "axisLabel": "Variação do valor do euro de 31-12-2025 a 28-12-2026 (%)",
+    "axisShort": "Variação em 2026 (%)",
+    "ref": 0
+   },
+   {
+    "id": "y2025",
+    "label": "Em 2025",
+    "key": "y2025",
+    "axisLabel": "Variação do valor do euro de 31-12-2024 a 31-12-2025 (%)",
+    "axisShort": "Variação em 2025 (%)",
+    "ref": 0
+   }
+  ],
+  "unit": "%",
+  "decimals": 1,
+  "posLabel": "O euro valorizou-se",
+  "negLabel": "O euro desvalorizou-se",
+  "highlightColor": "--ink",
+  "highlightLabel": "Dólar dos EUA e yuan",
+  "sorts": [
+   [
+    "value",
+    "Pela variação"
+   ],
+   [
+    "label",
+    "Por ordem alfabética"
+   ]
+  ],
+  "howToRead": "Cada barra é uma moeda e mostra quanto mudou o valor do euro nessa moeda: à direita do zero, um euro passou a comprar mais unidades dessa moeda; à esquerda, menos. O botão alterna entre 2026 (até 28 de dezembro) e 2025. Taxas de referência do Banco Central Europeu."
+ },
+ "summary": {
+  "usd2025start": 1.0389,
+  "usd2025end": 1.175,
+  "usdLast": 1.0677,
+  "usd26": -9.1,
+  "usd25": 13.1,
+  "cny26": -13.3,
+  "krw26": -15.7,
+  "try26": 9.2,
+  "gbp26": -4.3,
+  "chf26": -0.8,
+  "jpy26": -5.7,
+  "neg26": 21,
+  "pos25": 21,
+  "n": 29,
+  "minCode": "KRW",
+  "usdMaxDate": "2026-01-28",
+  "usdMax": 1.1974,
+  "usdMinDate": "2026-12-28",
+  "usdMin": 1.0677,
+  "cnyPerUsd2025end": 7,
+  "cnyPerUsdLast": 6.68,
+  "usdCny26": -4.5,
+  "last": "2026-12-28",
+  "pln26": 5.3,
+  "ron26": 4.9
+ }
+}

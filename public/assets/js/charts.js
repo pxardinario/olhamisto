@@ -435,7 +435,7 @@ const fmtS = (x, d = 1) => (x > 0 ? "+" : "") + fmtN(x, d);
 const fmtY = (y, v, d) => { if (v == null || Number.isNaN(v)) return "—"; if (y.format !== "hm") return fmtN(v, d); const m = Math.round(v * 60); return `${Math.floor(m / 60)}h${String(m % 60).padStart(2, "0")}`; };
 
 /* columns: colunas (simples ou empilhadas, com valores negativos) + linha opcional do total; várias vistas alternáveis.
-   data.rows[{cat,...}], data.views[{id,label,yLabel,unit,decimals,marginLeft[estreito,largo] (margem esquerda para números longos no eixo),series[{key,label,color,negColor,altColor,altLabel (cor alternativa nas linhas com alt: true)}],line{key,label},valueLabels,tipExtra[],notes[{cat,text}]}] */
+   data.rows[{cat,...}], data.views[{id,label,yLabel,unit,decimals,marginLeft[estreito,largo] (margem esquerda para números longos no eixo),series[{key,label,color,negColor,altColor,altLabel (cor alternativa nas linhas com alt: true)}],line{key,label},valueLabels,valueLabelsNarrow (false = sem rótulos em ecrãs estreitos),tipExtra[],notes[{cat,text}]}] */
 function columns(host, data) {
   const rows = data.rows, views = data.views;
   let view = views[0];
@@ -496,11 +496,12 @@ function columns(host, data) {
       halo(svg.append("text").attr("class", "ann").attr("x", x(L.cat) + x.bandwidth() / 2).attr("y", y(L[v.line.key]) - 10).attr("text-anchor", "end").style("font-weight", 700).text(`${fmtN(L[v.line.key], 1)}%`));
       halo(svg.append("text").attr("class", "ann").attr("x", x(F.cat)).attr("y", y(F[v.line.key]) - 10).attr("text-anchor", "start").text(`${fmtN(F[v.line.key], 1)}%`));
     }
-    if (v.valueLabels) {
+    if (v.valueLabels && !(narrow && v.valueLabelsNarrow === false)) {
       const show = narrow && rows.length > 14 ? rows.filter((row, i) => i === 0 || i === rows.length - 1 || row[v.series[0].key] === d3.max(rows, (q) => q[v.series[0].key]) || row[v.series[0].key] === d3.min(rows, (q) => q[v.series[0].key]) || row[v.series[0].key] < 0) : rows;
       svg.append("g").selectAll("text").data(show).join("text").attr("class", "ann").style("font-size", narrow ? "10.5px" : "11.5px").style("font-weight", 600)
         .attr("x", (row) => x(row.cat) + x.bandwidth() / 2).attr("text-anchor", "middle")
-        .attr("y", (row) => (row[v.series[0].key] >= 0 ? y(row[v.series[0].key]) - 5 : y(0) + 14)).style("fill", (row) => (row[v.series[0].key] < 0 ? css("--card") : null))
+        // negativos curtos (barra com menos de 18 px): o rótulo passa para baixo da barra, na cor do texto
+        .attr("y", (row) => { const q = row[v.series[0].key]; return q >= 0 ? y(q) - 5 : y(q) - y(0) < 18 ? y(q) + 13 : y(0) + 14; }).style("fill", (row) => { const q = row[v.series[0].key]; return q < 0 && y(q) - y(0) >= 18 ? css("--card") : null; })
         .text((row) => (v.unit === " meses" ? fmtS(row[v.series[0].key], d) : fmtN(row[v.series[0].key], v.unit === "$" ? 0 : d)));
     }
     for (const n of v.notes || []) {

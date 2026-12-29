@@ -1,0 +1,197 @@
+{
+ "rows": [
+  {
+   "cat": "jan.",
+   "nome": "janeiro",
+   "antes": 46.62,
+   "depois": 47.08,
+   "dif": 0.46,
+   "pct": 1
+  },
+  {
+   "cat": "fev.",
+   "nome": "fevereiro",
+   "antes": 46.66,
+   "depois": 45.2,
+   "dif": -1.46,
+   "pct": -3.1
+  },
+  {
+   "cat": "mar.",
+   "nome": "março",
+   "antes": 41.63,
+   "depois": 39.05,
+   "dif": -2.59,
+   "pct": -6.2
+  },
+  {
+   "cat": "abr.",
+   "nome": "abril",
+   "antes": 31.85,
+   "depois": 29.49,
+   "dif": -2.36,
+   "pct": -7.4
+  },
+  {
+   "cat": "maio",
+   "nome": "maio",
+   "antes": 21.45,
+   "depois": 17.44,
+   "dif": -4.02,
+   "pct": -18.7
+  },
+  {
+   "cat": "jun.",
+   "nome": "junho",
+   "antes": 12.31,
+   "depois": 6.54,
+   "dif": -5.77,
+   "pct": -46.9
+  },
+  {
+   "cat": "jul.",
+   "nome": "julho",
+   "antes": 5.48,
+   "depois": 2.8,
+   "dif": -2.68,
+   "pct": -48.9
+  },
+  {
+   "cat": "ago.",
+   "nome": "agosto",
+   "antes": 3.93,
+   "depois": 2.61,
+   "dif": -1.31,
+   "pct": -33.4
+  },
+  {
+   "cat": "set.",
+   "nome": "setembro",
+   "antes": 5.63,
+   "depois": 5.54,
+   "dif": -0.09,
+   "pct": -1.6
+  },
+  {
+   "cat": "out.",
+   "nome": "outubro",
+   "antes": 18.3,
+   "depois": 20.01,
+   "dif": 1.7,
+   "pct": 9.3
+  },
+  {
+   "cat": "nov.",
+   "nome": "novembro",
+   "antes": 32.54,
+   "depois": 35.99,
+   "dif": 3.45,
+   "pct": 10.6
+  },
+  {
+   "cat": "dez.",
+   "nome": "dezembro",
+   "antes": 42.12,
+   "depois": 43.58,
+   "dif": 1.46,
+   "pct": 3.5
+  }
+ ],
+ "views": [
+  {
+   "id": "pct",
+   "label": "Variação (%)",
+   "yLabel": "Área coberta de neve no hemisfério norte, média de 2016–2025 face à de 1972–1981 (%)",
+   "unit": "%",
+   "decimals": 1,
+   "marginLeft": [
+    36,
+    44
+   ],
+   "valueLabels": true,
+   "valueLabelsNarrow": false,
+   "series": [
+    {
+     "key": "pct",
+     "label": "Variação face a 1972–1981",
+     "color": "--accent-2",
+     "negColor": "--accent-3"
+    }
+   ],
+   "tipExtra": [
+    {
+     "label": "1972–1981 (milhões de km²)",
+     "key": "antes",
+     "suffix": ""
+    },
+    {
+     "label": "2016–2025 (milhões de km²)",
+     "key": "depois",
+     "suffix": ""
+    }
+   ]
+  },
+  {
+   "id": "dif",
+   "label": "Milhões de km²",
+   "yLabel": "Área coberta de neve no hemisfério norte, diferença entre as médias de 2016–2025 e 1972–1981 (milhões de km²)",
+   "unit": "",
+   "decimals": 2,
+   "marginLeft": [
+    36,
+    44
+   ],
+   "valueLabels": true,
+   "valueLabelsNarrow": false,
+   "series": [
+    {
+     "key": "dif",
+     "label": "Diferença face a 1972–1981 (milhões de km²)",
+     "color": "--accent-2",
+     "negColor": "--accent-3"
+    }
+   ],
+   "tipExtra": [
+    {
+     "label": "1972–1981 (milhões de km²)",
+     "key": "antes",
+     "suffix": ""
+    },
+    {
+     "label": "2016–2025 (milhões de km²)",
+     "key": "depois",
+     "suffix": ""
+    }
+   ]
+  }
+ ],
+ "howToRead": "Cada coluna é um mês do ano. Compara a área média coberta de neve nesse mês na década de 2016–2025 com a da década de 1972–1981: abaixo do zero, há hoje menos neve; acima, mais. O botão alterna entre a variação em percentagem e em milhões de quilómetros quadrados.",
+ "summary": {
+  "jun72": 12.31,
+  "jun16": 6.54,
+  "junPct": -46.9,
+  "julPct": -48.9,
+  "maiPct": -18.7,
+  "agoPct": -33.4,
+  "novPct": 10.6,
+  "outPct": 9.3,
+  "minMonth": "julho",
+  "jun2026": 6.23,
+  "junRank2026": 12,
+  "junN": 55,
+  "junMinY": 2012,
+  "junMin": 4.92,
+  "annual72": 25.7,
+  "annual16": 24.6,
+  "annualPct": -4.3,
+  "rising": [
+   "jan.",
+   "out.",
+   "nov.",
+   "dez."
+  ],
+  "lastDate": "2026-11-15",
+  "janPct": 1,
+  "fevPct": -3.1
+ }
+}

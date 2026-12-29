@@ -294,7 +294,7 @@
    "fonte": "GCAT launch.tsv (J. McDowell), CC BY",
    "licenca": "CC BY",
    "estado": "bloqueada",
-   "bloqueio": "2026-12-18: em 17-12-2026 o GCAT contava 296 lançamentos orbitais em 2026, contra 325 em 2025; esperar pelo fim do ano (janeiro) para confirmar a descida. A peça dos satélites (satelites-lancados-orbita-1957-2026) já usou o satcat. 2026-12-28: ainda faltam três dias do ano; tentar na primeira edição de janeiro, com o ano fechado.",
+   "bloqueio": "2026-12-18: em 17-12-2026 o GCAT contava 296 lançamentos orbitais em 2026, contra 325 em 2025; esperar pelo fim do ano (janeiro) para confirmar a descida. A peça dos satélites (satelites-lancados-orbita-1957-2026) já usou o satcat. 2026-12-28: ainda faltam três dias do ano; tentar na primeira edição de janeiro, com o ano fechado. 2026-12-29: o GCAT (atualizado a 29-12-2026) conta 309 lançamentos orbitais em 2026, contra 325 em 2025; a SpaceX fez 140, contra 167. Fechar o ano na primeira edição de janeiro.",
    "registada": "2026-12-18",
    "tentativas": 0
   },
@@ -403,8 +403,8 @@
    "ideia": "Importações de artigos de Natal (SH 950510) pela UE, por origem; peso da China",
    "fonte": "Eurostat Comext DS-045409",
    "licenca": "Eurostat (reutilização livre com atribuição)",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-24: com reporter=EU a composição muda (Reino Unido até 2020) e o total de fora da UE (EXT_EU27_2020) não veio para esse declarante; refazer com reporter=EU27_2020 e ver se há história além da sazonalidade. Só faz sentido em dezembro. 2026-12-25: não retomada (a edição de Natal preferiu outras histórias); sai da lista se não houver história até ao fim de dezembro.",
+   "estado": "descartada",
+   "bloqueio": "2026-12-24: com reporter=EU a composição muda (Reino Unido até 2020) e o total de fora da UE (EXT_EU27_2020) não veio para esse declarante; refazer com reporter=EU27_2020 e ver se há história além da sazonalidade. Só faz sentido em dezembro. 2026-12-25: não retomada (a edição de Natal preferiu outras histórias); sai da lista se não houver história até ao fim de dezembro. 2026-12-29: descartada — perdeu a atualidade (Natal) e continua por resolver a composição do declarante UE.",
    "registada": "2026-12-24",
    "tentativas": 2
   },
@@ -431,28 +431,6 @@
    "tentativas": 1
   },
   {
-   "id": "poupanca-familias-portugal-2014-2026",
-   "tema": "economia",
-   "ideia": "Taxa de poupança das famílias portuguesas: de 4,5% no 4.º trimestre de 2014 para 11,6% no 2.º trimestre de 2026 (dessazonalizada), perto da média da UE e acima de Espanha",
-   "fonte": "Eurostat nasq_10_ki (SRG_S14_S15, SCA; atualizado a 18-12-2026, até 2026-T2, Portugal provisório desde 2025)",
-   "licenca": "Eurostat: reutilização com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-25: série trimestral ruidosa (2,4% no 4.º trimestre de 2007) e Portugal provisório desde 2025; usar a série anual (nasa_10_ki) e confirmar com o INE (contas por setor institucional do 3.º trimestre, API do INE inacessível hoje) antes de publicar.",
-   "registada": "2026-12-25",
-   "tentativas": 0
-  },
-  {
-   "id": "precos-alimentos-cadeia-ue-2026",
-   "tema": "economia",
-   "ideia": "Ferramenta de monitorização dos preços dos alimentos do Eurostat: preços ao produtor agrícola, à indústria e ao consumidor ao longo da cadeia (p. ex. cacau/chocolate, leite, carne), Portugal e UE",
-   "fonte": "Eurostat prc_fpmt_m (atualizado a 22-12-2026, até novembro de 2026)",
-   "licenca": "Eurostat: reutilização com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-25: não explorado; ver as dimensões do conjunto e escolher um produto que não repita o cacau (25-12), o azeite ou o bacalhau.",
-   "registada": "2026-12-25",
-   "tentativas": 0
-  },
-  {
    "id": "nivel-mar-global-1880",
    "tema": "ambiente",
    "ideia": "Subida do nível médio do mar desde 1880 (reconstrução de Church e White e marégrafos da UHSLC) e aceleração recente",
@@ -472,6 +450,39 @@
    "estado": "bloqueada",
    "bloqueio": "2026-12-28: a peça ouro-reservas-banco-portugal-2001-2026 estimou as toneladas a partir do valor e do preço (cerca de 618 t em 2001, cerca de 384 t desde 2007); www.bportugal.pt devolveu 403 pela linha de comandos e pelo WebFetch, e imf.org está fora do alcance. Voltar só com uma fonte oficial das quantidades.",
    "registada": "2026-12-28",
+   "tentativas": 1
+  },
+  {
+   "id": "stack-overflow-perguntas-ia",
+   "tema": "tecnologia",
+   "ideia": "Perguntas mensais no Stack Overflow desde 2008 e a queda depois do ChatGPT (fim de 2022)",
+   "fonte": "Stack Exchange Data Explorer (data.stackexchange.com) ou o arquivo de dados da Stack Exchange no archive.org",
+   "licenca": "CC BY-SA 4.0",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-29: data.stackexchange.com e archive.org recusados pelo proxy (403); api.stackexchange.com já estava fora do alcance. Pedir os domínios ao Pedro.",
+   "registada": "2026-12-29",
+   "tentativas": 1
+  },
+  {
+   "id": "precipitacao-portugal-2026",
+   "tema": "ambiente",
+   "ideia": "Precipitação mensal em Portugal em 2026 (ERA5): janeiro e fevereiro somaram 421 mm, o 3.º valor mais alto desde 1940; outubro foi dos mais secos (83.º de 87)",
+   "fonte": "Copernicus ERA5 via catálogo da OWID (garden/climate/2026-12-10/total_precipitation)",
+   "licenca": "Licença Copernicus (reutilização com atribuição)",
+   "estado": "pronta",
+   "bloqueio": "2026-12-29: não usada para não pôr duas peças de clima na mesma edição (saiu a da neve); ver se a versão de janeiro fecha o ano.",
+   "registada": "2026-12-29",
+   "tentativas": 0
+  },
+  {
+   "id": "carne-bovino-produtor-consumidor",
+   "tema": "economia",
+   "ideia": "Preço da carne de bovino pago ao produtor (mais do dobro desde 2019 em Portugal) e no consumidor (+82%); o preço ao produtor desce desde janeiro de 2026",
+   "fonte": "Eurostat prc_fpmt_m (indicadores ACPI e HICP)",
+   "licenca": "Eurostat: reutilização com atribuição",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-29: os preços agrícolas mensais (ACPI) têm a marca «i» (imputados pelo Eurostat) e a história repete a forma da peça do cacau (25-12). Confirmar como são imputados antes de usar.",
+   "registada": "2026-12-29",
    "tentativas": 1
   }
  ]

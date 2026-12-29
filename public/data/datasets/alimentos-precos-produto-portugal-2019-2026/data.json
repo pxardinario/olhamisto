@@ -1,0 +1,306 @@
+{
+ "rows": [
+  {
+   "label": "Alimentação (total)",
+   "short": "Alimentação",
+   "code": "CP011",
+   "pt": 40.7,
+   "es": 40.1,
+   "highlight": true
+  },
+  {
+   "label": "Ovos",
+   "short": "Ovos",
+   "code": "CP01148",
+   "pt": 90.1,
+   "es": 89.9,
+   "highlight": false
+  },
+  {
+   "label": "Carne de bovino",
+   "short": "Bovino",
+   "code": "CP011221",
+   "pt": 81.7,
+   "es": 64,
+   "highlight": false
+  },
+  {
+   "label": "Carne de ovino e caprino",
+   "short": "Ovino/caprino",
+   "code": "CP011223",
+   "pt": 78.6,
+   "es": 73.8,
+   "highlight": false
+  },
+  {
+   "label": "Leite magro",
+   "short": "Leite magro",
+   "code": "CP01142",
+   "pt": 56.6,
+   "es": 41.5,
+   "highlight": false
+  },
+  {
+   "label": "Leite gordo",
+   "short": "Leite gordo",
+   "code": "CP01141",
+   "pt": 52.2,
+   "es": 52.7,
+   "highlight": false
+  },
+  {
+   "label": "Massas alimentícias",
+   "short": "Massas",
+   "code": "CP01115",
+   "pt": 50.8,
+   "es": 43.1,
+   "highlight": false
+  },
+  {
+   "label": "Citrinos",
+   "short": "Citrinos",
+   "code": "CP01162",
+   "pt": 49.7,
+   "es": 37.7,
+   "highlight": false
+  },
+  {
+   "label": "Batatas",
+   "short": "Batatas",
+   "code": "CP011751",
+   "pt": 49.2,
+   "es": 53.9,
+   "highlight": false
+  },
+  {
+   "label": "Chocolate e cacau",
+   "short": "Chocolate",
+   "code": "CP01185",
+   "pt": 48.3,
+   "es": 57.8,
+   "highlight": false
+  },
+  {
+   "label": "Legumes e hortícolas",
+   "short": "Legumes",
+   "code": "CP0117",
+   "pt": 46.2,
+   "es": 49.5,
+   "highlight": false
+  },
+  {
+   "label": "Carne de aves",
+   "short": "Aves",
+   "code": "CP011224",
+   "pt": 45.4,
+   "es": 34.5,
+   "highlight": false
+  },
+  {
+   "label": "Peixe e marisco",
+   "short": "Peixe",
+   "code": "CP0113",
+   "pt": 44.9,
+   "es": 35.7,
+   "highlight": false
+  },
+  {
+   "label": "Azeite",
+   "short": "Azeite",
+   "code": "CP011513",
+   "pt": 43.2,
+   "es": 41.6,
+   "highlight": false
+  },
+  {
+   "label": "Cereais",
+   "short": "Cereais",
+   "code": "CP01111",
+   "pt": 41.7,
+   "es": 36,
+   "highlight": false
+  },
+  {
+   "label": "Manteiga",
+   "short": "Manteiga",
+   "code": "CP01152",
+   "pt": 39.4,
+   "es": 51.2,
+   "highlight": false
+  },
+  {
+   "label": "Chá e outras infusões",
+   "short": "Chá",
+   "code": "CP0123",
+   "pt": 36.6,
+   "es": 35.8,
+   "highlight": false
+  },
+  {
+   "label": "Açúcar",
+   "short": "Açúcar",
+   "code": "CP01181",
+   "pt": 34.2,
+   "es": 32.9,
+   "highlight": false
+  },
+  {
+   "label": "Queijo",
+   "short": "Queijo",
+   "code": "CP01145",
+   "pt": 32.4,
+   "es": 38.7,
+   "highlight": false
+  },
+  {
+   "label": "Condimentos e molhos",
+   "short": "Molhos",
+   "code": "CP01193",
+   "pt": 32.2,
+   "es": 49.8,
+   "highlight": false
+  },
+  {
+   "label": "Café",
+   "short": "Café",
+   "code": "CP0122",
+   "pt": 31.8,
+   "es": 44.1,
+   "highlight": false
+  },
+  {
+   "label": "Carne de coelho e lebre",
+   "short": "Coelho",
+   "code": "CP011225",
+   "pt": 31.1,
+   "es": 44.7,
+   "highlight": false
+  },
+  {
+   "label": "Carne de porco",
+   "short": "Porco",
+   "code": "CP011222",
+   "pt": 30.8,
+   "es": 32.2,
+   "highlight": false
+  },
+  {
+   "label": "Sumos",
+   "short": "Sumos",
+   "code": "CP0121",
+   "pt": 29.2,
+   "es": 68.5,
+   "highlight": false
+  },
+  {
+   "label": "Gelados",
+   "short": "Gelados",
+   "code": "CP01186",
+   "pt": 24,
+   "es": 35.4,
+   "highlight": false
+  },
+  {
+   "label": "Iogurtes",
+   "short": "Iogurtes",
+   "code": "CP01146",
+   "pt": 11.4,
+   "es": 26.1,
+   "highlight": false
+  },
+  {
+   "label": "Cerveja",
+   "short": "Cerveja",
+   "code": "CP0213",
+   "pt": 8.7,
+   "es": 32.4,
+   "highlight": false
+  },
+  {
+   "label": "Vinho",
+   "short": "Vinho",
+   "code": "CP02121",
+   "pt": 7,
+   "es": 16.8,
+   "highlight": false
+  },
+  {
+   "label": "Frutos de casca rija",
+   "short": "Frutos secos",
+   "code": "CP01168",
+   "pt": -0.5,
+   "es": 7.8,
+   "highlight": false
+  }
+ ],
+ "config": {
+  "views": [
+   {
+    "id": "pt",
+    "label": "Portugal",
+    "key": "pt",
+    "axisLabel": "Variação dos preços no consumidor, nov. 2026 face a nov. 2019 (%)",
+    "axisShort": "Variação desde nov. 2019 (%)",
+    "ref": 40.7,
+    "refLabel": "Alimentação: +40,7%"
+   },
+   {
+    "id": "es",
+    "label": "Espanha",
+    "key": "es",
+    "axisLabel": "Variação dos preços no consumidor, nov. 2026 face a nov. 2019 (%)",
+    "axisShort": "Variação desde nov. 2019 (%)",
+    "ref": 40.1,
+    "refLabel": "Alimentação: +40,1%"
+   }
+  ],
+  "unit": "%",
+  "decimals": 1,
+  "posLabel": "Subida",
+  "negLabel": "Descida",
+  "highlightColor": "--ink",
+  "highlightLabel": "Alimentação (total)",
+  "pinned": [
+   "Alimentação (total)"
+  ],
+  "sorts": [
+   [
+    "value",
+    "Pela subida"
+   ],
+   [
+    "label",
+    "Por ordem alfabética"
+   ]
+  ],
+  "howToRead": "Cada barra é um produto e mostra quanto subiu o seu preço no consumidor entre novembro de 2019 e novembro de 2026. A barra escura, no topo, e a linha tracejada são o conjunto da alimentação: os produtos com barra mais comprida do que a linha subiram mais do que a média. O botão mostra os mesmos produtos em Espanha."
+ },
+ "summary": {
+  "ptFood": 40.7,
+  "esFood": 40.1,
+  "euFood": 39.6,
+  "ptEggs": 90.1,
+  "ptBeef": 81.7,
+  "ptLamb": 78.6,
+  "ptWine": 7,
+  "ptBeer": 8.7,
+  "ptYog": 11.4,
+  "ptNuts": -0.5,
+  "ptFish": 44.9,
+  "ptCoffee": 31.8,
+  "ptOlive": 43.2,
+  "ptPork": 30.8,
+  "ptPoultry": 45.4,
+  "esBeef": 64,
+  "esEggs": 89.9,
+  "euEggs": 62.2,
+  "esWine": 16.8,
+  "top1": "CP01148",
+  "top2": "CP011221",
+  "top3": "CP011223",
+  "bottom": "CP01168",
+  "nProducts": 28,
+  "aboveTotal": 14,
+  "ptBreadMissingEs": true
+ }
+}

@@ -1,0 +1,333 @@
+{
+ "rows": [
+  {
+   "x": 1995,
+   "label": "1995",
+   "pt": 14.3,
+   "ue": null,
+   "es": 8.5
+  },
+  {
+   "x": 1996,
+   "label": "1996",
+   "pt": 13.3,
+   "ue": null,
+   "es": 9.6
+  },
+  {
+   "x": 1997,
+   "label": "1997",
+   "pt": 13,
+   "ue": null,
+   "es": 10.5
+  },
+  {
+   "x": 1998,
+   "label": "1998",
+   "pt": 14.2,
+   "ue": null,
+   "es": 10.8
+  },
+  {
+   "x": 1999,
+   "label": "1999",
+   "pt": 13.7,
+   "ue": 13.2,
+   "es": 9.8
+  },
+  {
+   "x": 2000,
+   "label": "2000",
+   "pt": 12.7,
+   "ue": 12.7,
+   "es": 10.3
+  },
+  {
+   "x": 2001,
+   "label": "2001",
+   "pt": 13,
+   "ue": 13.3,
+   "es": 10.2
+  },
+  {
+   "x": 2002,
+   "label": "2002",
+   "pt": 13,
+   "ue": 13.2,
+   "es": 10
+  },
+  {
+   "x": 2003,
+   "label": "2003",
+   "pt": 12.5,
+   "ue": 13.3,
+   "es": 11.1
+  },
+  {
+   "x": 2004,
+   "label": "2004",
+   "pt": 11.2,
+   "ue": 13,
+   "es": 9.4
+  },
+  {
+   "x": 2005,
+   "label": "2005",
+   "pt": 10,
+   "ue": 12.3,
+   "es": 8.8
+  },
+  {
+   "x": 2006,
+   "label": "2006",
+   "pt": 8.5,
+   "ue": 12.2,
+   "es": 7.3
+  },
+  {
+   "x": 2007,
+   "label": "2007",
+   "pt": 7.4,
+   "ue": 11.8,
+   "es": 6
+  },
+  {
+   "x": 2008,
+   "label": "2008",
+   "pt": 7.1,
+   "ue": 12.4,
+   "es": 8.1
+  },
+  {
+   "x": 2009,
+   "label": "2009",
+   "pt": 11.5,
+   "ue": 13.7,
+   "es": 11.7
+  },
+  {
+   "x": 2010,
+   "label": "2010",
+   "pt": 9.2,
+   "ue": 12.6,
+   "es": 10
+  },
+  {
+   "x": 2011,
+   "label": "2011",
+   "pt": 8.9,
+   "ue": 12.2,
+   "es": 10.6
+  },
+  {
+   "x": 2012,
+   "label": "2012",
+   "pt": 9.8,
+   "ue": 11.6,
+   "es": 7
+  },
+  {
+   "x": 2013,
+   "label": "2013",
+   "pt": 9,
+   "ue": 11.7,
+   "es": 8.5
+  },
+  {
+   "x": 2014,
+   "label": "2014",
+   "pt": 6.6,
+   "ue": 11.6,
+   "es": 7
+  },
+  {
+   "x": 2015,
+   "label": "2015",
+   "pt": 7.5,
+   "ue": 11.5,
+   "es": 7.9
+  },
+  {
+   "x": 2016,
+   "label": "2016",
+   "pt": 7.3,
+   "ue": 11.8,
+   "es": 7.7
+  },
+  {
+   "x": 2017,
+   "label": "2017",
+   "pt": 6.5,
+   "ue": 11.6,
+   "es": 6.3
+  },
+  {
+   "x": 2018,
+   "label": "2018",
+   "pt": 6.9,
+   "ue": 11.6,
+   "es": 6.1
+  },
+  {
+   "x": 2019,
+   "label": "2019",
+   "pt": 7,
+   "ue": 12.2,
+   "es": 8.6
+  },
+  {
+   "x": 2020,
+   "label": "2020",
+   "pt": 12.1,
+   "ue": 18.3,
+   "es": 17.6
+  },
+  {
+   "x": 2021,
+   "label": "2021",
+   "pt": 11,
+   "ue": 16.3,
+   "es": 14.3
+  },
+  {
+   "x": 2022,
+   "label": "2022",
+   "pt": 7.3,
+   "ue": 12.8,
+   "es": 9
+  },
+  {
+   "x": 2023,
+   "label": "2023",
+   "pt": 8.9,
+   "ue": 13.7,
+   "es": 11.4
+  },
+  {
+   "x": 2024,
+   "label": "2024",
+   "pt": 12.9,
+   "ue": 14.7,
+   "es": 12.8
+  },
+  {
+   "x": 2025,
+   "label": "2025",
+   "pt": 12.3,
+   "ue": 14.3,
+   "es": 11.9
+  }
+ ],
+ "config": {
+  "x": {
+   "min": 1995,
+   "max": 2025,
+   "ticks": [
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "tableLabel": "Ano"
+  },
+  "y": {
+   "label": "Taxa de poupança bruta das famílias (% do rendimento disponível bruto)",
+   "suffix": "%",
+   "decimals": 1,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 20,
+   "linTicks": [
+    0,
+    5,
+    10,
+    15,
+    20
+   ]
+  },
+  "series": [
+   {
+    "key": "pt",
+    "label": "Portugal",
+    "short": "Portugal",
+    "color": "--accent",
+    "width": 3
+   },
+   {
+    "key": "ue",
+    "label": "UE-27 (desde 1999)",
+    "short": "UE-27",
+    "color": "--ink-3",
+    "width": 1.8,
+    "dash": true
+   },
+   {
+    "key": "es",
+    "label": "Espanha",
+    "short": "Espanha",
+    "color": "--accent-2",
+    "width": 2
+   }
+  ],
+  "dots": false,
+  "labelMargin": [
+   72,
+   96
+  ],
+  "shortEndLabels": true,
+  "labelAtLastX": true,
+  "shade": [
+   {
+    "from": 2020,
+    "to": 2021,
+    "label": "Pandemia",
+    "short": "Pandemia",
+    "top": true
+   }
+  ],
+  "annotations": [
+   {
+    "x": 2017,
+    "key": "pt",
+    "text": "2017: 6,5%",
+    "short": "6,5%",
+    "anchor": "middle",
+    "dx": 0,
+    "dy": 16
+   },
+   {
+    "x": 2024,
+    "key": "pt",
+    "text": "2024: 12,9%",
+    "short": "12,9%",
+    "anchor": "end",
+    "dx": -6,
+    "dy": -10
+   }
+  ],
+  "howToRead": "Parte do rendimento disponível que as famílias não gastaram em consumo, ano a ano. A faixa cinzenta marca os anos da pandemia (2020 e 2021). O valor de Portugal em 2025 é provisório. A linha tracejada é a UE-27, que o Eurostat só calcula desde 1999."
+ },
+ "summary": {
+  "pt2024": 12.9,
+  "pt2025": 12.3,
+  "pt2025flag": "p",
+  "pt2024flag": "",
+  "pt2019": 7,
+  "pt2020": 12.1,
+  "pt2002": 13,
+  "pt1995": 14.3,
+  "ptMinY": 2017,
+  "ptMin": 6.5,
+  "eu2025": 14.3,
+  "eu2024": 14.7,
+  "eu2019": 12.2,
+  "es2025": 11.9,
+  "highestSince2002": true,
+  "gapEu2019": 5.2,
+  "gapEu2025": 2,
+  "pt2022": 7.3
+ }
+}

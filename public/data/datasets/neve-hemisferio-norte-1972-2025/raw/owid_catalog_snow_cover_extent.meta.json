@@ -1,0 +1,129 @@
+{
+  "short_name": "snow_cover_extent",
+  "title": "Snow Cover Extent",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "climate",
+    "short_name": "snow_cover_extent",
+    "title": "Snow Cover Extent",
+    "is_public": true,
+    "version": "2026-12-10",
+    "update_period_days": 60,
+    "non_redistributable": false,
+    "dataset_page": false,
+    "owners": [
+      "Pablo Rosado"
+    ],
+    "source_checksum": "1281fca71846eb01dff85a84f4c60c49"
+  },
+  "primary_key": [
+    "location",
+    "date"
+  ],
+  "dimensions": [
+    {
+      "name": "location",
+      "slug": "location"
+    },
+    {
+      "name": "date",
+      "slug": "date"
+    }
+  ],
+  "fields": {
+    "location": {},
+    "date": {},
+    "snow_cover_extent": {
+      "title": "Monthly measurement of the area covered by snow",
+      "description_short": "Measured in square kilometers.",
+      "origins": [
+        {
+          "producer": "Rutgers University Global Snow Lab",
+          "title": "Snow Cover Extent",
+          "title_snapshot": "Area of Snow Extent \u2013 North America (including Greenland)",
+          "citation_full": "Rutgers University Global Snow Lab \u2013 Area of Snow Extent.\n\nRobinson, David A., Estilow, Thomas W., and NOAA CDR Program (2012): NOAA Climate Data Record (CDR) of Northern Hemisphere (NH) Snow Cover Extent (SCE), Version 1. NOAA National Centers for Environmental Information. doi: 10.7289/V5N014G9",
+          "attribution": "Rutgers University Global Snow Lab \u2013 Snow Cover Extent (2026)",
+          "attribution_short": "Rutgers",
+          "version_producer": "Version 1",
+          "url_main": "https://climate.rutgers.edu/snowcover/table_area.php?ui_set=1&ui_sort=0",
+          "url_download": "https://climate.rutgers.edu/snowcover/files/moncov.namgnld.txt",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-12-02",
+          "license": {
+            "name": "CC BY 4.0"
+          }
+        },
+        {
+          "producer": "Rutgers University Global Snow Lab",
+          "title": "Snow Cover Extent",
+          "title_snapshot": "Area of Snow Extent \u2013 Northern Hemisphere",
+          "citation_full": "Rutgers University Global Snow Lab \u2013 Area of Snow Extent.\n\nRobinson, David A., Estilow, Thomas W., and NOAA CDR Program (2012): NOAA Climate Data Record (CDR) of Northern Hemisphere (NH) Snow Cover Extent (SCE), Version 1. NOAA National Centers for Environmental Information. doi: 10.7289/V5N014G9",
+          "attribution": "Rutgers University Global Snow Lab \u2013 Snow Cover Extent (2026)",
+          "attribution_short": "Rutgers",
+          "version_producer": "Version 1",
+          "url_main": "https://climate.rutgers.edu/snowcover/table_area.php?ui_set=1&ui_sort=0",
+          "url_download": "https://climate.rutgers.edu/snowcover/files/moncov.nhland.txt",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-12-02",
+          "license": {
+            "name": "CC BY 4.0"
+          }
+        }
+      ],
+      "unit": "square kilometers",
+      "short_unit": "km\u00b2",
+      "processing_level": "minor",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change"
+        ]
+      }
+    },
+    "snow_cover_extent_yearly_average": {
+      "title": "Rolling yearly average of the area covered by snow",
+      "description_short": "Measured in square kilometers.",
+      "origins": [
+        {
+          "producer": "Rutgers University Global Snow Lab",
+          "title": "Snow Cover Extent",
+          "title_snapshot": "Area of Snow Extent \u2013 North America (including Greenland)",
+          "citation_full": "Rutgers University Global Snow Lab \u2013 Area of Snow Extent.\n\nRobinson, David A., Estilow, Thomas W., and NOAA CDR Program (2012): NOAA Climate Data Record (CDR) of Northern Hemisphere (NH) Snow Cover Extent (SCE), Version 1. NOAA National Centers for Environmental Information. doi: 10.7289/V5N014G9",
+          "attribution": "Rutgers University Global Snow Lab \u2013 Snow Cover Extent (2026)",
+          "attribution_short": "Rutgers",
+          "version_producer": "Version 1",
+          "url_main": "https://climate.rutgers.edu/snowcover/table_area.php?ui_set=1&ui_sort=0",
+          "url_download": "https://climate.rutgers.edu/snowcover/files/moncov.namgnld.txt",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-12-02",
+          "license": {
+            "name": "CC BY 4.0"
+          }
+        },
+        {
+          "producer": "Rutgers University Global Snow Lab",
+          "title": "Snow Cover Extent",
+          "title_snapshot": "Area of Snow Extent \u2013 Northern Hemisphere",
+          "citation_full": "Rutgers University Global Snow Lab \u2013 Area of Snow Extent.\n\nRobinson, David A., Estilow, Thomas W., and NOAA CDR Program (2012): NOAA Climate Data Record (CDR) of Northern Hemisphere (NH) Snow Cover Extent (SCE), Version 1. NOAA National Centers for Environmental Information. doi: 10.7289/V5N014G9",
+          "attribution": "Rutgers University Global Snow Lab \u2013 Snow Cover Extent (2026)",
+          "attribution_short": "Rutgers",
+          "version_producer": "Version 1",
+          "url_main": "https://climate.rutgers.edu/snowcover/table_area.php?ui_set=1&ui_sort=0",
+          "url_download": "https://climate.rutgers.edu/snowcover/files/moncov.nhland.txt",
+          "date_accessed": "2026-12-10",
+          "date_published": "2026-12-02",
+          "license": {
+            "name": "CC BY 4.0"
+          }
+        }
+      ],
+      "unit": "square kilometers",
+      "short_unit": "km\u00b2",
+      "processing_level": "major",
+      "presentation": {
+        "topic_tags": [
+          "Climate Change"
+        ]
+      }
+    }
+  }
+}
