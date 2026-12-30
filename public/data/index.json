@@ -1,8 +1,98 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-29T07:34:52.974Z",
- "latest": "2026-12-29",
+ "updated": "2026-12-30T07:39:08.647Z",
+ "latest": "2026-12-30",
  "editions": [
+  {
+   "date": "2026-12-30",
+   "number": 42,
+   "lead": "precipitacao-portugal-2026-jan-nov",
+   "opening": "Quatro histórias para a penúltima edição do ano: a chuva de 2026 em Portugal, quase três quartos da qual caiu em três meses, os pacotes maliciosos escondidos no maior repositório de código aberto, as vacas leiteiras, que em Portugal caíram para metade desde 1987 e a nota de 500 euros, que vale cada vez menos no dinheiro em circulação.",
+   "pieces": [
+    {
+     "id": "precipitacao-portugal-2026-jan-nov",
+     "title": "Em 2026 choveu em Portugal mais 25% do que o normal. Mas sete dos onze meses ficaram abaixo da média",
+     "kind": "atualidade",
+     "theme": "ambiente",
+     "themeLabel": "Ambiente",
+     "vizType": "colunas",
+     "vizLabel": "Colunas mensais com duas vistas",
+     "interactive": true,
+     "question": "O ano de 2026 foi chuvoso ou seco em Portugal?",
+     "finding": "De janeiro a novembro de 2026 caíram em Portugal, em média, 854,9 mm de precipitação, mais 25,2% do que a média de 1991–2020 para os mesmos meses. Janeiro, fevereiro e novembro deram 72,1% desse total. Sete meses ficaram abaixo da média; outubro, com 17,0 mm, teve menos de um sexto do normal e foi o quinto mais seco desde 1940.",
+     "period": "Janeiro a novembro de 2026 (mensal), comparado com 1940–2025",
+     "dataset": "precipitacao-portugal-2026-jan-nov",
+     "sourceNames": [
+      "Copernicus Climate Change Service (C3S/ECMWF) — ERA5 monthly averaged data on single levels from 1940 to present (Hersbach et al., 2023, DOI 10.24381/cds.f17050d7)",
+      "Our World in Data — catálogo de dados, tabela garden/climate/2026-12-10/total_precipitation (cópia secundária, médias por país)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "pacotes-maliciosos-npm-2023-2026",
+     "title": "Em onze meses de 2026, o GitHub assinalou 10 058 pacotes maliciosos no npm. Mais 47% do que um ano antes",
+     "kind": "atualidade",
+     "theme": "tecnologia",
+     "themeLabel": "Tecnologia",
+     "vizType": "colunas",
+     "vizLabel": "Colunas mensais",
+     "interactive": true,
+     "question": "As tentativas de esconder código malicioso em bibliotecas de software aberto estão a aumentar?",
+     "finding": "De janeiro a novembro de 2026, o GitHub assinalou 10 058 pacotes maliciosos no npm, contra 6 851 no mesmo período de 2025 (mais 46,8%) e 3 922 no de 2024 (2026 teve 2,6 vezes mais). Desde agosto de 2023, só três meses passaram os mil pacotes, todos em 2026; o máximo foi agosto, com 2 573.",
+     "period": "Agosto de 2023 a novembro de 2026 (mensal)",
+     "dataset": "pacotes-maliciosos-npm-2023-2026",
+     "sourceNames": [
+      "OpenSSF (Open Source Security Foundation) — Malicious Packages, relatórios publicados no OSV (licença Apache 2.0)",
+      "Our World in Data — catálogo de dados, tabela garden/cybersecurity/2026-12-08/malicious_npm_packages (cópia secundária, contagem mensal)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "vacas-leiteiras-carne-portugal-1987-2025",
+     "title": "Em 1987, Portugal tinha quase duas vacas leiteiras por cada vaca não leiteira. Hoje, a proporção inverteu-se",
+     "kind": "descoberta",
+     "theme": "agricultura",
+     "themeLabel": "Agricultura",
+     "vizType": "linha",
+     "vizLabel": "Linhas anuais com cursor",
+     "interactive": true,
+     "question": "Portugal ainda cria sobretudo vacas para leite?",
+     "finding": "As vacas leiteiras em Portugal caíram de 422 mil em 1987 para 211,2 mil em 2025, praticamente metade. As não leiteiras, todas as restantes, passaram de 221 mil para 453,2 mil e ultrapassaram as leiteiras em 2000. Em 1987 havia 1,91 vacas leiteiras por cada não leiteira; em 2025, 2,15 não leiteiras por cada leiteira.",
+     "period": "1987 a 2025 (anual, inquérito de novembro–dezembro)",
+     "dataset": "vacas-leiteiras-carne-portugal-1987-2025",
+     "sourceNames": [
+      "Eurostat — Bovine population (apro_mt_lscatl), inquérito de novembro–dezembro, atualizado a 22-12-2026"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "notas-500-euros-circulacao-2002-2026",
+     "title": "A nota de 500 euros vale hoje 6% do dinheiro em notas. Em 2009 valia mais de um terço",
+     "kind": "descoberta",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "linha",
+     "vizLabel": "Linhas com cursor",
+     "interactive": true,
+     "question": "O que aconteceu às notas de 500 euros desde que o BCE deixou de as emitir?",
+     "finding": "Em dezembro de 2015 circulavam na zona euro 613,6 milhões de notas de 500 €; em novembro de 2026, 191,9 milhões, menos 68,7%. O seu peso no valor de todas as notas em circulação caiu de 36,3%, em março de 2009, para 5,9%. Desde outubro de 2017, as notas de 100 € valem mais, no conjunto, do que as de 500 €.",
+     "period": "Janeiro de 2002 a novembro de 2026 (gráfico com o fim de cada ano)",
+     "dataset": "notas-500-euros-circulacao-2002-2026",
+     "sourceNames": [
+      "Banco Central Europeu — ECB Data Portal, estatísticas de notas (BKN), circulação líquida por denominação",
+      "Banco Central Europeu — «ECB ends production and issuance of €500 banknote», comunicado de 04-05-2016",
+      "Banco Central Europeu — carta de Mario Draghi à deputada europeia Paloma López Bermejo sobre a nota de 500 euros, 27-03-2019"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "principio-da-autodeterminacao",
+    "title": "O princípio da autodeterminação",
+    "axis": "geopolitica",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-29",
    "number": 41,

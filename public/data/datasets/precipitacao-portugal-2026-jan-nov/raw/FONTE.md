@@ -1,0 +1,5 @@
+# Fonte — Precipitação total mensal em Portugal, janeiro de 1940 a novembro de 2026
+
+- Copernicus Climate Change Service (C3S/ECMWF), reanálise ERA5, «ERA5 monthly averaged data on single levels from 1940 to present» (Hersbach et al., 2023, DOI 10.24381/cds.f17050d7); ERA5T para os meses mais recentes. Licença Copernicus (reutilização livre, incluindo comercial, com atribuição «Contains modified Copernicus Climate Change Service information»).
+- Lido através do catálogo de dados da Our World in Data (tabela `garden/climate/2026-12-10/total_precipitation/total_precipitation`), que calcula a média sobre o território de cada país (só terra) e converte para milímetros por mês (média diária × dias do mês). A coluna `precipitation_anomaly` é a diferença face à média de 1991–2020 do mesmo mês, calculada pela OWID.
+- Convertido de feather para CSV sem alterar valores; ficaram só as linhas «Portugal» (Portugal continental e ilhas, segundo as fronteiras usadas pela OWID). Metadados em `total_precipitation.meta.json`. Descarregado em 2026-12-30.

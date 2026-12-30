@@ -1,0 +1,116 @@
+{
+  "short_name": "malicious_npm_packages",
+  "title": "Malicious Packages",
+  "description": "The OpenSSF Malicious Packages database collects reports of malicious packages found in open-source package registries. A package counts as malicious if installing or using it would compromise a computer, for example by stealing passwords or keys, and it breaks the registry\u2019s rules or should be removed from it.\n\nReports come from several sources, including GitHub\u2019s malware advisories, security companies, and the OpenSSF\u2019s own automated analysis of new packages. Each report gets an identifier starting with \u201cMAL-\u201d and is published in the Open Source Vulnerabilities (OSV) database. Each report records when each source\u2019s findings were added, and a report that turns out to be wrong is marked as withdrawn.\n\nThis snapshot covers npm, the main package registry for JavaScript.",
+  "dataset": {
+    "channel": "garden",
+    "namespace": "cybersecurity",
+    "short_name": "malicious_npm_packages",
+    "title": "Malicious Packages",
+    "description": "The OpenSSF Malicious Packages database collects reports of malicious packages found in open-source package registries. A package counts as malicious if installing or using it would compromise a computer, for example by stealing passwords or keys, and it breaks the registry\u2019s rules or should be removed from it.\n\nReports come from several sources, including GitHub\u2019s malware advisories, security companies, and the OpenSSF\u2019s own automated analysis of new packages. Each report gets an identifier starting with \u201cMAL-\u201d and is published in the Open Source Vulnerabilities (OSV) database. Each report records when each source\u2019s findings were added, and a report that turns out to be wrong is marked as withdrawn.\n\nThis snapshot covers npm, the main package registry for JavaScript.",
+    "is_public": true,
+    "version": "2026-12-08",
+    "update_period_days": 30,
+    "non_redistributable": false,
+    "dataset_page": false,
+    "owners": [
+      "Edouard Mathieu"
+    ],
+    "source_checksum": "8fcc63b62c52e136559ea48be1738239"
+  },
+  "primary_key": [
+    "country",
+    "date"
+  ],
+  "dimensions": [
+    {
+      "name": "country",
+      "slug": "country"
+    },
+    {
+      "name": "date",
+      "slug": "date"
+    }
+  ],
+  "fields": {
+    "country": {},
+    "date": {
+      "origins": [
+        {
+          "producer": "OpenSSF Malicious Packages",
+          "title": "Malicious Packages",
+          "description": "The OpenSSF Malicious Packages database collects reports of malicious packages found in open-source package registries. A package counts as malicious if installing or using it would compromise a computer, for example by stealing passwords or keys, and it breaks the registry\u2019s rules or should be removed from it.\n\nReports come from several sources, including GitHub\u2019s malware advisories, security companies, and the OpenSSF\u2019s own automated analysis of new packages. Each report gets an identifier starting with \u201cMAL-\u201d and is published in the Open Source Vulnerabilities (OSV) database. Each report records when each source\u2019s findings were added, and a report that turns out to be wrong is marked as withdrawn.\n\nThis snapshot covers npm, the main package registry for JavaScript.",
+          "citation_full": "OpenSSF Malicious Packages, via the Open Source Vulnerabilities (OSV) database. https://github.com/ossf/malicious-packages",
+          "attribution": "GitHub, via OpenSSF Malicious Packages (2026)",
+          "attribution_short": "OpenSSF",
+          "url_main": "https://osv.dev/list?ecosystem=npm",
+          "date_accessed": "2026-12-08",
+          "date_published": "2026-12-08",
+          "license": {
+            "name": "Apache 2.0",
+            "url": "https://github.com/ossf/malicious-packages/blob/main/LICENSE"
+          }
+        }
+      ]
+    },
+    "malicious_packages_reported": {
+      "title": "Number of malicious npm packages reported by GitHub",
+      "description_short": "Number of malicious packages that GitHub reported and removed each month in [npm](#dod:npm), the main public library of reusable [JavaScript](#dod:javascript) code.",
+      "description_key": "[npm](#dod:npm) is the main public registry of reusable [JavaScript](#dod:javascript) code. Developers use its packages to build websites and apps. A single malicious package can end up on many of their computers.\n\nA package counts as malicious if installing or using it would compromise a computer, for example by stealing passwords or keys, and it breaks the registry\u2019s rules or should be removed from it.\n\nReports are collected in the OpenSSF Malicious Packages database, run by the Open Source Security Foundation. We only count packages that GitHub, which owns npm, published a [malware](#dod:malware) warning about.",
+      "origins": [
+        {
+          "producer": "OpenSSF Malicious Packages",
+          "title": "Malicious Packages",
+          "description": "The OpenSSF Malicious Packages database collects reports of malicious packages found in open-source package registries. A package counts as malicious if installing or using it would compromise a computer, for example by stealing passwords or keys, and it breaks the registry\u2019s rules or should be removed from it.\n\nReports come from several sources, including GitHub\u2019s malware advisories, security companies, and the OpenSSF\u2019s own automated analysis of new packages. Each report gets an identifier starting with \u201cMAL-\u201d and is published in the Open Source Vulnerabilities (OSV) database. Each report records when each source\u2019s findings were added, and a report that turns out to be wrong is marked as withdrawn.\n\nThis snapshot covers npm, the main package registry for JavaScript.",
+          "citation_full": "OpenSSF Malicious Packages, via the Open Source Vulnerabilities (OSV) database. https://github.com/ossf/malicious-packages",
+          "attribution": "GitHub, via OpenSSF Malicious Packages (2026)",
+          "attribution_short": "OpenSSF",
+          "url_main": "https://osv.dev/list?ecosystem=npm",
+          "date_accessed": "2026-12-08",
+          "date_published": "2026-12-08",
+          "license": {
+            "name": "Apache 2.0",
+            "url": "https://github.com/ossf/malicious-packages/blob/main/LICENSE"
+          }
+        }
+      ],
+      "unit": "packages",
+      "short_unit": "",
+      "display": {
+        "name": "Malicious packages reported",
+        "numDecimalPlaces": 0,
+        "tolerance": 0,
+        "timeInterval": "month",
+        "color": "#00847e"
+      },
+      "processing_level": "major",
+      "presentation": {
+        "grapher_config": {
+          "title": "Malicious npm packages reported by GitHub",
+          "subtitle": "Number of malicious packages that GitHub reported and removed each month in [npm](#dod:npm), the main public library of reusable [JavaScript](#dod:javascript) code.",
+          "chartTypes": [
+            "StackedBar"
+          ],
+          "hasMapTab": false,
+          "hideAnnotationFieldsInTitle": {
+            "entity": true,
+            "time": true
+          },
+          "addCountryMode": "disabled",
+          "selectedEntityNames": [
+            "World"
+          ],
+          "selectedEntityColors": {
+            "World": "#00847e"
+          }
+        },
+        "title_public": "Number of malicious npm packages reported by GitHub",
+        "attribution_short": "OpenSSF",
+        "topic_tags": [
+          "Technological Change"
+        ]
+      },
+      "description_processing": "We counted the reports in the OpenSSF Malicious Packages database that concern npm and that include one of GitHub\u2019s malware advisories, by the month that advisory was added to the database (in Coordinated Universal Time). We left out reports that were later withdrawn as mistaken. We start in August 2023, because the database added all the advisories GitHub had published until then at once, in July 2023. We only show months that had ended when we accessed the data."
+    }
+  }
+}

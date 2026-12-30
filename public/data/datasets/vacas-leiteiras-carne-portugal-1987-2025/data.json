@@ -1,0 +1,340 @@
+{
+ "config": {
+  "x": {
+   "min": 1987,
+   "max": 2025,
+   "ticks": [
+    1987,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020,
+    2025
+   ],
+   "tableLabel": "Ano"
+  },
+  "y": {
+   "label": "Vacas em Portugal, inquérito de novembro–dezembro (milhares)",
+   "suffix": "",
+   "decimals": 1,
+   "logDefault": false,
+   "linMin": 0,
+   "linMax": 550,
+   "linTicks": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+   ]
+  },
+  "series": [
+   {
+    "key": "carne",
+    "label": "Vacas não leiteiras",
+    "short": "Não leiteiras",
+    "color": "--accent",
+    "width": 3
+   },
+   {
+    "key": "leiteiras",
+    "label": "Vacas leiteiras",
+    "short": "Leiteiras",
+    "color": "--accent-2",
+    "width": 2.4
+   }
+  ],
+  "dots": false,
+  "labelMargin": [
+   96,
+   124
+  ],
+  "shortEndLabels": true,
+  "labelAtLastX": true,
+  "annotations": [
+   {
+    "x": 2000,
+    "key": "carne",
+    "text": "2000: passam as leiteiras",
+    "short": "2000",
+    "anchor": "start",
+    "dx": 6,
+    "dy": 18
+   },
+   {
+    "x": 2021,
+    "key": "carne",
+    "text": "2021: 508,7 mil",
+    "short": "508,7",
+    "anchor": "middle",
+    "dx": 0,
+    "dy": -10
+   }
+  ],
+  "howToRead": "Número de vacas em Portugal no inquérito de novembro e dezembro de cada ano, em milhares. A linha terracota são as vacas não leiteiras (todas as que não são leiteiras); a azul, as leiteiras. Não inclui vitelos, novilhas nem touros."
+ },
+ "rows": [
+  {
+   "x": 1987,
+   "label": "1987",
+   "leiteiras": 422,
+   "carne": 221
+  },
+  {
+   "x": 1988,
+   "label": "1988",
+   "leiteiras": 401,
+   "carne": 224
+  },
+  {
+   "x": 1989,
+   "label": "1989",
+   "leiteiras": 402,
+   "carne": 253
+  },
+  {
+   "x": 1990,
+   "label": "1990",
+   "leiteiras": 380,
+   "carne": 248
+  },
+  {
+   "x": 1991,
+   "label": "1991",
+   "leiteiras": 382,
+   "carne": 235
+  },
+  {
+   "x": 1992,
+   "label": "1992",
+   "leiteiras": 381,
+   "carne": 232
+  },
+  {
+   "x": 1993,
+   "label": "1993",
+   "leiteiras": 386,
+   "carne": 256
+  },
+  {
+   "x": 1994,
+   "label": "1994",
+   "leiteiras": 379,
+   "carne": 269
+  },
+  {
+   "x": 1995,
+   "label": "1995",
+   "leiteiras": 384,
+   "carne": 295
+  },
+  {
+   "x": 1996,
+   "label": "1996",
+   "leiteiras": 376,
+   "carne": 324
+  },
+  {
+   "x": 1997,
+   "label": "1997",
+   "leiteiras": 377,
+   "carne": 330
+  },
+  {
+   "x": 1998,
+   "label": "1998",
+   "leiteiras": 372,
+   "carne": 341
+  },
+  {
+   "x": 1999,
+   "label": "1999",
+   "leiteiras": 356.7,
+   "carne": 342.1
+  },
+  {
+   "x": 2000,
+   "label": "2000",
+   "leiteiras": 329,
+   "carne": 353.7
+  },
+  {
+   "x": 2001,
+   "label": "2001",
+   "leiteiras": 305,
+   "carne": 363.1
+  },
+  {
+   "x": 2002,
+   "label": "2002",
+   "leiteiras": 299.1,
+   "carne": 370.4
+  },
+  {
+   "x": 2003,
+   "label": "2003",
+   "leiteiras": 288.4,
+   "carne": 382.7
+  },
+  {
+   "x": 2004,
+   "label": "2004",
+   "leiteiras": 296.7,
+   "carne": 394.9
+  },
+  {
+   "x": 2005,
+   "label": "2005",
+   "leiteiras": 285,
+   "carne": 413.5
+  },
+  {
+   "x": 2006,
+   "label": "2006",
+   "leiteiras": 270.4,
+   "carne": 422.4
+  },
+  {
+   "x": 2007,
+   "label": "2007",
+   "leiteiras": 269.3,
+   "carne": 435.9
+  },
+  {
+   "x": 2008,
+   "label": "2008",
+   "leiteiras": 264.8,
+   "carne": 436.9
+  },
+  {
+   "x": 2009,
+   "label": "2009",
+   "leiteiras": 255.4,
+   "carne": 435.9
+  },
+  {
+   "x": 2010,
+   "label": "2010",
+   "leiteiras": 243.2,
+   "carne": 442.4
+  },
+  {
+   "x": 2011,
+   "label": "2011",
+   "leiteiras": 242,
+   "carne": 441.5
+  },
+  {
+   "x": 2012,
+   "label": "2012",
+   "leiteiras": 236.6,
+   "carne": 441.7
+  },
+  {
+   "x": 2013,
+   "label": "2013",
+   "leiteiras": 230.8,
+   "carne": 446.5
+  },
+  {
+   "x": 2014,
+   "label": "2014",
+   "leiteiras": 233.8,
+   "carne": 462.8
+  },
+  {
+   "x": 2015,
+   "label": "2015",
+   "leiteiras": 243.3,
+   "carne": 475.8
+  },
+  {
+   "x": 2016,
+   "label": "2016",
+   "leiteiras": 238.9,
+   "carne": 484.9
+  },
+  {
+   "x": 2017,
+   "label": "2017",
+   "leiteiras": 238.6,
+   "carne": 489.5
+  },
+  {
+   "x": 2018,
+   "label": "2018",
+   "leiteiras": 235.5,
+   "carne": 487.3
+  },
+  {
+   "x": 2019,
+   "label": "2019",
+   "leiteiras": 234.2,
+   "carne": 497
+  },
+  {
+   "x": 2020,
+   "label": "2020",
+   "leiteiras": 232.8,
+   "carne": 506.6
+  },
+  {
+   "x": 2021,
+   "label": "2021",
+   "leiteiras": 230,
+   "carne": 508.7
+  },
+  {
+   "x": 2022,
+   "label": "2022",
+   "leiteiras": 221.5,
+   "carne": 493.1
+  },
+  {
+   "x": 2023,
+   "label": "2023",
+   "leiteiras": 218.8,
+   "carne": 471.3
+  },
+  {
+   "x": 2024,
+   "label": "2024",
+   "leiteiras": 213.5,
+   "carne": 461
+  },
+  {
+   "x": 2025,
+   "label": "2025",
+   "leiteiras": 211.2,
+   "carne": 453.2
+  }
+ ],
+ "summary": {
+  "lei1987": 422,
+  "lei2025": 211.2,
+  "car1987": 221,
+  "car2025": 453.2,
+  "leiPct": -49.9,
+  "ratio1987": 1.91,
+  "ratio2025": 2.15,
+  "cross": 2000,
+  "carMaxY": 2021,
+  "carMax": 508.7,
+  "carFallFromMax": -10.9,
+  "bov2025": 1472.09,
+  "bov2020": 1691.32,
+  "bovMaxY": 2020,
+  "euLei2007": 22309.79,
+  "euLei2025": 19015.37,
+  "euCar2007": 10848.9,
+  "euCar2025": 10082.29,
+  "euLeiPct": -14.8,
+  "euCarPct": -7.1,
+  "ptCarPct0725": 4,
+  "ptLeiPct0725": -21.5,
+  "bovFall": -13
+ }
+}

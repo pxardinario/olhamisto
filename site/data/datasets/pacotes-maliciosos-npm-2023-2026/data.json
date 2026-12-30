@@ -1,0 +1,303 @@
+{
+ "views": [
+  {
+   "id": "mes",
+   "label": "Por mês",
+   "yLabel": "Pacotes maliciosos no npm assinalados pelo GitHub, por mês (número)",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    38,
+    46
+   ],
+   "labelEvery": 6,
+   "labelEveryNarrow": 12,
+   "series": [
+    {
+     "key": "v",
+     "label": "Pacotes assinalados (2023–2025)",
+     "color": "--ink-3",
+     "altColor": "--accent-2",
+     "altLabel": "Pacotes assinalados (2026)"
+    }
+   ]
+  }
+ ],
+ "howToRead": "Cada coluna é um mês e mostra quantos pacotes do npm, o maior repositório de código JavaScript, receberam um aviso de malware do GitHub nesse mês. As colunas azuis são de 2026. A contagem mede pacotes detetados e assinalados, não ataques nem vítimas.",
+ "rows": [
+  {
+   "cat": "ago 23",
+   "mes": "agosto de 2023",
+   "v": 158,
+   "alt": false
+  },
+  {
+   "cat": "set 23",
+   "mes": "setembro de 2023",
+   "v": 209,
+   "alt": false
+  },
+  {
+   "cat": "out 23",
+   "mes": "outubro de 2023",
+   "v": 80,
+   "alt": false
+  },
+  {
+   "cat": "nov 23",
+   "mes": "novembro de 2023",
+   "v": 163,
+   "alt": false
+  },
+  {
+   "cat": "dez 23",
+   "mes": "dezembro de 2023",
+   "v": 81,
+   "alt": false
+  },
+  {
+   "cat": "jan 24",
+   "mes": "janeiro de 2024",
+   "v": 875,
+   "alt": false
+  },
+  {
+   "cat": "fev 24",
+   "mes": "fevereiro de 2024",
+   "v": 65,
+   "alt": false
+  },
+  {
+   "cat": "mar 24",
+   "mes": "março de 2024",
+   "v": 67,
+   "alt": false
+  },
+  {
+   "cat": "abr 24",
+   "mes": "abril de 2024",
+   "v": 120,
+   "alt": false
+  },
+  {
+   "cat": "mai 24",
+   "mes": "maio de 2024",
+   "v": 58,
+   "alt": false
+  },
+  {
+   "cat": "jun 24",
+   "mes": "junho de 2024",
+   "v": 231,
+   "alt": false
+  },
+  {
+   "cat": "jul 24",
+   "mes": "julho de 2024",
+   "v": 484,
+   "alt": false
+  },
+  {
+   "cat": "ago 24",
+   "mes": "agosto de 2024",
+   "v": 211,
+   "alt": false
+  },
+  {
+   "cat": "set 24",
+   "mes": "setembro de 2024",
+   "v": 823,
+   "alt": false
+  },
+  {
+   "cat": "out 24",
+   "mes": "outubro de 2024",
+   "v": 388,
+   "alt": false
+  },
+  {
+   "cat": "nov 24",
+   "mes": "novembro de 2024",
+   "v": 600,
+   "alt": false
+  },
+  {
+   "cat": "dez 24",
+   "mes": "dezembro de 2024",
+   "v": 348,
+   "alt": false
+  },
+  {
+   "cat": "jan 25",
+   "mes": "janeiro de 2025",
+   "v": 376,
+   "alt": false
+  },
+  {
+   "cat": "fev 25",
+   "mes": "fevereiro de 2025",
+   "v": 543,
+   "alt": false
+  },
+  {
+   "cat": "mar 25",
+   "mes": "março de 2025",
+   "v": 946,
+   "alt": false
+  },
+  {
+   "cat": "abr 25",
+   "mes": "abril de 2025",
+   "v": 355,
+   "alt": false
+  },
+  {
+   "cat": "mai 25",
+   "mes": "maio de 2025",
+   "v": 932,
+   "alt": false
+  },
+  {
+   "cat": "jun 25",
+   "mes": "junho de 2025",
+   "v": 502,
+   "alt": false
+  },
+  {
+   "cat": "jul 25",
+   "mes": "julho de 2025",
+   "v": 837,
+   "alt": false
+  },
+  {
+   "cat": "ago 25",
+   "mes": "agosto de 2025",
+   "v": 7,
+   "alt": false
+  },
+  {
+   "cat": "set 25",
+   "mes": "setembro de 2025",
+   "v": 597,
+   "alt": false
+  },
+  {
+   "cat": "out 25",
+   "mes": "outubro de 2025",
+   "v": 936,
+   "alt": false
+  },
+  {
+   "cat": "nov 25",
+   "mes": "novembro de 2025",
+   "v": 820,
+   "alt": false
+  },
+  {
+   "cat": "dez 25",
+   "mes": "dezembro de 2025",
+   "v": 372,
+   "alt": false
+  },
+  {
+   "cat": "jan 26",
+   "mes": "janeiro de 2026",
+   "v": 489,
+   "alt": true
+  },
+  {
+   "cat": "fev 26",
+   "mes": "fevereiro de 2026",
+   "v": 250,
+   "alt": true
+  },
+  {
+   "cat": "mar 26",
+   "mes": "março de 2026",
+   "v": 605,
+   "alt": true
+  },
+  {
+   "cat": "abr 26",
+   "mes": "abril de 2026",
+   "v": 278,
+   "alt": true
+  },
+  {
+   "cat": "mai 26",
+   "mes": "maio de 2026",
+   "v": 838,
+   "alt": true
+  },
+  {
+   "cat": "jun 26",
+   "mes": "junho de 2026",
+   "v": 727,
+   "alt": true
+  },
+  {
+   "cat": "jul 26",
+   "mes": "julho de 2026",
+   "v": 1283,
+   "alt": true
+  },
+  {
+   "cat": "ago 26",
+   "mes": "agosto de 2026",
+   "v": 2573,
+   "alt": true
+  },
+  {
+   "cat": "set 26",
+   "mes": "setembro de 2026",
+   "v": 489,
+   "alt": true
+  },
+  {
+   "cat": "out 26",
+   "mes": "outubro de 2026",
+   "v": 606,
+   "alt": true
+  },
+  {
+   "cat": "nov 26",
+   "mes": "novembro de 2026",
+   "v": 1920,
+   "alt": true
+  }
+ ],
+ "rowsYear": [
+  {
+   "cat": "2024",
+   "v": 3922
+  },
+  {
+   "cat": "2025",
+   "v": 6851
+  },
+  {
+   "cat": "2026",
+   "v": 10058
+  }
+ ],
+ "summary": {
+  "y2024": 3922,
+  "y2025": 6851,
+  "y2026": 10058,
+  "full2024": 4270,
+  "full2025": 7223,
+  "g2526": 46.8,
+  "x2426": 2.6,
+  "maxMonth": "2026-08",
+  "max": 2573,
+  "total": 22242,
+  "aug2025": 7,
+  "nov2026": 1920,
+  "jan2024": 875,
+  "months1000": [
+   "2026-07",
+   "2026-08",
+   "2026-11"
+  ]
+ }
+}

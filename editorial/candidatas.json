@@ -139,8 +139,8 @@
    "ideia": "Trabalho infantil em Portugal nos recenseamentos de 1940 a 2001 (Goulart e Bedi, 2017)",
    "fonte": "Goulart e Bedi (2017), Social Science History 41(2); cópia no catálogo da OWID (garden/child_labor/2026-05-08/child_labor_long_run/portugal_goulart_bedi)",
    "licenca": "Por confirmar: a OWID indica CC BY 4.0, mas o artigo e o livro de origem (Routledge) não parecem ter licença aberta",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-08: licença por confirmar; a taxa de atividade dos 10 aos 14 anos salta de 46% (1940) para 81% (1950) e volta a 43% (1960), o que exige ler a tabela original antes de usar.",
+   "estado": "descartada",
+   "bloqueio": "2026-12-08: licença por confirmar; a taxa de atividade dos 10 aos 14 anos salta de 46% (1940) para 81% (1950) e volta a 43% (1960), o que exige ler a tabela original antes de usar. 2026-12-30: descartada para manter a lista com 30 entradas ativas (licença ou caminho dos dados por resolver).",
    "registada": "2026-12-08",
    "tentativas": 1
   },
@@ -260,8 +260,8 @@
    "ideia": "Qualidade da habitação ao longo de séculos (área por ocupante, casa de banho, aquecimento) em Amsterdão, Paris, Londres e cidades belgas",
    "fonte": "Eichholtz, Korevaar e Lindenthal (2019), via catálogo da OWID garden/housing/2025-07-11/korevaar (CC BY 4.0)",
    "licenca": "CC BY 4.0",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-17: explorada só por alto; as séries de área por ocupante começam em 1982 em Amsterdão; confirmar a cobertura das outras cidades e variáveis antes de investir. 2026-12-28: o caminho garden/housing/2025-07-11/korevaar(.meta.json) devolveu 404 no catálogo da OWID; procurar o caminho atual (catalog.ourworldindata.org) antes de voltar a tentar.",
+   "estado": "descartada",
+   "bloqueio": "2026-12-17: explorada só por alto; as séries de área por ocupante começam em 1982 em Amsterdão; confirmar a cobertura das outras cidades e variáveis antes de investir. 2026-12-28: o caminho garden/housing/2025-07-11/korevaar(.meta.json) devolveu 404 no catálogo da OWID; procurar o caminho atual (catalog.ourworldindata.org) antes de voltar a tentar. 2026-12-30: descartada para manter a lista com 30 entradas ativas (licença ou caminho dos dados por resolver).",
    "registada": "2026-12-17",
    "tentativas": 1
   },
@@ -294,7 +294,7 @@
    "fonte": "GCAT launch.tsv (J. McDowell), CC BY",
    "licenca": "CC BY",
    "estado": "bloqueada",
-   "bloqueio": "2026-12-18: em 17-12-2026 o GCAT contava 296 lançamentos orbitais em 2026, contra 325 em 2025; esperar pelo fim do ano (janeiro) para confirmar a descida. A peça dos satélites (satelites-lancados-orbita-1957-2026) já usou o satcat. 2026-12-28: ainda faltam três dias do ano; tentar na primeira edição de janeiro, com o ano fechado. 2026-12-29: o GCAT (atualizado a 29-12-2026) conta 309 lançamentos orbitais em 2026, contra 325 em 2025; a SpaceX fez 140, contra 167. Fechar o ano na primeira edição de janeiro.",
+   "bloqueio": "2026-12-18: em 17-12-2026 o GCAT contava 296 lançamentos orbitais em 2026, contra 325 em 2025; esperar pelo fim do ano (janeiro) para confirmar a descida. A peça dos satélites (satelites-lancados-orbita-1957-2026) já usou o satcat. 2026-12-28: ainda faltam três dias do ano; tentar na primeira edição de janeiro, com o ano fechado. 2026-12-29: o GCAT (atualizado a 29-12-2026) conta 309 lançamentos orbitais em 2026, contra 325 em 2025; a SpaceX fez 140, contra 167. Fechar o ano na primeira edição de janeiro. 2026-12-30: não usada (ano por fechar).",
    "registada": "2026-12-18",
    "tentativas": 0
   },
@@ -464,17 +464,6 @@
    "tentativas": 1
   },
   {
-   "id": "precipitacao-portugal-2026",
-   "tema": "ambiente",
-   "ideia": "Precipitação mensal em Portugal em 2026 (ERA5): janeiro e fevereiro somaram 421 mm, o 3.º valor mais alto desde 1940; outubro foi dos mais secos (83.º de 87)",
-   "fonte": "Copernicus ERA5 via catálogo da OWID (garden/climate/2026-12-10/total_precipitation)",
-   "licenca": "Licença Copernicus (reutilização com atribuição)",
-   "estado": "pronta",
-   "bloqueio": "2026-12-29: não usada para não pôr duas peças de clima na mesma edição (saiu a da neve); ver se a versão de janeiro fecha o ano.",
-   "registada": "2026-12-29",
-   "tentativas": 0
-  },
-  {
    "id": "carne-bovino-produtor-consumidor",
    "tema": "economia",
    "ideia": "Preço da carne de bovino pago ao produtor (mais do dobro desde 2019 em Portugal) e no consumidor (+82%); o preço ao produtor desce desde janeiro de 2026",
@@ -483,6 +472,39 @@
    "estado": "bloqueada",
    "bloqueio": "2026-12-29: os preços agrícolas mensais (ACPI) têm a marca «i» (imputados pelo Eurostat) e a história repete a forma da peça do cacau (25-12). Confirmar como são imputados antes de usar.",
    "registada": "2026-12-29",
+   "tentativas": 1
+  },
+  {
+   "id": "sismos-magnitude-7-1900-2026",
+   "tema": "ciencia",
+   "ideia": "Sismos de magnitude 7 ou mais por ano desde 1900: não há tendência de aumento, ao contrário da perceção (catálogo ComCat do USGS)",
+   "fonte": "USGS, Earthquake Hazards Program, API fdsnws/event (earthquake.usgs.gov)",
+   "licenca": "Domínio público (USGS)",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-30: earthquake.usgs.gov recusado pelo proxy (403). Pedir o domínio ao Pedro; confirmar a completude do catálogo antes de 1973.",
+   "registada": "2026-12-30",
+   "tentativas": 1
+  },
+  {
+   "id": "golpes-estado-africa-1950-2026",
+   "tema": "geopolitica",
+   "ideia": "Golpes de Estado e tentativas por ano desde 1950, com o regresso recente no Sahel e na Guiné-Bissau",
+   "fonte": "Powell e Thyne (www.uky.edu/~clthyn2) ou Cline Center Coup d’État Project (databank.illinois.edu)",
+   "licenca": "Por confirmar (Cline Center: CC BY?)",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-30: www.uky.edu e databank.illinois.edu recusados pelo proxy (403). Pedir os domínios e confirmar a licença.",
+   "registada": "2026-12-30",
+   "tentativas": 1
+  },
+  {
+   "id": "eua-juros-defesa-1947-2026",
+   "tema": "politica",
+   "ideia": "Desde 2024, o Governo federal dos EUA gasta mais em juros do que em defesa (contas nacionais: juros 3,96% do PIB em 2026, defesa 3,67%)",
+   "fonte": "BEA via FRED (A091RC1Q027SBEA, FDEFX, GDP); alternativa OMB (FYOIGDA188S)",
+   "licenca": "Domínio público (BEA/OMB)",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-30: confirmar se os juros das contas nacionais (NIPA) incluem juros imputados de passivos de pensões, o que os tornaria maiores do que os juros da dívida; procurar as despesas em defesa do OMB (Historical Tables, whitehouse.gov) para comparar no mesmo conceito.",
+   "registada": "2026-12-30",
    "tentativas": 1
   }
  ]

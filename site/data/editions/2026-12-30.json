@@ -1,0 +1,255 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-30",
+ "number": 42,
+ "status": "publicada",
+ "opening": "Quatro histórias para a penúltima edição do ano: a chuva de 2026 em Portugal, quase três quartos da qual caiu em três meses, os pacotes maliciosos escondidos no maior repositório de código aberto, as vacas leiteiras, que em Portugal caíram para metade desde 1987 e a nota de 500 euros, que vale cada vez menos no dinheiro em circulação.",
+ "lead": "precipitacao-portugal-2026-jan-nov",
+ "limitations": [
+  "Edição com quatro peças em vez de cinco. Das cerca de 15 candidatas avaliadas, nenhuma quinta juntava dados verificáveis, licença aberta e uma descoberta nova. Juros e defesa nos EUA: por confirmar se os juros das contas nacionais incluem juros imputados de pensões. Preço do cálculo em placas gráficas (Epoch AI): só 51 placas com preço e nada depois de 2023. Desemprego de novembro: Portugal e UE só até outubro, sem descoberta. Excluídos por licença: supercomputadores TOP500 (© TOP500), homicídios da UNODC (© Nações Unidas) e fomes da World Peace Foundation (só com autorização dos autores). Bloqueados pelo acesso: sismos (USGS), golpes de Estado (Powell e Thyne; Cline Center), furacões (NOAA) e juros dos bancos centrais (BIS). Lançamentos orbitais de 2026: ano por fechar.",
+  "Verificação independente: as quatro peças e a Chave do Dia ficaram verificadas. Duas peças e a Chave só depois de correções obrigatórias. Vacas: definições de vaca leiteira e não leiteira. Notas: data e destinatária da carta do BCE e o peso das notas de 5 € a 20 €. Chave: «considerou desnecessário decidir» e «pelo menos desde 1959». A abertura da edição também foi corrigida.",
+  "Mistura da edição: 2 peças de atualidade (precipitação de 2026, ERA5 até novembro; pacotes maliciosos no npm, até novembro) e 2 de descoberta (vacas em Portugal; notas de 500 €). Comparações oficiais «Portugal e a Europa»: uma (vacas, com a UE). Fontes fora da estatística oficial: reanálise ERA5 do Copernicus e OpenSSF. Sem Portugal como ângulo principal: npm e notas de euro. Tipos de gráfico: colunas (2) e linhas (2).",
+  "Acesso: no net-check falharam a API do INE (ligação reiniciada) e o OSF (403). Domínios recusados pelo proxy que fizeram falta: earthquake.usgs.gov (sismos), www.uky.edu e databank.illinois.edu (golpes de Estado), www.nhc.noaa.gov e www.ncei.noaa.gov (furacões), stats.bis.org (taxas de juro dos bancos centrais) e epoch.ai (original dos dados das placas gráficas). Para a Chave do Dia, news.gallup.com não abriu: o tema inicial, o efeito de «reunião em torno da bandeira», foi trocado pelo princípio da autodeterminação. O parecer do TIJ foi lido na cópia da ONU (A/64/881), porque www.icj-cij.org foi recusado."
+ ],
+ "pieces": [
+  {
+   "id": "precipitacao-portugal-2026-jan-nov",
+   "slug": "precipitacao-portugal-2026-jan-nov",
+   "kind": "atualidade",
+   "theme": "ambiente",
+   "themeLabel": "Ambiente",
+   "vizType": "colunas",
+   "vizLabel": "Colunas mensais com duas vistas",
+   "interactive": true,
+   "title": "Em 2026 choveu em Portugal mais 25% do que o normal. Mas sete dos onze meses ficaram abaixo da média",
+   "question": "O ano de 2026 foi chuvoso ou seco em Portugal?",
+   "finding": "De janeiro a novembro de 2026 caíram em Portugal, em média, 854,9 mm de precipitação, mais 25,2% do que a média de 1991–2020 para os mesmos meses. Janeiro, fevereiro e novembro deram 72,1% desse total. Sete meses ficaram abaixo da média; outubro, com 17,0 mm, teve menos de um sexto do normal e foi o quinto mais seco desde 1940.",
+   "context": "A reanálise ERA5, do serviço europeu Copernicus, reconstrói o tempo desde 1940 combinando observações e modelos, e permite calcular a precipitação média de todo o território. Fevereiro de 2026, com 224,6 mm, foi o quarto mais chuvoso desde 1940 e teve mais do triplo do normal. Janeiro e fevereiro somaram 421,1 mm, o terceiro valor mais alto da série. Falta dezembro para fechar o ano.",
+   "interpretation": "O total do ano esconde a forma como a chuva se distribuiu. Quase três quartos caíram em três meses de inverno e outono, enquanto março a julho, setembro e outubro ficaram abaixo da média. Agosto foi a exceção do verão: 39,4 mm, o segundo agosto mais chuvoso desde 1940, num mês que costuma ter 15,5 mm. Um ano chuvoso no total pode ter estações inteiras secas.",
+   "chart": {
+    "type": "columns",
+    "dataset": "precipitacao-portugal-2026-jan-nov"
+   },
+   "period": "Janeiro a novembro de 2026 (mensal), comparado com 1940–2025",
+   "unit": "mm de precipitação (média do território)",
+   "chartTitle": "Precipitação em Portugal em cada mês de 2026, face à média de 1991–2020 do mesmo mês (mm)",
+   "sources": [
+    {
+     "name": "Copernicus Climate Change Service (C3S/ECMWF) — ERA5 monthly averaged data on single levels from 1940 to present (Hersbach et al., 2023, DOI 10.24381/cds.f17050d7)",
+     "url": "https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-monthly-means?tab=overview",
+     "accessed": "2026-12-30"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, tabela garden/climate/2026-12-10/total_precipitation (cópia secundária, médias por país)",
+     "url": "https://catalog.ourworldindata.org/garden/climate/2026-12-10/total_precipitation/total_precipitation.meta.json",
+     "accessed": "2026-12-30"
+    }
+   ],
+   "method": [
+    "Precipitação total mensal (chuva e neve, em milímetros de água) na reanálise ERA5, em média sobre o território de Portugal (só terra), calculada pela Our World in Data a partir das médias diárias multiplicadas pelos dias do mês. A média de referência é a de 1991–2020 para cada mês, recalculada a partir da mesma série; a diferença bate com a anomalia publicada pela OWID. Os meses mais recentes vêm da versão preliminar ERA5T e podem ser revistos.",
+    "Uma reanálise não é uma medição de estação: os valores são uma média para todo o país e podem diferir dos boletins do IPMA, que usam estações e outra média de referência. As posições («quarto mais chuvoso») comparam o mesmo mês em 87 anos, de 1940 a 2026. Contém informação modificada do Copernicus Climate Change Service. Brutos em raw/precipitacao-portugal-2026/ e transformação em tools/prepare-2026-12-30.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-30",
+    "note": "Conferidos contra nova descarga do catálogo da OWID os 11 meses de 2026, as médias de 1991–2020, as posições desde 1940 e todos os números citados. Corrigida a frase de abertura («quase três quartos», não «quase toda») e o título passou a dizer «abaixo da média»."
+   }
+  },
+  {
+   "id": "pacotes-maliciosos-npm-2023-2026",
+   "slug": "pacotes-maliciosos-npm-2023-2026",
+   "kind": "atualidade",
+   "theme": "tecnologia",
+   "themeLabel": "Tecnologia",
+   "vizType": "colunas",
+   "vizLabel": "Colunas mensais",
+   "interactive": true,
+   "title": "Em onze meses de 2026, o GitHub assinalou 10 058 pacotes maliciosos no npm. Mais 47% do que um ano antes",
+   "question": "As tentativas de esconder código malicioso em bibliotecas de software aberto estão a aumentar?",
+   "finding": "De janeiro a novembro de 2026, o GitHub assinalou 10 058 pacotes maliciosos no npm, contra 6 851 no mesmo período de 2025 (mais 46,8%) e 3 922 no de 2024 (2026 teve 2,6 vezes mais). Desde agosto de 2023, só três meses passaram os mil pacotes, todos em 2026; o máximo foi agosto, com 2 573.",
+   "context": "O npm é o maior repositório público de código JavaScript: programadores de todo o mundo instalam dali bibliotecas prontas a usar, que por sua vez dependem de outras. Um pacote malicioso pode roubar palavras-passe ou chaves de acesso a quem o instala. A Open Source Security Foundation reúne os relatórios destes pacotes; aqui contam-se só os que receberam um aviso de malware do GitHub, dono do npm.",
+   "interpretation": "A contagem mede pacotes detetados e assinalados, não ataques bem-sucedidos nem vítimas, e mais vigilância também a faz crescer. Os meses oscilam muito: 7 em agosto de 2025, 2 573 um ano depois. Mesmo assim, os totais de janeiro a novembro subiram todos os anos desde 2024. As bibliotecas do npm são usadas por programadores de todo o mundo, incluindo em Portugal.",
+   "chart": {
+    "type": "columns",
+    "dataset": "pacotes-maliciosos-npm-2023-2026"
+   },
+   "period": "Agosto de 2023 a novembro de 2026 (mensal)",
+   "unit": "número de pacotes",
+   "chartTitle": "Pacotes maliciosos no repositório npm assinalados pelo GitHub, por mês (número de pacotes)",
+   "sources": [
+    {
+     "name": "OpenSSF (Open Source Security Foundation) — Malicious Packages, relatórios publicados no OSV (licença Apache 2.0)",
+     "url": "https://github.com/ossf/malicious-packages",
+     "accessed": "2026-12-30"
+    },
+    {
+     "name": "Our World in Data — catálogo de dados, tabela garden/cybersecurity/2026-12-08/malicious_npm_packages (cópia secundária, contagem mensal)",
+     "url": "https://catalog.ourworldindata.org/garden/cybersecurity/2026-12-08/malicious_npm_packages/malicious_npm_packages.meta.json",
+     "accessed": "2026-12-30"
+    }
+   ],
+   "method": [
+    "Contagem da Our World in Data (dados consultados a 08-12-2026): relatórios da base OpenSSF Malicious Packages sobre o npm que incluem um aviso de malware do GitHub, pelo mês em que esse aviso entrou na base (UTC), sem os relatórios retirados por engano. A série começa em agosto de 2023 porque, em julho de 2023, a base importou de uma vez todos os avisos anteriores. As comparações anuais usam janeiro a novembro, porque dezembro de 2026 ainda não terminou.",
+    "A contagem depende do esforço de deteção e da forma como o GitHub regista os avisos: a subida pode refletir mais ataques, mais vigilância ou ambos. O valor de agosto de 2025 (7 pacotes) é anormalmente baixo e a fonte não o explica. Ficam de fora os pacotes assinalados só por outras fontes. Brutos em raw/pacotes-maliciosos-npm/ e transformação em tools/prepare-2026-12-30.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-30",
+    "note": "Conferidos contra nova descarga do catálogo da OWID os 40 valores mensais, os totais de janeiro a novembro e os metadados (método e licença Apache 2.0). Sem correções obrigatórias; reformulada a comparação com 2024."
+   }
+  },
+  {
+   "id": "vacas-leiteiras-carne-portugal-1987-2025",
+   "slug": "vacas-leiteiras-carne-portugal-1987-2025",
+   "kind": "descoberta",
+   "theme": "agricultura",
+   "themeLabel": "Agricultura",
+   "vizType": "linha",
+   "vizLabel": "Linhas anuais com cursor",
+   "interactive": true,
+   "title": "Em 1987, Portugal tinha quase duas vacas leiteiras por cada vaca não leiteira. Hoje, a proporção inverteu-se",
+   "question": "Portugal ainda cria sobretudo vacas para leite?",
+   "finding": "As vacas leiteiras em Portugal caíram de 422 mil em 1987 para 211,2 mil em 2025, praticamente metade. As não leiteiras, todas as restantes, passaram de 221 mil para 453,2 mil e ultrapassaram as leiteiras em 2000. Em 1987 havia 1,91 vacas leiteiras por cada não leiteira; em 2025, 2,15 não leiteiras por cada leiteira.",
+   "context": "O Eurostat publica todos os anos o efetivo bovino recolhido no inquérito de novembro e dezembro. Separa as vacas leiteiras, mantidas para produzir leite, das não leiteiras, que são todas as restantes. A série portuguesa começa em 1987, um ano depois da entrada de Portugal na Comunidade Económica Europeia, e não tem quebras assinaladas.",
+   "interpretation": "Desde o máximo de 2021, com 508,7 mil, também as vacas não leiteiras diminuíram, 10,9%, e o efetivo bovino total caiu 13,0% desde 2020. Na UE, entre 2007 e 2025, as leiteiras recuaram 14,8% e as não leiteiras 7,1%. Em Portugal, no mesmo período, as leiteiras recuaram 21,5% e as não leiteiras subiram 4,0%, em sentido contrário ao da média europeia.",
+   "chart": {
+    "type": "lines",
+    "dataset": "vacas-leiteiras-carne-portugal-1987-2025"
+   },
+   "period": "1987 a 2025 (anual, inquérito de novembro–dezembro)",
+   "unit": "milhares de vacas",
+   "chartTitle": "Vacas leiteiras e não leiteiras em Portugal (milhares de cabeças)",
+   "sources": [
+    {
+     "name": "Eurostat — Bovine population (apro_mt_lscatl), inquérito de novembro–dezembro, atualizado a 22-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_lscatl/default/table",
+     "accessed": "2026-12-30"
+    }
+   ],
+   "method": [
+    "Efetivos do inquérito de novembro–dezembro (mês de referência M11_M12), em milhares de cabeças: vacas leiteiras (A2300F) e vacas não leiteiras (A2300G). Vacas são fêmeas que já pariram; ficam de fora vitelos, novilhas e machos. Para cada ano confirmou-se que leiteiras e não leiteiras somam o total de vacas (A2300). Os valores portugueses de 1987 a 1998 estão arredondados ao milhar.",
+    "As comparações com a UE-27 começam em 2007, primeiro ano com o desdobramento para o agregado, que tem quebras de série assinaladas em 2010 e 2024; Portugal não tem marcas. Os números não mostram as causas da mudança. Brutos em raw/vacas-portugal/ e transformação em tools/prepare-2026-12-30.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-30",
+    "note": "Conferidos contra nova consulta ao Eurostat os 39 anos de Portugal, as somas com o total de vacas, as marcas de quebra e todos os números citados, incluindo a UE de 2007 a 2025. Corrigidas as definições de vaca leiteira e não leiteira, que ficaram sem o destino «para carne», por não haver fonte acessível."
+   }
+  },
+  {
+   "id": "notas-500-euros-circulacao-2002-2026",
+   "slug": "notas-500-euros-circulacao-2002-2026",
+   "kind": "descoberta",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "linha",
+   "vizLabel": "Linhas com cursor",
+   "interactive": true,
+   "title": "A nota de 500 euros vale hoje 6% do dinheiro em notas. Em 2009 valia mais de um terço",
+   "question": "O que aconteceu às notas de 500 euros desde que o BCE deixou de as emitir?",
+   "finding": "Em dezembro de 2015 circulavam na zona euro 613,6 milhões de notas de 500 €; em novembro de 2026, 191,9 milhões, menos 68,7%. O seu peso no valor de todas as notas em circulação caiu de 36,3%, em março de 2009, para 5,9%. Desde outubro de 2017, as notas de 100 € valem mais, no conjunto, do que as de 500 €.",
+   "context": "Em maio de 2016, o BCE decidiu deixar de produzir a nota de 500 euros, invocando a preocupação de que facilitasse atividades ilícitas. A emissão parou a 27 de janeiro de 2019 em 17 dos 19 bancos centrais da zona euro e a 26 de abril nos da Alemanha e da Áustria. A nota continua a ter curso legal e pode ser trocada sem prazo nos bancos centrais do Eurosistema.",
+   "interpretation": "As notas de 500 € que regressam aos bancos centrais já não são substituídas, e o BCE previu que o seu número fosse descendo. O valor das notas em circulação continuou a crescer: 1 639,3 mil milhões de euros em novembro de 2026, mais 51,3% do que em dezembro de 2015. O número de notas de 100 € duplicou nesse período e a nota de 50 € vale hoje 47,7% do total.",
+   "chart": {
+    "type": "lines",
+    "dataset": "notas-500-euros-circulacao-2002-2026"
+   },
+   "period": "Janeiro de 2002 a novembro de 2026 (gráfico com o fim de cada ano)",
+   "unit": "% do valor das notas de euro em circulação",
+   "chartTitle": "Peso das notas de 500, 200, 100 e 50 euros no valor de todas as notas em circulação na zona euro (%)",
+   "sources": [
+    {
+     "name": "Banco Central Europeu — ECB Data Portal, estatísticas de notas (BKN), circulação líquida por denominação",
+     "url": "https://data.ecb.europa.eu/data/datasets/BKN",
+     "accessed": "2026-12-30"
+    },
+    {
+     "name": "Banco Central Europeu — «ECB ends production and issuance of €500 banknote», comunicado de 04-05-2016",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2016/html/pr160504.en.html",
+     "accessed": "2026-12-30"
+    },
+    {
+     "name": "Banco Central Europeu — carta de Mario Draghi à deputada europeia Paloma López Bermejo sobre a nota de 500 euros, 27-03-2019",
+     "url": "https://www.ecb.europa.eu/pub/pdf/other/ecb.mepletter190328_Bermejo~1f1dbc761c.en.pdf",
+     "accessed": "2026-12-30"
+    }
+   ],
+   "method": [
+    "Circulação líquida (notas emitidas menos notas devolvidas aos bancos centrais do Eurosistema), em número e em valor, no fim de cada mês; o gráfico mostra dezembro de cada ano e novembro de 2026. O peso de cada nota é o seu valor em percentagem do valor de todas as notas; confirmou-se que a soma das sete denominações dá o total publicado e que valor dividido por número dá o valor facial.",
+    "Os máximos citados (número de notas de 500 € em dezembro de 2015; peso de 36,3% em março de 2009) vêm da série mensal. A estatística não diz onde estão as notas nem para que servem: parte circula fora da zona euro e parte é guardada como reserva de valor. Brutos em raw/notas-euro/ e transformação em tools/prepare-2026-12-30.mjs."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-30",
+    "note": "Conferidos os 299 meses de cada série do BCE (somas e valores faciais), os máximos, os pesos e as datas do comunicado de 2016 e da carta de 2019. Corrigidas a data e a destinatária da carta (27-03-2019) e a frase sobre o peso das notas de 5 € a 20 €."
+   }
+  }
+ ],
+ "chave": {
+  "id": "principio-da-autodeterminacao",
+  "axis": "geopolitica",
+  "axisLabel": "Geopolítica e história",
+  "certainty": "Consenso, com uma ressalva",
+  "title": "O princípio da autodeterminação",
+  "concept": "Os povos têm o direito de decidir livremente o seu estatuto político, incluindo tornar-se independentes. O princípio está na Carta das Nações Unidas; o que continua em disputa é quem conta como «povo» e se esse direito permite separar uma parte de um Estado que já existe.",
+  "lesson": [
+   "A 14 de dezembro de 1960, a Assembleia Geral da ONU aprovou a Declaração sobre a Concessão da Independência aos Países e Povos Coloniais, a resolução 1514. O segundo ponto diz que «todos os povos têm o direito à autodeterminação». Houve 89 votos a favor, nenhum contra e nove abstenções, entre elas a de Portugal, que chamava «províncias ultramarinas» aos seus territórios.",
+   "A mesma declaração tem, no ponto 6, um travão: qualquer tentativa de quebrar «a unidade nacional e a integridade territorial de um país» é incompatível com a Carta. É como um regulamento de condomínio que dá a cada dono o direito de decidir sobre a sua fração, mas proíbe dividir o prédio: tudo depende de quem é dono. Na prática, o direito à independência consolidou-se para os territórios coloniais.",
+   "Fora desse caso, não há consenso. Em 2010, sobre o Kosovo, o Tribunal Internacional de Justiça concluiu que o direito internacional não proíbe declarações de independência, mas considerou desnecessário decidir até onde vai a autodeterminação e se existe um direito de «secessão-remédio», assunto sobre o qual registou opiniões «radicalmente diferentes». O princípio é consensual; o seu alcance, não."
+  ],
+  "diagram": {
+   "title": "Dois princípios na mesma declaração",
+   "svg": "<svg viewBox=\"0 0 340 220\" role=\"img\" aria-label=\"Esquema conceptual. No topo, a resolução 1514 da ONU, de 14 de dezembro de 1960, com dois princípios lado a lado: o ponto 2, todos os povos têm direito à autodeterminação, e o ponto 6, a integridade territorial dos países deve ser respeitada. Por baixo, dois casos. Nos territórios coloniais, o direito à independência ficou reconhecido: consenso. Quando uma parte de um Estado existente quer separar-se, como no caso do Kosovo apreciado pelo Tribunal Internacional de Justiça em 2010, a questão continua em disputa, porque os dois princípios puxam em sentidos opostos.\"><text x=\"170\" y=\"14\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink-2)\">Resolução 1514 da ONU, 14 de dezembro de 1960</text><rect x=\"8\" y=\"26\" width=\"154\" height=\"58\" rx=\"6\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\"/><text x=\"85\" y=\"44\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\" font-weight=\"700\">Ponto 2</text><text x=\"85\" y=\"60\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Todos os povos têm direito</text><text x=\"85\" y=\"74\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">à autodeterminação</text><rect x=\"178\" y=\"26\" width=\"154\" height=\"58\" rx=\"6\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"255\" y=\"44\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\" font-weight=\"700\">Ponto 6</text><text x=\"255\" y=\"60\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">A integridade territorial</text><text x=\"255\" y=\"74\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">deve ser respeitada</text><defs><marker id=\"chave-seta\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><line x1=\"85\" y1=\"86\" x2=\"85\" y2=\"118\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\" marker-end=\"url(#chave-seta)\"/><line x1=\"120\" y1=\"86\" x2=\"230\" y2=\"118\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\" marker-end=\"url(#chave-seta)\"/><line x1=\"255\" y1=\"86\" x2=\"255\" y2=\"118\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#chave-seta)\"/><rect x=\"8\" y=\"122\" width=\"154\" height=\"70\" rx=\"6\" fill=\"none\" stroke=\"var(--key-acc)\"/><text x=\"85\" y=\"140\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\" font-weight=\"700\">Territórios coloniais</text><text x=\"85\" y=\"156\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Direito à independência</text><text x=\"85\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">reconhecido</text><text x=\"85\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-acc)\" font-weight=\"700\">Consenso</text><rect x=\"178\" y=\"122\" width=\"154\" height=\"70\" rx=\"6\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"255\" y=\"140\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\" font-weight=\"700\">Parte de um Estado</text><text x=\"255\" y=\"156\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Pode separar-se?</text><text x=\"255\" y=\"170\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink)\">Kosovo, TIJ, 2010</text><text x=\"255\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\" font-weight=\"700\">Em disputa</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">Os dois princípios chocam fora do caso colonial</text></svg>",
+   "caption": "Esquema conceptual. Os pontos 2 e 6 resumem a resolução 1514 (XV) da Assembleia Geral da ONU; o caso do Kosovo é o parecer consultivo do Tribunal Internacional de Justiça de 22 de julho de 2010."
+  },
+  "aside": "Na votação de 14 de dezembro de 1960 ninguém votou contra. Abstiveram-se nove países: Portugal, Espanha, França, Reino Unido, Estados Unidos, Bélgica, Austrália, República Dominicana e União Sul-Africana. No dia seguinte, a resolução 1542 considerou territórios não autónomos nove territórios administrados por Portugal, de Cabo Verde a Timor, incluindo Angola, Moçambique, Goa e Macau.",
+  "application": "Nos debates sobre referendos de independência em regiões de Estados europeus, em que um lado invoca a autodeterminação e o outro a integridade territorial. Na resolução 68/262 de 2014, em que a Assembleia Geral afirmou o seu compromisso com a integridade territorial da Ucrânia e considerou sem validade o referendo na Crimeia. E na leitura da história da descolonização portuguesa, discutida na ONU pelo menos desde 1959.",
+  "motto": "O direito de um povo a decidir é consensual; a discussão começa em saber quem é um povo.",
+  "sources": [
+   {
+    "name": "Assembleia Geral da ONU — resolução 1514 (XV), Declaração sobre a Concessão da Independência aos Países e Povos Coloniais, 14-12-1960",
+    "url": "https://documents.un.org/api/symbol/access?s=A/RES/1514(XV)&l=en&t=pdf",
+    "accessed": "2026-12-30"
+   },
+   {
+    "name": "Biblioteca Digital da ONU — registo de votação da resolução 1514 (XV), com base no A/PV.947",
+    "url": "https://digitallibrary.un.org/record/662085",
+    "accessed": "2026-12-30"
+   },
+   {
+    "name": "Assembleia Geral da ONU — resolução 1542 (XV), Transmission of information under Article 73 e of the Charter, 15-12-1960",
+    "url": "https://documents.un.org/api/symbol/access?s=A/RES/1542(XV)&l=en&t=pdf",
+    "accessed": "2026-12-30"
+   },
+   {
+    "name": "Tribunal Internacional de Justiça — parecer consultivo sobre a declaração de independência do Kosovo (22-07-2010), transmitido à Assembleia Geral no documento A/64/881",
+    "url": "https://documents.un.org/api/symbol/access?s=A/64/881&l=en&t=pdf",
+    "accessed": "2026-12-30"
+   },
+   {
+    "name": "Assembleia Geral da ONU — resolução 68/262, Territorial integrity of Ukraine, 27-03-2014",
+    "url": "https://documents.un.org/api/symbol/access?s=A/RES/68/262&l=en&t=pdf",
+    "accessed": "2026-12-30"
+   },
+   {
+    "name": "Nações Unidas — Carta das Nações Unidas (artigos 1.º, n.º 2, e 55.º)",
+    "url": "https://treaties.un.org/doc/publication/ctc/uncharter.pdf",
+    "accessed": "2026-12-30"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: a autodeterminação dos povos é um princípio da Carta da ONU (artigos 1.º, n.º 2, e 55.º) e, segundo o Tribunal Internacional de Justiça (parecer de 2010, § 79), criou na segunda metade do século XX um direito à independência para os povos dos territórios não autónomos e para os povos sob subjugação, dominação e exploração estrangeiras. A ressalva: o alcance fora desse caso, incluindo a «secessão-remédio», continua em disputa e o Tribunal não o decidiu (§§ 82–83).",
+   "As citações são traduções livres do inglês. A expressão «províncias ultramarinas» vem do preâmbulo da resolução 1542, que regista que Portugal e Espanha assim descreviam esses territórios. A analogia do condomínio serve para explicar, não para provar. Documentos em raw/chave-autodeterminacao/."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-30",
+   "note": "Conferidos contra os documentos da ONU (resoluções 1514, 1542 e 68/262, registo de votação, Carta) e o parecer do TIJ de 2010 a data, a votação, as nove abstenções, as citações e os nove territórios. Corrigidos «considerou desnecessário decidir» (§ 83 do parecer), «pelo menos desde 1959» e «afirmou o seu compromisso»; o SVG cumpre as regras."
+  }
+ }
+}

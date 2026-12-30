@@ -1,0 +1,283 @@
+{
+ "views": [
+  {
+   "id": "dif",
+   "label": "Diferença (mm)",
+   "yLabel": "Precipitação em Portugal em 2026, diferença face à média de 1991–2020 do mesmo mês (mm)",
+   "unit": " mm",
+   "decimals": 1,
+   "marginLeft": [
+    36,
+    44
+   ],
+   "valueLabels": true,
+   "valueLabelsNarrow": false,
+   "series": [
+    {
+     "key": "dif",
+     "label": "Diferença face a 1991–2020 (mm)",
+     "color": "--accent",
+     "negColor": "--ink-3"
+    }
+   ],
+   "tipExtra": [
+    {
+     "label": "2026 (mm)",
+     "key": "v2026",
+     "suffix": ""
+    },
+    {
+     "label": "Média de 1991–2020 (mm)",
+     "key": "normal",
+     "suffix": ""
+    },
+    {
+     "label": "Lugar entre os anos desde 1940 (do mais chuvoso)",
+     "key": "rankTxt",
+     "suffix": ""
+    }
+   ]
+  },
+  {
+   "id": "v",
+   "label": "Total (mm)",
+   "yLabel": "Precipitação total em Portugal em cada mês de 2026 (mm)",
+   "unit": " mm",
+   "decimals": 1,
+   "marginLeft": [
+    36,
+    44
+   ],
+   "valueLabels": true,
+   "valueLabelsNarrow": false,
+   "series": [
+    {
+     "key": "v2026",
+     "label": "Precipitação em 2026 (mm)",
+     "color": "--accent"
+    }
+   ],
+   "tipExtra": [
+    {
+     "label": "2026 (mm)",
+     "key": "v2026",
+     "suffix": ""
+    },
+    {
+     "label": "Média de 1991–2020 (mm)",
+     "key": "normal",
+     "suffix": ""
+    },
+    {
+     "label": "Lugar entre os anos desde 1940 (do mais chuvoso)",
+     "key": "rankTxt",
+     "suffix": ""
+    }
+   ]
+  }
+ ],
+ "howToRead": "Cada coluna é um mês de 2026, de janeiro a novembro. Na primeira vista, a altura mostra quanto choveu a mais (acima do zero) ou a menos (abaixo, a cinzento) do que a média do mesmo mês entre 1991 e 2020. A segunda vista mostra o total do mês. Os valores são médias para todo o território, não de uma estação meteorológica.",
+ "rows": [
+  {
+   "cat": "jan.",
+   "nome": "janeiro",
+   "v2026": 196.6,
+   "normal": 91,
+   "dif": 105.5,
+   "pct": 216,
+   "rank": 9,
+   "n": 87,
+   "rankTxt": "9.º de 87"
+  },
+  {
+   "cat": "fev.",
+   "nome": "fevereiro",
+   "v2026": 224.6,
+   "normal": 68.1,
+   "dif": 156.5,
+   "pct": 330,
+   "rank": 4,
+   "n": 87,
+   "rankTxt": "4.º de 87"
+  },
+  {
+   "cat": "mar.",
+   "nome": "março",
+   "v2026": 51.8,
+   "normal": 77.4,
+   "dif": -25.6,
+   "pct": 67,
+   "rank": 55,
+   "n": 87,
+   "rankTxt": "55.º de 87"
+  },
+  {
+   "cat": "abr.",
+   "nome": "abril",
+   "v2026": 42.1,
+   "normal": 77.2,
+   "dif": -35.1,
+   "pct": 55,
+   "rank": 72,
+   "n": 87,
+   "rankTxt": "72.º de 87"
+  },
+  {
+   "cat": "mai.",
+   "nome": "maio",
+   "v2026": 54.9,
+   "normal": 65.7,
+   "dif": -10.8,
+   "pct": 84,
+   "rank": 42,
+   "n": 87,
+   "rankTxt": "42.º de 87"
+  },
+  {
+   "cat": "jun.",
+   "nome": "junho",
+   "v2026": 13.9,
+   "normal": 24.5,
+   "dif": -10.6,
+   "pct": 57,
+   "rank": 70,
+   "n": 87,
+   "rankTxt": "70.º de 87"
+  },
+  {
+   "cat": "jul.",
+   "nome": "julho",
+   "v2026": 4.2,
+   "normal": 11.4,
+   "dif": -7.2,
+   "pct": 37,
+   "rank": 74,
+   "n": 87,
+   "rankTxt": "74.º de 87"
+  },
+  {
+   "cat": "ago.",
+   "nome": "agosto",
+   "v2026": 39.4,
+   "normal": 15.5,
+   "dif": 23.9,
+   "pct": 254,
+   "rank": 2,
+   "n": 87,
+   "rankTxt": "2.º de 87"
+  },
+  {
+   "cat": "set.",
+   "nome": "setembro",
+   "v2026": 14.8,
+   "normal": 44.4,
+   "dif": -29.6,
+   "pct": 33,
+   "rank": 74,
+   "n": 87,
+   "rankTxt": "74.º de 87"
+  },
+  {
+   "cat": "out.",
+   "nome": "outubro",
+   "v2026": 17,
+   "normal": 107.3,
+   "dif": -90.3,
+   "pct": 16,
+   "rank": 83,
+   "n": 87,
+   "rankTxt": "83.º de 87"
+  },
+  {
+   "cat": "nov.",
+   "nome": "novembro",
+   "v2026": 195.6,
+   "normal": 100,
+   "dif": 95.6,
+   "pct": 196,
+   "rank": 6,
+   "n": 87,
+   "rankTxt": "6.º de 87"
+  }
+ ],
+ "summary": {
+  "tot": 854.9,
+  "totNormal": 682.6,
+  "totPct": 25.2,
+  "jfn": 616.7,
+  "jfnShare": 72.1,
+  "nBelow": 7,
+  "below": [
+   "março",
+   "abril",
+   "maio",
+   "junho",
+   "julho",
+   "setembro",
+   "outubro"
+  ],
+  "totRank": 13,
+  "nYears": 87,
+  "jf": 421.1,
+  "jfRank": 3,
+  "jfTop": [
+   1966,
+   1941
+  ],
+  "fev": {
+   "cat": "fev.",
+   "nome": "fevereiro",
+   "v2026": 224.6,
+   "normal": 68.1,
+   "dif": 156.5,
+   "pct": 330,
+   "rank": 4,
+   "n": 87,
+   "rankTxt": "4.º de 87"
+  },
+  "out": {
+   "cat": "out.",
+   "nome": "outubro",
+   "v2026": 17,
+   "normal": 107.3,
+   "dif": -90.3,
+   "pct": 16,
+   "rank": 83,
+   "n": 87,
+   "rankTxt": "83.º de 87"
+  },
+  "ago": {
+   "cat": "ago.",
+   "nome": "agosto",
+   "v2026": 39.4,
+   "normal": 15.5,
+   "dif": 23.9,
+   "pct": 254,
+   "rank": 2,
+   "n": 87,
+   "rankTxt": "2.º de 87"
+  },
+  "nov": {
+   "cat": "nov.",
+   "nome": "novembro",
+   "v2026": 195.6,
+   "normal": 100,
+   "dif": 95.6,
+   "pct": 196,
+   "rank": 6,
+   "n": 87,
+   "rankTxt": "6.º de 87"
+  },
+  "jan": {
+   "cat": "jan.",
+   "nome": "janeiro",
+   "v2026": 196.6,
+   "normal": 91,
+   "dif": 105.5,
+   "pct": 216,
+   "rank": 9,
+   "n": 87,
+   "rankTxt": "9.º de 87"
+  }
+ }
+}
