@@ -1,0 +1,681 @@
+{
+ "config": {
+  "x": {
+   "min": 2007.75,
+   "max": 2026.75,
+   "ticks": [
+    2008,
+    2011,
+    2014,
+    2017,
+    2020,
+    2023,
+    2026
+   ],
+   "tableLabel": "Trimestre"
+  },
+  "views": [
+   {
+    "id": "rd",
+    "label": "% do rendimento",
+    "y": {
+     "label": "Dívida das famílias (% do rendimento disponível)",
+     "suffix": "%",
+     "decimals": 1,
+     "logDefault": false,
+     "linMin": 0,
+     "linMax": 120,
+     "linTicks": [
+      0,
+      20,
+      40,
+      60,
+      80,
+      100,
+      120
+     ]
+    },
+    "series": [
+     {
+      "key": "rd",
+      "label": "Dívida em % do rendimento disponível",
+      "short": "% rend.",
+      "color": "--accent",
+      "width": 2.6
+     }
+    ],
+    "annotations": [
+     {
+      "x": 2011.625,
+      "key": "rd",
+      "text": "3.º trim. 2011: 113,1%",
+      "short": "113,1%",
+      "anchor": "start",
+      "dx": 6,
+      "dy": -8
+     },
+     {
+      "x": 2024.875,
+      "key": "rd",
+      "text": "4.º trim. 2024: 68,9%",
+      "short": "68,9%",
+      "anchor": "end",
+      "dx": -6,
+      "dy": 18
+     },
+     {
+      "x": 2026.625,
+      "key": "rd",
+      "text": "3.º trim. 2026: 73,6%",
+      "short": "73,6%",
+      "anchor": "end",
+      "dx": -4,
+      "dy": -12
+     }
+    ]
+   },
+   {
+    "id": "eur",
+    "label": "Milhares de milhões de euros",
+    "y": {
+     "label": "Dívida das famílias (milhares de milhões de euros)",
+     "suffix": "",
+     "decimals": 1,
+     "logDefault": false,
+     "linMin": 0,
+     "linMax": 200,
+     "linTicks": [
+      0,
+      50,
+      100,
+      150,
+      200
+     ]
+    },
+    "series": [
+     {
+      "key": "stock",
+      "label": "Dívida em milhares de milhões de euros",
+      "short": "Mil M€",
+      "color": "--accent",
+      "width": 2.6
+     }
+    ],
+    "annotations": [
+     {
+      "x": 2026.625,
+      "key": "stock",
+      "text": "188,6 mil milhões",
+      "short": "188,6",
+      "anchor": "end",
+      "dx": -6,
+      "dy": -10
+     }
+    ]
+   }
+  ],
+  "dots": false,
+  "howToRead": "Dívida das famílias (empréstimos e créditos comerciais) no fim de cada trimestre. A primeira vista mostra-a em percentagem do rendimento disponível das famílias; a segunda mostra o valor em euros correntes, sem corrigir a inflação."
+ },
+ "rows": [
+  {
+   "x": 2007.875,
+   "label": "4.º trim. 2007",
+   "rd": 110.1,
+   "pib": 88.9,
+   "stock": 156.1
+  },
+  {
+   "x": 2008.125,
+   "label": "1.º trim. 2008",
+   "rd": 111.1,
+   "pib": 89.4,
+   "stock": 158.3
+  },
+  {
+   "x": 2008.375,
+   "label": "2.º trim. 2008",
+   "rd": 112.8,
+   "pib": 90.3,
+   "stock": 161
+  },
+  {
+   "x": 2008.625,
+   "label": "3.º trim. 2008",
+   "rd": 112.1,
+   "pib": 90.6,
+   "stock": 162.4
+  },
+  {
+   "x": 2008.875,
+   "label": "4.º trim. 2008",
+   "rd": 111.3,
+   "pib": 91.4,
+   "stock": 163.8
+  },
+  {
+   "x": 2009.125,
+   "label": "1.º trim. 2009",
+   "rd": 111.2,
+   "pib": 92,
+   "stock": 163.3
+  },
+  {
+   "x": 2009.375,
+   "label": "2.º trim. 2009",
+   "rd": 111.2,
+   "pib": 93.4,
+   "stock": 164.5
+  },
+  {
+   "x": 2009.625,
+   "label": "3.º trim. 2009",
+   "rd": 112.7,
+   "pib": 93.9,
+   "stock": 164.9
+  },
+  {
+   "x": 2009.875,
+   "label": "4.º trim. 2009",
+   "rd": 111.2,
+   "pib": 94.4,
+   "stock": 165.6
+  },
+  {
+   "x": 2010.125,
+   "label": "1.º trim. 2010",
+   "rd": 111.3,
+   "pib": 94.1,
+   "stock": 166.8
+  },
+  {
+   "x": 2010.375,
+   "label": "2.º trim. 2010",
+   "rd": 111.5,
+   "pib": 94,
+   "stock": 167.5
+  },
+  {
+   "x": 2010.625,
+   "label": "3.º trim. 2010",
+   "rd": 111.1,
+   "pib": 93.7,
+   "stock": 167.9
+  },
+  {
+   "x": 2010.875,
+   "label": "4.º trim. 2010",
+   "rd": 112.2,
+   "pib": 93.8,
+   "stock": 168.7
+  },
+  {
+   "x": 2011.125,
+   "label": "1.º trim. 2011",
+   "rd": 111.8,
+   "pib": 93.2,
+   "stock": 167.3
+  },
+  {
+   "x": 2011.375,
+   "label": "2.º trim. 2011",
+   "rd": 112.4,
+   "pib": 93.1,
+   "stock": 166.6
+  },
+  {
+   "x": 2011.625,
+   "label": "3.º trim. 2011",
+   "rd": 113.1,
+   "pib": 92.9,
+   "stock": 165.5
+  },
+  {
+   "x": 2011.875,
+   "label": "4.º trim. 2011",
+   "rd": 112.5,
+   "pib": 92.9,
+   "stock": 163.8
+  },
+  {
+   "x": 2012.125,
+   "label": "1.º trim. 2012",
+   "rd": 111.4,
+   "pib": 92.6,
+   "stock": 162
+  },
+  {
+   "x": 2012.375,
+   "label": "2.º trim. 2012",
+   "rd": 111.7,
+   "pib": 93.1,
+   "stock": 160.3
+  },
+  {
+   "x": 2012.625,
+   "label": "3.º trim. 2012",
+   "rd": 110.8,
+   "pib": 92.9,
+   "stock": 158.4
+  },
+  {
+   "x": 2012.875,
+   "label": "4.º trim. 2012",
+   "rd": 111.4,
+   "pib": 92.8,
+   "stock": 156.4
+  },
+  {
+   "x": 2013.125,
+   "label": "1.º trim. 2013",
+   "rd": 110.3,
+   "pib": 91.9,
+   "stock": 154.3
+  },
+  {
+   "x": 2013.375,
+   "label": "2.º trim. 2013",
+   "rd": 109.1,
+   "pib": 90.6,
+   "stock": 152.6
+  },
+  {
+   "x": 2013.625,
+   "label": "3.º trim. 2013",
+   "rd": 107.9,
+   "pib": 88.9,
+   "stock": 150.6
+  },
+  {
+   "x": 2013.875,
+   "label": "4.º trim. 2013",
+   "rd": 107,
+   "pib": 87.4,
+   "stock": 149.2
+  },
+  {
+   "x": 2014.125,
+   "label": "1.º trim. 2014",
+   "rd": 108.9,
+   "pib": 88.6,
+   "stock": 151.5
+  },
+  {
+   "x": 2014.375,
+   "label": "2.º trim. 2014",
+   "rd": 107.6,
+   "pib": 87.1,
+   "stock": 150.2
+  },
+  {
+   "x": 2014.625,
+   "label": "3.º trim. 2014",
+   "rd": 106.4,
+   "pib": 86,
+   "stock": 149
+  },
+  {
+   "x": 2014.875,
+   "label": "4.º trim. 2014",
+   "rd": 106.2,
+   "pib": 85.3,
+   "stock": 147.7
+  },
+  {
+   "x": 2015.125,
+   "label": "1.º trim. 2015",
+   "rd": 104.1,
+   "pib": 83.7,
+   "stock": 146.3
+  },
+  {
+   "x": 2015.375,
+   "label": "2.º trim. 2015",
+   "rd": 102.1,
+   "pib": 82.2,
+   "stock": 145
+  },
+  {
+   "x": 2015.625,
+   "label": "3.º trim. 2015",
+   "rd": 101.1,
+   "pib": 81.1,
+   "stock": 144.3
+  },
+  {
+   "x": 2015.875,
+   "label": "4.º trim. 2015",
+   "rd": 99.7,
+   "pib": 80.1,
+   "stock": 143.6
+  },
+  {
+   "x": 2016.125,
+   "label": "1.º trim. 2016",
+   "rd": 98.8,
+   "pib": 78.8,
+   "stock": 142.8
+  },
+  {
+   "x": 2016.375,
+   "label": "2.º trim. 2016",
+   "rd": 97.9,
+   "pib": 77.7,
+   "stock": 142.1
+  },
+  {
+   "x": 2016.625,
+   "label": "3.º trim. 2016",
+   "rd": 96.5,
+   "pib": 76.7,
+   "stock": 141.7
+  },
+  {
+   "x": 2016.875,
+   "label": "4.º trim. 2016",
+   "rd": 94.7,
+   "pib": 75.5,
+   "stock": 140.8
+  },
+  {
+   "x": 2017.125,
+   "label": "1.º trim. 2017",
+   "rd": 94.2,
+   "pib": 74.6,
+   "stock": 140.4
+  },
+  {
+   "x": 2017.375,
+   "label": "2.º trim. 2017",
+   "rd": 93.1,
+   "pib": 73.6,
+   "stock": 140.2
+  },
+  {
+   "x": 2017.625,
+   "label": "3.º trim. 2017",
+   "rd": 93.4,
+   "pib": 72.9,
+   "stock": 140.4
+  },
+  {
+   "x": 2017.875,
+   "label": "4.º trim. 2017",
+   "rd": 92.1,
+   "pib": 72,
+   "stock": 140.7
+  },
+  {
+   "x": 2018.125,
+   "label": "1.º trim. 2018",
+   "rd": 91.1,
+   "pib": 71.2,
+   "stock": 140.6
+  },
+  {
+   "x": 2018.375,
+   "label": "2.º trim. 2018",
+   "rd": 90.6,
+   "pib": 70.7,
+   "stock": 141
+  },
+  {
+   "x": 2018.625,
+   "label": "3.º trim. 2018",
+   "rd": 89.8,
+   "pib": 69.9,
+   "stock": 141.2
+  },
+  {
+   "x": 2018.875,
+   "label": "4.º trim. 2018",
+   "rd": 88.6,
+   "pib": 69.1,
+   "stock": 141.7
+  },
+  {
+   "x": 2019.125,
+   "label": "1.º trim. 2019",
+   "rd": 88,
+   "pib": 68.3,
+   "stock": 141.7
+  },
+  {
+   "x": 2019.375,
+   "label": "2.º trim. 2019",
+   "rd": 87.1,
+   "pib": 67.7,
+   "stock": 142.1
+  },
+  {
+   "x": 2019.625,
+   "label": "3.º trim. 2019",
+   "rd": 86.2,
+   "pib": 67.1,
+   "stock": 142.3
+  },
+  {
+   "x": 2019.875,
+   "label": "4.º trim. 2019",
+   "rd": 85.1,
+   "pib": 66.5,
+   "stock": 142.6
+  },
+  {
+   "x": 2020.125,
+   "label": "1.º trim. 2020",
+   "rd": 84.6,
+   "pib": 66.7,
+   "stock": 142.9
+  },
+  {
+   "x": 2020.375,
+   "label": "2.º trim. 2020",
+   "rd": 85.6,
+   "pib": 69.5,
+   "stock": 143.2
+  },
+  {
+   "x": 2020.625,
+   "label": "3.º trim. 2020",
+   "rd": 85.8,
+   "pib": 70.6,
+   "stock": 143.8
+  },
+  {
+   "x": 2020.875,
+   "label": "4.º trim. 2020",
+   "rd": 86.5,
+   "pib": 71.9,
+   "stock": 144.5
+  },
+  {
+   "x": 2021.125,
+   "label": "1.º trim. 2021",
+   "rd": 86.6,
+   "pib": 72.9,
+   "stock": 145.5
+  },
+  {
+   "x": 2021.375,
+   "label": "2.º trim. 2021",
+   "rd": 85.8,
+   "pib": 71.1,
+   "stock": 147.5
+  },
+  {
+   "x": 2021.625,
+   "label": "3.º trim. 2021",
+   "rd": 85.5,
+   "pib": 70.5,
+   "stock": 149.2
+  },
+  {
+   "x": 2021.875,
+   "label": "4.º trim. 2021",
+   "rd": 84.7,
+   "pib": 69.5,
+   "stock": 150.4
+  },
+  {
+   "x": 2022.125,
+   "label": "1.º trim. 2022",
+   "rd": 83.7,
+   "pib": 68,
+   "stock": 151.5
+  },
+  {
+   "x": 2022.375,
+   "label": "2.º trim. 2022",
+   "rd": 83,
+   "pib": 66.6,
+   "stock": 153.3
+  },
+  {
+   "x": 2022.625,
+   "label": "3.º trim. 2022",
+   "rd": 82.2,
+   "pib": 65.1,
+   "stock": 154.2
+  },
+  {
+   "x": 2022.875,
+   "label": "4.º trim. 2022",
+   "rd": 80.2,
+   "pib": 63.4,
+   "stock": 154.7
+  },
+  {
+   "x": 2023.125,
+   "label": "1.º trim. 2023",
+   "rd": 78.7,
+   "pib": 61.5,
+   "stock": 154.3
+  },
+  {
+   "x": 2023.375,
+   "label": "2.º trim. 2023",
+   "rd": 76.4,
+   "pib": 59.7,
+   "stock": 153.9
+  },
+  {
+   "x": 2023.625,
+   "label": "3.º trim. 2023",
+   "rd": 74.4,
+   "pib": 57.9,
+   "stock": 153.2
+  },
+  {
+   "x": 2023.875,
+   "label": "4.º trim. 2023",
+   "rd": 73.2,
+   "pib": 56.7,
+   "stock": 153.3
+  },
+  {
+   "x": 2024.125,
+   "label": "1.º trim. 2024",
+   "rd": 71.8,
+   "pib": 56.1,
+   "stock": 154.3
+  },
+  {
+   "x": 2024.375,
+   "label": "2.º trim. 2024",
+   "rd": 70.9,
+   "pib": 55.6,
+   "stock": 155.7
+  },
+  {
+   "x": 2024.625,
+   "label": "3.º trim. 2024",
+   "rd": 69.6,
+   "pib": 55,
+   "stock": 156.8
+  },
+  {
+   "x": 2024.875,
+   "label": "4.º trim. 2024",
+   "rd": 68.9,
+   "pib": 54.9,
+   "stock": 159.8
+  },
+  {
+   "x": 2025.125,
+   "label": "1.º trim. 2025",
+   "rd": 69.5,
+   "pib": 55.3,
+   "stock": 163.3
+  },
+  {
+   "x": 2025.375,
+   "label": "2.º trim. 2025",
+   "rd": 69.9,
+   "pib": 55.7,
+   "stock": 166.7
+  },
+  {
+   "x": 2025.625,
+   "label": "3.º trim. 2025",
+   "rd": 70.8,
+   "pib": 56.5,
+   "stock": 171.7
+  },
+  {
+   "x": 2025.875,
+   "label": "4.º trim. 2025",
+   "rd": 71.6,
+   "pib": 57,
+   "stock": 175.9
+  },
+  {
+   "x": 2026.125,
+   "label": "1.º trim. 2026",
+   "rd": 72.4,
+   "pib": 57.5,
+   "stock": 180.4
+  },
+  {
+   "x": 2026.375,
+   "label": "2.º trim. 2026",
+   "rd": 72.9,
+   "pib": 57.9,
+   "stock": 184.2
+  },
+  {
+   "x": 2026.625,
+   "label": "3.º trim. 2026",
+   "rd": 73.6,
+   "pib": 58.4,
+   "stock": 188.6
+  }
+ ],
+ "summary": {
+  "rdMax": 113.1,
+  "rdMaxQ": "2011-09-30",
+  "rdMin": 68.9,
+  "rdMinQ": "2024-12-31",
+  "rdNow": 73.6,
+  "streak": 7,
+  "bestPrevStreak": 4,
+  "stockNow": 188.6,
+  "stockMaxDate": "2026-10-31",
+  "stockMin": 139.9,
+  "stockMinDate": "2017-07-31",
+  "stockAtRdMin": 159.8,
+  "stock2007": 156.1,
+  "stockSep2025": 171.7,
+  "pibNow": 58.4,
+  "pibMax": 94.4,
+  "pibAtRdMin": 54.9,
+  "stockUpSinceMin": 18,
+  "stockYoY": 9.9,
+  "stockUpEur": 28.8,
+  "stockOct": 190,
+  "stockMaxQ": "2026-09-30",
+  "rdFall": 44,
+  "rdBelowPeak": 39.4,
+  "pibMaxQ": "2009-12-31"
+ }
+}

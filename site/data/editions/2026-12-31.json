@@ -1,0 +1,215 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2026-12-31",
+ "number": 43,
+ "status": "publicada",
+ "opening": "Três histórias para fechar o ano: a meia-noite de hoje volta a não ter segundo extra, porque a Terra andou mais depressa nos últimos anos; o sindicalismo português, cuja taxa de sindicalização caiu de 52,6% para 13,9% desde 1978, mas cujas convenções continuam a abranger a maioria dos trabalhadores; e a dívida das famílias, que voltou a pesar mais no rendimento.",
+ "lead": "segundos-intercalares-rotacao-terra-1972-2026",
+ "limitations": [
+  "Verificação independente: as três peças e a Chave do Dia ficaram verificadas, todas depois de correções obrigatórias. Segundos intercalares: o sentido da evolução de UT1−UTC desde 2017 e o valor de 1973. Sindicalização: título e abertura (taxa, não número de filiados; mesmo ano nas duas medidas). Endividamento: o máximo em euros é o de outubro. Chave: a data da estimativa de 35 000 mortes e uma ponderação sem fonte.",
+  "Edição com três peças em vez de cinco. Das cerca de 14 candidatas avaliadas, só três juntavam dados verificáveis, licença aberta e uma descoberta nova. Rejeitadas: o euro face às outras moedas em 2026 (já publicado a 29-12); visitantes dos museus portugueses (API do INE inacessível, ligação reiniciada); participação cultural na UE (dados de 2022, Portugal a meio da tabela, sem descoberta); eletricidade da UE por fonte em 2026 (agregado europeu com meses em falta); competências dos adultos (PIAAC, ausente da API da OCDE); cultura e emprego cultural (sem ângulo novo).",
+  "Licenças e acesso na peça dos segundos intercalares: a série diária C04 do IERS (Observatório de Paris) não tem licença explícita e foi substituída pela série equivalente do Observatório Naval dos EUA (domínio público); os originais (maia.usno.navy.mil, hpiers.obspm.fr, datacenter.iers.org) foram recusados pelo proxy e os ficheiros vêm de cópias no GitHub, que não foi possível comparar com os originais.",
+  "Mistura da edição: 2 peças de atualidade (segundos intercalares, a propósito de 31 de dezembro; dívida das famílias, atualizada a 22-12) e 1 de descoberta (sindicalização). Comparações oficiais «Portugal e a Europa/OCDE»: uma (sindicalização). Fonte fora da estatística oficial: IERS/USNO. Sem Portugal como ângulo principal: segundos intercalares. Tipos de gráfico: colunas (1) e linhas (2).",
+  "Acesso: no net-check falharam a API do INE e o dados.gov.pt (ligação reiniciada) e o OSF (403). Para a Chave do Dia, o tema inicial (o travão das marés na rotação da Terra) foi trocado pela pressão de seleção, porque as fontes primárias não abriram: pmc.ncbi.nlm.nih.gov, royalsocietypublishing.org, www.nature.com, www.jpl.nasa.gov, science.nasa.gov, ui.adsabs.harvard.edu e www.bipm.org recusados pelo proxy ou sem resolução de nomes."
+ ],
+ "pieces": [
+  {
+   "id": "segundos-intercalares-rotacao-terra-1972-2026",
+   "slug": "segundos-intercalares-rotacao-terra-1972-2026",
+   "kind": "atualidade",
+   "theme": "ciencia",
+   "themeLabel": "Ciência",
+   "vizType": "colunas",
+   "vizLabel": "Colunas anuais · duas vistas",
+   "interactive": true,
+   "title": "Os relógios não ganham um segundo extra desde 2016. De 2020 a 2025, o dia durou, em média, menos de 86 400 segundos",
+   "question": "Porque é que deixou de ser preciso acrescentar segundos intercalares aos relógios?",
+   "finding": "Entre 1972 e 2016 acrescentaram-se 27 segundos intercalares ao tempo universal coordenado (UTC), 16 deles a 31 de dezembro; o último foi a 31 de dezembro de 2016. Em 1973, o dia durou em média mais 3,05 milissegundos do que 86 400 segundos atómicos. De 2020 a 2025, a média anual ficou abaixo de 86 400 segundos, e o dia mais curto da série foi 5 de julho de 2024 (−1,66 ms). Em 2026 voltou a ficar acima (+0,53 ms).",
+   "context": "A rotação da Terra é menos regular do que um relógio atómico. Desde 1972, o tempo universal coordenado (UTC), base da hora legal, segue os relógios atómicos sem se afastar mais de 0,9 segundos da rotação. Quando a Terra se atrasa, junta-se um segundo, em regra no fim de 30 de junho ou de 31 de dezembro. O Boletim C n.º 72 do IERS não prevê nenhum para esta noite.",
+   "interpretation": "Um dia três milissegundos mais longo acumula cerca de um segundo por ano: daí os nove segundos intercalares da década de 1970. Depois do último, a diferença entre o tempo da rotação e o UTC desceu de +0,59 segundos, em janeiro de 2017, para −0,26 em junho de 2020. Com os dias mais curtos, subiu até +0,09 em outubro de 2025; em dezembro de 2026 estava em −0,11.",
+   "chart": {
+    "type": "columns",
+    "dataset": "segundos-intercalares-rotacao-terra-1972-2026"
+   },
+   "period": "1972–2026 (duração do dia desde 2 de janeiro de 1973; 2026 até 23 de dezembro)",
+   "unit": "milissegundos (média anual); número de segundos intercalares",
+   "chartTitle": "Duração média do dia acima de 86 400 segundos atómicos e segundos intercalares acrescentados ao UTC, por ano (ms; número)",
+   "sources": [
+    {
+     "name": "Observatório Naval dos EUA (USNO), IERS Rapid Service/Prediction Center — parâmetros de orientação da Terra, ficheiro finals2000A.all (UT1−UTC e duração do dia)",
+     "url": "https://maia.usno.navy.mil/ser7/finals2000A.all",
+     "accessed": "2026-12-31"
+    },
+    {
+     "name": "Cópia do ficheiro finals2000A.all no repositório astropy-iers-data (cópia)",
+     "url": "https://raw.githubusercontent.com/astropy/astropy-iers-data/main/astropy_iers_data/data/finals2000A.all",
+     "accessed": "2026-12-31"
+    },
+    {
+     "name": "IERS, Centro de Orientação da Terra (Observatório de Paris) — Boletim C e lista de segundos intercalares (Leap_Second.dat, atualizada pelo Boletim C n.º 72, julho de 2026)",
+     "url": "https://hpiers.obspm.fr/iers/bul/bulc/Leap_Second.dat",
+     "accessed": "2026-12-31"
+    },
+    {
+     "name": "Base de dados de fusos horários tz — leap-seconds.list (cópia secundária da lista do IERS, válida até 28-06-2027)",
+     "url": "https://raw.githubusercontent.com/eggert/tz/main/leap-seconds.list",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "method": [
+    "Duração do dia: excesso da duração do dia (LOD) sobre 86 400 segundos do Sistema Internacional, em milissegundos, tal como publicado pelo USNO para cada dia desde 2 de janeiro de 1973; usam-se só os valores determinados (marca «I»), sem previsões. Cada coluna é a média dos dias do ano; 2026 inclui 357 dias, até 23 de dezembro. Em 2020, a média foi −0,004 ms, praticamente nula; o gráfico arredonda a duas casas.",
+    "Segundos intercalares: datas da lista oficial do IERS (TAI−UTC de 10 s em 1972 a 37 s desde 1 de janeiro de 2017), conferida entrada a entrada com a lista distribuída na base tz. Uma entrada a 1 de janeiro ou 1 de julho corresponde a um segundo acrescentado no fim do dia anterior; o gráfico atribui-o a esse ano (dois em 1972). UT1−UTC: +0,591 s a 1-1-2017, −0,256 s a 5-6-2020, +0,095 s a 17-10-2025 e −0,114 s a 23-12-2026. O primeiro dia da série (2-1-1973) tem LOD 0,0000, um marcador sem significado, e foi excluído: 1973 conta 363 dias. Entre 2020 e 2025, 936 dos 2 192 dias foram mais longos do que 86 400 s; a afirmação refere-se à média anual.",
+    "A duração do dia varia com as marés, a atmosfera, os oceanos e o núcleo da Terra; esta peça não atribui causas à descida recente. Os domínios maia.usno.navy.mil e hpiers.obspm.fr não abriram neste ambiente: os ficheiros vêm de cópias no GitHub (projeto Astropy e base tz), que não foi possível comparar com os originais. Os dados do USNO são do Governo dos EUA (domínio público)."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-31",
+    "note": "Todos os valores recalculados a partir dos ficheiros brutos (cerca de 100 pontos: 54 médias anuais, 28 entradas das duas listas, UT1−UTC em 11 datas). Corrigidos antes da publicação: o sentido da evolução de UT1−UTC desde 2017, o valor de 1973 (excluído o primeiro dia, sem duração calculável: 3,05 ms), «em média» no título e a referência a cópias não comparáveis com os originais."
+   }
+  },
+  {
+   "id": "sindicalizacao-contratacao-coletiva-portugal-1977-2024",
+   "slug": "sindicalizacao-contratacao-coletiva-portugal-1977-2024",
+   "kind": "descoberta",
+   "theme": "politica",
+   "themeLabel": "Política",
+   "vizType": "linha",
+   "vizLabel": "Linhas com cursor · Portugal e OCDE",
+   "interactive": true,
+   "title": "Em 2020, só um em cada sete trabalhadores por conta de outrem em Portugal era sindicalizado. Mais de oito em cada dez estavam abrangidos por convenções coletivas",
+   "question": "Quantos trabalhadores pertencem a um sindicato em Portugal, e quantos são abrangidos pelo que os sindicatos negoceiam?",
+   "finding": "Em 1978, 52,6% dos trabalhadores por conta de outrem em Portugal eram sindicalizados; em 1990, 24,9%; em 2020, último ano com dados, 13,9%, abaixo do conjunto da OCDE (16,1%). Quase três quartos da queda (71,6%) deram-se até 1990. A cobertura por convenções coletivas, medida desde 1991, manteve-se muito mais alta: 98,3% em 1991, 84,2% em 2020 e 82,8% em 2024, mais do dobro do conjunto da OCDE (33,8% em 2024).",
+   "context": "A densidade sindical mede quantos trabalhadores por conta de outrem são membros de um sindicato. A cobertura mede quantos são abrangidos por pelo menos uma convenção coletiva em vigor, incluindo os abrangidos por extensões administrativas, que em Portugal se fazem por portaria de extensão. A OCDE e o Instituto de Estudos Avançados do Trabalho de Amesterdão (AIAS) reúnem as duas séries na base ICTWSS.",
+   "interpretation": "A queda não teve um ritmo uniforme: perderam-se 27,7 pontos em doze anos, até 1990, e 11 pontos nos trinta anos seguintes. A distância entre as duas linhas mostra que a contratação coletiva em Portugal abrange muito mais gente do que a filiação: em 2020, a cobertura era 6,1 vezes a densidade sindical. No conjunto da OCDE, era cerca do dobro.",
+   "chart": {
+    "type": "lines",
+    "dataset": "sindicalizacao-contratacao-coletiva-portugal-1977-2024"
+   },
+   "period": "1977–2025 (Portugal: filiação até 2020, cobertura de 1991 a 2024)",
+   "unit": "% dos trabalhadores por conta de outrem",
+   "chartTitle": "Trabalhadores por conta de outrem sindicalizados e abrangidos por convenções coletivas, em Portugal e no conjunto da OCDE (%)",
+   "sources": [
+    {
+     "name": "OCDE — Trade union density (OECD.ELS.SAE, DSD_TUD_CBC@DF_TUD), base OECD/AIAS ICTWSS",
+     "url": "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_TUD_CBC%40DF_TUD&df[ag]=OECD.ELS.SAE",
+     "accessed": "2026-12-31"
+    },
+    {
+     "name": "OCDE — Collective bargaining coverage (OECD.ELS.SAE, DSD_TUD_CBC@DF_CBC), série histórica ajustada AdjCov_hist",
+     "url": "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_TUD_CBC%40DF_CBC&df[ag]=OECD.ELS.SAE",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "method": [
+    "Densidade sindical: membros de sindicatos em % dos trabalhadores por conta de outrem. Cobertura: trabalhadores abrangidos por pelo menos uma convenção coletiva em vigor (incluindo extensões administrativas e convenções de anos anteriores ainda aplicáveis), em % dos que têm direito à negociação coletiva. As duas medidas têm denominadores ligeiramente diferentes e não se subtraem uma à outra.",
+    "Portugal tem 20 observações de densidade entre 1973 e 2020, com intervalos sem dados (p. ex. 1980–1983, 1998–2001, 2012–2014, 2017–2019); a linha liga os anos observados e os pontos marcam-nos. O gráfico começa em 1977: o valor de 1973 (64,6%) é anterior a abril de 1974: até então não havia liberdade sindical (sindicatos corporativos do Estado Novo), pelo que não é comparável; o texto parte de 1978, o ano seguinte ao primeiro do gráfico. A cobertura não tem valor para 2001.",
+    "OCDE: agregado publicado pela própria OCDE para o conjunto dos países membros (filiação e cobertura até 2025; o texto compara anos iguais aos de Portugal), com valores estimados pela OCDE (estado «E»). A percentagem da queda feita até 1990 é (52,6 − 24,9) ÷ (52,6 − 13,9) = 71,6%. Licença: dados da OCDE, CC BY 4.0."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-31",
+    "note": "Recalculados cerca de 70 pontos a partir dos ficheiros da OCDE (20 de densidade, 33 de cobertura, agregados e derivados). Corrigidos antes da publicação: título e abertura (taxa, não número de filiados, e o mesmo ano para as duas medidas), «medida desde 1991» na cobertura e o último ano do agregado da OCDE."
+   }
+  },
+  {
+   "id": "endividamento-familias-portugal-2007-2026",
+   "slug": "endividamento-familias-portugal-2007-2026",
+   "kind": "atualidade",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "linha",
+   "vizLabel": "Linhas com cursor · % do rendimento ⇄ euros",
+   "interactive": true,
+   "title": "O peso da dívida das famílias no rendimento subiu sete trimestres seguidos, a sequência mais longa desde 2007",
+   "question": "Depois de mais de uma década a descer, o endividamento das famílias portuguesas voltou a subir?",
+   "finding": "A dívida das famílias chegou a 73,6% do rendimento disponível no 3.º trimestre de 2026, depois de um mínimo de 68,9% no fim de 2024: sete subidas trimestrais seguidas, a sequência mais longa da série, que começa no fim de 2007 (antes, o máximo tinham sido quatro). Em euros, a dívida passou de 159,8 para 188,6 mil milhões no fim de setembro (+18,0%), máximos da série (190,0 mil milhões em outubro). O pico do rácio foi 113,1%, no 3.º trimestre de 2011.",
+   "context": "O Banco de Portugal mede a dívida dos particulares, isto é, das famílias e das instituições sem fim lucrativo ao seu serviço: empréstimos e créditos comerciais. Divide-a pelo rendimento disponível, o rendimento que fica depois de impostos e contribuições, incluindo as prestações sociais. A série, atualizada a 22 de dezembro, vai do fim de 2007 ao 3.º trimestre de 2026.",
+   "interpretation": "Entre 2011 e 2024, o rácio caiu 44 pontos: a dívida em euros encolheu até 2017 e, depois, cresceu menos do que o rendimento. Desde o fim de 2024 cresce mais depressa: +9,9% em doze meses, até setembro. Mesmo assim, o rácio está 39,4 pontos abaixo do pico de 2011 e, em percentagem do PIB, 58,4% continua longe do máximo da série, 94,4%, no fim de 2009.",
+   "chart": {
+    "type": "lines",
+    "dataset": "endividamento-familias-portugal-2007-2026"
+   },
+   "period": "4.º trimestre de 2007 a 3.º trimestre de 2026",
+   "unit": "% do rendimento disponível; milhares de milhões de euros",
+   "chartTitle": "Dívida das famílias em Portugal, em percentagem do rendimento disponível e em euros (%; milhares de milhões de euros)",
+   "sources": [
+    {
+     "name": "Banco de Portugal — BPstat, «Endividamento dos particulares em % do rendimento disponível» (série 12457926) e «… em %PIB» (12457925), atualizadas a 22-12-2026",
+     "url": "https://bpstat.bportugal.pt/serie/12457926",
+     "accessed": "2026-12-31"
+    },
+    {
+     "name": "Banco de Portugal — BPstat, «Endividamento dos particulares», stocks mensais em milhões de euros (série 12457924)",
+     "url": "https://bpstat.bportugal.pt/serie/12457924",
+     "accessed": "2026-12-31"
+    }
+   ],
+   "method": [
+    "Dívida dos particulares (famílias e instituições sem fim lucrativo ao serviço das famílias) sob a forma de empréstimos e créditos comerciais, dados não consolidados, no fim de cada trimestre. A vista em euros usa os valores do fim de março, junho, setembro e dezembro da série mensal, em euros correntes, sem corrigir a inflação; em outubro de 2026, último mês publicado, a dívida era de 190,0 mil milhões.",
+    "A sequência de subidas conta os trimestres em que o rácio subiu face ao anterior: do 1.º trimestre de 2025 ao 3.º de 2026 são sete; antes, entre o fim de 2007 e o fim de 2024, a sequência mais longa foi de quatro. A série publicada começa no 4.º trimestre de 2007; afirmações como «a mais longa» e «o valor mais alto» referem-se só a este período.",
+    "Uma subida do rácio quer dizer que a dívida cresce mais depressa do que o rendimento disponível; não diz se o crédito é novo ou se resulta de menos amortizações, nem como se distribui pelas famílias."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2026-12-31",
+    "note": "Recalculados cerca de 95 pontos a partir das séries do BPstat (todos os rácios trimestrais, as sequências de subidas e os valores citados). Corrigido antes da publicação: o máximo da série em euros é o de outubro (190,0 mil milhões); retirada a afirmação «sobretudo à habitação», sem fonte nos dados."
+   }
+  }
+ ],
+ "chave": {
+  "id": "pressao-de-selecao",
+  "axis": "ciencia",
+  "axisLabel": "Ciência e tecnologia",
+  "certainty": "Consenso",
+  "title": "A pressão de seleção",
+  "concept": "Quando alguma coisa elimina os indivíduos mais vulneráveis de uma população, os que sobrevivem deixam mais descendência e passam a dominar. Um antibiótico não fabrica bactérias resistentes: as resistências surgem por mutações ao acaso ou chegam por troca de genes, e o antibiótico abre-lhes caminho ao eliminar as que não resistem.",
+  "lesson": [
+   "A 18 de novembro, o Centro Europeu de Prevenção e Controlo das Doenças (ECDC) fez as contas às metas europeias para 2030. As infeções da corrente sanguínea por Klebsiella pneumoniae resistente aos carbapenemos, antibióticos reservados para infeções graves, aumentaram 72% desde 2019, quando a meta é descer 5%. Em 2022, o ECDC estimou em mais de 35 000 as mortes anuais na UE e no EEE por infeções resistentes.",
+   "O mecanismo é o da seleção natural, só que muito rápido. Numa infeção há muitas bactérias e algumas, por mutação, resistem ao antibiótico. O medicamento elimina as sensíveis e as resistentes ficam com o espaço e multiplicam-se; os genes de resistência podem até passar a outras espécies. É como pulverizar um campo sempre com o mesmo herbicida: ao fim de uns anos, sobram as ervas que ele não mata.",
+   "A ressalva é que a seleção não explica tudo. As bactérias resistentes passam de pessoa para pessoa, e quem as apanha pode nunca ter tomado antibióticos: segundo o ECDC, mais de 70% do impacto na saúde vem de infeções ligadas aos cuidados de saúde. Por isso, usar menos antibióticos não chega para inverter a tendência; o ECDC junta-lhe a higiene e o controlo de infeções nos hospitais."
+  ],
+  "diagram": {
+   "title": "Como um antibiótico seleciona as bactérias resistentes",
+   "svg": "<svg viewBox=\"0 0 340 214\" role=\"img\" aria-label=\"Esquema em três passos de uma população de bactérias. No primeiro passo, antes do antibiótico, há onze bactérias sensíveis, desenhadas a cheio, e uma resistente, desenhada como anel. No segundo passo, depois do antibiótico, as sensíveis desapareceram e só resta a resistente. No terceiro passo, a bactéria resistente multiplicou-se e a população volta a ter doze bactérias, agora todas resistentes. As setas entre os passos dizem: o antibiótico elimina as sensíveis; as resistentes multiplicam-se.\"><defs><marker id=\"chave-seta-sel\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><text x=\"52\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">Antes</text><text x=\"170\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">Com antibiótico</text><text x=\"288\" y=\"16\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">Dias depois</text><rect x=\"8\" y=\"26\" width=\"88\" height=\"96\" rx=\"8\" fill=\"none\" stroke=\"var(--key-rule)\"/><rect x=\"126\" y=\"26\" width=\"88\" height=\"96\" rx=\"8\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-rule)\"/><rect x=\"244\" y=\"26\" width=\"88\" height=\"96\" rx=\"8\" fill=\"none\" stroke=\"var(--key-rule)\"/><g fill=\"var(--key-acc)\"><circle cx=\"26\" cy=\"44\" r=\"7\"/><circle cx=\"46\" cy=\"44\" r=\"7\"/><circle cx=\"66\" cy=\"44\" r=\"7\"/><circle cx=\"26\" cy=\"68\" r=\"7\"/><circle cx=\"66\" cy=\"68\" r=\"7\"/><circle cx=\"86\" cy=\"68\" r=\"7\"/><circle cx=\"26\" cy=\"92\" r=\"7\"/><circle cx=\"46\" cy=\"92\" r=\"7\"/><circle cx=\"66\" cy=\"92\" r=\"7\"/><circle cx=\"86\" cy=\"92\" r=\"7\"/><circle cx=\"46\" cy=\"110\" r=\"7\"/></g><circle cx=\"46\" cy=\"68\" r=\"7\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2.5\"/><circle cx=\"170\" cy=\"74\" r=\"7\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2.5\"/><g fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2.5\"><circle cx=\"262\" cy=\"44\" r=\"7\"/><circle cx=\"282\" cy=\"44\" r=\"7\"/><circle cx=\"302\" cy=\"44\" r=\"7\"/><circle cx=\"262\" cy=\"68\" r=\"7\"/><circle cx=\"282\" cy=\"68\" r=\"7\"/><circle cx=\"302\" cy=\"68\" r=\"7\"/><circle cx=\"322\" cy=\"68\" r=\"7\"/><circle cx=\"262\" cy=\"92\" r=\"7\"/><circle cx=\"282\" cy=\"92\" r=\"7\"/><circle cx=\"302\" cy=\"92\" r=\"7\"/><circle cx=\"322\" cy=\"92\" r=\"7\"/><circle cx=\"282\" cy=\"110\" r=\"7\"/></g><line x1=\"98\" y1=\"74\" x2=\"122\" y2=\"74\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.5\" marker-end=\"url(#chave-seta-sel)\"/><line x1=\"216\" y1=\"74\" x2=\"240\" y2=\"74\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.5\" marker-end=\"url(#chave-seta-sel)\"/><text x=\"52\" y=\"142\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">11 sensíveis</text><text x=\"52\" y=\"156\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--key-ink)\">1 resistente</text><text x=\"170\" y=\"142\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">as sensíveis</text><text x=\"170\" y=\"156\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">são eliminadas</text><text x=\"288\" y=\"142\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">a resistente</text><text x=\"288\" y=\"156\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">ocupa o lugar</text><circle cx=\"104\" cy=\"192\" r=\"6\" fill=\"var(--key-acc)\"/><text x=\"115\" y=\"196\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">sensível</text><circle cx=\"184\" cy=\"192\" r=\"6\" fill=\"none\" stroke=\"var(--key-ink)\" stroke-width=\"2.5\"/><text x=\"195\" y=\"196\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">resistente</text></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais. O antibiótico não transforma as bactérias sensíveis em resistentes: elimina-as e deixa o espaço às poucas que já resistiam, que depois se multiplicam."
+  },
+  "aside": "Segundo o ECDC, 90% de todo o consumo humano de antibióticos acontece fora dos hospitais, na comunidade e nos cuidados de ambulatório. Em 2025, o consumo humano de antibióticos na Europa estava apenas 5% abaixo do de 2019, quando a meta europeia é uma redução de 20% até 2030.",
+  "application": "O conceito explica as regras de uso prudente de antibióticos nos hospitais e nas receitas, e a razão de as autoridades vigiarem o consumo de antibióticos de último recurso. Aparece também na agricultura, onde o uso repetido do mesmo herbicida ou inseticida favorece ervas e pragas que lhe resistem, e na medicina, onde alguns tratamentos combinam vários medicamentos para que nenhuma variante sobreviva a todos.",
+  "motto": "O antibiótico não cria a resistência: escolhe quem fica.",
+  "sources": [
+   {
+    "name": "ECDC — «Urgent action needed to safeguard the effectiveness of antibiotics», comunicado de 18-11-2026 (K. pneumoniae resistente aos carbapenemos +72% desde 2019; 90% do consumo na comunidade; consumo 5% abaixo de 2019 em 2025, meta de −20% até 2030)",
+    "url": "https://www.ecdc.europa.eu/en/news-events/urgent-action-needed-safeguard-effectiveness-antibiotics",
+    "accessed": "2026-12-31"
+   },
+   {
+    "name": "ECDC — «35 000 annual deaths from antimicrobial resistance in the EU/EEA», comunicado de 17-11-2022",
+    "url": "https://www.ecdc.europa.eu/en/news-events/eaad-2022-launch",
+    "accessed": "2026-12-31"
+   },
+   {
+    "name": "ECDC — «Key messages: Health burden of antibiotic resistance» (mais de 70% do impacto ligado a infeções associadas aos cuidados de saúde)",
+    "url": "https://antibiotic.ecdc.europa.eu/en/get-informed/key-messages/health-burden-antibiotic-resistance",
+    "accessed": "2026-12-31"
+   },
+   {
+    "name": "ECDC — «Factsheet for experts» e «Factsheet for the general public» sobre resistência antimicrobiana (mutações, seleção, troca de genes entre espécies, transmissão entre pessoas)",
+    "url": "https://www.ecdc.europa.eu/en/antimicrobial-resistance/facts/factsheets/experts",
+    "accessed": "2026-12-31"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: o mecanismo de seleção de bactérias resistentes pelo uso de antibióticos é consenso e está descrito nas fichas do ECDC. Os números vêm de comunicados do ECDC: a estimativa de mais de 35 000 mortes por ano baseia-se em dados de 2016 a 2020; a subida de 72% é contada desde 2019, ano de referência das metas europeias para 2030.",
+   "O conceito é geral (seleção natural) e o exemplo é das bactérias; a analogia do herbicida serve para explicar, não para provar. Páginas do ECDC guardadas em raw/chave-pressao-selecao/."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2026-12-31",
+   "note": "Factos conferidos contra as páginas do ECDC guardadas em raw/chave-pressao-selecao/; rotação de eixos, conceito inédito, extensão dos parágrafos e regras do SVG conferidos. Corrigidos: a estimativa de 35 000 mortes datada de 2022, «a meta é», a referência ao controlo de infeções sem ponderação e «resistem» em vez de «toleram»."
+  }
+ }
+}

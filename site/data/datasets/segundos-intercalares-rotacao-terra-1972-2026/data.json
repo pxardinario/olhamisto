@@ -1,0 +1,475 @@
+{
+ "views": [
+  {
+   "id": "lod",
+   "label": "Duração do dia",
+   "yLabel": "Duração média do dia acima de 86 400 segundos (milissegundos)",
+   "series": [
+    {
+     "key": "lod",
+     "label": "Excesso médio da duração do dia",
+     "color": "--accent-2",
+     "negColor": "--accent-3"
+    }
+   ],
+   "decimals": 2,
+   "unit": " ms",
+   "labelEvery": 4,
+   "labelEveryNarrow": 8,
+   "tipExtra": [
+    {
+     "key": "leapTxt",
+     "label": "Segundos intercalares",
+     "suffix": ""
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2020",
+     "text": "2020–2025: dias mais curtos do que 86 400 s",
+     "short": "2020–2025: abaixo de 86 400 s"
+    }
+   ]
+  },
+  {
+   "id": "leap",
+   "label": "Segundos intercalares",
+   "yLabel": "Segundos intercalares acrescentados no ano (número)",
+   "series": [
+    {
+     "key": "leap",
+     "label": "Segundos intercalares",
+     "color": "--accent-2"
+    }
+   ],
+   "decimals": 0,
+   "unit": "",
+   "labelEvery": 4,
+   "labelEveryNarrow": 8,
+   "yMax": 2,
+   "notes": [
+    {
+     "cat": "2016",
+     "text": "Último: 31 de dezembro de 2016",
+     "short": "Último: 2016"
+    }
+   ]
+  }
+ ],
+ "howToRead": "Na primeira vista, cada coluna é a média do ano da diferença entre a duração de um dia (uma rotação da Terra em relação ao Sol) e 86 400 segundos de relógio atómico: acima do zero, a Terra demorou mais; abaixo, menos. A segunda vista mostra quantos segundos intercalares se acrescentaram aos relógios em cada ano. 2026: até 23 de dezembro.",
+ "rows": [
+  {
+   "cat": "1972",
+   "lod": null,
+   "n": 0,
+   "leap": 2,
+   "leapTxt": "2"
+  },
+  {
+   "cat": "1973",
+   "lod": 3.047,
+   "n": 363,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1974",
+   "lod": 2.718,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1975",
+   "lod": 2.687,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1976",
+   "lod": 2.909,
+   "n": 366,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1977",
+   "lod": 2.774,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1978",
+   "lod": 2.882,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1979",
+   "lod": 2.611,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1980",
+   "lod": 2.301,
+   "n": 366,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "1981",
+   "lod": 2.154,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1982",
+   "lod": 2.163,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1983",
+   "lod": 2.28,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1984",
+   "lod": 1.515,
+   "n": 366,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "1985",
+   "lod": 1.449,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1986",
+   "lod": 1.236,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "1987",
+   "lod": 1.363,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1988",
+   "lod": 1.312,
+   "n": 366,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "1989",
+   "lod": 1.521,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1990",
+   "lod": 1.945,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1991",
+   "lod": 2.038,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "1992",
+   "lod": 2.219,
+   "n": 366,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1993",
+   "lod": 2.363,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1994",
+   "lod": 2.194,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1995",
+   "lod": 2.311,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1996",
+   "lod": 1.821,
+   "n": 366,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "1997",
+   "lod": 1.839,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1998",
+   "lod": 1.375,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "1999",
+   "lod": 0.99,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2000",
+   "lod": 0.717,
+   "n": 366,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2001",
+   "lod": 0.572,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2002",
+   "lod": 0.476,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2003",
+   "lod": 0.274,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2004",
+   "lod": 0.312,
+   "n": 366,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2005",
+   "lod": 0.432,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "2006",
+   "lod": 0.824,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2007",
+   "lod": 0.852,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2008",
+   "lod": 0.873,
+   "n": 366,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "2009",
+   "lod": 0.804,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2010",
+   "lod": 0.698,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2011",
+   "lod": 0.761,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2012",
+   "lod": 0.831,
+   "n": 366,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "2013",
+   "lod": 1.025,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2014",
+   "lod": 0.994,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2015",
+   "lod": 1.255,
+   "n": 365,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "2016",
+   "lod": 1.341,
+   "n": 366,
+   "leap": 1,
+   "leapTxt": "1"
+  },
+  {
+   "cat": "2017",
+   "lod": 1.027,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2018",
+   "lod": 0.692,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2019",
+   "lod": 0.387,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2020",
+   "lod": -0.004,
+   "n": 366,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2021",
+   "lod": -0.179,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2022",
+   "lod": -0.249,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2023",
+   "lod": -0.078,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2024",
+   "lod": -0.102,
+   "n": 366,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2025",
+   "lod": -0.077,
+   "n": 365,
+   "leap": 0,
+   "leapTxt": "0"
+  },
+  {
+   "cat": "2026",
+   "lod": 0.528,
+   "n": 357,
+   "leap": 0,
+   "leapTxt": "0"
+  }
+ ],
+ "summary": {
+  "nLeaps": 27,
+  "nDec": 16,
+  "nJun": 11,
+  "lastLeapYear": 2016,
+  "yearsNoLeap": 10,
+  "taiUtc": 37,
+  "lodMaxYear": 1973,
+  "lodMax": 3.047,
+  "lod2022": -0.249,
+  "lod2020": -0.004,
+  "lod2025": -0.077,
+  "lod2026": 0.528,
+  "lod2016": 1.341,
+  "n2026": 357,
+  "last2026": "23-12-2026",
+  "leaps1972_1979": 9,
+  "minDayMs": -1.66,
+  "minDayDate": "2024-07-05",
+  "ut2017": 0.5912821,
+  "utNow": -0.1141339,
+  "utMin": -0.2562081,
+  "utMinDate": "2020-06-05",
+  "utMaxAfter": 0.0947651,
+  "utMaxAfterDate": "2025-10-17",
+  "longDays2020_25": 936,
+  "days2020_25": 2192
+ }
+}

@@ -506,6 +506,28 @@
    "bloqueio": "2026-12-30: confirmar se os juros das contas nacionais (NIPA) incluem juros imputados de passivos de pensões, o que os tornaria maiores do que os juros da dívida; procurar as despesas em defesa do OMB (Historical Tables, whitehouse.gov) para comparar no mesmo conceito.",
    "registada": "2026-12-30",
    "tentativas": 1
+  },
+  {
+   "id": "museus-visitantes-portugal",
+   "tema": "cultura",
+   "ideia": "Visitantes dos museus portugueses e peso dos estrangeiros (série longa do INE)",
+   "fonte": "INE, Estatísticas da Cultura (museus: visitantes, total e estrangeiros); procurar o indicador com node tools/ine-search.mjs visitantes museus",
+   "licenca": "INE, reutilização com atribuição",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-31: a API e o catálogo do INE não responderam (ligação reiniciada); tentar quando o net-check der OK para o INE.",
+   "registada": "2026-12-31",
+   "tentativas": 1
+  },
+  {
+   "id": "eletricidade-ue-solar-eolica-2026",
+   "tema": "energia",
+   "ideia": "Em 2026, a solar pode ter produzido na UE tanto como a eólica (351 contra 348 TWh de janeiro a setembro, agregado do Eurostat)",
+   "fonte": "Eurostat nrg_cb_pem (mensal, atualizado a 22-12-2026)",
+   "licenca": "Eurostat, CC BY 4.0",
+   "estado": "bloqueada",
+   "bloqueio": "2026-12-31: o agregado UE27 tem meses em falta (2026 sem outubro; carvão de 2024 só com 5 meses); somar os países com dados completos e esperar pelo ano inteiro, porque a eólica costuma recuperar no inverno.",
+   "registada": "2026-12-31",
+   "tentativas": 1
   }
  ]
 }

@@ -1,8 +1,81 @@
 {
  "schema": "ronda-visual/index@1",
- "updated": "2026-12-30T07:39:08.647Z",
- "latest": "2026-12-30",
+ "updated": "2026-12-31T07:38:51.482Z",
+ "latest": "2026-12-31",
  "editions": [
+  {
+   "date": "2026-12-31",
+   "number": 43,
+   "lead": "segundos-intercalares-rotacao-terra-1972-2026",
+   "opening": "Três histórias para fechar o ano: a meia-noite de hoje volta a não ter segundo extra, porque a Terra andou mais depressa nos últimos anos; o sindicalismo português, cuja taxa de sindicalização caiu de 52,6% para 13,9% desde 1978, mas cujas convenções continuam a abranger a maioria dos trabalhadores; e a dívida das famílias, que voltou a pesar mais no rendimento.",
+   "pieces": [
+    {
+     "id": "segundos-intercalares-rotacao-terra-1972-2026",
+     "title": "Os relógios não ganham um segundo extra desde 2016. De 2020 a 2025, o dia durou, em média, menos de 86 400 segundos",
+     "kind": "atualidade",
+     "theme": "ciencia",
+     "themeLabel": "Ciência",
+     "vizType": "colunas",
+     "vizLabel": "Colunas anuais · duas vistas",
+     "interactive": true,
+     "question": "Porque é que deixou de ser preciso acrescentar segundos intercalares aos relógios?",
+     "finding": "Entre 1972 e 2016 acrescentaram-se 27 segundos intercalares ao tempo universal coordenado (UTC), 16 deles a 31 de dezembro; o último foi a 31 de dezembro de 2016. Em 1973, o dia durou em média mais 3,05 milissegundos do que 86 400 segundos atómicos. De 2020 a 2025, a média anual ficou abaixo de 86 400 segundos, e o dia mais curto da série foi 5 de julho de 2024 (−1,66 ms). Em 2026 voltou a ficar acima (+0,53 ms).",
+     "period": "1972–2026 (duração do dia desde 2 de janeiro de 1973; 2026 até 23 de dezembro)",
+     "dataset": "segundos-intercalares-rotacao-terra-1972-2026",
+     "sourceNames": [
+      "Observatório Naval dos EUA (USNO), IERS Rapid Service/Prediction Center — parâmetros de orientação da Terra, ficheiro finals2000A.all (UT1−UTC e duração do dia)",
+      "Cópia do ficheiro finals2000A.all no repositório astropy-iers-data (cópia)",
+      "IERS, Centro de Orientação da Terra (Observatório de Paris) — Boletim C e lista de segundos intercalares (Leap_Second.dat, atualizada pelo Boletim C n.º 72, julho de 2026)",
+      "Base de dados de fusos horários tz — leap-seconds.list (cópia secundária da lista do IERS, válida até 28-06-2027)"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "sindicalizacao-contratacao-coletiva-portugal-1977-2024",
+     "title": "Em 2020, só um em cada sete trabalhadores por conta de outrem em Portugal era sindicalizado. Mais de oito em cada dez estavam abrangidos por convenções coletivas",
+     "kind": "descoberta",
+     "theme": "politica",
+     "themeLabel": "Política",
+     "vizType": "linha",
+     "vizLabel": "Linhas com cursor · Portugal e OCDE",
+     "interactive": true,
+     "question": "Quantos trabalhadores pertencem a um sindicato em Portugal, e quantos são abrangidos pelo que os sindicatos negoceiam?",
+     "finding": "Em 1978, 52,6% dos trabalhadores por conta de outrem em Portugal eram sindicalizados; em 1990, 24,9%; em 2020, último ano com dados, 13,9%, abaixo do conjunto da OCDE (16,1%). Quase três quartos da queda (71,6%) deram-se até 1990. A cobertura por convenções coletivas, medida desde 1991, manteve-se muito mais alta: 98,3% em 1991, 84,2% em 2020 e 82,8% em 2024, mais do dobro do conjunto da OCDE (33,8% em 2024).",
+     "period": "1977–2025 (Portugal: filiação até 2020, cobertura de 1991 a 2024)",
+     "dataset": "sindicalizacao-contratacao-coletiva-portugal-1977-2024",
+     "sourceNames": [
+      "OCDE — Trade union density (OECD.ELS.SAE, DSD_TUD_CBC@DF_TUD), base OECD/AIAS ICTWSS",
+      "OCDE — Collective bargaining coverage (OECD.ELS.SAE, DSD_TUD_CBC@DF_CBC), série histórica ajustada AdjCov_hist"
+     ],
+     "verification": "verificada"
+    },
+    {
+     "id": "endividamento-familias-portugal-2007-2026",
+     "title": "O peso da dívida das famílias no rendimento subiu sete trimestres seguidos, a sequência mais longa desde 2007",
+     "kind": "atualidade",
+     "theme": "economia",
+     "themeLabel": "Economia",
+     "vizType": "linha",
+     "vizLabel": "Linhas com cursor · % do rendimento ⇄ euros",
+     "interactive": true,
+     "question": "Depois de mais de uma década a descer, o endividamento das famílias portuguesas voltou a subir?",
+     "finding": "A dívida das famílias chegou a 73,6% do rendimento disponível no 3.º trimestre de 2026, depois de um mínimo de 68,9% no fim de 2024: sete subidas trimestrais seguidas, a sequência mais longa da série, que começa no fim de 2007 (antes, o máximo tinham sido quatro). Em euros, a dívida passou de 159,8 para 188,6 mil milhões no fim de setembro (+18,0%), máximos da série (190,0 mil milhões em outubro). O pico do rácio foi 113,1%, no 3.º trimestre de 2011.",
+     "period": "4.º trimestre de 2007 a 3.º trimestre de 2026",
+     "dataset": "endividamento-familias-portugal-2007-2026",
+     "sourceNames": [
+      "Banco de Portugal — BPstat, «Endividamento dos particulares em % do rendimento disponível» (série 12457926) e «… em %PIB» (12457925), atualizadas a 22-12-2026",
+      "Banco de Portugal — BPstat, «Endividamento dos particulares», stocks mensais em milhões de euros (série 12457924)"
+     ],
+     "verification": "verificada"
+    }
+   ],
+   "chave": {
+    "id": "pressao-de-selecao",
+    "title": "A pressão de seleção",
+    "axis": "ciencia",
+    "verification": "verificada"
+   }
+  },
   {
    "date": "2026-12-30",
    "number": 42,

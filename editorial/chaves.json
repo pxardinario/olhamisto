@@ -65,6 +65,12 @@
      "note": ""
     }
    }
+  },
+  {
+   "axis": "ciencia",
+   "titulo": "O travão das marés",
+   "ideia": "O dia alonga-se em média cerca de 1,8 ms por século (Stephenson, Morrison e Hohenkerk, 2016, Proc. R. Soc. A, eclipses de 720 a.C. a 2015; as marés sozinhas dariam 2,3 ms); a Lua afasta-se cerca de 3,8 cm por ano (laser lunar, NASA/JPL); corais do Devónico com cerca de 400 dias por ano (Wells, 1963, Nature)",
+   "ressalva": "2026-12-31: preparada e trocada porque as fontes primárias (pmc.ncbi.nlm.nih.gov, royalsocietypublishing.org, nature.com, jpl.nasa.gov) não abriram neste ambiente. Distinguir a tendência de longo prazo (marés) das flutuações de décadas (núcleo, atmosfera)."
   }
  ]
 }
