@@ -1,0 +1,221 @@
+{
+ "rows": [
+  {
+   "label": "Bélgica",
+   "a": 35.6,
+   "b": 6.9,
+   "highlight": false
+  },
+  {
+   "label": "Bulgária",
+   "a": 79.4,
+   "b": 27,
+   "highlight": false
+  },
+  {
+   "label": "Chéquia",
+   "a": 43.8,
+   "b": 13.2,
+   "highlight": false
+  },
+  {
+   "label": "Dinamarca",
+   "a": 11,
+   "b": 0.4,
+   "highlight": false
+  },
+  {
+   "label": "Alemanha",
+   "a": 32.2,
+   "b": 8.8,
+   "highlight": false
+  },
+  {
+   "label": "Estónia",
+   "a": 39,
+   "b": 18,
+   "highlight": false
+  },
+  {
+   "label": "Irlanda",
+   "a": 44.6,
+   "b": 1.8,
+   "highlight": false
+  },
+  {
+   "label": "Grécia",
+   "a": 81.9,
+   "b": 37.2,
+   "highlight": false
+  },
+  {
+   "label": "Espanha",
+   "a": 61.9,
+   "b": 7.8,
+   "highlight": false
+  },
+  {
+   "label": "França",
+   "a": 33.7,
+   "b": 10,
+   "highlight": false
+  },
+  {
+   "label": "Croácia",
+   "a": 73.2,
+   "b": 24.2,
+   "highlight": false
+  },
+  {
+   "label": "Itália",
+   "a": 66.6,
+   "b": 16.5,
+   "highlight": false
+  },
+  {
+   "label": "Chipre",
+   "a": 70.2,
+   "b": 22.3,
+   "highlight": false
+  },
+  {
+   "label": "Letónia",
+   "a": 57.9,
+   "b": 15.6,
+   "highlight": false
+  },
+  {
+   "label": "Lituânia",
+   "a": 66.6,
+   "b": 26.1,
+   "highlight": false
+  },
+  {
+   "label": "Luxemburgo",
+   "a": 8,
+   "b": 5.8,
+   "highlight": false
+  },
+  {
+   "label": "Hungria",
+   "a": 59.9,
+   "b": 14,
+   "highlight": false
+  },
+  {
+   "label": "Malta",
+   "a": 60,
+   "b": 11.3,
+   "highlight": false
+  },
+  {
+   "label": "Países Baixos",
+   "a": 15.7,
+   "b": 1,
+   "highlight": false
+  },
+  {
+   "label": "Áustria",
+   "a": 41.4,
+   "b": 10.1,
+   "highlight": false
+  },
+  {
+   "label": "Polónia",
+   "a": 68.2,
+   "b": 25.3,
+   "highlight": false
+  },
+  {
+   "label": "Portugal",
+   "a": 66.8,
+   "b": 29.6,
+   "highlight": true
+  },
+  {
+   "label": "Roménia",
+   "a": 75.8,
+   "b": 17.7,
+   "highlight": false
+  },
+  {
+   "label": "Eslovénia",
+   "a": 64.8,
+   "b": 21.7,
+   "highlight": false
+  },
+  {
+   "label": "Eslováquia",
+   "a": 55.8,
+   "b": 15,
+   "highlight": false
+  },
+  {
+   "label": "Finlândia",
+   "a": 19.9,
+   "b": 4.5,
+   "highlight": false
+  },
+  {
+   "label": "Suécia",
+   "a": 9.3,
+   "b": 2,
+   "highlight": false
+  }
+ ],
+ "config": {
+  "aLabel": "2016",
+  "bLabel": "2026",
+  "ref": 13.3,
+  "refLabel": "UE 2026: 13,3%",
+  "unit": "%",
+  "decimals": 1,
+  "domain": [
+   0,
+   90
+  ],
+  "labelWidth": 120,
+  "labelWidthNarrow": 96,
+  "sorts": [
+   [
+    "b",
+    "Pelo valor de 2026"
+   ],
+   [
+    "delta",
+    "Pela variação desde 2016"
+   ]
+  ],
+  "howToRead": "Cada linha é um país. O ponto cinzento é a percentagem de pessoas dos 65 aos 74 anos que nunca tinham usado a internet em 2016 e o ponto azul a de 2026; quanto mais longa a linha, maior a descida. A linha tracejada marca a média da UE em 2026. Portugal está a terracota."
+ },
+ "summary": {
+  "updated": "2026-12-17T11:00:00+0100",
+  "n": 27,
+  "pt2016": 66.8,
+  "pt2026": 29.6,
+  "pt2005": 96.6,
+  "eu2016": 48.7,
+  "eu2026": 13.3,
+  "es2016": 61.9,
+  "es2026": 7.8,
+  "el2026": 37.2,
+  "dk2026": 0.4,
+  "nl2026": 1,
+  "ptRank": 2,
+  "first": "Grécia",
+  "ptRatioEu": 2.2,
+  "ptTot2026": 7.3,
+  "euTot2026": 3.6,
+  "ptTot2016": 25.8,
+  "ptTotRank": 3,
+  "pt5564": 8.2,
+  "eu5564": 4.1,
+  "pt1624": 0,
+  "pt2025": 36.1,
+  "pt2024": 34.7,
+  "flags2016_2026": "LV2016:b,SE2016:b",
+  "ptFlags": "",
+  "esDrop": 54.1,
+  "ptDrop": 37.2
+ }
+}

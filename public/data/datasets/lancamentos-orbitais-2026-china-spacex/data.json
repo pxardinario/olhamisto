@@ -1,0 +1,911 @@
+{
+ "rows": [
+  {
+   "cat": "1957",
+   "spx": 0,
+   "us": 1,
+   "cn": 0,
+   "ru": 2,
+   "other": 0,
+   "total": 3,
+   "fail": 1,
+   "noSpx": 3
+  },
+  {
+   "cat": "1958",
+   "spx": 0,
+   "us": 23,
+   "cn": 0,
+   "ru": 5,
+   "other": 0,
+   "total": 28,
+   "fail": 20,
+   "noSpx": 28
+  },
+  {
+   "cat": "1959",
+   "spx": 0,
+   "us": 18,
+   "cn": 0,
+   "ru": 1,
+   "other": 0,
+   "total": 19,
+   "fail": 10,
+   "noSpx": 19
+  },
+  {
+   "cat": "1960",
+   "spx": 0,
+   "us": 28,
+   "cn": 0,
+   "ru": 9,
+   "other": 0,
+   "total": 37,
+   "fail": 19,
+   "noSpx": 37
+  },
+  {
+   "cat": "1961",
+   "spx": 0,
+   "us": 41,
+   "cn": 0,
+   "ru": 8,
+   "other": 0,
+   "total": 49,
+   "fail": 18,
+   "noSpx": 49
+  },
+  {
+   "cat": "1962",
+   "spx": 0,
+   "us": 55,
+   "cn": 0,
+   "ru": 21,
+   "other": 0,
+   "total": 76,
+   "fail": 14,
+   "noSpx": 76
+  },
+  {
+   "cat": "1963",
+   "spx": 0,
+   "us": 46,
+   "cn": 0,
+   "ru": 22,
+   "other": 0,
+   "total": 68,
+   "fail": 17,
+   "noSpx": 68
+  },
+  {
+   "cat": "1964",
+   "spx": 0,
+   "us": 60,
+   "cn": 0,
+   "ru": 34,
+   "other": 0,
+   "total": 94,
+   "fail": 15,
+   "noSpx": 94
+  },
+  {
+   "cat": "1965",
+   "spx": 0,
+   "us": 66,
+   "cn": 0,
+   "ru": 46,
+   "other": 1,
+   "total": 113,
+   "fail": 14,
+   "noSpx": 113
+  },
+  {
+   "cat": "1966",
+   "spx": 0,
+   "us": 71,
+   "cn": 0,
+   "ru": 46,
+   "other": 3,
+   "total": 120,
+   "fail": 17,
+   "noSpx": 120
+  },
+  {
+   "cat": "1967",
+   "spx": 0,
+   "us": 51,
+   "cn": 0,
+   "ru": 72,
+   "other": 4,
+   "total": 127,
+   "fail": 14,
+   "noSpx": 127
+  },
+  {
+   "cat": "1968",
+   "spx": 0,
+   "us": 45,
+   "cn": 0,
+   "ru": 75,
+   "other": 1,
+   "total": 121,
+   "fail": 10,
+   "noSpx": 121
+  },
+  {
+   "cat": "1969",
+   "spx": 0,
+   "us": 35,
+   "cn": 0,
+   "ru": 78,
+   "other": 2,
+   "total": 115,
+   "fail": 18,
+   "noSpx": 115
+  },
+  {
+   "cat": "1970",
+   "spx": 0,
+   "us": 28,
+   "cn": 1,
+   "ru": 83,
+   "other": 7,
+   "total": 119,
+   "fail": 11,
+   "noSpx": 119
+  },
+  {
+   "cat": "1971",
+   "spx": 0,
+   "us": 30,
+   "cn": 1,
+   "ru": 87,
+   "other": 8,
+   "total": 126,
+   "fail": 15,
+   "noSpx": 126
+  },
+  {
+   "cat": "1972",
+   "spx": 0,
+   "us": 29,
+   "cn": 0,
+   "ru": 77,
+   "other": 2,
+   "total": 108,
+   "fail": 8,
+   "noSpx": 108
+  },
+  {
+   "cat": "1973",
+   "spx": 0,
+   "us": 22,
+   "cn": 1,
+   "ru": 84,
+   "other": 1,
+   "total": 108,
+   "fail": 7,
+   "noSpx": 108
+  },
+  {
+   "cat": "1974",
+   "spx": 0,
+   "us": 22,
+   "cn": 2,
+   "ru": 83,
+   "other": 3,
+   "total": 110,
+   "fail": 8,
+   "noSpx": 110
+  },
+  {
+   "cat": "1975",
+   "spx": 0,
+   "us": 28,
+   "cn": 3,
+   "ru": 91,
+   "other": 6,
+   "total": 128,
+   "fail": 7,
+   "noSpx": 128
+  },
+  {
+   "cat": "1976",
+   "spx": 0,
+   "us": 25,
+   "cn": 3,
+   "ru": 99,
+   "other": 2,
+   "total": 129,
+   "fail": 5,
+   "noSpx": 129
+  },
+  {
+   "cat": "1977",
+   "spx": 0,
+   "us": 24,
+   "cn": 0,
+   "ru": 102,
+   "other": 2,
+   "total": 128,
+   "fail": 7,
+   "noSpx": 128
+  },
+  {
+   "cat": "1978",
+   "spx": 0,
+   "us": 30,
+   "cn": 1,
+   "ru": 89,
+   "other": 3,
+   "total": 123,
+   "fail": 5,
+   "noSpx": 123
+  },
+  {
+   "cat": "1979",
+   "spx": 0,
+   "us": 16,
+   "cn": 1,
+   "ru": 89,
+   "other": 4,
+   "total": 110,
+   "fail": 5,
+   "noSpx": 110
+  },
+  {
+   "cat": "1980",
+   "spx": 0,
+   "us": 15,
+   "cn": 0,
+   "ru": 89,
+   "other": 4,
+   "total": 108,
+   "fail": 5,
+   "noSpx": 108
+  },
+  {
+   "cat": "1981",
+   "spx": 0,
+   "us": 19,
+   "cn": 1,
+   "ru": 98,
+   "other": 6,
+   "total": 124,
+   "fail": 4,
+   "noSpx": 124
+  },
+  {
+   "cat": "1982",
+   "spx": 0,
+   "us": 18,
+   "cn": 1,
+   "ru": 108,
+   "other": 2,
+   "total": 129,
+   "fail": 10,
+   "noSpx": 129
+  },
+  {
+   "cat": "1983",
+   "spx": 0,
+   "us": 22,
+   "cn": 1,
+   "ru": 97,
+   "other": 6,
+   "total": 126,
+   "fail": 2,
+   "noSpx": 126
+  },
+  {
+   "cat": "1984",
+   "spx": 0,
+   "us": 22,
+   "cn": 3,
+   "ru": 95,
+   "other": 7,
+   "total": 127,
+   "fail": 3,
+   "noSpx": 127
+  },
+  {
+   "cat": "1985",
+   "spx": 0,
+   "us": 18,
+   "cn": 1,
+   "ru": 100,
+   "other": 3,
+   "total": 122,
+   "fail": 5,
+   "noSpx": 122
+  },
+  {
+   "cat": "1986",
+   "spx": 0,
+   "us": 9,
+   "cn": 2,
+   "ru": 94,
+   "other": 5,
+   "total": 110,
+   "fail": 8,
+   "noSpx": 110
+  },
+  {
+   "cat": "1987",
+   "spx": 0,
+   "us": 9,
+   "cn": 2,
+   "ru": 97,
+   "other": 6,
+   "total": 114,
+   "fail": 6,
+   "noSpx": 114
+  },
+  {
+   "cat": "1988",
+   "spx": 0,
+   "us": 11,
+   "cn": 4,
+   "ru": 92,
+   "other": 12,
+   "total": 119,
+   "fail": 6,
+   "noSpx": 119
+  },
+  {
+   "cat": "1989",
+   "spx": 0,
+   "us": 16,
+   "cn": 0,
+   "ru": 75,
+   "other": 9,
+   "total": 100,
+   "fail": 1,
+   "noSpx": 100
+  },
+  {
+   "cat": "1990",
+   "spx": 0,
+   "us": 26,
+   "cn": 5,
+   "ru": 79,
+   "other": 9,
+   "total": 119,
+   "fail": 7,
+   "noSpx": 119
+  },
+  {
+   "cat": "1991",
+   "spx": 0,
+   "us": 19,
+   "cn": 1,
+   "ru": 61,
+   "other": 10,
+   "total": 91,
+   "fail": 5,
+   "noSpx": 91
+  },
+  {
+   "cat": "1992",
+   "spx": 0,
+   "us": 27,
+   "cn": 4,
+   "ru": 55,
+   "other": 9,
+   "total": 95,
+   "fail": 3,
+   "noSpx": 95
+  },
+  {
+   "cat": "1993",
+   "spx": 0,
+   "us": 25,
+   "cn": 1,
+   "ru": 48,
+   "other": 9,
+   "total": 83,
+   "fail": 6,
+   "noSpx": 83
+  },
+  {
+   "cat": "1994",
+   "spx": 0,
+   "us": 25,
+   "cn": 5,
+   "ru": 49,
+   "other": 12,
+   "total": 91,
+   "fail": 4,
+   "noSpx": 91
+  },
+  {
+   "cat": "1995",
+   "spx": 0,
+   "us": 29,
+   "cn": 3,
+   "ru": 33,
+   "other": 14,
+   "total": 79,
+   "fail": 7,
+   "noSpx": 79
+  },
+  {
+   "cat": "1996",
+   "spx": 0,
+   "us": 30,
+   "cn": 4,
+   "ru": 27,
+   "other": 13,
+   "total": 74,
+   "fail": 6,
+   "noSpx": 74
+  },
+  {
+   "cat": "1997",
+   "spx": 0,
+   "us": 36,
+   "cn": 6,
+   "ru": 29,
+   "other": 16,
+   "total": 87,
+   "fail": 4,
+   "noSpx": 87
+  },
+  {
+   "cat": "1998",
+   "spx": 0,
+   "us": 33,
+   "cn": 6,
+   "ru": 25,
+   "other": 14,
+   "total": 78,
+   "fail": 6,
+   "noSpx": 78
+  },
+  {
+   "cat": "1999",
+   "spx": 0,
+   "us": 29,
+   "cn": 4,
+   "ru": 22,
+   "other": 21,
+   "total": 76,
+   "fail": 8,
+   "noSpx": 76
+  },
+  {
+   "cat": "2000",
+   "spx": 0,
+   "us": 29,
+   "cn": 5,
+   "ru": 32,
+   "other": 19,
+   "total": 85,
+   "fail": 4,
+   "noSpx": 85
+  },
+  {
+   "cat": "2001",
+   "spx": 0,
+   "us": 21,
+   "cn": 1,
+   "ru": 23,
+   "other": 11,
+   "total": 56,
+   "fail": 2,
+   "noSpx": 56
+  },
+  {
+   "cat": "2002",
+   "spx": 0,
+   "us": 17,
+   "cn": 5,
+   "ru": 25,
+   "other": 17,
+   "total": 64,
+   "fail": 4,
+   "noSpx": 64
+  },
+  {
+   "cat": "2003",
+   "spx": 0,
+   "us": 23,
+   "cn": 7,
+   "ru": 19,
+   "other": 8,
+   "total": 57,
+   "fail": 2,
+   "noSpx": 57
+  },
+  {
+   "cat": "2004",
+   "spx": 0,
+   "us": 18,
+   "cn": 8,
+   "ru": 22,
+   "other": 4,
+   "total": 52,
+   "fail": 3,
+   "noSpx": 52
+  },
+  {
+   "cat": "2005",
+   "spx": 0,
+   "us": 14,
+   "cn": 6,
+   "ru": 23,
+   "other": 10,
+   "total": 53,
+   "fail": 4,
+   "noSpx": 53
+  },
+  {
+   "cat": "2006",
+   "spx": 1,
+   "us": 20,
+   "cn": 6,
+   "ru": 23,
+   "other": 14,
+   "total": 64,
+   "fail": 4,
+   "noSpx": 63
+  },
+  {
+   "cat": "2007",
+   "spx": 1,
+   "us": 16,
+   "cn": 9,
+   "ru": 23,
+   "other": 14,
+   "total": 63,
+   "fail": 3,
+   "noSpx": 62
+  },
+  {
+   "cat": "2008",
+   "spx": 2,
+   "us": 17,
+   "cn": 11,
+   "ru": 26,
+   "other": 11,
+   "total": 67,
+   "fail": 3,
+   "noSpx": 65
+  },
+  {
+   "cat": "2009",
+   "spx": 1,
+   "us": 21,
+   "cn": 6,
+   "ru": 32,
+   "other": 14,
+   "total": 74,
+   "fail": 4,
+   "noSpx": 73
+  },
+  {
+   "cat": "2010",
+   "spx": 2,
+   "us": 12,
+   "cn": 14,
+   "ru": 30,
+   "other": 13,
+   "total": 71,
+   "fail": 4,
+   "noSpx": 69
+  },
+  {
+   "cat": "2011",
+   "spx": 0,
+   "us": 16,
+   "cn": 19,
+   "ru": 30,
+   "other": 16,
+   "total": 81,
+   "fail": 6,
+   "noSpx": 81
+  },
+  {
+   "cat": "2012",
+   "spx": 2,
+   "us": 14,
+   "cn": 19,
+   "ru": 23,
+   "other": 20,
+   "total": 78,
+   "fail": 5,
+   "noSpx": 76
+  },
+  {
+   "cat": "2013",
+   "spx": 3,
+   "us": 16,
+   "cn": 14,
+   "ru": 31,
+   "other": 15,
+   "total": 79,
+   "fail": 3,
+   "noSpx": 76
+  },
+  {
+   "cat": "2014",
+   "spx": 6,
+   "us": 16,
+   "cn": 15,
+   "ru": 32,
+   "other": 19,
+   "total": 88,
+   "fail": 3,
+   "noSpx": 82
+  },
+  {
+   "cat": "2015",
+   "spx": 6,
+   "us": 13,
+   "cn": 19,
+   "ru": 26,
+   "other": 21,
+   "total": 85,
+   "fail": 5,
+   "noSpx": 79
+  },
+  {
+   "cat": "2016",
+   "spx": 8,
+   "us": 12,
+   "cn": 22,
+   "ru": 16,
+   "other": 24,
+   "total": 82,
+   "fail": 2,
+   "noSpx": 74
+  },
+  {
+   "cat": "2017",
+   "spx": 18,
+   "us": 11,
+   "cn": 18,
+   "ru": 19,
+   "other": 24,
+   "total": 90,
+   "fail": 6,
+   "noSpx": 72
+  },
+  {
+   "cat": "2018",
+   "spx": 19,
+   "us": 8,
+   "cn": 37,
+   "ru": 17,
+   "other": 26,
+   "total": 107,
+   "fail": 2,
+   "noSpx": 88
+  },
+  {
+   "cat": "2019",
+   "spx": 12,
+   "us": 8,
+   "cn": 34,
+   "ru": 22,
+   "other": 25,
+   "total": 101,
+   "fail": 5,
+   "noSpx": 89
+  },
+  {
+   "cat": "2020",
+   "spx": 25,
+   "us": 10,
+   "cn": 37,
+   "ru": 12,
+   "other": 25,
+   "total": 109,
+   "fail": 10,
+   "noSpx": 84
+  },
+  {
+   "cat": "2021",
+   "spx": 30,
+   "us": 13,
+   "cn": 56,
+   "ru": 16,
+   "other": 29,
+   "total": 144,
+   "fail": 11,
+   "noSpx": 114
+  },
+  {
+   "cat": "2022",
+   "spx": 59,
+   "us": 16,
+   "cn": 64,
+   "ru": 21,
+   "other": 22,
+   "total": 182,
+   "fail": 7,
+   "noSpx": 123
+  },
+  {
+   "cat": "2023",
+   "spx": 94,
+   "us": 10,
+   "cn": 67,
+   "ru": 18,
+   "other": 25,
+   "total": 214,
+   "fail": 10,
+   "noSpx": 120
+  },
+  {
+   "cat": "2024",
+   "spx": 135,
+   "us": 5,
+   "cn": 65,
+   "ru": 17,
+   "other": 33,
+   "total": 255,
+   "fail": 6,
+   "noSpx": 120
+  },
+  {
+   "cat": "2025",
+   "spx": 167,
+   "us": 10,
+   "cn": 91,
+   "ru": 17,
+   "other": 39,
+   "total": 324,
+   "fail": 11,
+   "noSpx": 157
+  },
+  {
+   "cat": "2026",
+   "spx": 140,
+   "us": 11,
+   "cn": 99,
+   "ru": 19,
+   "other": 39,
+   "total": 308,
+   "fail": 8,
+   "noSpx": 168
+  }
+ ],
+ "views": [
+  {
+   "id": "quem",
+   "label": "Por lançador",
+   "yLabel": "Lançamentos orbitais por ano, por país ou empresa que lança (número)",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    34,
+    44
+   ],
+   "labelEvery": 7,
+   "labelEveryNarrow": 14,
+   "series": [
+    {
+     "key": "other",
+     "label": "Resto do mundo",
+     "color": "--muted"
+    },
+    {
+     "key": "ru",
+     "label": "URSS/Rússia",
+     "color": "--accent-4"
+    },
+    {
+     "key": "us",
+     "label": "EUA sem a SpaceX",
+     "color": "--ink-3"
+    },
+    {
+     "key": "cn",
+     "label": "China",
+     "color": "--accent-3"
+    },
+    {
+     "key": "spx",
+     "label": "SpaceX",
+     "color": "--accent-2"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "total",
+     "label": "Total",
+     "suffix": ""
+    }
+   ],
+   "notes": [
+    {
+     "cat": "1982",
+     "text": "1976 e 1982: 129, máximo antes de 2020",
+     "short": "1982: 129"
+    },
+    {
+     "cat": "2025",
+     "text": "2025: 324 · 2026: 308",
+     "short": "324 → 308"
+    }
+   ]
+  },
+  {
+   "id": "semspx",
+   "label": "SpaceX e o resto",
+   "yLabel": "Lançamentos orbitais por ano, SpaceX e todos os outros (número)",
+   "unit": "",
+   "decimals": 0,
+   "marginLeft": [
+    34,
+    44
+   ],
+   "labelEvery": 7,
+   "labelEveryNarrow": 14,
+   "series": [
+    {
+     "key": "noSpx",
+     "label": "Todos os outros",
+     "color": "--ink-3"
+    },
+    {
+     "key": "spx",
+     "label": "SpaceX",
+     "color": "--accent-2"
+    }
+   ],
+   "tipExtra": [
+    {
+     "key": "total",
+     "label": "Total",
+     "suffix": ""
+    }
+   ],
+   "notes": [
+    {
+     "cat": "2026",
+     "text": "Sem a SpaceX: 157 → 168",
+     "short": "157 → 168"
+    }
+   ]
+  }
+ ],
+ "howToRead": "Cada coluna soma as tentativas de lançamento para órbita de um ano, com êxito ou falhadas, repartidas pelo país da organização que lança (a SpaceX à parte). Os lançamentos da Rocket Lab a partir da Nova Zelândia contam no resto do mundo; os feitos a partir dos EUA contam nos EUA. 2026: até 31 de dezembro (catálogo atualizado às 20h16 UTC).",
+ "summary": {
+  "updated": "2026 Dec 31 2016:29",
+  "last2026": "2026 Dec 28 0944:25",
+  "t2026": 308,
+  "t2025": 324,
+  "t2024": 255,
+  "t2019": 101,
+  "t2020": 109,
+  "t2018": 107,
+  "spx2026": 140,
+  "spx2025": 167,
+  "spx2019": 12,
+  "cn2026": 99,
+  "cn2025": 91,
+  "cnMaxPrev": 91,
+  "us2026": 151,
+  "us2025": 177,
+  "ru2026": 19,
+  "ru2025": 17,
+  "other2026": 39,
+  "other2025": 39,
+  "noSpx2026": 168,
+  "noSpx2025": 157,
+  "preMax": 129,
+  "preMaxYear": "1976",
+  "lastDropYear": "2019",
+  "fail2026": 8,
+  "f9_2026": 133,
+  "fh2026": 2,
+  "ship2026": 5,
+  "f9_2025": 162,
+  "spxShare2026": 45.5,
+  "spxShare2025": 51.5,
+  "ru1976": 99,
+  "t1976": 129
+ }
+}

@@ -1,0 +1,3 @@
+Eurostat — Individuals - internet use (isoc_ci_ifp_iu), indicador I_IUX («Individuals who have never used the internet»), unidade PC_IND (% das pessoas), tipos de indivíduo IND_TOTAL, Y16_24, Y55_64 e Y65_74, todos os países, 2002–2026. Atualizado a 17-12-2026.
+URL: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ifp_iu?format=JSON&lang=en&indic_is=I_IUX&unit=PC_IND&ind_type=IND_TOTAL&ind_type=Y65_74&ind_type=Y16_24&ind_type=Y55_64 — consultado a 2027-01-01.
+Metadados: https://ec.europa.eu/eurostat/cache/metadata/en/isoc_i_esms.htm. Licença: reutilização permitida com atribuição (política de direitos de autor do Eurostat). Ficheiro sem alterações.

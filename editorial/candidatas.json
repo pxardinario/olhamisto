@@ -13,39 +13,6 @@
    "tentativas": 1
   },
   {
-   "id": "nacionalidade-aquisicoes-ue-2024",
-   "tema": "sociedade",
-   "ideia": "Aquisições de nacionalidade na UE em 2024 (1,18 milhões, recorde) e o caso português, a propósito da nova lei da nacionalidade",
-   "fonte": "Eurostat migr_acq e migr_acqs (atualizados a 26-11-2026)",
-   "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "descartada",
-   "bloqueio": "2026-11-30: o Eurostat conta só residentes (Portugal: 20 624 em 2024), o que deixa de fora a maioria das naturalizações portuguesas de não residentes (descendentes, sefarditas). Precisa dos dados do IRN/Ministério da Justiça por via de aquisição; a semana anterior já teve duas peças de migração. 2026-12-28: descartada para manter a lista curta; os dados do IRN continuam fora do alcance.",
-   "registada": "2026-11-30",
-   "tentativas": 1
-  },
-  {
-   "id": "stocks-emergencia-petroleo-ue-2026",
-   "tema": "geopolitica",
-   "ideia": "Reservas de emergência de petróleo dos países da UE (em dias) durante a crise de Ormuz de 2026",
-   "fonte": "Eurostat nrg_stk_oem (mensal, até outubro de 2026)",
-   "licenca": "Eurostat: reutilização permitida com atribuição",
-   "estado": "descartada",
-   "bloqueio": "2026-11-30: dados acessíveis, mas não explorados (o conjunto mistura métodos de cálculo por país, dimensão stk_flow); confirmar se houve libertação coordenada de reservas pela AIE em 2026 antes de procurar a história. 2026-12-02: confirmada a libertação coordenada da AIE (400 milhões de barris, 11-03-2026; aceleração a 7-10-2026). Mas os stocks em dias equivalentes (STK_EUE_DIR) quase não mexeram (Portugal 93,9 em dez. 2025 e 87,9 em set. 2026), porque os dias se medem face às importações líquidas, que também caíram. Tentar em toneladas (unidade THS_T) e com a soma dos países, ou largar. 2026-12-28: descartada — perdeu a atualidade (crise de Ormuz) e os dias de reserva quase não mexeram.",
-   "registada": "2026-11-30",
-   "tentativas": 1
-  },
-  {
-   "id": "vih-novas-infecoes-europa",
-   "tema": "saude",
-   "ideia": "Novas infeções por VIH em Portugal e na Europa Ocidental, 1990–2024: em 2002 Portugal tinha a taxa mais alta dos países com estimativa (21,1 por 100 000, 2,6 vezes Espanha); em 2024, 7,8",
-   "fonte": "ONUSIDA, Global AIDS Update (via catálogo da OWID, garden/health/2026-01-19/unaids/epi)",
-   "licenca": "Não comercial (CC BY-NC-SA 3.0 IGO e termos de uso da ONUSIDA)",
-   "estado": "descartada",
-   "bloqueio": "2026-11-30: peça produzida e retirada antes da publicação por causa da licença. Só voltar com uma fonte de licença aberta (p. ex. ECDC/OMS Europa, se os termos permitirem uso comercial, ou dados nacionais do INSA/DGS).",
-   "registada": "2026-11-30",
-   "tentativas": 1
-  },
-  {
    "id": "idade-reforma-2028",
    "tema": "portugal",
    "ideia": "Idade normal de acesso à pensão em 2028, a partir da esperança de vida aos 65 anos de 2024–2026 (20,29 anos, provisória, INE 27-11-2026; mais 0,10 do que em 2023–2025)",
@@ -95,8 +62,8 @@
    "ideia": "Satélites em órbita baixa multiplicaram-se por quatro desde 2019 (constelações como a Starlink); em 2025, mais cargas úteis do que detritos catalogados",
    "fonte": "Força Espacial dos EUA (Space-Track), via catálogo da OWID garden/space/2026-01-08/objects_in_space/lower_earth_objects_by_type",
    "licenca": "USSPACECOM Basic SSA Data, redistribuição permitida com atribuição",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-03: a série de detritos duplica entre 1990 e 2000 e desce desde 2007, o que não bate com a destruição do Fengyun-1C (2007) nem com a colisão Iridium–Cosmos (2009); confirmar a metodologia da OWID (ano de lançamento ou de catalogação?) antes de usar. As cargas úteis (3 506 em 2019, 14 508 em 2025) parecem sólidas.",
+   "estado": "descartada",
+   "bloqueio": "2026-12-03: a série de detritos duplica entre 1990 e 2000 e desce desde 2007, o que não bate com a destruição do Fengyun-1C (2007) nem com a colisão Iridium–Cosmos (2009); confirmar a metodologia da OWID (ano de lançamento ou de catalogação?) antes de usar. As cargas úteis (3 506 em 2019, 14 508 em 2025) parecem sólidas. 2027-01-01: descartada para manter a lista com 30 entradas ativas (metodologia ou fonte oficial por resolver; tema tratado recentemente).",
    "registada": "2026-12-03",
    "tentativas": 1
   },
@@ -288,17 +255,6 @@
    "tentativas": 1
   },
   {
-   "id": "lancamentos-orbitais-2026",
-   "tema": "tecnologia",
-   "ideia": "Lançamentos orbitais por ano e por país/empresa (2026 pode ser o primeiro ano com menos lançamentos desde 2016)",
-   "fonte": "GCAT launch.tsv (J. McDowell), CC BY",
-   "licenca": "CC BY",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-18: em 17-12-2026 o GCAT contava 296 lançamentos orbitais em 2026, contra 325 em 2025; esperar pelo fim do ano (janeiro) para confirmar a descida. A peça dos satélites (satelites-lancados-orbita-1957-2026) já usou o satcat. 2026-12-28: ainda faltam três dias do ano; tentar na primeira edição de janeiro, com o ano fechado. 2026-12-29: o GCAT (atualizado a 29-12-2026) conta 309 lançamentos orbitais em 2026, contra 325 em 2025; a SpaceX fez 140, contra 167. Fechar o ano na primeira edição de janeiro. 2026-12-30: não usada (ano por fechar).",
-   "registada": "2026-12-18",
-   "tentativas": 0
-  },
-  {
    "id": "altura-adultos-ncdrisc",
    "tema": "sociedade",
    "ideia": "Altura média dos adultos por ano de nascimento (1896–1996): Portugal +14 cm, os mais baixos da UE nas gerações de 1896 e 1996",
@@ -447,8 +403,8 @@
    "ideia": "Toneladas de ouro dos bancos centrais da zona euro e vendas de Portugal no início dos anos 2000 (Acordos de Washington sobre o ouro)",
    "fonte": "FMI, International Financial Statistics, ou Relatório do Conselho de Administração do Banco de Portugal",
    "licenca": "Por confirmar (FMI: termos próprios)",
-   "estado": "bloqueada",
-   "bloqueio": "2026-12-28: a peça ouro-reservas-banco-portugal-2001-2026 estimou as toneladas a partir do valor e do preço (cerca de 618 t em 2001, cerca de 384 t desde 2007); www.bportugal.pt devolveu 403 pela linha de comandos e pelo WebFetch, e imf.org está fora do alcance. Voltar só com uma fonte oficial das quantidades.",
+   "estado": "descartada",
+   "bloqueio": "2026-12-28: a peça ouro-reservas-banco-portugal-2001-2026 estimou as toneladas a partir do valor e do preço (cerca de 618 t em 2001, cerca de 384 t desde 2007); www.bportugal.pt devolveu 403 pela linha de comandos e pelo WebFetch, e imf.org está fora do alcance. Voltar só com uma fonte oficial das quantidades. 2027-01-01: descartada para manter a lista com 30 entradas ativas (metodologia ou fonte oficial por resolver; tema tratado recentemente).",
    "registada": "2026-12-28",
    "tentativas": 1
   },
@@ -514,9 +470,9 @@
    "fonte": "INE, Estatísticas da Cultura (museus: visitantes, total e estrangeiros); procurar o indicador com node tools/ine-search.mjs visitantes museus",
    "licenca": "INE, reutilização com atribuição",
    "estado": "bloqueada",
-   "bloqueio": "2026-12-31: a API e o catálogo do INE não responderam (ligação reiniciada); tentar quando o net-check der OK para o INE.",
+   "bloqueio": "2026-12-31: a API e o catálogo do INE não responderam (ligação reiniciada); tentar quando o net-check der OK para o INE. 2027-01-01: o INE voltou a falhar no net-check (ligação reiniciada).",
    "registada": "2026-12-31",
-   "tentativas": 1
+   "tentativas": 2
   },
   {
    "id": "eletricidade-ue-solar-eolica-2026",
@@ -527,6 +483,17 @@
    "estado": "bloqueada",
    "bloqueio": "2026-12-31: o agregado UE27 tem meses em falta (2026 sem outubro; carvão de 2024 só com 5 meses); somar os países com dados completos e esperar pelo ano inteiro, porque a eólica costuma recuperar no inverno.",
    "registada": "2026-12-31",
+   "tentativas": 1
+  },
+  {
+   "id": "altura-portugueses-1896-1996",
+   "tema": "sociedade",
+   "ideia": "Os homens portugueses nascidos em 1996 mediam 172,9 cm aos 18 anos, mais 14,0 cm do que os nascidos em 1896, e continuavam os mais baixos de 41 países europeus (só entre as gerações de 1946 e 1984 os malteses ficaram abaixo); de 1980 a 1996, só +0,4 cm",
+   "fonte": "NCD-RisC, «A century of trends in adult human height», eLife 2016;5:e13410; cópia da OWID (grapher mean-height-males-vs-females)",
+   "licenca": "Por confirmar: o artigo é CC BY 4.0, mas a cópia da OWID não indica licença e um catálogo secundário (DataHub) diz que os ficheiros do NCD-RisC não têm licença declarada",
+   "estado": "bloqueada",
+   "bloqueio": "2027-01-01: peça preparada e retirada antes da publicação por licença pouco clara. www.ncdrisc.org e elifesciences.org recusados pelo proxy. Pedir os domínios ao Pedro e confirmar se os valores por país estão nos ficheiros suplementares do artigo (CC BY 4.0).",
+   "registada": "2027-01-01",
    "tentativas": 1
   }
  ]

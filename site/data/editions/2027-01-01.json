@@ -1,0 +1,205 @@
+{
+ "schema": "ronda-visual/edition@1",
+ "date": "2027-01-01",
+ "number": 44,
+ "status": "publicada",
+ "opening": "Três histórias para abrir 2027: o primeiro ano de descida dos lançamentos orbitais desde 2019, por causa da SpaceX, enquanto a China bateu o seu recorde; as transferências imediatas, que em menos de dois anos passaram a ser três em cada quatro; e os portugueses dos 65 aos 74 anos que nunca usaram a internet, quase três em cada dez.",
+ "lead": "lancamentos-orbitais-2026-china-spacex",
+ "limitations": [
+  "Verificação independente: as três peças e a Chave do Dia ficaram verificadas; duas peças e a Chave depois de correções obrigatórias. Lançamentos: o auge soviético (1976 e 1982), a Rocket Lab e quatro entradas «KVR?». Transferências: escala da vista «Valor» e o prazo das instituições de pagamento. Chave: quem paga juros sobre quê; o eixo economia foi escolhido em vez de sabedoria (que saiu um dia antes) e a escolha está justificada nas notas.",
+  "Edição com três peças em vez de cinco. Das cerca de 14 candidatas avaliadas, só três juntavam dados verificáveis, licença aberta e uma descoberta nova. Rejeitadas: a altura dos portugueses desde 1896 (NCD-RisC, eLife 2016), porque a licença dos dados não é clara (a cópia da Our World in Data não indica licença e os sítios www.ncdrisc.org e elifesciences.org foram recusados pelo proxy); preços da eletricidade das famílias no 1.º semestre de 2026 (sem descoberta nova); sazonalidade dos nascimentos em Portugal (padrão fraco); eletricidade da UE por fonte em 2026 (ano incompleto); visitantes dos museus (API do INE inacessível); uso de cheques (sem série de quantidades no BPstat).",
+  "Mistura da edição: 2 peças de atualidade (lançamentos orbitais, com o ano fechado; transferências imediatas, a propósito do prazo de abril de 2027) e 1 de descoberta (pessoas que nunca usaram a internet). Comparações oficiais «Portugal e a Europa»: uma (internet). Fonte fora da estatística oficial: GCAT. Sem Portugal como ângulo principal: lançamentos orbitais. Tipos de gráfico: colunas, linhas e halteres (um de cada).",
+  "Acesso: no net-check falharam a API do INE e o dados.gov.pt (ligação reiniciada) e o OSF (403). Para a Chave do Dia, o tema inicial (a lei de Gresham) foi trocado pela senhoriagem, porque as fontes não abriram: eh.net, www.presidency.ucsb.edu e webarchive.library.unt.edu sem resolução de nomes; fraser.stlouisfed.org e www.govinfo.gov recusados pelo proxy."
+ ],
+ "pieces": [
+  {
+   "id": "lancamentos-orbitais-2026-china-spacex",
+   "slug": "lancamentos-orbitais-2026-china-spacex",
+   "kind": "atualidade",
+   "theme": "tecnologia",
+   "themeLabel": "Tecnologia",
+   "vizType": "colunas",
+   "vizLabel": "Colunas empilhadas · duas vistas",
+   "interactive": true,
+   "title": "Em 2026 houve menos lançamentos para órbita, pela primeira vez desde 2019. A descida é toda da SpaceX; a China bateu o seu recorde",
+   "question": "O ritmo dos lançamentos espaciais continuou a acelerar em 2026?",
+   "finding": "O catálogo GCAT conta 308 tentativas de lançamento orbital em 2026, contra 324 em 2025: a primeira descida anual desde 2019. A SpaceX passou de 167 para 140 lançamentos (de 51,5% para 45,5% do total); sem ela, o resto do mundo subiu de 157 para 168, o número mais alto de sempre. A China fez 99, o seu máximo, e a Rússia 19.",
+   "context": "Entre 2019 e 2025, os lançamentos para órbita triplicaram, de 101 para 324 por ano, sobretudo por causa dos Falcon 9 reutilizáveis da SpaceX, que levam para o espaço os satélites da rede Starlink. O catálogo GCAT, mantido pelo astrofísico Jonathan McDowell, regista cada tentativa, com êxito ou falhada; a versão de 31 de dezembro cobre o ano inteiro.",
+   "interpretation": "A descida não quer dizer que o espaço abrandou: sem a SpaceX, nunca houve tantos lançamentos, e a China chegou perto da centena. A empresa norte-americana fez 133 voos de Falcon 9, contra 162 em 2025, e cinco do Starship, o seu foguete maior. Em 1976 e em 1982, no auge soviético, o mundo fez 129 lançamentos orbitais; em 2026, fez 2,4 vezes mais.",
+   "chart": {
+    "type": "columns",
+    "dataset": "lancamentos-orbitais-2026-china-spacex"
+   },
+   "period": "1957–2026 (2026 até 31 de dezembro)",
+   "unit": "tentativas de lançamento orbital por ano (número)",
+   "chartTitle": "Lançamentos orbitais no mundo, por país ou empresa que lança (número por ano)",
+   "sources": [
+    {
+     "name": "GCAT — General Catalog of Artificial Space Objects, Jonathan C. McDowell, lista de lançamentos (launch.tsv, atualizada a 31-12-2026 às 20h16 UTC), CC BY",
+     "url": "https://planet4589.org/space/gcat/tsv/launch/launch.tsv",
+     "accessed": "2027-01-01"
+    },
+    {
+     "name": "GCAT — tabela de organizações (orgs.tsv, país de cada organização que lança)",
+     "url": "https://planet4589.org/space/gcat/tsv/tables/orgs.tsv",
+     "accessed": "2027-01-01"
+    },
+    {
+     "name": "GCAT — descrição das colunas da lista de lançamentos (categorias do campo LaunchCode)",
+     "url": "https://planet4589.org/space/gcat/web/launch/lcols.html",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "method": [
+    "Conta-se como lançamento orbital cada entrada com LaunchCode a começar por «O», com êxito (OS) ou falhada (OF, incluindo êxitos parciais); ficam de fora as explosões na rampa sem lançamento (OE) e os abortos na rampa (OA). Segundo o GCAT, a categoria orbital inclui só voos com perigeu previsto positivo, com alguns testes do Starship de classificação menos clara. Em 2026 houve 8 lançamentos falhados.",
+    "Cada lançamento é atribuído ao país da organização que lança (campo Agency, cruzado com a tabela orgs.tsv; em agências compostas, a primeira; as quatro entradas «KVR?» contam como Forças Espaciais Russas). A SpaceX aparece à parte dos EUA; URSS e Rússia juntam-se; a China inclui as empresas privadas chinesas.",
+    "Os lançamentos da Rocket Lab a partir da Nova Zelândia (filial neozelandesa) contam no resto do mundo; os feitos a partir dos EUA (Rocket Lab USA) contam nos EUA. O último lançamento de 2026 no catálogo é de 28 de dezembro; um lançamento tardio ainda não registado alteraria o total de 2026."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2027-01-01",
+    "note": "560 valores do gráfico (70 anos × 8 campos) e todos os números do texto recalculados a partir do launch.tsv e do orgs.tsv do GCAT, sem diferenças. Corrigidos antes da publicação: o «auge soviético» (1976 e 1982, ambos com 129 lançamentos), a atribuição dos lançamentos da Rocket Lab (Nova Zelândia e EUA) e quatro entradas «KVR?» da Rússia que caíam no resto do mundo (sem efeito no texto)."
+   }
+  },
+  {
+   "id": "transferencias-imediatas-portugal-2018-2026",
+   "slug": "transferencias-imediatas-portugal-2018-2026",
+   "kind": "atualidade",
+   "theme": "economia",
+   "themeLabel": "Economia",
+   "vizType": "linha",
+   "vizLabel": "Linhas mensais · duas vistas",
+   "interactive": true,
+   "title": "Três em cada quatro transferências entre bancos já são imediatas. No fim de 2024, era uma em cada sete",
+   "question": "O que mudou nas transferências bancárias desde que as imediatas deixaram de poder custar mais?",
+   "finding": "Em dezembro de 2024, o SICOI compensou 3,5 milhões de transferências imediatas e 20,0 milhões de tradicionais (14,8% de imediatas). Em março de 2025, as imediatas passaram à frente e, em novembro de 2026, foram 40,9 milhões, contra 13,5 milhões: 75,3% do número. Em valor pesam menos (46,0%): a imediata média foi de 653 euros e a tradicional de 2 328 euros.",
+   "context": "Desde 9 de janeiro de 2025, o Regulamento (UE) 2024/886 proíbe os prestadores de serviços de pagamento da zona euro de cobrar por uma transferência imediata mais do que por uma tradicional; desde 9 de outubro de 2025, os bancos têm de permitir enviá-las. Até 9 de abril de 2027, a obrigação de as enviar e receber chega às instituições de pagamento e de moeda eletrónica.",
+   "interpretation": "Em 2025, as imediatas multiplicaram-se por 17, de 18,8 para 323,8 milhões, e as tradicionais caíram 17,1%. Mas o total compensado no SICOI mais do que duplicou, de 241,8 para 508,7 milhões: as imediatas não se limitaram a substituir as tradicionais, e os dados não dizem que pagamentos passaram a fazer este caminho. Em média, servem quantias mais pequenas.",
+   "chart": {
+    "type": "lines",
+    "dataset": "transferencias-imediatas-portugal-2018-2026"
+   },
+   "period": "setembro de 2018 a novembro de 2026 (mensal)",
+   "unit": "milhões de operações por mês; mil milhões de euros por mês",
+   "chartTitle": "Transferências a crédito SEPA compensadas no SICOI, imediatas e tradicionais, por mês (milhões de operações; mil milhões de euros)",
+   "sources": [
+    {
+     "name": "Banco de Portugal — BPstat, domínio «Sistemas e instrumentos de pagamento», SICOI: transferências imediatas SEPA processadas (séries 12699120, 12699121, 12699126) e transferências a crédito SEPA processadas (12500693, 12500694, 12500486), atualizadas a 22-12-2026",
+     "url": "https://bpstat.bportugal.pt/data/v1/domains/8/datasets/4b3f09fa9a32fe920622db20d6b673a5/?lang=PT&series_ids=12699120",
+     "accessed": "2027-01-01"
+    },
+    {
+     "name": "União Europeia — Regulamento (UE) 2024/886, de 13 de março de 2024, relativo às transferências a crédito imediatas em euros (EUR-Lex)",
+     "url": "https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32024R0886",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "method": [
+    "Os valores são os publicados pelo Banco de Portugal em milhares de operações e milhões de euros, convertidos em milhões de operações e mil milhões de euros e arredondados a uma casa. As séries contam só as transferências a crédito SEPA compensadas no SICOI, o sistema de compensação interbancária; transferências liquidadas por outras vias não estão incluídas. As imediatas têm dados desde setembro de 2018 (46 mil operações nesse mês).",
+    "A parte das imediatas é calculada sobre a soma das duas séries (imediatas e tradicionais) de cada mês, que não se sobrepõem.",
+    "Os totais anuais de 2024 e 2025 são as séries anuais do BPstat, que diferem ligeiramente da soma dos meses (em 2025, 324,0 milhões de imediatas e 184,0 milhões de tradicionais pelos meses).",
+    "O regulamento fixa prazos diferentes para os países fora da zona euro; a peça refere só os da zona euro. Os dados não explicam a origem das operações a mais em 2025 e a peça não lhes atribui causa."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2027-01-01",
+    "note": "594 valores (99 meses × 6 campos) e todos os números do texto conferidos com as séries do BPstat; prazos conferidos nos artigos 5.º-A e 5.º-B do Regulamento (UE) 2024/886. Corrigidos antes da publicação: a escala da vista «Valor» (as tradicionais chegam a 43,9 mil milhões) e «todos têm de permitir enviá-las» (as instituições de pagamento só em 2027)."
+   }
+  },
+  {
+   "id": "internet-nunca-usou-65-74-ue-2016-2026",
+   "slug": "internet-nunca-usou-65-74-ue-2016-2026",
+   "kind": "descoberta",
+   "theme": "sociedade",
+   "themeLabel": "Sociedade",
+   "vizType": "halteres",
+   "vizLabel": "Halteres · ordenação alternável",
+   "interactive": true,
+   "title": "Três em cada dez portugueses dos 65 aos 74 anos nunca usaram a internet. Em Espanha, menos de um em cada doze",
+   "question": "Quantos portugueses mais velhos continuam fora da internet, e como compara Portugal com os outros países?",
+   "finding": "Em 2026, 29,6% dos portugueses dos 65 aos 74 anos nunca tinham usado a internet, contra 13,3% na UE: só a Grécia tinha mais (37,2%). Em 2016, Portugal (66,8%) e Espanha (61,9%) estavam próximos; dez anos depois, Espanha desceu para 7,8%. Entre todos os adultos dos 16 aos 74 anos, a percentagem portuguesa (7,3%) é a terceira mais alta da UE e o dobro da média.",
+   "context": "O inquérito europeu à utilização das tecnologias da informação pelas famílias pergunta todos os anos, em geral no primeiro trimestre, a pessoas dos 16 aos 74 anos se e quando usaram a internet. Em 2026 foram inquiridas cerca de 171 mil pessoas na UE. Em 2005, 96,6% dos portugueses dos 65 aos 74 anos nunca a tinham usado.",
+   "interpretation": "A distância é de geração e não só de país: dos 55 aos 64 anos, a percentagem portuguesa desce para 8,2% e, dos 16 aos 24, é praticamente nula. À medida que serviços públicos, bancos e marcações de saúde passam para o digital, quem nunca usou a internet depende de terceiros. A descida portuguesa foi grande (37,2 pontos), mas a espanhola foi maior (54,1).",
+   "chart": {
+    "type": "dumbbell",
+    "dataset": "internet-nunca-usou-65-74-ue-2016-2026"
+   },
+   "period": "2016 e 2026",
+   "unit": "% das pessoas dos 65 aos 74 anos",
+   "chartTitle": "Pessoas dos 65 aos 74 anos que nunca usaram a internet, por país da UE (% da faixa etária)",
+   "sources": [
+    {
+     "name": "Eurostat — Individuals - internet use (isoc_ci_ifp_iu), indicador «Internet use: never» (I_IUX), atualizado a 17-12-2026",
+     "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ci_ifp_iu/default/table?lang=en",
+     "accessed": "2027-01-01"
+    },
+    {
+     "name": "Eurostat — metadados do inquérito comunitário à utilização das TIC pelas famílias e pelos indivíduos (isoc_i_esms)",
+     "url": "https://ec.europa.eu/eurostat/cache/metadata/en/isoc_i_esms.htm",
+     "accessed": "2027-01-01"
+    }
+   ],
+   "method": [
+    "Percentagem de pessoas de cada faixa etária que declararam nunca ter usado a internet, tal como publicada pelo Eurostat, arredondada a uma casa. Os dados referem-se em geral ao primeiro trimestre de cada ano. Entre 2016 e 2026 não há marcas de quebra de série nos valores de Portugal; as únicas marcas nos dois anos do gráfico são quebras na Letónia e na Suécia em 2016.",
+    "São resultados de inquéritos por amostragem, com variação de ano para ano: em Portugal, a percentagem dos 65 aos 74 anos subiu de 34,7% em 2024 para 36,1% em 2025, antes de descer para 29,6% em 2026. Por isso, comparam-se anos afastados. A frase sobre serviços digitais descreve uma consequência possível e não se baseia nestes dados."
+   ],
+   "verification": {
+    "status": "verificada",
+    "by": "verificador independente (agente H, subagente separado)",
+    "date": "2027-01-01",
+    "note": "54 valores (27 países × 2 anos) e 14 números do texto conferidos com o ficheiro do Eurostat, sem diferenças; marcas de série e metadados conferidos. Sem correções obrigatórias; ajustada a descrição da pergunta do inquérito."
+   }
+  }
+ ],
+ "chave": {
+  "id": "senhoriagem",
+  "axis": "economia",
+  "axisLabel": "Economia e finanças",
+  "certainty": "Consenso",
+  "title": "A senhoriagem",
+  "concept": "Senhoriagem é o rendimento que quem emite moeda obtém por a pôr a circular. Na zona euro, é o juro que os bancos centrais ganham com os empréstimos e os ativos que recebem dos bancos em troca das notas, que não pagam juros a quem as tem.",
+  "lesson": [
+   "Uma nota de 20 euros não rende nada a quem a guarda. Mas, para a pôr a circular, o banco comercial teve de a «comprar» ao banco central, pedindo-lhe dinheiro emprestado ou entregando-lhe ativos que rendem juros. Esse rendimento chama-se senhoriagem. Das notas em circulação na zona euro, 8% do valor contam como emitidas pelo BCE, que recebeu por elas 5 232 milhões de euros em 2024.",
+   "O mecanismo lembra um vale de oferta: a loja recebe o dinheiro no dia da venda e o vale fica meses numa gaveta. Quanto mais altas as taxas de juro e mais notas em circulação, maior a senhoriagem: em 2025, com taxas mais baixas, a mesma rubrica do BCE desceu para 2 900 milhões. Em 2017, o BCE notava que este rendimento caía desde 2008, a par dos juros.",
+   "Mas a senhoriagem não garante lucros. Para travar a inflação, o Eurosistema subiu as taxas, e o BCE passou a pagar mais juros pelas suas responsabilidades a taxa variável, enquanto muitos ativos, comprados a juros baixos, rendiam pouco. Perdeu 7 944 milhões de euros em 2024 e 1 254 milhões em 2025, sem lucros a distribuir. O BCE diz que cumpre o mandato mesmo com prejuízos."
+  ],
+  "diagram": {
+   "title": "De onde vem o rendimento de quem emite as notas",
+   "svg": "<svg viewBox=\"0 0 340 236\" role=\"img\" aria-label=\"Esquema da senhoriagem em três caixas ligadas por setas. À esquerda, o banco central; ao centro, o banco comercial; à direita, o público. Do banco central para o banco comercial segue uma seta com as notas. Do banco comercial para o banco central segue uma seta com ativos ou um empréstimo, que rendem juros ao banco central. Do banco comercial para o público seguem as notas, que não pagam juros a quem as guarda. Em baixo, uma caixa realçada diz que os juros recebidos pelo banco central sobre esses ativos são a senhoriagem, e que crescem com as taxas de juro e com o valor das notas em circulação.\"><defs><marker id=\"chave-seta-sen\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"var(--key-ink-2)\"/></marker></defs><rect x=\"6\" y=\"40\" width=\"92\" height=\"56\" rx=\"8\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-rule)\"/><text x=\"52\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--key-ink)\">Banco</text><text x=\"52\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--key-ink)\">central</text><rect x=\"124\" y=\"40\" width=\"92\" height=\"56\" rx=\"8\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"170\" y=\"64\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--key-ink)\">Banco</text><text x=\"170\" y=\"79\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--key-ink)\">comercial</text><rect x=\"242\" y=\"40\" width=\"92\" height=\"56\" rx=\"8\" fill=\"none\" stroke=\"var(--key-rule)\"/><text x=\"288\" y=\"72\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--key-ink)\">Público</text><line x1=\"100\" y1=\"52\" x2=\"121\" y2=\"52\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.5\" marker-end=\"url(#chave-seta-sen)\"/><text x=\"111\" y=\"32\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">notas</text><line x1=\"122\" y1=\"86\" x2=\"101\" y2=\"86\" stroke=\"var(--key-acc)\" stroke-width=\"1.8\" marker-end=\"url(#chave-seta-sen)\"/><text x=\"62\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">ativos ou empréstimo:</text><text x=\"62\" y=\"132\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">rendem juros</text><line x1=\"218\" y1=\"68\" x2=\"239\" y2=\"68\" stroke=\"var(--key-ink-2)\" stroke-width=\"1.5\" marker-end=\"url(#chave-seta-sen)\"/><text x=\"282\" y=\"118\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">notas na carteira:</text><text x=\"282\" y=\"132\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">0% de juro</text><line x1=\"52\" y1=\"140\" x2=\"52\" y2=\"162\" stroke=\"var(--key-acc)\" stroke-width=\"1.8\" marker-end=\"url(#chave-seta-sen)\"/><rect x=\"6\" y=\"166\" width=\"328\" height=\"60\" rx=\"8\" fill=\"rgba(200,144,42,.16)\" stroke=\"var(--key-acc)\"/><text x=\"170\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--key-ink)\">Juros desses ativos = senhoriagem</text><text x=\"170\" y=\"206\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">cresce com as taxas de juro e com</text><text x=\"170\" y=\"219\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--key-ink-2)\">o valor das notas em circulação</text></svg>",
+   "caption": "Esquema ilustrativo, não são dados reais. As notas não pagam juros a quem as tem; os ativos que o banco central recebe em troca pagam, e esse juro é a senhoriagem."
+  },
+  "aside": "A palavra vem do francês «seigneur»: era o senhor feudal quem tinha o direito de cunhar moeda. Hoje, na zona euro, as moedas são cunhadas pelos governos nacionais e as notas emitidas pelos bancos centrais. O BCE não põe notas a circular, mas, por acordo, 8% do valor das notas em circulação são-lhe atribuídos, e é por essa parte que recebe senhoriagem.",
+  "application": "O conceito ajuda a ler as contas anuais dos bancos centrais: o lucro que sobra depois das provisões vai para os bancos centrais nacionais e, destes, em regra, para o orçamento do Estado. Explica também por que razão uma subida dos juros aumenta este rendimento e uma queda da procura de notas o reduz, e aparece, por analogia, nos vales de oferta e cartões pré-pagos, pagos antes de serem gastos.",
+  "motto": "Uma nota não rende juros a quem a tem; rende a quem a emitiu.",
+  "sources": [
+   {
+    "name": "Banco Central Europeu — «What is seigniorage?» (7-4-2017): definição, 8% das notas atribuídas ao BCE, queda desde 2008, origem da palavra",
+    "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/seigniorage.en.html",
+    "accessed": "2027-01-01"
+   },
+   {
+    "name": "Banco Central Europeu — «Profits and losses of the ECB and the euro area national central banks: where do they come from?» (atualizado a 19-5-2023): fontes de rendimento e destino dos lucros",
+    "url": "https://www.ecb.europa.eu/explainers/tell-me-more/html/ecb_profits.en.html",
+    "accessed": "2027-01-01"
+   },
+   {
+    "name": "Banco Central Europeu — «Financial statements of the ECB for 2025», comunicado de 26-2-2026 (prejuízos de 2024 e 2025; juros das notas atribuídas ao BCE: 5 232 e 2 900 milhões de euros)",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260226~15dbe4febc.en.html",
+    "accessed": "2027-01-01"
+   }
+  ],
+  "notes": [
+   "Grau de certeza: a definição e o mecanismo da senhoriagem são consenso e estão descritos pelo BCE. Os valores de 5 232 e 2 900 milhões de euros são a rubrica «Claims related to the allocation of euro banknotes within the Eurosystem» das contas do BCE, isto é, os juros da parte de 8% das notas atribuída ao BCE; a senhoriagem do conjunto do Eurosistema é maior e não é citada aqui.",
+   "Eixo: a regra de rotação preferia «sabedoria» (última vez a 2026-12-24), um dia mais antiga do que «economia» (2026-12-25); escolheu-se economia pela ligação natural à peça das transferências imediatas, e nenhum dos dois eixos saiu nas últimas quatro edições.",
+   "O termo também é usado, noutros contextos, para o ganho de emitir moeda acima do custo de a produzir; esta Chave segue a definição do BCE. A analogia do vale de oferta serve para explicar, não para provar. Páginas do BCE guardadas em raw/chave-senhoriagem/."
+  ],
+  "verification": {
+   "status": "verificada",
+   "by": "verificador independente (agente H, subagente separado)",
+   "date": "2027-01-01",
+   "note": "Factos conferidos contra as três páginas do BCE guardadas em raw/chave-senhoriagem/; conceito inédito, extensão dos parágrafos e regras do SVG conferidos. Corrigidos: quem paga juros sobre quê (Eurosistema e depósitos; BCE e responsabilidades a taxa variável) e a posição de um rótulo do esquema; o desvio à preferência de rotação (economia em vez de sabedoria) ficou justificado nas notas."
+  }
+ }
+}
